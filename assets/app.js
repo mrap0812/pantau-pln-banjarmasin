@@ -257,61 +257,101 @@ function posterRender() {
     + (!semua && list.length > 10 ? `<p><button type="button" class="ghost" id="semua-poster">Tampilkan semua (${list.length})</button></p>` : ''); }
 }
 
-function tulisLaporan() {
-  const v = id => $(id).value.trim(), kd = v('#f-kel'); if (!kd) return;
-  const ulp = ulpDari(kd), JU = JALL.filter(e => e.ulp === ulp), S = {};
-  KALL.filter(g => (g.ulp || 'Lambung Mangkurat') === ulp).forEach(g => S[g.kode] = {n:0, tot:0, mal:0, ev:[]});
+function statULP(u) {
+  const JU = JALL.filter(e => e.ulp === u), S = {};
+  KALL.filter(g => (g.ulp || 'Lambung Mangkurat') === u).forEach(g => S[g.kode] = {n: 0, tot: 0, mal: 0, ev: []});
   JU.forEach(e => e.kelompok.forEach(k => { const x = S[k]; if (x) { x.n++; x.tot += e.dur; x.mal += e.mal; x.ev.push(e); } }));
-  const s = S[kd]; if (!s || !s.n) return;
-  store.set('kel', kd); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis'].forEach(id => store.set(id, $(id).value));
-  const ks = Object.keys(S).filter(k => S[k].n), ringan = ks.filter(k => k !== kd).sort((a, b) => S[a].tot - S[b].tot)[0], r = S[ringan];
-  const tanpaMalam = ks.filter(k => S[k].mal === 0 && k !== kd).map(nama);
-  const awal = tgl(JU[0].tanggal), akhir = tgl(JU[JU.length - 1].tanggal), pctMal = Math.round(s.mal / s.tot * 100);
-  const daftar = s.ev.map(e => `${tgl(e.tanggal)} ${e.mulai}–${e.selesai}`).join('; ');
-  const rasio = r && r.tot ? fmt(s.tot / r.tot) : '-';
+  const ks = Object.keys(S).filter(k => S[k].n && S[k].ev.some(e => e.jenis !== 'darurat'));
+  return {JU, S, ks, awal: JU[0]?.tanggal, akhir: JU[JU.length - 1]?.tanggal};
+}
+function tulisLaporan() {
+  const v = id => ($(id)?.value || '').trim(), kd = v('#f-kel'); if (!kd) return;
+  const ulp = ulpDari(kd), U = statULP(ulp), s = U.S[kd]; if (!s || !s.n) return;
+  store.set('kel', kd); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain'].forEach(id => store.set(id, v(id)));
+  const dampak = [...document.querySelectorAll('[name="dampak"]:checked')].map(x => x.value); store.set('dampak', dampak.join('|'));
+  const g = KALL.find(x => x.kode === kd), ks = U.ks, n = ks.length;
+  const urutTot = ks.slice().sort((a, b) => U.S[b].tot - U.S[a].tot), urutMal = ks.slice().sort((a, b) => U.S[b].mal - U.S[a].mal);
+  const pTot = urutTot.indexOf(kd) + 1, pMal = urutMal.indexOf(kd) + 1, pct = Math.round(s.mal / s.tot * 100);
+  const median = (a => a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2)(ks.map(k => U.S[k].tot).sort((a, b) => a - b));
+  const ringan = urutTot[urutTot.length - 1], berat = urutTot[0], terlama = s.ev.slice().sort((a, b) => b.dur - a.dur)[0];
+  const perHari = {}; s.ev.forEach(e => perHari[e.tanggal] = (perHari[e.tanggal] || 0) + 1);
+  const beruntun = Object.entries(perHari).filter(([, c]) => c > 1).map(([t]) => tgl(t)), darurat = s.ev.filter(e => e.jenis === 'darurat');
+  const tanpaMalam = ks.filter(k => U.S[k].mal === 0 && k !== kd);
+  const profil = pct >= 50 ? 'malam' : pTot <= Math.ceil(n / 3) ? 'berat' : s.tot < median ? 'ringan' : 'sedang';
+  const prabayar = v('#f-jenis') === 'prabayar';
+  const situs = location.origin && location.origin !== 'null' ? location.origin + location.pathname : 'situs Pantau PLN Banjarmasin';
+  const JUDUL = {
+    malam: `Wilayah Saya Padam ${s.n} Kali, ${pct}% pada Malam Hari: Pembagian Giliran PLN ULP ${ulp} Tidak Adil`,
+    berat: `Wilayah Saya Termasuk Paling Sering Padam di PLN ULP ${ulp} (${s.n} Kali, ${fmt(s.tot)} Jam): Mohon Pemerataan dan Kompensasi`,
+    sedang: `Pemadaman Bergilir Berkepanjangan dan Tidak Merata di PLN ULP ${ulp}: Mohon Keterbukaan Kriteria dan Kompensasi`,
+    ringan: `Pembagian Pemadaman Bergilir PLN UP3 Banjarmasin Tidak Merata: Laporan atas Nama Warga Terdampak`
+  }[profil];
+  // fakta wilayah pelapor
+  const F = [];
+  F.push(`Wilayah saya (kelompok "${g.teks}") tercatat padam ${s.n} kali, total ${fmt(s.tot)} jam, ${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00–24.00. Rinciannya: ${s.ev.map(e => `${tgl(e.tanggal)} ${e.mulai}–${e.selesai}${e.jenis === 'darurat' ? ' (darurat)' : ''}`).join('; ')}.`);
+  F.push(`Di antara ${n} kelompok wilayah ULP ${ulp}, wilayah saya berada di urutan ${pTot} dari ${n} untuk total jam padam${s.mal ? ` dan urutan ${pMal} dari ${n} untuk jam padam malam` : ', dan tidak pernah dipadamkan malam hari'} (nilai tengah semua wilayah: ${fmt(median)} jam).`);
+  if (profil !== 'ringan' && ringan && ringan !== kd) F.push(`Sebagai pembanding, wilayah ${nama(ringan)} hanya padam ${U.S[ringan].n} kali (${fmt(U.S[ringan].tot)} jam). Wilayah saya menanggung ${fmt(s.tot / U.S[ringan].tot)} kali lipat.`);
+  if (profil === 'ringan') F.push(`Wilayah saya relatif lebih jarang padam, tetapi wilayah lain menanggung jauh lebih berat: ${nama(berat)} padam ${U.S[berat].n} kali (${fmt(U.S[berat].tot)} jam). Ketimpangan ini tetap merugikan sesama pelanggan.`);
+  if (terlama) F.push(`Padam terlama di wilayah saya berlangsung ${fmt(terlama.dur)} jam (${tgl(terlama.tanggal)}, ${terlama.mulai}–${terlama.selesai}).`);
+  if (beruntun.length) F.push(`Pada ${beruntun.join(', ')} wilayah saya dipadamkan lebih dari sekali dalam sehari.`);
+  if (darurat.length) F.push(`Selain jadwal bergilir, terjadi ${darurat.length} padam darurat karena kerusakan peralatan PLN.`);
+  F.push(`${tanpaMalam.length} dari ${n} kelompok wilayah di ULP ${ulp} tidak pernah dipadamkan setelah pukul 18.00${tanpaMalam.length ? ` (${tanpaMalam.map(nama).join('; ')})` : ''}, sementara PLN sendiri meminta warga berhemat pukul 18.00–21.00. Kriteria pembagian giliran tidak pernah diumumkan.`);
+  F.push(`Alasan dalam pengumuman mencakup "pemeliharaan" pembangkit, yaitu kegiatan terencana yang tetap dijadwalkan di tengah defisit daya.`);
+  // fakta warga lain (lintas ULP)
+  const L = ULPS().map(u => { const X = statULP(u), tot = X.ks.reduce((a, k) => a + X.S[k].tot, 0), mal = X.ks.reduce((a, k) => a + X.S[k].mal, 0);
+    const gi = gini(X.ks.map(k => X.S[k].tot)), tm = X.ks.filter(k => X.S[k].mal === 0).length, top = X.ks.slice().sort((a, b) => X.S[b].tot - X.S[a].tot).slice(0, 2);
+    return `ULP ${u} (${tgl(X.awal)}–${tgl(X.akhir)}): ${X.JU.length} jadwal padam untuk ${X.ks.length} kelompok wilayah, ${Math.round(mal / tot * 100)}% jam padam pada malam hari, ${tm} kelompok tak pernah padam malam, indeks ketimpangan ${gi.toFixed(2).replace('.', ',')} (0 = merata, 1 = menumpuk di satu wilayah). Terberat: ${top.map(k => `${nama(k)} ${X.S[k].n} kali/${fmt(X.S[k].tot)} jam`).join('; ')}.`; });
+  const gg = GANGGUAN.length ? `Di luar jadwal, PLN juga mengumumkan ${GANGGUAN.length} gangguan tidak terencana tanpa estimasi waktu (${GANGGUAN.map(x => `${tgl(x.tanggal)}, ULP ${x.ulp}: ${x.penyebab}`).join('; ')}).` : '';
+  // dampak pribadi
+  const DP = dampak.concat(v('#f-dampak-lain') ? [v('#f-dampak-lain')] : []);
+  // tuntutan disesuaikan
+  const T = [
+    'Membuka kriteria tertulis penentuan giliran dan durasi pemadaman per penyulang, beserta rekap frekuensi dan durasi seluruh wilayah, agar warga dapat menilai keadilannya.',
+    'Mengumumkan daftar wilayah/beban yang dikecualikan dari pemadaman beserta dasar hukumnya, atau menjelaskan ketimpangan pada fakta di atas.',
+    profil === 'malam' ? 'Menghentikan pemadaman permukiman pada pukul 18.00–21.00 yang berulang di wilayah yang sama, dan menggilir jam malam secara merata.' :
+      'Meratakan giliran pemadaman antarwilayah, tidak memadamkan satu wilayah lebih dari sekali sehari, dan tidak menjadwalkan pemeliharaan pada jam beban puncak.',
+    `Mengumumkan realisasi Tingkat Mutu Pelayanan ULP Lambung Mangkurat dan ULP Ahmad Yani, serta memberikan kompensasi otomatis kepada seluruh pelanggan terdampak: ${prabayar ? 'tambahan kWh pada pembelian token berikutnya bagi pelanggan prabayar seperti saya, dan pengurangan tagihan bagi pelanggan pascabayar' : 'pengurangan tagihan bagi pelanggan pascabayar seperti saya, dan tambahan kWh token bagi pelanggan prabayar'}; serta menegaskan apakah pemadaman bergilir dihitung dalam indikator lama dan jumlah gangguan.`,
+    'Menyebutkan pembangkit yang bermasalah, penyebabnya, besar defisit daya, dan target pemulihan baru yang mengikat.',
+    'Memberitahukan jadwal pemadaman paling lambat H-1 di kanal resmi dengan daftar wilayah yang akurat, dan mempublikasikan progres penanganan secara berkala.',
+    'Membuka informasi biaya penanganan dan pemeliharaan, total kompensasi, serta denda kontraktual kepada pembangkit swasta yang gagal memasok daya (UU 14/2008 tentang Keterbukaan Informasi Publik).'
+  ];
+  if (DP.some(d => /rusak/i.test(d))) T.push('Menjelaskan mekanisme ganti rugi atas kerusakan alat listrik akibat padam-nyala yang mendadak.');
   $('#teks-lapor').textContent =
 `JUDUL:
-Pemadaman Bergilir Tidak Merata di PLN ULP ${ulp}: Wilayah Saya Padam ${s.n} Kali (${fmt(s.tot)} Jam, ${pctMal}% Malam)
+${JUDUL}
 
 ISI LAPORAN:
-Kepada PT PLN (Persero) UP3 Banjarmasin / ULP ${ulp}.
-Tembusan: Kementerian ESDM c.q. Ditjen Ketenagalistrikan; Kementerian BUMN/BPI Danantara; Gubernur Kalimantan Selatan; Wali Kota Banjarmasin; DPRD Kota Banjarmasin; Ombudsman RI Perwakilan Kalimantan Selatan.
+Kepada PT PLN (Persero) UP3 Banjarmasin c.q. ULP ${ulp}.
+Tembusan: Kementerian ESDM c.q. Ditjen Ketenagalistrikan; Ombudsman RI Perwakilan Kalimantan Selatan; Pemerintah Kota Banjarmasin; DPRD Kota Banjarmasin.
 
-Saya ${v('#f-nama') || '[nama]'}, pelanggan ${v('#f-jenis')} PLN dengan ID ${v('#f-id') || '[ID pelanggan]'}, beralamat di ${v('#f-alamat') || '[alamat]'}, Banjarmasin. Saya melapor atas nama pribadi dan menyuarakan keluhan warga terdampak lainnya, baik pelanggan prabayar maupun pascabayar. Kami membayar listrik dan pajak; listrik yang andal adalah hak kami, bukan kemurahan hati PLN.
+Saya ${v('#f-nama') || '[nama]'}, pelanggan ${v('#f-jenis')} PLN dengan ID pelanggan ${v('#f-id') || '[ID pelanggan]'}, beralamat di ${v('#f-alamat') || '[alamat]'}, Banjarmasin. Saya melapor atas nama pribadi sekaligus menyuarakan keadaan pelanggan lain, prabayar maupun pascabayar, di wilayah kerja ULP Lambung Mangkurat dan ULP Ahmad Yani.
 
-FAKTA (seluruhnya dari pengumuman resmi PLN ULP ${ulp}, ${awal} s.d. ${akhir})
-1. Wilayah saya ("${s.ev.length ? K.find(g => g.kode === kd).teks : ''}") padam ${s.n} kali, total ${fmt(s.tot)} jam, dengan ${fmt(s.mal)} jam (${pctMal}%) jatuh pada pukul 18.00–24.00: ${daftar}.
-2. Sebagai pembanding, wilayah ${r ? nama(ringan) : '-'} hanya padam ${r ? r.n : '-'} kali (${r ? fmt(r.tot) : '-'} jam). Wilayah saya menanggung ${rasio} kali lipat.
-3. Dari ${JU.length} jadwal untuk ${ks.length} kelompok wilayah, ${tanpaMalam.length} kelompok tidak pernah dipadamkan setelah pukul 18.00${tanpaMalam.length ? ` (${tanpaMalam.join('; ')})` : ''}. Pembagian giliran tidak merata dan kriterianya tidak diumumkan.
-4. PLN meminta warga berhemat pukul 18.00–21.00, tetapi permukiman justru dipadamkan pada jam tersebut.
-5. Alasan pemadaman dalam pengumuman mencakup "pemeliharaan" pembangkit, yaitu kegiatan terencana yang tetap dijadwalkan di tengah defisit daya.${giniTeks(ulp)}
+A. FAKTA DI WILAYAH SAYA (dari pengumuman resmi PLN ULP ${ulp}, ${tgl(U.awal)} s.d. ${tgl(U.akhir)})
+${F.map((x, i) => `${i + 1}. ${x}`).join('\n')}
 
-DUGAAN PELANGGARAN
+B. FAKTA BAGI PELANGGAN LAIN DI UP3 BANJARMASIN
+${L.map((x, i) => `${i + 1}. ${x}`).join('\n')}${gg ? `\n${L.length + 1}. ${gg}` : ''}
+${DP.length ? `\nC. DAMPAK YANG SAYA ALAMI\n${DP.map(d => `- ${d}`).join('\n')}\n` : ''}
+${DP.length ? 'D' : 'C'}. DASAR HUKUM
 - UU 25/2009 tentang Pelayanan Publik, Pasal 4: asas persamaan perlakuan/tidak diskriminatif dan keterbukaan.
-- UU 30/2009 tentang Ketenagalistrikan, Pasal 29: hak konsumen atas tenaga listrik yang berkelanjutan dan andal.
+- UU 30/2009 tentang Ketenagalistrikan, Pasal 29: hak konsumen atas tenaga listrik yang berkelanjutan dan andal serta ganti rugi.
 - UU 8/1999 tentang Perlindungan Konsumen, Pasal 4: hak atas informasi yang benar dan kompensasi.
 - Permen ESDM 27/2017 jo. 18/2019 jo. 2/2025: kewajiban memenuhi Tingkat Mutu Pelayanan dan memberi kompensasi.
 
-TUNTUTAN (mohon dijawab tertulis per butir paling lambat 14 hari kerja)
-1. Buka kriteria penentuan giliran pemadaman per penyulang, beserta rekap frekuensi dan durasi tiap wilayah.
-2. Umumkan daftar wilayah/beban yang dikecualikan dari pemadaman beserta dasar hukumnya, atau jelaskan ketimpangan pada fakta 1–3.
-3. Ratakan giliran pemadaman; hentikan pemadaman beruntun pada satu ruas jalan dan jangan jadwalkan pemeliharaan pada jam beban puncak.
-4. Umumkan realisasi Tingkat Mutu Pelayanan ULP ${ulp} dan berikan kompensasi otomatis: pengurangan tagihan (pascabayar) dan tambahan kWh token (prabayar); tegaskan apakah pemadaman bergilir dihitung dalam indikatornya.
-5. Sebutkan pembangkit yang bermasalah, penyebabnya, besar defisit daya, dan target pemulihan baru yang mengikat.
-6. Publikasikan progres penanganan secara berkala di media sosial dan situs resmi PLN UP3 Banjarmasin.
-7. Buka informasi anggaran sesuai UU 14/2008: biaya penanganan dan pemeliharaan, total kompensasi, serta denda kontraktual kepada pembangkit swasta yang gagal memasok daya dan ke mana dana itu dialirkan.
-8. Kepada Kementerian ESDM, Kementerian BUMN/BPI Danantara, dan DPRD: mohon lakukan pemeriksaan langsung atas penentuan giliran, penanganan gangguan, dan penggunaan dananya, lalu umumkan hasilnya.
+${DP.length ? 'E' : 'D'}. PERMOHONAN (mohon dijawab tertulis per butir)
+${T.map((x, i) => `${i + 1}. ${x}`).join('\n')}
 
-Jika dalam 14 hari kerja tidak ada jawaban yang menanggapi setiap butir, laporan ini akan saya lanjutkan ke Ombudsman RI Perwakilan Kalimantan Selatan sebagai dugaan maladministrasi.
+Apabila tidak ada tanggapan yang menjawab setiap butir di atas dalam waktu yang wajar, laporan ini akan saya ajukan ke Ombudsman RI Perwakilan Kalimantan Selatan sebagai dugaan maladministrasi.
 
-Lampiran: grafik dan peta dari ${location.origin && location.origin !== 'null' ? location.origin + location.pathname + '?kel=' + encodeURIComponent(kd) : 'situs Pantau PLN Banjarmasin'}; pengumuman resmi PLN terbaru untuk wilayah saya.
+Lampiran: rekap, grafik, dan peta di ${situs}?kel=${encodeURIComponent(kd)}; pengumuman resmi PLN untuk wilayah saya.
 
 Hormat saya,
 ${v('#f-nama') || '[nama]'} – ${v('#f-kontak') || '[No. HP/Email]'}`;
 }
 
 function lapor() {
-  ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis'].forEach(id => { const x = store.get(id); if (x) $(id).value = x; });
+  ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain'].forEach(id => { const x = store.get(id); if (x) $(id).value = x; });
+  const dp = (store.get('dampak') || '').split('|'); document.querySelectorAll('[name="dampak"]').forEach(x => x.checked = dp.includes(x.value));
   $('#form-lapor').addEventListener('input', tulisLaporan); $('#form-lapor').addEventListener('submit', e => e.preventDefault());
   if (CFG.lapor_url) $('#ke-lapor').href = CFG.lapor_url;
   $('#salin').addEventListener('click', async () => {
@@ -319,7 +359,7 @@ function lapor() {
     catch { $('#status-salin').textContent = 'Gagal menyalin; blok teks lalu salin manual.'; }
   });
   $('#cetak').addEventListener('click', () => { document.body.classList.add('cetak-laporan'); window.print(); setTimeout(() => document.body.classList.remove('cetak-laporan'), 500); });
-  $('#hapus-data').addEventListener('click', () => { store.hapus(); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak'].forEach(id => $(id).value = ''); tulisLaporan(); wilayahSaya(); $('#status-salin').textContent = 'Data Anda di perangkat ini sudah dihapus.'; });
+  $('#hapus-data').addEventListener('click', () => { store.hapus(); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-dampak-lain'].forEach(id => $(id).value = ''); document.querySelectorAll('[name="dampak"]').forEach(x => x.checked = false); tulisLaporan(); wilayahSaya(); $('#status-salin').textContent = 'Data Anda di perangkat ini sudah dihapus.'; });
   $('#unduh').addEventListener('click', () => unduh('laporan-sp4n-lapor.txt', $('#teks-lapor').textContent, 'text/plain'));
   $('#csv').addEventListener('click', () => unduh('jadwal-pemadaman-up3-banjarmasin.csv',
     'ulp,tanggal,mulai,selesai,durasi_jam,jam_malam,kelompok,nama_kelompok,alasan\n' + JALL.flatMap(e => e.kelompok.map(kd =>
