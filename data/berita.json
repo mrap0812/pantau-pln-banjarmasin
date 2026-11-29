@@ -1,9 +1,16 @@
 {
- "diperbarui": "2026-11-28T23:27:12.295703+00:00",
+ "diperbarui": "2026-11-29T03:54:28.676380+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Minggu 29 November 2026, Lebih 3 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00?oc=5",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-29T03:43:29+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN UP3 Barabai siapkan 100 bibit pohon untuk penghijauan",
    "url": "https://kalsel.antaranews.com/berita/547531/pln-up3-barabai-siapkan-100-bibit-pohon-untuk-penghijauan",
@@ -166,6 +173,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Apresiasi dedikasi Guru Pesantren, YBM PLN salurkan Insentif untuk 9 Pendidik di Banjar",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWUVsb0xaNlg1OXVuRzVDU0paQlM0dDQyN1NfaVFJeGV4S194MzE2Q1RXTFVwdWw2QTJnQ3ctRDAtZ0EyQ1g3VjFQdW9sYXhBcUtUQ3VDckVnZElpeFBRNzZpY0NOR2pGbkpoWGRXQ25ILTFEZndTaUV6UW9WOHAtb3RzcWxjaFY5N2FCSkpsaGk1NEZPTGhrUDNFSXNhbElGdmN3bGlEbjJadzFGMzdfelNkWndlUTZCdXRxR0F2TmI?oc=5",
+   "sumber": "kalselpos",
+   "terbit": "2026-11-24T08:26:07+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 24 November 2026, Padam hingga Tengah Malam",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0NodjZoazV2VjZzTk53cnh0UWN6SzljbUtoVVFSRW9wbXVnLWJwZjkxVnZNS0g4cmllVVFxMXh0WDlxMk53R0NTNHB5dG94d0gwd3N3Q3pNajhMMzkyMmtiV1JVNXl5TDFtQ1VhaEpwU3J6eVV0dWd1U1NFY1NqTldFbVBsQVhUQ3FycTdVSmZCc05kWGlOREYxUmZhZkVyVEZvSHNMdHpTM2JhQ3VQNUdaRjl0WkxLOTlPNlRuaFlidkw3Wk9Wa21Wc0ZLbjhjcThMNllLV0p4U0o3b2c?oc=5",
    "sumber": "Tribunnews.com",
@@ -212,13 +226,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWQwdDI2UTY4ekV5d3dxbWQ3X0NpdFFmVFZwVjg3c0c1Y3BHRjk1c1huZmdaX1lRZTNHZjJubi1Wdjd2S0E0V0hhSnhUN2lSOFdNOW5fSGtqNVJjaXZzQmR1djczSXNyM004VlV3VnFnWXpYaHcyWUk3dlYtd0FiTU5CUHVIb29NQWRESE5wdzRTT2RsemZVejdob0x6VHpad1lob0hOVFJjMnBtNmdfWGVra3Q4Z3lHSU1rNWRDS3lQT3hBU3J3MlRJemtLWkk4MWtv?oc=5",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-23T10:03:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Apresiasi Dedikasi Guru Pesantren, YBM PLN Salurkan Insentif untuk 9 Pendidik di Banjar",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbExTNlFIaHJYcGtWUEt5MUNKNjBBUDhWeDdwTXpjaGxsOEx3THpxRkVVUTFZS0pxY2pfUlZIa19Gal8wZ0Y4bkc0UXhBbFZlWFVVUi02ZHNzcWg2SlJoZHIxLWNjeEdxdjQ1a1RSQ01kUlhOaDBaSmRLQXhyLXo2dWlRcWRiNDJfQ0NwR0dITVNVb2VfNTRTLUxlN1kyWTh5VkVSLWxBb1V4SVh2QW53TFNJbkFBMUZtdzlxWGtaRHB2cFNMUDhxbTJDOHBPcFlHUjRRT9IB2gFBVV95cUxPSXlwZEVOcVJVVzN6T2xxU2pZLURDWDlzWngzRWtjQzRJMnZVaG9Ga0djOENZUXVHSEJ4YlktRzJRVjcyZHp5ZVQ2ZlROOU1IdE92aF95LVFhdmp0NFNReHJ4T0xWZGQwLTY0ZmtUQ1V6REFyZHNjbmZtSm1LTTFiTXl2a216aDhsbEVmNEMyUUVIdDRtRmE2VkZBajJ4UFBrWXpmZllSQ1hyOERMN2VlaG1HbHZ3OF9OVVZaS0FZTllpY0s1UjlFQ2xGcHFWUEhidjdyM0FlODViZw?oc=5",
-   "sumber": "Jawa Pos",
-   "terbit": "2026-11-23T08:35:00+00:00",
    "ringkas": ""
   },
   {
@@ -1045,13 +1052,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV2tyVm9VV2E1Y1E4aWh4UWExVHZadlVSV0oxWUpfa0ZjcHpya2JTU3VMdWxuQkllNGVPTE1hYWFWSmE4ZndrYnExanotenRYRTU2cVVOZGxIYzc3TkhiRkN3ODllUUJSYmJTWExHR3ktY05EUHZqTWpEenJTTWloQWhwQmNPQlB5cmhPdXhibDVNYWNtMEV3bzJrUHlQN0ZNWTU4ZzBVSkJSSXNHZmhKQ0c3bTlJcFotSTV1OXNRb01tZ2V2?oc=5",
    "sumber": "Tribunnews.com",
    "terbit": "2026-08-11T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN UP3 Banjarmasin Umumkan Mati Lampu Hari Ini 10 Agustus, Lambung Mangkurat Padam hingga Dini Hari",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQThYcy1JOEJfazhLU0dHWWg0eWw2Sko4NjhpRGNvZXpUa3lyZHVyOHh1MWlOZkhTTGl3bDdqQ1RLampWeUZDbFY5ZVdYUWZwNUZZbWZad2NZWk80U3U1ZUpiRkpna3E4MWlrQ1ZIcUFTd1Z2MEhvSTdkUUVPaGRyZ2ZuWmFXNlFJZnEwMGdsYlNycmV3QmN1R2J3Tk9vVmF5NGhoZWRIcHRMU196WUxqTmFPS2NUSkVGNEx3TnhveldwaWFnSGxwc2lNVWpXVmloREhvZHFreGg?oc=5",
-   "sumber": "TribunTrends.com",
-   "terbit": "2026-08-10T07:00:00+00:00",
    "ringkas": ""
   }
  ]
