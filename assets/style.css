@@ -44,7 +44,21 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 .seg{display:flex;border:2px solid #f1f1f1}
 .seg button{font:inherit;font-size:14px;background:none;color:inherit;border:0;padding:10px 12px;min-height:44px;cursor:pointer}
 .seg button.on{background:#f1f1f1;color:#0e0e0e;font-weight:700}
-#map{height:min(70vh,620px);margin-top:16px;background:#1b1b1b}
+#map{height:min(70vh,620px);margin-top:8px;background:#1b1b1b}
+#map.penuh{position:fixed;inset:0;height:100dvh;margin:0;z-index:3000}
+body.kunci{overflow:hidden}
+.peta-hari{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.peta-hari[hidden]{display:none}
+.peta-hari button{font:inherit;font-size:20px;line-height:1;min-width:44px;min-height:44px;background:none;color:inherit;border:2px solid #f1f1f1;cursor:pointer}
+.peta-hari select{font:inherit;min-height:44px;padding:0 10px;background:#0e0e0e;color:#f1f1f1;border:2px solid #f1f1f1}
+#peta-ringkas{font-size:14px;color:#d6d6d6}
+.peta-sorot{min-height:1.4em;margin:10px 0 0;font-size:14px}.peta-sorot b{color:#ffd400}
+.peta-tips{font-size:13px;margin-top:8px}
+.peta-tbl{display:block;width:34px;height:34px;background:#fff;color:#111;border:2px solid rgba(0,0,0,.25);border-radius:4px;font:700 18px/1 Archivo,sans-serif;cursor:pointer;margin-top:6px}
+.peta-tbl.on{background:#ffd400}
+.penanda span{display:inline-block;background:#111;color:#fff;font:800 12px Archivo,sans-serif;padding:2px 6px;border:2px solid #fff;white-space:nowrap;transform:translate(-50%,-50%)}
+#map.jauh .penanda{display:none}
+.leaflet-tooltip{font:13px/1.4 Archivo,sans-serif}
 .legend{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:10px;font-size:13px;color:#a8a8a8}
 .legend i{display:inline-block;width:28px;height:12px;vertical-align:middle;margin-right:6px}
 .leaflet-popup-content{font:14px/1.45 Archivo,sans-serif;color:#111}

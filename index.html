@@ -71,11 +71,19 @@
       <h2>Peta beban pemadaman</h2>
       <p class="muted">Warna kelurahan = beban tertinggi di antara kelompok yang melayaninya. Garis = ruas jalan yang disebut di pengumuman.</p>
     </div>
-    <div class="seg" role="group" aria-label="Ukuran">
-      <button data-m="malam" class="on">Jam malam</button><button data-m="total">Total jam</button><button data-m="n">Frekuensi</button>
+    <div class="seg" role="group" aria-label="Ukuran yang diwarnai">
+      <button type="button" data-m="malam" class="on">Jam malam</button><button type="button" data-m="total">Total jam</button><button type="button" data-m="n">Frekuensi</button><button type="button" data-m="hari">Per tanggal</button>
     </div>
   </div>
+  <div id="peta-hari" class="peta-hari" hidden>
+    <button type="button" data-geser="-1" aria-label="Tanggal sebelumnya">‹</button>
+    <label><span class="sr">Tanggal</span><select id="peta-tgl"></select></label>
+    <button type="button" data-geser="1" aria-label="Tanggal berikutnya">›</button>
+    <span id="peta-ringkas" aria-live="polite"></span>
+  </div>
+  <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
   <div id="map" role="region" aria-label="Peta pemadaman"></div>
+  <p class="muted peta-tips">Arahkan atau ketuk kelurahan untuk rinciannya. Di HP, peta bisa dicubit dua jari, atau tekan ✋ untuk menggeser dengan satu jari.</p>
   <div class="legend" id="legend"></div>
 </section>
 
