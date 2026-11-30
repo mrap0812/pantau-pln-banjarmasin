@@ -22,7 +22,20 @@ window.GimArcade = function (opt) {
     const r = cv.getBoundingClientRect(), d = Math.min(2, window.devicePixelRatio || 1);
     cv.width = Math.round(r.width * d); cv.height = Math.round(r.width * H / W * d); cv.style.height = (r.width * H / W) + 'px';
   }
-  new ResizeObserver(sesuai).observe(cv);
+  function layarJudul() {
+    if (S) return;
+    const k = cv.width / W; ctx.setTransform(k, 0, 0, k, 0, 0); ctx.imageSmoothingEnabled = false;
+    ctx.fillStyle = '#e9dcbc'; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#b48a5e'; ctx.fillRect(0, 70, W, H - 70);
+    ctx.fillStyle = '#2b3a67'; ctx.fillRect(30, 14, 70, 44); ctx.fillStyle = '#6b4a2d'; ctx.fillRect(110, 160, 180, 12);
+    KELUARGA.forEach(([, x, y]) => { ctx.fillStyle = '#3b2a1f'; ctx.fillRect(x - 7, y - 22, 14, 14); ctx.fillStyle = '#c0504d'; ctx.fillRect(x - 9, y - 8, 18, 22); });
+    ctx.fillStyle = 'rgba(0,0,0,.72)'; ctx.fillRect(0, 0, W, H);
+    const g = ctx.createRadialGradient(W / 2, 150, 4, W / 2, 150, 70); g.addColorStop(0, 'rgba(255,190,90,.55)'); g.addColorStop(1, 'rgba(255,190,90,0)');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#ffb13b'; ctx.fillRect(W / 2 - 3, 146, 6, 14); ctx.fillStyle = '#fff3c4'; ctx.fillRect(W / 2 - 2, 139, 4, 6);
+    ctx.textAlign = 'center'; ctx.fillStyle = '#fff'; ctx.font = 'bold 22px monospace'; ctx.fillText('PULANG KERJA, KIPAS MATI', W / 2, 82);
+    ctx.font = '11px monospace'; ctx.fillStyle = '#d6d6d6'; ctx.fillText('Pilih wilayah di atas, lalu tekan Mulai.', W / 2, 108);
+    ctx.fillText('Tiap level = satu malam padam yang benar-benar dijadwalkan.', W / 2, 200); ctx.textAlign = 'left';
+  }
+  new ResizeObserver(() => { sesuai(); layarJudul(); }).observe(cv);
   const posisi = e => { const r = cv.getBoundingClientRect(); return {x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H}; };
   cv.addEventListener('pointerdown', e => { ptr = posisi(e); ptr.tahan = true; cv.setPointerCapture(e.pointerId); e.preventDefault(); });
   cv.addEventListener('pointermove', e => { if (ptr) Object.assign(ptr, posisi(e)); });

@@ -45,12 +45,16 @@
     <label>Wilayah kerja<select id="f-ulp"></select></label>
     <label>Periode<select id="f-periode"><option value="bersama">Periode yang sama untuk semua ULP</option><option value="semua">Seluruh data</option></select></label>
   </div>
-  <h1 id="judul-temuan">Memuat data pemadaman…</h1>
-  <p class="lede" id="lede"></p>
+  <div class="hero-grid">
+    <div class="hero-kiri">
+      <h1 id="judul-temuan">Memuat data pemadaman...</h1>
+      <p class="lede" id="lede"></p>
+    </div>
+    <aside class="today" id="hari-ini" aria-live="polite"></aside>
+  </div>
   <div class="kpi" id="kpi"></div>
   <div class="wilayah-saya" id="wilayah-saya"></div>
   <p class="muted" id="catatan-periode"></p>
-  <div class="today" id="hari-ini"></div>
   <details class="panduan"><summary>Cara membaca angka di situs ini</summary>
     <ul>
       <li><b>Kelompok wilayah</b>: daftar jalan/komplek yang selalu diumumkan bersama oleh PLN, kemungkinan satu jalur kabel (penyulang). Kode A-M = ULP Lambung Mangkurat, Y1-Y9 = ULP Ahmad Yani.</li>

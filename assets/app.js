@@ -60,6 +60,9 @@ function render() {
 const ulpDari = kd => (KALL.find(g => g.kode === kd) || {}).ulp || 'Lambung Mangkurat';
 const tagULP = kd => F.ulp === 'semua' ? `[${SINGKAT[ulpDari(kd)] || ulpDari(kd)}] ` : '';
 const nama = kd => (KALL.find(g => g.kode === kd) || {nama: kd}).nama;
+// nama untuk kalimat: "Tembus Mantuil, Kelayan B, dan KS Tubun" + ULP bila semua ULP ditampilkan
+const namaKalimat = kd => { const a = nama(kd).split(' / '); const t = a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + (a.length > 2 ? ', dan ' : ' dan ') + a[a.length - 1];
+  return t + (F.ulp === 'semua' ? ` (ULP ${ulpDari(kd)})` : ''); };
 const urut = () => K.map(g => g.kode).filter(kd => ST[kd] && ST[kd].n);
 
 function hero() {
@@ -70,8 +73,8 @@ function hero() {
   const sb = ST[berat], sr = ST[ringan];
   const totJam = J.reduce((s, e) => s + e.dur * e.kelompok.length, 0), totMal = J.reduce((s, e) => s + e.mal * e.kelompok.length, 0);
   const tanpaMalam = ks.filter(kd => ST[kd].mal === 0).length;
-  $('#judul-temuan').textContent = `${tagULP(berat)}${nama(berat)}: ${sb.n} kali padam, ${Math.round(sb.mal / sb.tot * 100)}% di malam hari`;
-  $('#lede').textContent = `Sementara ${tagULP(ringan)}${nama(ringan)} hanya ${sr.n} kali (${fmt(sr.tot)} jam). ${tanpaMalam} dari ${ks.length} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00, padahal 18.00-21.00 adalah jam yang paling dibutuhkan rumah tangga.`;
+  $('#judul-temuan').textContent = `${namaKalimat(berat)}: ${sb.n} kali padam, ${Math.round(sb.mal / sb.tot * 100)}% di malam hari`;
+  $('#lede').textContent = `Sementara ${namaKalimat(ringan)} hanya ${sr.n} kali (${fmt(sr.tot)} jam). ${tanpaMalam} dari ${ks.length} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00, padahal 18.00-21.00 adalah jam yang paling dibutuhkan rumah tangga.`;
   const hari = new Set(J.map(e => e.tanggal)).size;
   $('#kpi').innerHTML = [
     [J.length, `pengumuman padam dalam ${hari} hari`],
