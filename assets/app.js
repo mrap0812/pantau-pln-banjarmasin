@@ -5,6 +5,7 @@ const jam = t => { const [h, m] = t.split(':').map(Number); return h + m / 60; }
 const fmt = x => (Math.round(x * 10) / 10).toLocaleString('id-ID');
 const HARI = ['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
 const tgl = d => { const x = new Date(d + 'T00:00:00'); return `${HARI[x.getDay()]}, ${x.getDate()} ${x.toLocaleString('id-ID',{month:'short'})}`; };
+const jm = t => String(t).replace(':', '.');
 const tglPendek = d => { const x = new Date(d + 'T00:00:00'); return `${x.getDate()}/${x.getMonth()+1}`; };
 const norm = s => String(s).toLowerCase().replace(/\bsei\b/g, 'sungai').replace(/\bkp\.?\s/g, 'komplek ').replace(/\bayani\b/g, 'a yani').replace(/\bahmad yani\b/g, 'a yani').replace(/\b(jl|jalan|gg|gang|komp|komplek|kp|perum|perumahan|sebagian|dan|sekitarnya)\b\.?/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const amanUrl = u => { try { const x = new URL(u, location.href); return ['http:', 'https:'].includes(x.protocol) ? x.href : '#'; } catch { return '#'; } };
@@ -87,7 +88,10 @@ function statusHariIni() {
   if (!hariIni.length) { const next = J.find(e => e.tanggal > n.iso); if (next) { hariIni = J.filter(e => e.tanggal === next.tanggal); label = 'Jadwal berikutnya, ' + tgl(next.tanggal); } }
   if (!hariIni.length) { const last = J[J.length - 1]; hariIni = J.filter(e => e.tanggal === last.tanggal); label = 'Jadwal terakhir yang tercatat, ' + tgl(last.tanggal); }
   const st = e => e.tanggal !== n.iso ? '' : n.jam >= e.a && n.jam < e.b ? '<em class="live">sedang padam</em>' : n.jam < e.a ? '<em class="nanti">akan datang</em>' : '<em class="lewat">selesai</em>';
-  $('#hari-ini').innerHTML = `<h3>${esc(label)}</h3>` + hariIni.map(e => `<div class="slot"><time>${esc(e.mulai)}-${esc(e.selesai)}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`).join('');
+  const slot = e => `<div class="slot"><time>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`;
+  const bsk = new Date(n.iso + 'T00:00:00'); bsk.setDate(bsk.getDate() + 1); const isoB = bsk.toLocaleDateString('sv-SE');
+  const besok = label === 'Jadwal hari ini' ? JALL.filter(e => e.tanggal === isoB && (F.ulp === 'semua' || e.ulp === F.ulp)) : [];
+  $('#hari-ini').innerHTML = `<h3>${esc(label)}</h3>` + hariIni.map(slot).join('') + (besok.length ? `<h3 class="besok">Besok, ${esc(tgl(isoB))}</h3>` + besok.map(slot).join('') : '');
   wilayahSaya();
 }
 function wilayahSaya() {
@@ -95,9 +99,9 @@ function wilayahSaya() {
   if (!g) { el.innerHTML = `<p>Simpan wilayah Anda agar status dan jadwalnya selalu tampil di sini. <a href="#cek">Cari wilayah saya</a></p>`; return; }
   const n = sekarang(), evs = JALL.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => e.tanggal === n.iso && n.jam >= e.a && n.jam < e.b);
   const next = evs.find(e => e.tanggal > n.iso || (e.tanggal === n.iso && e.a > n.jam)), last = evs.filter(e => e.tanggal < n.iso || (e.tanggal === n.iso && e.b <= n.jam)).pop();
-  const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(aktif.selesai)}` : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(next.mulai)}-${esc(next.selesai)}</b>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
+  const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(jm(aktif.selesai))}` : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(jm(next.mulai))}-${esc(jm(next.selesai))}</b>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
   el.innerHTML = `<p class="kicker">Wilayah saya</p><h3>${esc(kd)} · ${esc(g.nama)} <small>(ULP ${esc(g.ulp || 'Lambung Mangkurat')})</small></h3>
-    <p>${status}${last ? `<br><span class="muted">Terakhir: ${esc(tgl(last.tanggal))}, ${esc(last.mulai)}-${esc(last.selesai)} · total ${evs.length} kali tercatat</span>` : ''}</p>
+    <p>${status}${last ? `<br><span class="muted">Terakhir: ${esc(tgl(last.tanggal))}, ${esc(jm(last.mulai))}-${esc(jm(last.selesai))} · total ${evs.length} kali tercatat</span>` : ''}</p>
     <div class="aksi"><button type="button" id="ingatkan" class="ghost">Ingatkan saya</button><button type="button" id="ics" class="ghost">Tambah ke kalender</button><a class="btn ghost" href="#cek">Ganti wilayah</a></div><p class="muted" id="ingat-info" role="status"></p>`;
   $('#ics').onclick = () => {
     const nanti = evs.filter(e => e.tanggal >= n.iso);
@@ -122,7 +126,7 @@ setInterval(() => {
   const kd = store.get('kel');
   if (store.get('ingat') !== '1' || !kd || !('Notification' in window) || Notification.permission !== 'granted') return;
   const n = sekarang(), e = JALL.find(x => x.kelompok.includes(kd) && x.tanggal === n.iso && x.a - n.jam > 0 && x.a - n.jam <= 0.25);
-  if (e && store.get('notif-' + e.id) !== '1') { store.set('notif-' + e.id, '1'); new Notification('Listrik akan padam', {body: `${nama(kd)}: ${e.mulai}-${e.selesai}`, icon: 'assets/ikon-192.png'}); }
+  if (e && store.get('notif-' + e.id) !== '1') { store.set('notif-' + e.id, '1'); new Notification('Listrik akan padam', {body: `${nama(kd)}: ${jm(e.mulai)}-${jm(e.selesai)}`, icon: 'assets/ikon-192.png'}); }
 }, 60000);
 
 function indeksCari() {
@@ -136,8 +140,8 @@ function kartu(kd, kel) {
   return `<article class="kartu"><h3>${esc(kd)} · ${esc(g.nama)}</h3><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}</p>
   <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
-  <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(e.mulai)}-${esc(e.selesai)}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
-  <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Salin tautan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button></p></article>`;
+  <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
+  <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button></p></article>`;
 }
 
 function cari() {
@@ -159,6 +163,7 @@ function cari() {
     const a = ev.target.closest('[data-pilih]'); if (a) { $('#f-kel').value = a.dataset.pilih; tulisLaporan(); }
     const sv = ev.target.closest('[data-simpan]'); if (sv) { store.set('kel', sv.dataset.simpan); sv.textContent = 'Wilayah saya ✓'; wilayahSaya(); isiPilihanGim(); }
     const b = ev.target.closest('[data-bagi]'); if (b) { const u = location.origin + location.pathname + '?kel=' + encodeURIComponent(b.dataset.bagi) + '#cek';
+      if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({title: 'Jadwal padam ' + nama(b.dataset.bagi), text: 'Cek jadwal dan rekap pemadaman listrik wilayah ini:', url: u}); return; } catch (e) { if (e.name === 'AbortError') return; } }
       try { await navigator.clipboard.writeText(u); b.textContent = 'Tautan tersalin'; } catch { b.textContent = u; } }
   });
   const pk = new URLSearchParams(location.search).get('kel'), g = pk && KALL.find(x => x.kode === pk);
@@ -215,7 +220,7 @@ function peta() {
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   pas(); setTimeout(pas, 300);
   document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.seg button').forEach(x => x.classList.toggle('on', x === b));
+    document.querySelectorAll('.seg button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
     metrik = b.dataset.m; gayaPeta();
   }));
   const sel = $('#peta-tgl');
@@ -275,7 +280,7 @@ function popupKel(f, ll) {
   const p = f.properties;
   const kk = p.kelompok.filter(k => ST[k]);
   const baris = kd => metrik === 'hari'
-    ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(e.mulai)}-${esc(e.selesai)}`).join(', ') || 'tidak padam'}${padamKini(kd) ? ' <b style="color:#b45309">· sedang padam</b>' : ''}`
+    ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(jm(e.mulai))}-${esc(jm(e.selesai))}`).join(', ') || 'tidak padam'}${padamKini(kd) ? ' <b style="color:#b45309">· sedang padam</b>' : ''}`
     : `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${ST[kd]?.n || 0}×, ${fmt(ST[kd]?.tot || 0)} jam (${fmt(ST[kd]?.mal || 0)} malam)`;
   const isi = kk.length ? kk.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>') : 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
   L.popup({maxWidth: 320}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
@@ -302,7 +307,7 @@ function kalender() {
   const hari = [...new Set(J.map(e => e.tanggal))], ks = urut();
   const sel = (kd, d) => { const ev = ST[kd].ev.filter(e => e.tanggal === d); if (!ev.length) return '<td></td>';
     const dur = ev.reduce((s, e) => s + e.dur, 0), mal = ev.some(e => e.mal), dar = ev.some(e => e.jenis === 'darurat');
-    return `<td class="${mal ? 'n' : 'd'}" title="${esc(ev.map(e => e.mulai + '-' + e.selesai + (e.jenis === 'darurat' ? ' (darurat)' : '')).join(', '))}">${fmt(dur)}${dar ? '*' : ''}</td>`; };
+    return `<td class="${mal ? 'n' : 'd'}" title="${esc(ev.map(e => jm(e.mulai) + '-' + jm(e.selesai) + (e.jenis === 'darurat' ? ' (darurat)' : '')).join(', '))}">${fmt(dur)}${dar ? '*' : ''}</td>`; };
   $('#kalender').innerHTML = `<thead><tr><th class="row">Kelompok</th>${hari.map(d => `<th>${tglPendek(d)}</th>`).join('')}</tr></thead><tbody>`
     + ks.map(kd => `<tr><th class="row">${esc(kd)} · ${esc(tagULP(kd) + nama(kd).split(' / ')[0])}</th>${hari.map(d => sel(kd, d)).join('')}</tr>`).join('') + '</tbody>';
   const w = $('#kalender').parentElement; requestAnimationFrame(() => { w.scrollLeft = w.scrollWidth; });
@@ -334,10 +339,10 @@ function posterRender() {
   const art = new Map();
   rev.filter(e => !e.poster && e.sumber_url).forEach(e => { const k = e.sumber_url; if (!art.has(k)) art.set(k, {url: k, tanggal: e.tanggal, ev: []}); art.get(k).ev.push(e); });
   const arts = [...art.values()], na = semua ? arts.length : 4;
-  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a></div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(e.mulai)}-${esc(e.selesai)}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
+  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a></div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
   const list = rev.filter(e => e.poster);
-  { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(e.mulai)}-${esc(e.selesai)}"></button>
-    <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(e.mulai)}-${esc(e.selesai)}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')
+  { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}"></button>
+    <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')
     + (!semua && (list.length > 10 || arts.length > na) ? `<p><button type="button" class="ghost" id="semua-poster">Tampilkan semua (${arts.length} artikel, ${list.length} poster)</button></p>` : ''); }
 }
 
