@@ -181,6 +181,15 @@ def main():
         for e in entri:
             if e["tanggal"] < batas:
                 continue
+            # Artikel kadang mengulang satu wilayah di dua sesi yang bertumpuk (mis. 20.00-23.30 dan 21.00-23.30).
+            # Kelompok yang sudah tercatat padam pada rentang yang bertumpuk di hari itu tidak dicatat lagi,
+            # agar jam padamnya tidak terhitung ganda.
+            e["kelompok"] = [k for k in e["kelompok"] if not any(
+                k in j["kelompok"] and j["tanggal"] == e["tanggal"] and not (j["mulai"] == e["mulai"] and j["selesai"] == e["selesai"])
+                and j["mulai"] < (e["selesai"] if e["selesai"] != "00:00" else "24:00") and e["mulai"] < (j["selesai"] if j["selesai"] != "00:00" else "24:00")
+                for j in jadwal["jadwal"])]
+            if not e["kelompok"]:
+                continue
             ada = next((j for j in jadwal["jadwal"] if j.get("ulp", "Lambung Mangkurat") == e["ulp"] and j["tanggal"] == e["tanggal"]
                         and j["mulai"] == e["mulai"] and j["selesai"] == e["selesai"]), None)
             if ada:
@@ -196,7 +205,7 @@ def main():
                                      "selesai": e["selesai"], "kelompok": e["kelompok"], "alasan": "pemeliharaan dan gangguan pembangkit",
                                      "status": "terverifikasi", "sumber": "Berita (salinan pengumuman PLN)", "sumber_url": e["sumber_url"]})
             baru += 1
-        diproses[url] = sekarang.isoformat(timespec="minutes")
+        diproses.setdefault(url, sekarang.isoformat(timespec="minutes"))  # simpan waktu pertama dibaca saja
         print(f"{url.rsplit('/', 1)[-1][:70]}: {len(entri)} jadwal terbaca, {len(tinjau)} blok perlu ditinjau")
 
     print(f"Jadwal baru: {baru}; entri yang ditambah kelompoknya: {tambah}; blok perlu ditinjau: {len(semua_tinjau)}")
@@ -209,9 +218,21 @@ def main():
         baris = lambda xs: ",\n    ".join(json.dumps(x, ensure_ascii=False) for x in xs)
         (DATA / "jadwal.json").write_text(json.dumps(hdr, ensure_ascii=False, indent=2)[:-2] + ',\n  "jadwal": [\n    ' + baris(jadwal["jadwal"])
                                           + '\n  ],\n  "gangguan": [\n    ' + baris(jadwal.get("gangguan", [])) + "\n  ]\n}\n", encoding="utf-8")
-    pdiproses.write_text(json.dumps(dict(list(diproses.items())[-200:]), ensure_ascii=False, indent=1), encoding="utf-8")
-    (DATA / "perlu_tinjau.json").write_text(json.dumps({"diperbarui": sekarang.isoformat(timespec="minutes"), "blok": semua_tinjau},
-                                                       ensure_ascii=False, indent=1), encoding="utf-8")
+    # Tulis hanya bila isinya berubah, agar tidak ada commit kosong tiap jam.
+    tulis_jika_beda(pdiproses, json.dumps(dict(list(diproses.items())[-200:]), ensure_ascii=False, indent=1))
+    ptinjau = DATA / "perlu_tinjau.json"
+    lama = json.loads(ptinjau.read_text(encoding="utf-8")).get("blok", []) if ptinjau.exists() else []
+    kunci = lambda b: (b.get("sumber_url"), b.get("tanggal"), b.get("mulai"), b.get("teks_tak_dikenal"))
+    ada = {kunci(b) for b in lama}
+    gabung = (lama + [b for b in semua_tinjau if kunci(b) not in ada])[-100:]
+    if gabung != lama:
+        ptinjau.write_text(json.dumps({"diperbarui": sekarang.isoformat(timespec="minutes"), "blok": gabung},
+                                      ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def tulis_jika_beda(path, isi):
+    if not path.exists() or path.read_text(encoding="utf-8") != isi:
+        path.write_text(isi, encoding="utf-8")
 
 
 if __name__ == "__main__":

@@ -171,7 +171,7 @@ const satuan = () => metrik === 'n' ? 'kali' : 'jam';
 function peta() {
   if (!window.L || !KEL) { $('#map').innerHTML = '<p style="padding:16px">Peta tidak dapat dimuat.</p>'; return; }
   map = L.map('map', {scrollWheelZoom: false, zoomSnap: 0.25}).setView([-3.31, 114.59], 13);
-  const osm = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© OpenStreetMap'});
+  const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© OpenStreetMap'});
   const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: 'Citra © Esri'});
   osm.addTo(map);
   kelLayer = L.geoJSON(KEL, {style: gayaKel, onEachFeature: (f, l) => l.on('click', ev => popupKel(f, ev.latlng))}).addTo(map);
@@ -228,6 +228,7 @@ function kalender() {
     return `<td class="${mal ? 'n' : 'd'}" title="${esc(ev.map(e => e.mulai + '–' + e.selesai + (e.jenis === 'darurat' ? ' (darurat)' : '')).join(', '))}">${fmt(dur)}${dar ? '*' : ''}</td>`; };
   $('#kalender').innerHTML = `<thead><tr><th class="row">Kelompok</th>${hari.map(d => `<th>${tglPendek(d)}</th>`).join('')}</tr></thead><tbody>`
     + ks.map(kd => `<tr><th class="row">${esc(kd)} · ${esc(tagULP(kd) + nama(kd).split(' / ')[0])}</th>${hari.map(d => sel(kd, d)).join('')}</tr>`).join('') + '</tbody>';
+  const w = $('#kalender').parentElement; requestAnimationFrame(() => { w.scrollLeft = w.scrollWidth; });
 }
 
 function grafikJam() {
@@ -251,10 +252,16 @@ function poster() {
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape') lb.hidden = true; });
 }
 function posterRender() {
-  const list = J.slice().reverse().filter(e => e.poster || e.sumber_url), semua = poster.semua;
-  { $('#poster').innerHTML = (semua ? list : list.slice(0, 10)).map(e => !e.poster ? `<figure class="tanpa-poster"><a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank"><span>Dari berita</span><b>${esc(tgl(e.tanggal))}<br>${esc(e.mulai)}–${esc(e.selesai)}</b><small>Buka artikel sumber</small></a><figcaption>ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))}</figcaption></figure>` : `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(e.mulai)}–${esc(e.selesai)}"></button>
+  const semua = poster.semua, rev = J.slice().reverse();
+  // Jadwal yang berasal dari berita dikelompokkan per artikel: satu kartu ringkas, bukan satu kotak per jam.
+  const art = new Map();
+  rev.filter(e => !e.poster && e.sumber_url).forEach(e => { const k = e.sumber_url; if (!art.has(k)) art.set(k, {url: k, tanggal: e.tanggal, ev: []}); art.get(k).ev.push(e); });
+  const arts = [...art.values()], na = semua ? arts.length : 4;
+  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a></div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(e.mulai)}–${esc(e.selesai)}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
+  const list = rev.filter(e => e.poster);
+  { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(e.mulai)}–${esc(e.selesai)}"></button>
     <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(e.mulai)}–${esc(e.selesai)}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')
-    + (!semua && list.length > 10 ? `<p><button type="button" class="ghost" id="semua-poster">Tampilkan semua (${list.length})</button></p>` : ''); }
+    + (!semua && (list.length > 10 || arts.length > na) ? `<p><button type="button" class="ghost" id="semua-poster">Tampilkan semua (${arts.length} artikel, ${list.length} poster)</button></p>` : ''); }
 }
 
 function statULP(u) {
@@ -380,7 +387,7 @@ function unduh(fn, isi, tipe) {
 
 function gangguanRender() {
   $('#gangguan').innerHTML = GANGGUAN.map(g => `<article><b>${esc(tgl(g.tanggal))} · ULP ${esc(g.ulp)} · ${esc(g.jenis)}</b>
-    <p>Penyebab menurut PLN: ${esc(g.penyebab)}. Wilayah: ${esc(g.wilayah)}.</p><p class="muted">${esc(g.catatan)} Sumber: ${esc(g.sumber)}${g.poster ? ` · <a href="${esc(g.poster)}">tangkapan layar</a>` : ''}</p></article>`).join('');
+    <p>Penyebab menurut PLN: ${esc(g.penyebab)}. Wilayah: ${esc(g.wilayah)}.</p><p class="muted">${esc(g.catatan)} Sumber: ${esc(g.sumber)}${g.poster ? ` · <a href="${esc(amanUrl(g.poster))}">tangkapan layar</a>` : ''}</p></article>`).join('');
 }
 
 function berita(br) {
@@ -390,7 +397,7 @@ function berita(br) {
   const rel = iso => { if (!iso) return ''; const m = (Date.now() - new Date(iso)) / 6e4;
     return m < 60 ? `${Math.max(1, Math.round(m))} menit lalu` : m < 1440 ? `${Math.round(m / 60)} jam lalu` : new Date(iso).toLocaleDateString('id-ID', {day: 'numeric', month: 'short', year: 'numeric'}); };
   info.textContent = `${br.berita.length} berita dari Google News, ANTARA, RRI, dan media lokal · diperbarui otomatis ${rel(br.diperbarui)}. Judul dan isi milik media masing-masing.`;
-  let n = 25;
+  let n = innerWidth < 700 ? 10 : 25;
   const tampil = () => { const t = norm(q.value), list = br.berita.filter(b => !t || norm(b.judul + ' ' + b.sumber).includes(t));
     ol.innerHTML = list.slice(0, n).map(b => `<li><time datetime="${esc(b.terbit || '')}">${esc(rel(b.terbit))}</time><div>${/jadwal pemadaman|jadwal padam|pemadaman bergilir/i.test(b.judul) ? '<span class="tag">jadwal</span>' : ''}<a href="${esc(amanUrl(b.url))}" rel="noopener noreferrer" target="_blank">${esc(b.judul)}</a><small>${esc(b.sumber)}</small></div></li>`).join('') || '<li><span></span><span class="muted">Tidak ada yang cocok.</span></li>';
     lagi.hidden = list.length <= n; };

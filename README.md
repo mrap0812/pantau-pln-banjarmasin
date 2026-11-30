@@ -22,6 +22,8 @@ Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`)
 `alat/ambil_berita.py` mengambil dari RSS Google News (5 kueri), ANTARA Kalsel, dan RRI Banjarmasin, menyaring kata kunci PLN/listrik + Kalsel, lalu menulis `data/berita.json` (arsip lama dipertahankan, maks. 150).
 Di GitHub, `.github/workflows/berita.yml` menjalankannya tiap 30 menit dan meng-commit hasilnya (Settings → Actions → Workflow permissions → Read and write). Browser tidak bisa membaca RSS langsung (CORS), jadi "realtime" di sini berarti tertunda maksimal ±30 menit. Tribun/Banjarmasin Post memblokir RSS langsung (403), tetapi beritanya tetap masuk lewat Google News.
 
+**Jadwal dari berita** diperbarui dari laptop, bukan dari GitHub Actions, karena Tribun mengirim halaman kosong ke server GitHub. Daftarkan sekali: `schtasks /Create /SC HOURLY /TN "Pantau PLN jadwal" /TR "<folder proyek>\perbarui-jadwal.bat"`. Selama laptop mati, jadwal baru tidak masuk; situs akan menampilkan peringatan bila data lebih dari sehari tidak diperbarui.
+
 ## Fitur warga
 
 - **Wilayah saya**: status langsung (sedang padam / padam berikutnya), *Ingatkan saya* (notifikasi 15 menit sebelum padam selama halaman terbuka) dan *Tambah ke kalender* (.ics dengan pengingat 30 menit).
