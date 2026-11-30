@@ -27,9 +27,13 @@ DATA = AKAR / "data"
 WITA = timezone(timedelta(hours=8))
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36",
       "Accept-Language": "id-ID,id;q=0.9"}
-INDEKS = ["https://banjarmasin.tribunnews.com/tag/pemadaman-listrik",
-          "https://banjarmasin.tribunnews.com/tag/jadwal-pemadaman-listrik"]
-POLA_ARTIKEL = re.compile(r"https://banjarmasin\.tribunnews\.com/[a-z0-9/-]*?/\d+/[a-z0-9-]*(?:pemadaman|padam)[a-z0-9-]*banjarmasin[a-z0-9-]*")
+# Halaman tag Tribun tidak selalu memuat artikel terbaru, jadi beberapa indeks dibaca sekaligus.
+_T = "https://banjarmasin.tribunnews.com"
+INDEKS = [_T + p for p in ("/tag/pemadaman-listrik", "/tag/jadwal-pemadaman-listrik", "/tag/pemadaman-listrik?page=2",
+                           "/tag/jadwal-pemadaman-listrik?page=2", "/tag/listrik-padam", "/tag/pemadaman-bergilir",
+                           "/kalsel", "/rss/kalsel")]
+POLA_ARTIKEL = re.compile(r"https://banjarmasin\.tribunnews\.com/[a-z0-9/-]*?/\d+/[a-z0-9-]*(?:pemadaman|padam)[a-z0-9-]*")
+RELEVAN = re.compile(r"banjarmasin|lambung-mangkurat|ahmad-yani|kalsel")
 BULAN = {b: i + 1 for i, b in enumerate("januari februari maret april mei juni juli agustus september oktober november desember".split())}
 ULP = {"lambung mangkurat": "Lambung Mangkurat", "ahmad yani": "Ahmad Yani", "a. yani": "Ahmad Yani", "a yani": "Ahmad Yani"}
 KERING = "--kering" in sys.argv
@@ -80,31 +84,51 @@ def cocokkan(blok, kelompok):
 
 def tanggal_dari(t):
     m = re.search(r"(\d{1,2})\s+(" + "|".join(BULAN) + r")\s+(\d{4})", t.lower())
-    return f"{m.group(3)}-{BULAN[m.group(2)]:02d}-{int(m.group(1)):02d}" if m else None
+    if m:
+        return f"{m.group(3)}-{BULAN[m.group(2)]:02d}-{int(m.group(1)):02d}"
+    m = re.search(r"\((\d{1,2})/(\d{1,2})/(\d{4})\)", t)  # gaya "Sabtu (28/11/2026)"
+    return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}" if m else None
 
 
 def urai(teks, kelompok, url):
     """Pecah teks artikel menjadi entri jadwal."""
     entri, tinjau = [], []
-    bagian = re.split(r"Hari\s*/\s*Tanggal\s*:", teks)[1:]
-    for bag in bagian:
-        tgl = tanggal_dari(bag[:60])
+    tgl0 = None
+    potong = [(m.start(), m.end()) for m in re.finditer(r"Hari\s*/\s*Tanggal\s*:", teks)]
+    if not potong:
+        # sebagian artikel tidak memakai "Hari/Tanggal"; tanggal ada di paragraf pembuka, mis. "Sabtu (28/11/2026)"
+        awal0 = max(teks.find("BANJARMASINPOST.CO.ID"), 0)
+        m0 = re.search(r"\((\d{1,2})/(\d{1,2})/(\d{4})\)", teks[awal0:awal0 + 800])
+        if not m0:
+            return entri, tinjau
+        tgl0 = f"{m0.group(3)}-{int(m0.group(2)):02d}-{int(m0.group(1)):02d}"
+        potong = [(awal0, awal0)]
+    for n, (mulai_p, akhir_p) in enumerate(potong):
+        bag = teks[akhir_p: potong[n + 1][0] if n + 1 < len(potong) else len(teks)]
+        tgl = tgl0 or tanggal_dari(bag[:60])
         if not tgl:
             continue
+        # format "2. PLN ULP Lambung Mangkurat / Hari/Tanggal: ..." : nama ULP ada tepat sebelum tanggal
+        sebelum = re.findall(r"ULP\s+([A-Z][A-Za-z.]*(?:\s+[A-Z][a-z]+)?)", teks[max(0, mulai_p - 150): mulai_p])
+        ulp_awal = ULP.get(sebelum[-1].lower().strip(" ."), "lain") if sebelum else None
         # tandai pergantian ULP dan blok waktu
-        pola = re.compile(r"(Lambung Mangkurat|Ahmad Yani|A\.\s?Yani)(?=[\s:]*Estimasi)"
+        pola = re.compile(r"(Lambung Mangkurat|Ahmad Yani|A\.\s?Yani)(?=[\s:]*(?:Banjarmasin)?[\s:]*Estimasi)"
+                          r"|(?:ULP|PLN|Kota|Kabupaten)\s+(Banjarbaru|Martapura|Gambut|Marabahan|Batulicin|Pelaihari|Rantau|Kandangan|Barabai|Amuntai|Tanjung|Kotabaru|Banjar\b)"
                           r"|Estimasi Waktu\s*:?\s*(\d{1,2})[.:](\d{2})\s*(?:WITA)?\s*(?:s\.?\s*/?\s*d\.?|hingga|sampai|-|–)\s*(\d{1,2})[.:](\d{2})\s*(?:WITA)?\s*(?:(?:Titik\s+)?Wilayah\s*:)?", re.I)
-        ulp, pos, cur = None, [], None
+        ulp, pos, cur = ulp_awal, [], None
         for m in pola.finditer(bag):
+            if m.group(2):  # ULP lain (Banjarbaru, Gambut, ...): lewati bloknya
+                ulp = "lain"
+                continue
             if m.group(1):
                 ulp = ULP.get(m.group(1).lower().replace("  ", " "), m.group(1))
                 continue
-            pos.append((m.end(), ulp, f"{int(m.group(2)):02d}:{m.group(3)}", f"{int(m.group(4)):02d}:{m.group(5)}", m.start()))
+            pos.append((m.end(), ulp, f"{int(m.group(3)):02d}:{m.group(4)}", f"{int(m.group(5)):02d}:{m.group(6)}", m.start()))
         for i, (awal, u, mulai, selesai, _) in enumerate(pos):
             akhir = pos[i + 1][4] if i + 1 < len(pos) else len(bag)
             blok = bag[awal:akhir]
-            blok = re.split(r"\d\.\s*Wilayah ULP|\b(Ahmad Yani|Lambung Mangkurat)\s*$|Baca [Jj]uga|Berita [Tt]erkait|\*?Penghentian sementara|PLN terus|Artikel ini", blok)[0]
-            if not u:
+            blok = re.split(r"\d\.\s*(?:PLN\s+)?(?:Wilayah\s+)?ULP|\b(Ahmad Yani|Lambung Mangkurat)\s*$|Baca [Jj]uga|Berita [Tt]erkait|\*?Penghentian sementara|PLN terus|Artikel ini", blok)[0]
+            if not u or u == "lain":
                 continue
             ks = [k for k in kelompok if (k.get("ulp") or "Lambung Mangkurat") == u]
             kode, sisa = cocokkan(blok, ks)
@@ -125,15 +149,19 @@ def main():
     urls = []
     for i in INDEKS:
         try:
-            urls += POLA_ARTIKEL.findall(ambil(i))
+            h = ambil(i)
+            ketemu = [u for u in POLA_ARTIKEL.findall(h) if RELEVAN.search(u.rsplit("/", 1)[-1])]
+            print(f"indeks {i.replace(_T, '')}: {len(h)} byte, {len(set(ketemu))} artikel cocok")
+            urls += ketemu
         except Exception as e:
-            print("indeks gagal:", i, type(e).__name__)
-    urls = list(dict.fromkeys(u.split("?")[0] for u in urls))
+            print("indeks gagal:", i, type(e).__name__, e)
+    # urutkan dari artikel terbaru (nomor artikel Tribun naik seiring waktu)
+    urls = sorted(set(u.split("?")[0] for u in urls), key=lambda u: -int(re.search(r"/(\d+)/", u).group(1)))
     if len(sys.argv) > 1 and sys.argv[-1].startswith("http"):
         urls = [sys.argv[-1]]
 
     baru, tambah, semua_tinjau = 0, 0, []
-    for url in urls[:12]:
+    for url in urls[:25]:
         catat = diproses.get(url)
         if catat and not KERING and (sekarang - datetime.fromisoformat(catat)).total_seconds() > 6 * 3600:
             continue
@@ -149,7 +177,7 @@ def main():
                 print("  ", e["ulp"][:2], e["tanggal"], e["mulai"], e["selesai"], ",".join(e["kelompok"]))
             for t in tinjau:
                 print("   TINJAU", t["ulp"][:2], t["tanggal"], t["mulai"], t["teks_tak_dikenal"][:120])
-        batas = (sekarang - timedelta(days=3)).strftime("%Y-%m-%d")
+        batas = (sekarang - timedelta(days=10)).strftime("%Y-%m-%d")
         for e in entri:
             if e["tanggal"] < batas:
                 continue
