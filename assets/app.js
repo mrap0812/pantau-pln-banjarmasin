@@ -142,8 +142,9 @@ function indeksCari() {
 }
 
 function kartu(kd, kel) {
-  const s = ST[kd] || {n:0, tot:0, mal:0, ev:[]}, g = K.find(x => x.kode === kd);
-  return `<article class="kartu"><h3>${esc(kd)} · ${esc(g.nama)}</h3><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}</p>
+  const ev = JALL.filter(e => e.kelompok.includes(kd)), g = K.find(x => x.kode === kd);
+  const s = {n: ev.length, tot: ev.reduce((a, e) => a + e.dur, 0), mal: ev.reduce((a, e) => a + e.mal, 0), ev};
+  return `<article class="kartu"><h3>${esc(kd)} · ${esc(g.nama)}</h3><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}${ev.length ? ` · seluruh jadwal tercatat sejak ${esc(tgl(ev[0].tanggal))}` : ''}</p>
   <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
   <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
@@ -556,13 +557,13 @@ function ketimpangan() {
     const ks = urut().filter(k => ulpDari(k) === u && ST[k].ev.some(e => e.jenis !== 'darurat'));
     const tot = ks.map(k => ST[k].tot), mal = ks.reduce((a, k) => a + ST[k].mal, 0), t = tot.reduce((a, b) => a + b, 0);
     const tanpa = ks.filter(k => ST[k].mal === 0).length;
-    return [`ULP ${u}`, gini(tot).toFixed(2), `Gini jam padam · ${ks.length} kelompok · ${t ? Math.round(mal / t * 100) : 0}% malam · ${tanpa} kelompok tak pernah padam malam`];
+    return [`ULP ${u}`, gini(tot).toFixed(2).replace('.', ','), `Gini jam padam · ${ks.length} kelompok · ${t ? Math.round(mal / t * 100) : 0}% malam · ${tanpa} kelompok tak pernah padam malam`];
   });
   $('#ketimpangan').innerHTML = per.map(([a, b, c]) => `<div><span>${esc(a)}</span><b>${esc(b)}</b><span>${esc(c)}</span></div>`).join('');
 }
 function tren() {
   const s = $('#tren'), hari = [...new Set(J.map(e => e.tanggal))].sort(), us = ULPS().filter(u => F.ulp === 'semua' || u === F.ulp);
-  const WARNA = {'Lambung Mangkurat': 'var(--ink)', 'Ahmad Yani': '#2b6cb0'};
+  const WARNA = {'Lambung Mangkurat': 'var(--ink)', 'Ahmad Yani': '#a8a39a'};
   const d = hari.map(h => us.map(u => J.filter(e => e.tanggal === h && e.ulp === u).reduce((a, e) => a + e.dur * e.kelompok.length, 0)));
   $('#tren-leg').innerHTML = us.map(u => `<span><i style="background:${WARNA[u] || '#888'}"></i>ULP ${esc(u)}</span>`).join('');
   if (tren.ro) tren.ro.disconnect();
