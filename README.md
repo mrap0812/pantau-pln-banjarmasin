@@ -73,7 +73,7 @@ Jadwal 15 menit ─► baca Sheet ─► bangun jadwal.json ─► commit GitHub
 2. **n8n**: impor `n8n/1-masukan-poster.json` dan `n8n/2-terbitkan-jadwal.json`. Isi variabel lingkungan:
    - `PANTAU_SITE_URL` - alamat situs (untuk mengambil `kelompok.json`)
    - `PANTAU_SHEET_URL` - URL Google Sheet
-   - `PANTAU_AI_URL` - endpoint chat-completions yang mendukung gambar (OpenAI, OpenRouter, dll.); `PANTAU_AI_MODEL` — nama model
+   - `PANTAU_AI_URL` - endpoint chat-completions yang mendukung gambar (OpenAI, OpenRouter, dll.); `PANTAU_AI_MODEL`, nama model
    - `PANTAU_GH_OWNER`, `PANTAU_GH_REPO` - repo situs
    Lalu pasang kredensial: *Header Auth* (`Authorization: Bearer <kunci API>`) di node AI, Google Sheets OAuth, dan GitHub.
 3. **Saluran WA**: WhatsApp Channel tidak punya API publik. Teruskan poster ke nomor yang terhubung ke gateway WA (yang sudah dipakai n8n), lalu arahkan gateway mengirim gambar ke webhook `pantau-pln-poster` (field binari `poster`, opsional `sumber_url`).

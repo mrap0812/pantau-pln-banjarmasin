@@ -1,4 +1,4 @@
-/* Gim arcade "Pulang Kerja, Kipas Mati" — canvas, tanpa pustaka.
+/* Gim arcade "Pulang Kerja, Kipas Mati", canvas, tanpa pustaka.
    Setiap level = satu jadwal padam asli kelompok pilihan, berurutan.
    Kontrol: panah/WASD gerak, Spasi tahan = kipas & tepuk nyamuk, P jeda.
    Layar sentuh: sentuh untuk berjalan ke titik itu, tahan untuk mengipas. */
@@ -8,7 +8,7 @@ window.GimArcade = function (opt) {
   const rnd = (a, b) => a + Math.random() * (b - a), clamp = (v, a, b) => Math.max(a, Math.min(b, v)), dist = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
   const KELUARGA = [['Ayah', 140, 150], ['Ibu', 200, 150], ['Kakak', 260, 150], ['Adik', 380, 205]];
   const QUIP = {
-    mulai: ['Baru duduk makan, lampu mati. Klasik.', 'PLN: “Gunakan listrik secara bijak.” Sudah, nol watt.', 'Nasi baru setengah matang. Setengahnya menunggu PLN.'],
+    mulai: ['Baru duduk makan, lampu mati. Klasik.', 'PLN: "Gunakan listrik secara bijak." Sudah, nol watt.', 'Nasi baru setengah matang. Setengahnya menunggu PLN.'],
     palsu: ['Listrik nyala! … tiga detik. Terima kasih atas harapannya.', 'Lampu berkedip. Kulkas sempat bersyukur.'],
     nyamuk: ['Nyamuk merayakan gelap.', 'Satu nyamuk gugur, sepuluh datang melayat.'],
     gigit: ['Adik digigit nyamuk!', 'Ayah menepuk pipinya sendiri. Meleset.'],
@@ -154,7 +154,7 @@ window.GimArcade = function (opt) {
       ctx.fillStyle = 'rgba(0,0,0,.75)'; ctx.fillRect(W / 2 - w / 2, H - 22, w, 16); ctx.fillStyle = '#fff'; ctx.fillText(S.pesan, W / 2 - w / 2 + 6, H - 10); }
     if (S.fase === 'intro' || S.jeda) { ctx.fillStyle = 'rgba(0,0,0,.7)'; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#fff'; ctx.textAlign = 'center';
       ctx.font = 'bold 18px monospace'; ctx.fillText(S.jeda ? 'JEDA' : `MALAM ${S.lv + 1}`, W / 2, 110);
-      ctx.font = '11px monospace'; ctx.fillText(S.jeda ? 'Tekan P atau ketuk untuk lanjut' : `${opt.tgl(S.ev.tanggal)} · ${S.ev.mulai}–${S.ev.selesai}${S.ev.jenis === 'darurat' ? ' · DARURAT' : ''}`, W / 2, 132);
+      ctx.font = '11px monospace'; ctx.fillText(S.jeda ? 'Tekan P atau ketuk untuk lanjut' : `${opt.tgl(S.ev.tanggal)} · ${S.ev.mulai}-${S.ev.selesai}${S.ev.jenis === 'darurat' ? ' · DARURAT' : ''}`, W / 2, 132);
       if (!S.jeda) ctx.fillText('Kipasi keluarga, tepuk nyamuk, jaga lilin tetap menyala.', W / 2, 152); ctx.textAlign = 'left'; }
   }
   function loop(now) {

@@ -70,13 +70,13 @@ function hero() {
   const totJam = J.reduce((s, e) => s + e.dur * e.kelompok.length, 0), totMal = J.reduce((s, e) => s + e.mal * e.kelompok.length, 0);
   const tanpaMalam = ks.filter(kd => ST[kd].mal === 0).length;
   $('#judul-temuan').textContent = `${tagULP(berat)}${nama(berat)}: ${sb.n} kali padam, ${Math.round(sb.mal / sb.tot * 100)}% di malam hari`;
-  $('#lede').textContent = `Sementara ${tagULP(ringan)}${nama(ringan)} hanya ${sr.n} kali (${fmt(sr.tot)} jam). ${tanpaMalam} dari ${ks.length} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00, padahal 18.00–21.00 adalah jam yang paling dibutuhkan rumah tangga.`;
+  $('#lede').textContent = `Sementara ${tagULP(ringan)}${nama(ringan)} hanya ${sr.n} kali (${fmt(sr.tot)} jam). ${tanpaMalam} dari ${ks.length} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00, padahal 18.00-21.00 adalah jam yang paling dibutuhkan rumah tangga.`;
   const hari = new Set(J.map(e => e.tanggal)).size;
   $('#kpi').innerHTML = [
     [J.length, `pengumuman padam dalam ${hari} hari`],
     [fmt(totJam / ks.length), 'jam padam rata-rata per wilayah'],
     [`${fmt(sb.tot / sr.tot)}×`, 'wilayah terberat dibanding teringan', 1],
-    [`${Math.round(totMal / totJam * 100)}%`, 'jam padam terjadi malam hari (18.00–24.00)', 1]
+    [`${Math.round(totMal / totJam * 100)}%`, 'jam padam terjadi malam hari (18.00-24.00)', 1]
   ].map(([v, t, m]) => `<div class="${m ? 'merah' : ''}"><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join('');
   statusHariIni();
 }
@@ -87,7 +87,7 @@ function statusHariIni() {
   if (!hariIni.length) { const next = J.find(e => e.tanggal > n.iso); if (next) { hariIni = J.filter(e => e.tanggal === next.tanggal); label = 'Jadwal berikutnya, ' + tgl(next.tanggal); } }
   if (!hariIni.length) { const last = J[J.length - 1]; hariIni = J.filter(e => e.tanggal === last.tanggal); label = 'Jadwal terakhir yang tercatat, ' + tgl(last.tanggal); }
   const st = e => e.tanggal !== n.iso ? '' : n.jam >= e.a && n.jam < e.b ? '<em class="live">sedang padam</em>' : n.jam < e.a ? '<em class="nanti">akan datang</em>' : '<em class="lewat">selesai</em>';
-  $('#hari-ini').innerHTML = `<h3>${esc(label)}</h3>` + hariIni.map(e => `<div class="slot"><time>${esc(e.mulai)}–${esc(e.selesai)}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`).join('');
+  $('#hari-ini').innerHTML = `<h3>${esc(label)}</h3>` + hariIni.map(e => `<div class="slot"><time>${esc(e.mulai)}-${esc(e.selesai)}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`).join('');
   wilayahSaya();
 }
 function wilayahSaya() {
@@ -95,9 +95,9 @@ function wilayahSaya() {
   if (!g) { el.innerHTML = `<p>Simpan wilayah Anda agar status dan jadwalnya selalu tampil di sini. <a href="#cek">Cari wilayah saya</a></p>`; return; }
   const n = sekarang(), evs = JALL.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => e.tanggal === n.iso && n.jam >= e.a && n.jam < e.b);
   const next = evs.find(e => e.tanggal > n.iso || (e.tanggal === n.iso && e.a > n.jam)), last = evs.filter(e => e.tanggal < n.iso || (e.tanggal === n.iso && e.b <= n.jam)).pop();
-  const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(aktif.selesai)}` : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(next.mulai)}–${esc(next.selesai)}</b>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
+  const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(aktif.selesai)}` : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(next.mulai)}-${esc(next.selesai)}</b>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
   el.innerHTML = `<p class="kicker">Wilayah saya</p><h3>${esc(kd)} · ${esc(g.nama)} <small>(ULP ${esc(g.ulp || 'Lambung Mangkurat')})</small></h3>
-    <p>${status}${last ? `<br><span class="muted">Terakhir: ${esc(tgl(last.tanggal))}, ${esc(last.mulai)}–${esc(last.selesai)} · total ${evs.length} kali tercatat</span>` : ''}</p>
+    <p>${status}${last ? `<br><span class="muted">Terakhir: ${esc(tgl(last.tanggal))}, ${esc(last.mulai)}-${esc(last.selesai)} · total ${evs.length} kali tercatat</span>` : ''}</p>
     <div class="aksi"><button type="button" id="ingatkan" class="ghost">Ingatkan saya</button><button type="button" id="ics" class="ghost">Tambah ke kalender</button><a class="btn ghost" href="#cek">Ganti wilayah</a></div><p class="muted" id="ingat-info" role="status"></p>`;
   $('#ics').onclick = () => {
     const nanti = evs.filter(e => e.tanggal >= n.iso);
@@ -110,10 +110,10 @@ function wilayahSaya() {
     $('#ingat-info').textContent = `${nanti.length} jadwal diunduh. Buka berkasnya untuk menambah ke kalender HP/laptop (pengingat 30 menit sebelumnya).`;
   };
   $('#ingatkan').onclick = async () => {
-    if (!('Notification' in window)) { $('#ingat-info').textContent = 'Browser ini tidak mendukung notifikasi. Gunakan “Tambah ke kalender”.'; return; }
+    if (!('Notification' in window)) { $('#ingat-info').textContent = 'Browser ini tidak mendukung notifikasi. Gunakan "Tambah ke kalender".'; return; }
     const izin = await Notification.requestPermission();
     store.set('ingat', izin === 'granted' ? '1' : '');
-    $('#ingat-info').textContent = izin === 'granted' ? 'Anda akan diberi tahu 15 menit sebelum padam selama halaman ini terbuka. Agar tetap diingatkan saat halaman ditutup, gunakan “Tambah ke kalender”.' : 'Izin notifikasi ditolak.';
+    $('#ingat-info').textContent = izin === 'granted' ? 'Anda akan diberi tahu 15 menit sebelum padam selama halaman ini terbuka. Agar tetap diingatkan saat halaman ditutup, gunakan "Tambah ke kalender".' : 'Izin notifikasi ditolak.';
   };
 }
 setInterval(() => {
@@ -122,7 +122,7 @@ setInterval(() => {
   const kd = store.get('kel');
   if (store.get('ingat') !== '1' || !kd || !('Notification' in window) || Notification.permission !== 'granted') return;
   const n = sekarang(), e = JALL.find(x => x.kelompok.includes(kd) && x.tanggal === n.iso && x.a - n.jam > 0 && x.a - n.jam <= 0.25);
-  if (e && store.get('notif-' + e.id) !== '1') { store.set('notif-' + e.id, '1'); new Notification('Listrik akan padam', {body: `${nama(kd)}: ${e.mulai}–${e.selesai}`, icon: 'assets/ikon-192.png'}); }
+  if (e && store.get('notif-' + e.id) !== '1') { store.set('notif-' + e.id, '1'); new Notification('Listrik akan padam', {body: `${nama(kd)}: ${e.mulai}-${e.selesai}`, icon: 'assets/ikon-192.png'}); }
 }, 60000);
 
 function indeksCari() {
@@ -136,7 +136,7 @@ function kartu(kd, kel) {
   return `<article class="kartu"><h3>${esc(kd)} · ${esc(g.nama)}</h3><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}</p>
   <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
-  <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(e.mulai)}–${esc(e.selesai)}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
+  <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(e.mulai)}-${esc(e.selesai)}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
   <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Salin tautan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button></p></article>`;
 }
 
@@ -148,7 +148,7 @@ function cari() {
     const kata = t.split(' ');
     const hit = kodeQ ? idx.filter(x => x.g.kode.toLowerCase() === kodeQ[1].toLowerCase()) : idx.filter(x => kata.every(w => x.hay.includes(w)));
     out.innerHTML = hit.length ? hit.map(x => kartu(x.g.kode, x.kel)).join('')
-      : `<p class="muted">Tidak ditemukan pada pengumuman yang tercatat untuk pilihan ULP ini. Coba pilih “Semua ULP”; bila tetap kosong, wilayah Anda mungkin dilayani ULP lain atau belum pernah masuk jadwal.</p>`;
+      : `<p class="muted">Tidak ditemukan pada pengumuman yang tercatat untuk pilihan ULP ini. Coba pilih "Semua ULP"; bila tetap kosong, wilayah Anda mungkin dilayani ULP lain atau belum pernah masuk jadwal.</p>`;
     store.set('q', q.value);
   };
   q.addEventListener('input', run);
@@ -193,7 +193,7 @@ function peta() {
     l.on('click', ev => popupKel(f, ev.latlng));
     if (!sentuh) l.bindTooltip(() => tipKel(f), {sticky: true, direction: 'top', opacity: .95});
   }}).addTo(map);
-  const jalan = jalanLayer = L.geoJSON(JALAN, {style: gayaJalan, onEachFeature: (f, l) => l.bindPopup(() => `<b>${esc(f.properties.nama)}</b><br>${f.properties.kelompok.map(kd => `<a href="#cek" data-kode="${esc(kd)}">Kelompok ${esc(kd)}</a>`).join(', ')}${f.properties.bersama ? '<br><i>disebut “sebagian” oleh beberapa kelompok</i>' : ''}`)}).addTo(map);
+  const jalan = jalanLayer = L.geoJSON(JALAN, {style: gayaJalan, onEachFeature: (f, l) => l.bindPopup(() => `<b>${esc(f.properties.nama)}</b><br>${f.properties.kelompok.map(kd => `<a href="#cek" data-kode="${esc(kd)}">Kelompok ${esc(kd)}</a>`).join(', ')}${f.properties.bersama ? '<br><i>disebut "sebagian" oleh beberapa kelompok</i>' : ''}`)}).addTo(map);
   const titik = titikLayer = L.layerGroup(KALL.filter(g => g.titik).map(g => L.marker([g.titik[1], g.titik[0]], {icon: L.divIcon({className: 'penanda', html: `<span>${esc(g.kode)}</span>`, iconSize: null})})
     .bindPopup(() => `<b>${esc(g.kode)} · ${esc(g.nama)}</b><br>${ST[g.kode]?.n || 0}× · ${fmt(ST[g.kode]?.tot || 0)} jam · ${fmt(ST[g.kode]?.mal || 0)} jam malam<br><a href="#cek" data-kode="${esc(g.kode)}">Lihat jadwal</a> · <a href="https://www.google.com/maps/search/?api=1&query=${g.titik[1]},${g.titik[0]}" rel="noopener noreferrer" target="_blank">Google Maps</a>`))).addTo(map);
   L.control.layers({'Peta jalan': osm, 'Citra satelit': sat}, {'Kelurahan': kelLayer, 'Ruas jalan': jalan, 'Penanda kelompok': titik}).addTo(map);
@@ -275,14 +275,14 @@ function popupKel(f, ll) {
   const p = f.properties;
   const kk = p.kelompok.filter(k => ST[k]);
   const baris = kd => metrik === 'hari'
-    ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(e.mulai)}–${esc(e.selesai)}`).join(', ') || 'tidak padam'}${padamKini(kd) ? ' <b style="color:#b45309">· sedang padam</b>' : ''}`
+    ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(e.mulai)}-${esc(e.selesai)}`).join(', ') || 'tidak padam'}${padamKini(kd) ? ' <b style="color:#b45309">· sedang padam</b>' : ''}`
     : `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${ST[kd]?.n || 0}×, ${fmt(ST[kd]?.tot || 0)} jam (${fmt(ST[kd]?.mal || 0)} malam)`;
   const isi = kk.length ? kk.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>') : 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
   L.popup({maxWidth: 320}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
 }
 function legenda() {
   const m = maxNilai();
-  $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}–${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
+  $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}-${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
     + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span>`
     + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>sedang padam sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
       : `<span><i style="background:#e4002b;height:4px"></i>jalan, kelompoknya pernah padam malam</span>`)
@@ -295,14 +295,14 @@ function bars() {
     return `<div class="bar ${kd === saya ? 'saya' : ''}"><span class="lbl">${esc(kd)} · ${esc(tagULP(kd) + nama(kd))}</span>
     <span class="trk"><span class="d" style="width:${(s.tot - s.mal) / m * 100}%"></span><span class="n" style="width:${s.mal / m * 100}%"></span></span>
     <span class="v">${s.n}× · ${fmt(s.tot)} j</span></div>`; }).join('')
-    + `<p class="muted"><span style="color:var(--red)">■</span> malam (18.00–24.00) · <span style="color:var(--day)">■</span> siang/sore</p>`;
+    + `<p class="muted"><span style="color:var(--red)">■</span> malam (18.00-24.00) · <span style="color:var(--day)">■</span> siang/sore</p>`;
 }
 
 function kalender() {
   const hari = [...new Set(J.map(e => e.tanggal))], ks = urut();
   const sel = (kd, d) => { const ev = ST[kd].ev.filter(e => e.tanggal === d); if (!ev.length) return '<td></td>';
     const dur = ev.reduce((s, e) => s + e.dur, 0), mal = ev.some(e => e.mal), dar = ev.some(e => e.jenis === 'darurat');
-    return `<td class="${mal ? 'n' : 'd'}" title="${esc(ev.map(e => e.mulai + '–' + e.selesai + (e.jenis === 'darurat' ? ' (darurat)' : '')).join(', '))}">${fmt(dur)}${dar ? '*' : ''}</td>`; };
+    return `<td class="${mal ? 'n' : 'd'}" title="${esc(ev.map(e => e.mulai + '-' + e.selesai + (e.jenis === 'darurat' ? ' (darurat)' : '')).join(', '))}">${fmt(dur)}${dar ? '*' : ''}</td>`; };
   $('#kalender').innerHTML = `<thead><tr><th class="row">Kelompok</th>${hari.map(d => `<th>${tglPendek(d)}</th>`).join('')}</tr></thead><tbody>`
     + ks.map(kd => `<tr><th class="row">${esc(kd)} · ${esc(tagULP(kd) + nama(kd).split(' / ')[0])}</th>${hari.map(d => sel(kd, d)).join('')}</tr>`).join('') + '</tbody>';
   const w = $('#kalender').parentElement; requestAnimationFrame(() => { w.scrollLeft = w.scrollWidth; });
@@ -334,10 +334,10 @@ function posterRender() {
   const art = new Map();
   rev.filter(e => !e.poster && e.sumber_url).forEach(e => { const k = e.sumber_url; if (!art.has(k)) art.set(k, {url: k, tanggal: e.tanggal, ev: []}); art.get(k).ev.push(e); });
   const arts = [...art.values()], na = semua ? arts.length : 4;
-  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a></div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(e.mulai)}–${esc(e.selesai)}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
+  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a></div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(e.mulai)}-${esc(e.selesai)}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
   const list = rev.filter(e => e.poster);
-  { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(e.mulai)}–${esc(e.selesai)}"></button>
-    <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(e.mulai)}–${esc(e.selesai)}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')
+  { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(e.mulai)}-${esc(e.selesai)}"></button>
+    <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(e.mulai)}-${esc(e.selesai)}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')
     + (!semua && (list.length > 10 || arts.length > na) ? `<p><button type="button" class="ghost" id="semua-poster">Tampilkan semua (${arts.length} artikel, ${list.length} poster)</button></p>` : ''); }
 }
 
@@ -366,42 +366,42 @@ function tulisLaporan() {
   const situs = location.origin && location.origin !== 'null' ? location.origin + location.pathname : 'situs Pantau PLN Banjarmasin';
   const pendek = k => nama(k).split(' / ').slice(0, 2).join(' / '), jm = t => t.replace(':', '.');
   const tl = d => { const x = new Date(d + 'T00:00:00'); return `${HARI[x.getDay()]}, ${x.getDate()} ${x.toLocaleString('id-ID', {month: 'long'})}`; };
-  const daftar = a => a.length < 2 ? a.join('') : a.slice(0, -1).join('; ') + (a.length > 2 ? '; dan ' : ' dan ') + a[a.length - 1];
+  const nw = k => 'wilayah ' + daftar(nama(k).split(' / ')), daftar = a => a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + (a.length > 2 ? ', dan ' : ' dan ') + a[a.length - 1];
   const JUDUL = profil === 'malam' && ringan && ringan !== kd
-    ? `Padam ${s.n} Kali, ${pct === 100 ? 'Semuanya' : pct + '%'} di Malam Hari vs ${fmt(U.S[ringan].tot)} Jam di ${pendek(ringan)}: Giliran Timpang dan Pengaduan Diabaikan PLN ULP ${ulp}`
+    ? `Wilayah Saya Padam ${s.n} Kali${pct === 100 ? ' dan Semuanya di Malam Hari' : `, ${pct}% di Malam Hari`}, Sementara ${pendek(ringan).replace(' / ', ' dan ')} Hanya ${fmt(U.S[ringan].tot)} Jam. Giliran Pemadaman PLN ULP ${ulp} Timpang dan Pengaduan Diabaikan`
     : `Pemadaman Bergilir PLN ULP ${ulp} Timpang, Terpusat pada Jam Malam, dan Pengaduan Pelanggan Tak Ditanggapi`;
   const P = [];  // paragraf isi
   P.push(`Saya merekap seluruh pengumuman resmi PLN ULP ${ulp} di saluran WhatsApp-nya, dilengkapi pemberitaan media lokal yang menyalin pengumuman tersebut, untuk periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026. Berikut hasil rekapitulasinya.`);
-  P.push(`Wilayah saya mengalami pemadaman ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00–24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00–24.00` : 'tidak satu pun pada pukul 18.00–24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}–${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
+  P.push(`Wilayah saya mengalami pemadaman ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00-24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00-24.00` : 'tidak satu pun pada pukul 18.00-24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}-${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
   const tambahan = [];
-  if (terlama && s.n > 1) tambahan.push(`padam terlama ${fmt(terlama.dur)} jam (${tl(terlama.tanggal)})`);
-  if (beruntun.length) tambahan.push(`dipadamkan lebih dari sekali dalam sehari pada ${beruntun.join(', ')}`);
+  if (terlama && s.n > 1) tambahan.push(`pemadaman terlama selama ${fmt(terlama.dur)} jam (${tl(terlama.tanggal)})`);
+  if (beruntun.length) tambahan.push(`pemadaman lebih dari sekali dalam sehari pada ${beruntun.join(', ')}`);
   if (darurat.length) tambahan.push(`${darurat.length} kali padam darurat di luar jadwal bergilir`);
-  P.push(`Di antara ${n} kelompok wilayah ULP ${ulp}, wilayah saya berada di urutan ${pTot} untuk total jam padam${s.mal ? ` dan urutan ${pMal} untuk jam padam malam` : ''} (nilai tengah semua wilayah: ${fmt(median)} jam)${tambahan.length ? '; ' + tambahan.join('; ') : ''}.`);
+  P.push(`Di antara ${n} kelompok wilayah ULP ${ulp}, wilayah saya berada di urutan ${pTot} untuk total jam padam${s.mal ? ` dan urutan ${pMal} untuk jam padam malam` : ''} (nilai tengah semua wilayah ${fmt(median)} jam).${tambahan.length ? ' Selain itu, wilayah saya mengalami ' + daftar(tambahan) + '.' : ''}`);
   if (profil !== 'ringan' && ringan && ringan !== kd)
-    P.push(`Sebagai pembanding, wilayah ${nama(ringan)} hanya padam ${U.S[ringan].n} kali dengan total ${fmt(U.S[ringan].tot)} jam. Beban wilayah saya ${fmt(s.tot / U.S[ringan].tot)} kali lipat lebih berat.`);
+    P.push(`Sebagai pembanding, ${nw(ringan)} hanya padam ${U.S[ringan].n} kali dengan total ${fmt(U.S[ringan].tot)} jam. Beban wilayah saya ${fmt(s.tot / U.S[ringan].tot)} kali lipat lebih berat.`);
   else if (berat !== kd)
-    P.push(`Wilayah saya relatif lebih jarang padam, tetapi wilayah lain menanggung jauh lebih berat: ${nama(berat)} padam ${U.S[berat].n} kali dengan total ${fmt(U.S[berat].tot)} jam. Ketimpangan ini tetap merugikan sesama pelanggan.`);
-  P.push(`Rekap ini mencakup ${U.JU.length} jadwal untuk ${n} kelompok wilayah. Pembagian gilirannya tidak merata, dan kriterianya tidak pernah diumumkan. ${tanpaMalam.length ? `Ada ${tanpaMalam.length} kelompok yang tidak pernah dipadamkan setelah pukul 18.00, yaitu ${daftar(tanpaMalam.map(nama))}.` : 'Hampir semua kelompok pernah dipadamkan malam hari, tetapi beban jam malamnya sangat berbeda antarwilayah.'}`);
-  P.push(`PLN meminta warga berhemat pukul 18.00–21.00, tetapi permukiman${s.mal ? ' seperti wilayah saya' : ''} justru dipadamkan pada jam-jam itu. Jam tersebut adalah waktu istirahat, ibadah, bersih-bersih, dan berkumpul dengan keluarga sepulang kerja, yaitu saat listrik paling dibutuhkan. Pengumuman PLN juga menyebut pemeliharaan pembangkit sebagai salah satu alasan pemadaman; pemeliharaan adalah kegiatan terencana, tetapi tetap dijadwalkan di tengah defisit daya.`);
+    P.push(`Wilayah saya relatif lebih jarang padam, tetapi wilayah lain menanggung jauh lebih berat, ${nw(berat)} padam ${U.S[berat].n} kali dengan total ${fmt(U.S[berat].tot)} jam. Ketimpangan ini tetap merugikan sesama pelanggan.`);
+  P.push(`Rekap ini mencakup ${U.JU.length} jadwal untuk ${n} kelompok wilayah. Pembagian gilirannya tidak merata, dan kriterianya tidak pernah diumumkan. ${tanpaMalam.length ? `Ada ${tanpaMalam.length} kelompok yang tidak pernah dipadamkan setelah pukul 18.00, yaitu ${tanpaMalam.map(nw).join(', serta ')}.` : 'Hampir semua kelompok pernah dipadamkan malam hari, tetapi beban jam malamnya sangat berbeda antarwilayah.'}`);
+  P.push(`PLN meminta warga berhemat pukul 18.00-21.00, tetapi permukiman${s.mal ? ' seperti wilayah saya' : ''} justru dipadamkan pada jam-jam itu. Jam tersebut adalah waktu istirahat, ibadah, bersih-bersih, dan berkumpul dengan keluarga sepulang kerja, yaitu saat listrik paling dibutuhkan. Pengumuman PLN juga menyebut pemeliharaan pembangkit sebagai salah satu alasan pemadaman, padahal pemeliharaan adalah kegiatan terencana, tetapi tetap dijadwalkan di tengah defisit daya.`);
   // ketimpangan antar-ULP pada periode yang sama
   const dari = awalBersama(), GX = ULPS().map(u => { const X = statULP(u), T = {}; X.JU.filter(e => e.tanggal >= dari && e.jenis !== 'darurat').forEach(e => e.kelompok.forEach(k => T[k] = (T[k] || 0) + e.dur));
     const ks2 = X.ks.filter(k => k in T || X.S[k]); return {u, gi: gini(ks2.map(k => T[k] || 0)), X}; }).sort((a, b) => b.gi - a.gi);
-  if (GX.length > 1) P.push(`Ketimpangan pembagian jam padam juga terukur dengan indeks Gini (0 berarti merata; 1 berarti seluruh beban jatuh pada satu wilayah): ${GX.map(x => `ULP ${x.u} ${x.gi.toFixed(2).replace('.', ',')}`).join(', ')}, dihitung pada periode yang sama (${tl(dari)} sampai ${tl(JALL[JALL.length - 1].tanggal)}). Padahal semuanya berada di bawah UP3 Banjarmasin dan menghadapi defisit pasokan yang sama.`);
+  if (GX.length > 1) P.push(`Ketimpangan pembagian jam padam juga terukur dengan indeks Gini (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah). Nilainya ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}, dihitung pada periode yang sama (${tl(dari)} sampai ${tl(JALL[JALL.length - 1].tanggal)}). Padahal semuanya berada di bawah UP3 Banjarmasin dan menghadapi defisit pasokan yang sama.`);
   ULPS().filter(u => u !== ulp).forEach(u => { const X = statULP(u), top = X.ks.slice().sort((a, b) => X.S[b].tot - X.S[a].tot).slice(0, 2);
-    if (top.length) P.push(`Pelanggan di ULP ${u} juga terdampak: ${X.JU.length} jadwal padam sejak ${tl(X.awal)}; wilayah terberat ${top.map(k => `${nama(k)} (${X.S[k].n} kali, ${fmt(X.S[k].tot)} jam)`).join(' dan ')}.`); });
-  if (GANGGUAN.length) P.push(`Di luar jadwal, PLN juga mengumumkan ${GANGGUAN.length} gangguan tidak terencana tanpa estimasi waktu (${GANGGUAN.map(x => `${tl(x.tanggal)}, ULP ${x.ulp}: ${x.penyebab}`).join('; ')}).`);
+    if (top.length) P.push(`Pelanggan di ULP ${u} juga terdampak, dengan ${X.JU.length} jadwal padam sejak ${tl(X.awal)}. Wilayah terberatnya adalah ${top.map(k => `${daftar(nama(k).split(' / '))} (${X.S[k].n} kali, ${fmt(X.S[k].tot)} jam)`).join(', serta ')}.`); });
+  if (GANGGUAN.length) P.push(`Di luar jadwal, PLN juga mengumumkan ${GANGGUAN.length} gangguan tidak terencana tanpa estimasi waktu (${GANGGUAN.map(x => `${tl(x.tanggal)} di ULP ${x.ulp} karena ${x.penyebab.replace(/;/g, ',')}`).join(', ')}).`);
   const DP = dampak.concat(v('#f-dampak-lain') ? [v('#f-dampak-lain')] : []);
-  if (DP.length) P.push(`Dampak yang saya alami: ${DP.map(d => d.charAt(0).toLowerCase() + d.slice(1)).join('; ')}.`);
+  if (DP.length) P.push(`Dampak yang saya alami antara lain ${daftar(DP.map(d => d.charAt(0).toLowerCase() + d.slice(1)))}.`);
   const bulan = Math.max(1, Math.round((Date.now() - new Date('2026-07-30T00:00:00+08:00')) / 2.63e9));
-  P.push(`Saluran WhatsApp PLN hanya menyiarkan pengumuman satu arah; pelanggan tidak dapat bertanya atau mengadu di sana. Di Instagram resmi PLN, keluhan dan pertanyaan warga di kolom komentar umumnya tidak dijawab secara substantif, atau hanya diarahkan ke PLN Mobile atau Call Center 123. Pengaduan melalui PLN Mobile pun tidak mendapat penyelesaian yang patut.`);
+  P.push(`Saluran WhatsApp PLN hanya menyiarkan pengumuman satu arah, sehingga pelanggan tidak dapat bertanya atau mengadu di sana. Di Instagram resmi PLN, keluhan dan pertanyaan warga di kolom komentar umumnya tidak dijawab secara substantif, atau hanya diarahkan ke PLN Mobile atau Call Center 123. Pengaduan melalui PLN Mobile pun tidak mendapat penyelesaian yang patut.`);
   P.push(`Ombudsman RI Perwakilan Kalimantan Selatan telah mencatat masalah yang sama dan, pada pertemuan 30 Juli 2026, meminta PLN memperbaiki pengelolaan pengaduan di PLN Mobile serta memublikasikan perkembangan penanganan secara berkala. Sekitar ${bulan} bulan kemudian, pemadaman masih berulang, dan saya tidak menemukan publikasi rekap penanganan, penjelasan kriteria giliran, ataupun kompensasi dari PLN UP3 Banjarmasin. Menyiarkan jadwal padam secara rutin tetapi diam atas pertanyaan dan pengaduan pelanggan adalah sikap tidak bertanggung jawab.`);
   const T = [
     'Buka kriteria penentuan giliran pemadaman per penyulang, beserta rekap frekuensi dan durasi tiap wilayah.',
     'Umumkan daftar wilayah atau beban yang dikecualikan dari pemadaman beserta dasar hukumnya, atau jelaskan ketimpangan beban padam dan jam malam yang saya uraikan di atas.',
     'Ratakan giliran pemadaman, hentikan pemadaman beruntun pada ruas yang sama, dan jangan jadwalkan pemeliharaan pada jam beban puncak, ketika warga paling membutuhkan listrik.',
     `Umumkan realisasi Tingkat Mutu Pelayanan ULP ${ulp}, dan tegaskan apakah pemadaman bergilir dihitung dalam indikatornya.`,
-    `Berikan kompensasi otomatis kepada seluruh pelanggan terdampak: ${prabayar ? 'tambahan kWh token bagi pelanggan prabayar seperti saya, dan pengurangan tagihan bagi pelanggan pascabayar' : 'pengurangan tagihan bagi pelanggan pascabayar seperti saya, dan tambahan kWh token bagi pelanggan prabayar'}.`,
+    `Berikan kompensasi otomatis kepada seluruh pelanggan terdampak, berupa ${prabayar ? 'tambahan kWh token bagi pelanggan prabayar seperti saya, dan pengurangan tagihan bagi pelanggan pascabayar' : 'pengurangan tagihan bagi pelanggan pascabayar seperti saya, dan tambahan kWh token bagi pelanggan prabayar'}.`,
     'Sampaikan rencana aksi tertulis berisi penyebab, langkah perbaikan, penanggung jawab, dan tanggal target berakhirnya pemadaman bergilir. Laporkan kemajuannya setiap minggu secara terbuka.',
     'Publikasikan progres penanganan secara berkala di media sosial dan situs resmi PLN UP3 Banjarmasin, serta seluruh klarifikasi atas hal yang saya laporkan ini.',
     'Buka informasi anggaran sesuai UU 14/2008 yang mencakup biaya penanganan dan pemeliharaan, total kompensasi yang dibayarkan, denda kontraktual kepada pembangkit swasta yang gagal memasok daya, dan ke mana dana itu dialirkan.',
@@ -424,7 +424,7 @@ Saya ${NAMA}, pelanggan ${v('#f-jenis')} PLN${v('#f-id') ? ` dengan ID pelanggan
 
 ${P.join('\n\n')}
 
-Keadaan ini saya duga bertentangan dengan asas persamaan perlakuan, tidak diskriminatif, dan keterbukaan dalam Pasal 4 UU 25/2009 tentang Pelayanan Publik, serta kewajiban penyelenggara menyediakan sarana pengaduan dan pengelola pengaduan yang kompeten dalam Pasal 36 undang-undang yang sama. Keadaan ini juga mengabaikan hak konsumen atas tenaga listrik yang berkelanjutan dan andal sebagaimana diatur Pasal 29 UU 30/2009 tentang Ketenagalistrikan; hak atas informasi yang benar, hak untuk didengar keluhannya, dan hak atas kompensasi dalam Pasal 4 UU 8/1999 tentang Perlindungan Konsumen; serta kewajiban memenuhi Tingkat Mutu Pelayanan dan memberi kompensasi menurut Permen ESDM 27/2017 jo. 18/2019 jo. 2/2025.
+Keadaan ini saya duga bertentangan dengan asas persamaan perlakuan, tidak diskriminatif, dan keterbukaan dalam Pasal 4 UU 25/2009 tentang Pelayanan Publik, serta kewajiban penyelenggara menyediakan sarana pengaduan dan pengelola pengaduan yang kompeten dalam Pasal 36 undang-undang yang sama. Keadaan ini juga mengabaikan hak konsumen atas tenaga listrik yang berkelanjutan dan andal sebagaimana diatur Pasal 29 UU 30/2009 tentang Ketenagalistrikan, hak atas informasi yang benar, hak untuk didengar keluhannya, dan hak atas kompensasi dalam Pasal 4 UU 8/1999 tentang Perlindungan Konsumen, serta kewajiban memenuhi Tingkat Mutu Pelayanan dan memberi kompensasi menurut Permen ESDM 27/2017 jo. 18/2019 jo. 2/2025.
 
 Atas dasar itu, saya menuntut PLN menjawab secara tertulis setiap tuntutan berikut paling lambat 14 hari kerja. ${TP[0]}
 
@@ -439,7 +439,7 @@ Laporan ini adalah pengaduan resmi saya kepada PLN sebagai penyelenggara layanan
 Sebagai lampiran, saya menyertakan grafik dan peta dari ${situs}?kel=${encodeURIComponent(kd)}. Datanya bersumber dari pengumuman resmi PLN di saluran WhatsApp dan dari media lokal yang rutin memuat jadwal pemadaman di Kota Banjarmasin dan Kabupaten Banjar.
 
 Hormat saya,
-${NAMA}${v('#f-kontak') ? ' – ' + v('#f-kontak') : ''}`;
+${NAMA}${v('#f-kontak') ? '\n' + v('#f-kontak') : ''}`;
 }
 
 function lapor() {

@@ -51,7 +51,7 @@ Status yang dipakai: `menunggu` → `terverifikasi` / `ditolak` / `dibatalkan`.
 
 ## Jalur per sumber
 
-### (A) Unggah manual — paling andal
+### (A) Unggah manual, paling andal
 Buka URL form dari node *Form unggah poster*, unggah gambar, isi tautan sumber (postingan IG/WA). Cocok untuk relawan.
 
 ### (B) Saluran WhatsApp PLN
@@ -60,8 +60,8 @@ WhatsApp Channel **tidak punya API** untuk membaca kanal milik orang lain. Cara 
 - Atur gateway agar pesan bergambar dari nomor relawan yang diizinkan dikirim ke webhook `…/webhook/pantau-pln-poster` (field binari `poster`, opsional `sumber_url`) dengan header `X-Pantau-Kunci`.
 - Pesan teks (mis. "Informasi Padam Emergency") bisa dikirim sebagai gambar tangkapan layar; AI membaca teksnya sama baiknya.
 
-### (C) Berita hari ini — otomatis
-Workflow 3 berjalan tiap 30 menit pukul 06–22 WITA: mencari "jadwal pemadaman listrik Banjarmasin" di Google News (24 jam terakhir), mengambil artikel hari ini, membuang artikel yang sudah diproses, lalu AI mengekstrak jadwal khusus ULP Lambung Mangkurat dan ULP Ahmad Yani. Catatan:
+### (C) Berita hari ini, otomatis
+Workflow 3 berjalan tiap 30 menit pukul 06-22 WITA: mencari "jadwal pemadaman listrik Banjarmasin" di Google News (24 jam terakhir), mengambil artikel hari ini, membuang artikel yang sudah diproses, lalu AI mengekstrak jadwal khusus ULP Lambung Mangkurat dan ULP Ahmad Yani. Catatan:
 - Media lokal (Tribun, Warta Banjar) biasanya menyalin poster PLN, jadi hasilnya sering sama dengan jalur A/B; aturan kunci di atas mencegah dobel.
 - Sebagian situs menolak robot (403) atau memakai halaman perantara Google; artikel seperti itu dilewati otomatis.
 - Gunakan hanya untuk mengambil fakta jadwal; jangan menyalin isi artikel ke situs.
