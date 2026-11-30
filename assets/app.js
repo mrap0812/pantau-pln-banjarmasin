@@ -94,7 +94,10 @@ function statusHariIni() {
   const slot = e => `<div class="slot"><time>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`;
   const bsk = new Date(n.iso + 'T00:00:00'); bsk.setDate(bsk.getDate() + 1); const isoB = bsk.toLocaleDateString('sv-SE');
   const besok = label === 'Jadwal hari ini' ? JALL.filter(e => e.tanggal === isoB && (F.ulp === 'semua' || e.ulp === F.ulp)) : [];
-  $('#hari-ini').innerHTML = `<h3>${esc(label)}</h3>` + hariIni.map(slot).join('') + (besok.length ? `<h3 class="besok">Besok, ${esc(tgl(isoB))}</h3>` + besok.map(slot).join('') : '');
+  // slot yang sudah selesai hari ini dilipat, agar yang sedang dan akan padam langsung terlihat
+  const isHariIni = label === 'Jadwal hari ini', lewat = isHariIni ? hariIni.filter(e => n.jam >= e.b) : [], aktif = isHariIni ? hariIni.filter(e => n.jam < e.b) : hariIni;
+  $('#hari-ini').innerHTML = `<h3>${esc(label)}</h3>` + (aktif.length ? aktif.map(slot).join('') : '<p class="muted">Semua jadwal hari ini sudah selesai.</p>')
+    + (lewat.length ? `<details class="lewat-lipat"><summary>${lewat.length} jadwal hari ini sudah selesai</summary>${lewat.map(slot).join('')}</details>` : '') + (besok.length ? `<h3 class="besok">Besok, ${esc(tgl(isoB))}</h3>` + besok.map(slot).join('') : '');
   wilayahSaya();
 }
 function wilayahSaya() {

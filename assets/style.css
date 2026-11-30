@@ -192,3 +192,6 @@ noscript p{padding:16px;background:#fff3cd;color:#111;margin:0}
 .dampak .lebar{grid-column:1/-1;display:grid;font-weight:700;font-size:14px}
 
 .besok{margin-top:18px}
+.lewat-lipat summary{cursor:pointer;font-size:14px;color:var(--mut);padding:8px 0;min-height:32px}
+.kal th.row{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:2px 0 0 var(--day)}
+@media(max-width:600px){.kal th.row{max-width:9.5em;overflow:hidden;text-overflow:ellipsis}}
