@@ -365,14 +365,16 @@ function tulisLaporan() {
   const prabayar = v('#f-jenis') === 'prabayar';
   const situs = location.origin && location.origin !== 'null' ? location.origin + location.pathname : 'situs Pantau PLN Banjarmasin';
   const pendek = k => nama(k).split(' / ').slice(0, 2).join(' / '), jm = t => t.replace(':', '.');
+  const tl = d => { const x = new Date(d + 'T00:00:00'); return `${HARI[x.getDay()]}, ${x.getDate()} ${x.toLocaleString('id-ID', {month: 'long'})}`; };
+  const daftar = a => a.length < 2 ? a.join('') : a.slice(0, -1).join('; ') + (a.length > 2 ? '; dan ' : ' dan ') + a[a.length - 1];
   const JUDUL = profil === 'malam' && ringan && ringan !== kd
     ? `Padam ${s.n} Kali, ${pct === 100 ? 'Semuanya' : pct + '%'} di Malam Hari vs ${fmt(U.S[ringan].tot)} Jam di ${pendek(ringan)}: Giliran Timpang dan Pengaduan Diabaikan PLN ULP ${ulp}`
     : `Pemadaman Bergilir PLN ULP ${ulp} Timpang, Terpusat pada Jam Malam, dan Pengaduan Pelanggan Tak Ditanggapi`;
   const P = [];  // paragraf isi
-  P.push(`Saya merekap seluruh pengumuman resmi PLN ULP ${ulp} di saluran WhatsApp-nya, dilengkapi pemberitaan media lokal yang menyalin pengumuman tersebut, untuk periode ${tgl(U.awal)} s.d. ${tgl(U.akhir)}. Hasilnya sebagai berikut.`);
-  P.push(`Wilayah saya mengalami pemadaman ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00–24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00–24.00` : 'tidak satu pun pada pukul 18.00–24.00'}. Wilayah ini mencakup ${g.teks}. Rinciannya:\n${s.ev.map((e, i) => `${i + 1}. ${tgl(e.tanggal)}, ${jm(e.mulai)}–${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`).join('\n')}`);
+  P.push(`Saya merekap seluruh pengumuman resmi PLN ULP ${ulp} di saluran WhatsApp-nya, dilengkapi pemberitaan media lokal yang menyalin pengumuman tersebut, untuk periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026. Berikut hasil rekapitulasinya.`);
+  P.push(`Wilayah saya mengalami pemadaman ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00–24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00–24.00` : 'tidak satu pun pada pukul 18.00–24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}–${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
   const tambahan = [];
-  if (terlama && s.n > 1) tambahan.push(`padam terlama ${fmt(terlama.dur)} jam (${tgl(terlama.tanggal)})`);
+  if (terlama && s.n > 1) tambahan.push(`padam terlama ${fmt(terlama.dur)} jam (${tl(terlama.tanggal)})`);
   if (beruntun.length) tambahan.push(`dipadamkan lebih dari sekali dalam sehari pada ${beruntun.join(', ')}`);
   if (darurat.length) tambahan.push(`${darurat.length} kali padam darurat di luar jadwal bergilir`);
   P.push(`Di antara ${n} kelompok wilayah ULP ${ulp}, wilayah saya berada di urutan ${pTot} untuk total jam padam${s.mal ? ` dan urutan ${pMal} untuk jam padam malam` : ''} (nilai tengah semua wilayah: ${fmt(median)} jam)${tambahan.length ? '; ' + tambahan.join('; ') : ''}.`);
@@ -380,20 +382,20 @@ function tulisLaporan() {
     P.push(`Sebagai pembanding, wilayah ${nama(ringan)} hanya padam ${U.S[ringan].n} kali dengan total ${fmt(U.S[ringan].tot)} jam. Beban wilayah saya ${fmt(s.tot / U.S[ringan].tot)} kali lipat lebih berat.`);
   else if (berat !== kd)
     P.push(`Wilayah saya relatif lebih jarang padam, tetapi wilayah lain menanggung jauh lebih berat: ${nama(berat)} padam ${U.S[berat].n} kali dengan total ${fmt(U.S[berat].tot)} jam. Ketimpangan ini tetap merugikan sesama pelanggan.`);
-  P.push(`Rekap ini mencakup ${U.JU.length} jadwal untuk ${n} kelompok wilayah. Pembagian gilirannya tidak merata, dan kriterianya tidak pernah diumumkan. ${tanpaMalam.length ? `Ada ${tanpaMalam.length} kelompok yang tidak pernah dipadamkan setelah pukul 18.00, meliputi ${tanpaMalam.map(nama).join('; ')}.` : 'Hampir semua kelompok pernah dipadamkan malam hari, tetapi beban jam malamnya sangat berbeda antarwilayah.'}`);
+  P.push(`Rekap ini mencakup ${U.JU.length} jadwal untuk ${n} kelompok wilayah. Pembagian gilirannya tidak merata, dan kriterianya tidak pernah diumumkan. ${tanpaMalam.length ? `Ada ${tanpaMalam.length} kelompok yang tidak pernah dipadamkan setelah pukul 18.00, yaitu ${daftar(tanpaMalam.map(nama))}.` : 'Hampir semua kelompok pernah dipadamkan malam hari, tetapi beban jam malamnya sangat berbeda antarwilayah.'}`);
   P.push(`PLN meminta warga berhemat pukul 18.00–21.00, tetapi permukiman${s.mal ? ' seperti wilayah saya' : ''} justru dipadamkan pada jam-jam itu. Jam tersebut adalah waktu istirahat, ibadah, bersih-bersih, dan berkumpul dengan keluarga sepulang kerja, yaitu saat listrik paling dibutuhkan. Pengumuman PLN juga menyebut pemeliharaan pembangkit sebagai salah satu alasan pemadaman; pemeliharaan adalah kegiatan terencana, tetapi tetap dijadwalkan di tengah defisit daya.`);
   // ketimpangan antar-ULP pada periode yang sama
   const dari = awalBersama(), GX = ULPS().map(u => { const X = statULP(u), T = {}; X.JU.filter(e => e.tanggal >= dari && e.jenis !== 'darurat').forEach(e => e.kelompok.forEach(k => T[k] = (T[k] || 0) + e.dur));
     const ks2 = X.ks.filter(k => k in T || X.S[k]); return {u, gi: gini(ks2.map(k => T[k] || 0)), X}; }).sort((a, b) => b.gi - a.gi);
-  if (GX.length > 1) P.push(`Ketimpangan pembagian jam padam juga terukur dengan indeks Gini (0 berarti merata; 1 berarti seluruh beban jatuh pada satu wilayah): ${GX.map(x => `ULP ${x.u} ${x.gi.toFixed(2).replace('.', ',')}`).join(', ')}, dihitung pada periode yang sama (${tgl(dari)} s.d. ${tgl(JALL[JALL.length - 1].tanggal)}). Padahal semuanya berada di bawah UP3 Banjarmasin dan menghadapi defisit pasokan yang sama.`);
+  if (GX.length > 1) P.push(`Ketimpangan pembagian jam padam juga terukur dengan indeks Gini (0 berarti merata; 1 berarti seluruh beban jatuh pada satu wilayah): ${GX.map(x => `ULP ${x.u} ${x.gi.toFixed(2).replace('.', ',')}`).join(', ')}, dihitung pada periode yang sama (${tl(dari)} sampai ${tl(JALL[JALL.length - 1].tanggal)}). Padahal semuanya berada di bawah UP3 Banjarmasin dan menghadapi defisit pasokan yang sama.`);
   ULPS().filter(u => u !== ulp).forEach(u => { const X = statULP(u), top = X.ks.slice().sort((a, b) => X.S[b].tot - X.S[a].tot).slice(0, 2);
-    if (top.length) P.push(`Pelanggan di ULP ${u} juga terdampak: ${X.JU.length} jadwal padam sejak ${tgl(X.awal)}; wilayah terberat ${top.map(k => `${nama(k)} (${X.S[k].n} kali, ${fmt(X.S[k].tot)} jam)`).join(' dan ')}.`); });
-  if (GANGGUAN.length) P.push(`Di luar jadwal, PLN juga mengumumkan ${GANGGUAN.length} gangguan tidak terencana tanpa estimasi waktu (${GANGGUAN.map(x => `${tgl(x.tanggal)}, ULP ${x.ulp}: ${x.penyebab}`).join('; ')}).`);
+    if (top.length) P.push(`Pelanggan di ULP ${u} juga terdampak: ${X.JU.length} jadwal padam sejak ${tl(X.awal)}; wilayah terberat ${top.map(k => `${nama(k)} (${X.S[k].n} kali, ${fmt(X.S[k].tot)} jam)`).join(' dan ')}.`); });
+  if (GANGGUAN.length) P.push(`Di luar jadwal, PLN juga mengumumkan ${GANGGUAN.length} gangguan tidak terencana tanpa estimasi waktu (${GANGGUAN.map(x => `${tl(x.tanggal)}, ULP ${x.ulp}: ${x.penyebab}`).join('; ')}).`);
   const DP = dampak.concat(v('#f-dampak-lain') ? [v('#f-dampak-lain')] : []);
   if (DP.length) P.push(`Dampak yang saya alami: ${DP.map(d => d.charAt(0).toLowerCase() + d.slice(1)).join('; ')}.`);
   const bulan = Math.max(1, Math.round((Date.now() - new Date('2026-07-30T00:00:00+08:00')) / 2.63e9));
   P.push(`Saluran WhatsApp PLN hanya menyiarkan pengumuman satu arah; pelanggan tidak dapat bertanya atau mengadu di sana. Di Instagram resmi PLN, keluhan dan pertanyaan warga di kolom komentar umumnya tidak dijawab secara substantif, atau hanya diarahkan ke PLN Mobile atau Call Center 123. Pengaduan melalui PLN Mobile pun tidak mendapat penyelesaian yang patut.`);
-  P.push(`Ombudsman RI Perwakilan Kalimantan Selatan telah mencatat masalah yang sama dan, pada pertemuan 30 Juli 2026, meminta PLN memperbaiki pengelolaan pengaduan di PLN Mobile serta memublikasikan perkembangan penanganan secara berkala. ${bulan} bulan kemudian, pemadaman masih berulang, dan saya tidak menemukan publikasi rekap penanganan, penjelasan kriteria giliran, ataupun kompensasi dari PLN UP3 Banjarmasin. Menyiarkan jadwal padam secara rutin tetapi diam atas pertanyaan dan pengaduan pelanggan adalah sikap tidak bertanggung jawab.`);
+  P.push(`Ombudsman RI Perwakilan Kalimantan Selatan telah mencatat masalah yang sama dan, pada pertemuan 30 Juli 2026, meminta PLN memperbaiki pengelolaan pengaduan di PLN Mobile serta memublikasikan perkembangan penanganan secara berkala. Sekitar ${bulan} bulan kemudian, pemadaman masih berulang, dan saya tidak menemukan publikasi rekap penanganan, penjelasan kriteria giliran, ataupun kompensasi dari PLN UP3 Banjarmasin. Menyiarkan jadwal padam secara rutin tetapi diam atas pertanyaan dan pengaduan pelanggan adalah sikap tidak bertanggung jawab.`);
   const T = [
     'Buka kriteria penentuan giliran pemadaman per penyulang, beserta rekap frekuensi dan durasi tiap wilayah.',
     'Umumkan daftar wilayah atau beban yang dikecualikan dari pemadaman beserta dasar hukumnya, atau jelaskan ketimpangan beban padam dan jam malam yang saya uraikan di atas.',
@@ -406,6 +408,9 @@ function tulisLaporan() {
     'Jadikan Instagram, WhatsApp, dan PLN Mobile kanal dua arah dengan batas waktu respons yang diumumkan. Pengaduan yang ditutup tanpa penyelesaian substantif harus dibuka kembali.'
   ];
   if (DP.some(d => /rusak/i.test(d))) T.push('Jelaskan dan jalankan mekanisme ganti rugi atas kerusakan alat listrik akibat padam-nyala yang mendadak.');
+  const URUT = ['Pertama', 'Kedua', 'Ketiga', 'Keempat', 'Kelima', 'Keenam', 'Ketujuh', 'Kedelapan', 'Kesembilan', 'Kesepuluh'];
+  const kalimat = (t, i) => `${URUT[i]}, ${t.charAt(0).toLowerCase() + t.slice(1)}`;
+  const TP = [T.slice(0, 3), T.slice(3, 6), T.slice(6)].map((g, j) => g.map((t, i) => kalimat(t, j * 3 + i)).join(' '));
   const NAMA = v('#f-nama') || '[nama]';
   $('#teks-lapor').textContent =
 `JUDUL:
@@ -419,19 +424,17 @@ Saya ${NAMA}, pelanggan ${v('#f-jenis')} PLN${v('#f-id') ? ` dengan ID pelanggan
 
 ${P.join('\n\n')}
 
-DUGAAN PELANGGARAN:
-1. UU 25/2009 tentang Pelayanan Publik, Pasal 4: asas persamaan perlakuan, tidak diskriminatif, dan keterbukaan.
-2. UU 25/2009 tentang Pelayanan Publik, Pasal 36: kewajiban menyediakan sarana pengaduan dan pengelola pengaduan yang kompeten.
-3. UU 30/2009 tentang Ketenagalistrikan, Pasal 29: hak konsumen atas tenaga listrik yang berkelanjutan dan andal.
-4. UU 8/1999 tentang Perlindungan Konsumen, Pasal 4: hak atas informasi yang benar, hak untuk didengar keluhannya, dan hak atas kompensasi.
-5. Permen ESDM 27/2017 jo. 18/2019 jo. 2/2025: kewajiban memenuhi Tingkat Mutu Pelayanan dan memberi kompensasi.
+Keadaan ini saya duga bertentangan dengan asas persamaan perlakuan, tidak diskriminatif, dan keterbukaan dalam Pasal 4 UU 25/2009 tentang Pelayanan Publik, serta kewajiban penyelenggara menyediakan sarana pengaduan dan pengelola pengaduan yang kompeten dalam Pasal 36 undang-undang yang sama. Keadaan ini juga mengabaikan hak konsumen atas tenaga listrik yang berkelanjutan dan andal sebagaimana diatur Pasal 29 UU 30/2009 tentang Ketenagalistrikan; hak atas informasi yang benar, hak untuk didengar keluhannya, dan hak atas kompensasi dalam Pasal 4 UU 8/1999 tentang Perlindungan Konsumen; serta kewajiban memenuhi Tingkat Mutu Pelayanan dan memberi kompensasi menurut Permen ESDM 27/2017 jo. 18/2019 jo. 2/2025.
 
-TUNTUTAN (mohon dijawab tertulis per butir, paling lambat 14 hari kerja):
-${T.map((x, i) => `${i + 1}. ${x}`).join('\n')}
+Atas dasar itu, saya menuntut PLN menjawab secara tertulis setiap tuntutan berikut paling lambat 14 hari kerja. ${TP[0]}
+
+${TP[1]}
+
+${TP[2]}
 
 Saya juga memohon kepada Kementerian ESDM, Kementerian BUMN/BPI Danantara, dan DPRD, atas nama pribadi dan mewakili warga yang resah dengan pemadaman bergilir ini, untuk melakukan audit dan kunjungan mendadak secara langsung atas penentuan giliran, penanganan gangguan, dan penggunaan dananya, lalu mengumumkan hasilnya.
 
-Laporan ini adalah pengaduan resmi saya kepada PLN sebagai penyelenggara layanan. Jika dalam 14 hari kerja tidak ada jawaban tertulis yang menanggapi setiap butir, atau jawabannya hanya permintaan maaf dan pernyataan normatif, sikap diam itu akan saya ajukan kepada Ombudsman RI, Pusat maupun Perwakilan Kalimantan Selatan, sebagai bukti bahwa saya telah melapor langsung kepada penyelenggara tetapi tidak mendapat penyelesaian sebagaimana mestinya, sekaligus dasar dugaan maladministrasi berupa pengabaian kewajiban hukum dan penundaan berlarut.
+Laporan ini adalah pengaduan resmi saya kepada PLN sebagai penyelenggara layanan. Jika dalam 14 hari kerja tidak ada jawaban tertulis yang menanggapi setiap tuntutan, atau jawabannya hanya permintaan maaf dan pernyataan normatif, sikap diam itu akan saya ajukan kepada Ombudsman RI, Pusat maupun Perwakilan Kalimantan Selatan, sebagai bukti bahwa saya telah melapor langsung kepada penyelenggara tetapi tidak mendapat penyelesaian sebagaimana mestinya, sekaligus dasar dugaan maladministrasi berupa pengabaian kewajiban hukum dan penundaan berlarut.
 
 Sebagai lampiran, saya menyertakan grafik dan peta dari ${situs}?kel=${encodeURIComponent(kd)}. Datanya bersumber dari pengumuman resmi PLN di saluran WhatsApp dan dari media lokal yang rutin memuat jadwal pemadaman di Kota Banjarmasin dan Kabupaten Banjar.
 
