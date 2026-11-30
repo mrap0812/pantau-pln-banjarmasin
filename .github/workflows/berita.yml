@@ -18,16 +18,16 @@ jobs:
           python-version: "3.12"
       - name: Berita PLN Banjarmasin
         run: python alat/ambil_berita.py
-      - name: Jadwal dari berita
-        run: python alat/jadwal_dari_berita.py
+      # Jadwal dari berita TIDAK dijalankan di sini: situs Tribun mengirim halaman kosong ke server GitHub.
+      # Jadwal diperbarui dari laptop lewat perbarui-jadwal.bat (Task Scheduler), lalu didorong ke repo ini.
       - name: Validasi
         run: python alat/validasi.py
       - name: Simpan jika berubah
         run: |
           git config user.name "pantau-bot"
           git config user.email "pantau-bot@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || (git commit -m "data: perbarui berita dan jadwal" && git push)
+          git add data/berita.json
+          git diff --cached --quiet || (git commit -m "data: perbarui berita" && git pull --rebase -q origin main && git push)
       - name: Ringkasan
         if: always()
         run: python -c "import json;d=json.load(open('data/perlu_tinjau.json'));print('Blok perlu ditinjau:',len(d['blok']));[print('-',b['ulp'],b['tanggal'],b['mulai'],b['teks_tak_dikenal'][:150]) for b in d['blok']]" >> $GITHUB_STEP_SUMMARY || true
