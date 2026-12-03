@@ -31,7 +31,7 @@ Promise.all([getJSON('config.json').catch(() => ({})), getJSON('data/jadwal.json
   const umur = (Date.now() - new Date(j.diperbarui)) / 36e5;
   $('#catatan-periode').insertAdjacentHTML('beforebegin', `<p class="segar${umur > 30 ? ' basi' : ''}">${umur > 30 ? 'Perhatian: data belum diperbarui lebih dari sehari; jadwal terbaru mungkin belum masuk.' : 'Data diperbarui ' + (umur < 1 ? 'kurang dari 1 jam lalu' : Math.round(umur) + ' jam lalu')}.</p>`);
   $('#diperbarui').textContent = `Data diperbarui: ${new Date(j.diperbarui).toLocaleString('id-ID',{dateStyle:'long',timeStyle:'short'})} · ${j.unit}`;
-  filterUI(); hitung(); cari(); lokasiSaya(); peta(); lapor(); poster(); berita(br); gim(); render();
+  filterUI(); hitung(); cari(); lokasiSaya(); peta(); lapor(); poster(); berita(br); gim(); render(); warga();
 }).catch(err => { $('#judul-temuan').textContent = 'Data belum bisa dimuat. Periksa koneksi internet lalu muat ulang halaman. (Pengelola: jalankan lewat server web, lihat README.)'; console.error(err); });
 
 const ULPS = () => [...new Set(JALL.map(e => e.ulp))];
@@ -391,7 +391,7 @@ function statULP(u) {
 function tulisLaporan() {
   const v = id => ($(id)?.value || '').trim(), kd = v('#f-kel'); if (!kd) return;
   const ulp = ulpDari(kd), U = statULP(ulp), s = U.S[kd]; if (!s || !s.n) return;
-  store.set('kel', kd); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain'].forEach(id => store.set(id, v(id)));
+  store.set('kel', kd); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain', '#f-tipe', '#f-tiket', '#f-tgl-awal'].forEach(id => store.set(id, v(id)));
   const dampak = [...document.querySelectorAll('[name="dampak"]:checked')].map(x => x.value); store.set('dampak', dampak.join('|'));
   const g = KALL.find(x => x.kode === kd), ks = U.ks, n = ks.length;
   const urutTot = ks.slice().sort((a, b) => U.S[b].tot - U.S[a].tot), urutMal = ks.slice().sort((a, b) => U.S[b].mal - U.S[a].mal);
@@ -451,9 +451,14 @@ function tulisLaporan() {
   const URUT = ['Pertama', 'Kedua', 'Ketiga', 'Keempat', 'Kelima', 'Keenam', 'Ketujuh', 'Kedelapan', 'Kesembilan', 'Kesepuluh'];
   const kalimat = (t, i) => `${URUT[i]}, ${t.charAt(0).toLowerCase() + t.slice(1)}`;
   const TP = [T.slice(0, 3), T.slice(3, 6), T.slice(6)].map((g, j) => g.map((t, i) => kalimat(t, j * 3 + i)).join(' '));
-  const NAMA = v('#f-nama') || '[nama]';
-  $('#teks-lapor').textContent =
-`JUDUL:
+  const NAMA = v('#f-nama') || '[nama]', tipe = v('#f-tipe') || 'awal', tiket = v('#f-tiket') || '[nomor tiket]';
+  const tglAwal = v('#f-tgl-awal') ? tl(v('#f-tgl-awal')) + ' ' + v('#f-tgl-awal').slice(0, 4) : '[tanggal laporan awal]';
+  const identitas = `Saya ${NAMA}, pelanggan ${v('#f-jenis')} PLN${v('#f-id') ? ` dengan ID pelanggan ${v('#f-id')}` : ''}, beralamat di ${v('#f-alamat') || '[alamat]'}, Banjarmasin.`;
+  const fakta = `Berdasarkan pengumuman resmi PLN ULP ${ulp} periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026, wilayah saya dipadamkan ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'seluruhnya' : pct + '%'}${s.mal ? '' : ' tidak satu pun'} pada pukul 18.00-24.00${ringan && ringan !== kd ? `, sementara ${nw(ringan)} hanya padam ${U.S[ringan].n} kali selama ${fmt(U.S[ringan].tot)} jam` : ''}.${tanpaMalam.length ? ` Sebanyak ${tanpaMalam.length} dari ${n} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00.` : ''}${GX.length > 1 ? ` Indeks Gini jam padam (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah) tercatat ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}.` : ''} Kriteria pembagian ini tidak pernah diumumkan.`;
+  const lampiran = `${situs}?kel=${encodeURIComponent(kd)}`;
+  const tutup = `Hormat saya,\n${NAMA}${v('#f-kontak') ? '\n' + v('#f-kontak') : ''}`;
+  const TEKS = {
+    awal: () => `JUDUL:
 ${JUDUL}
 
 ISI LAPORAN:
@@ -479,20 +484,85 @@ Laporan ini adalah pengaduan resmi saya kepada PLN sebagai penyelenggara layanan
 Sebagai lampiran, saya menyertakan grafik dan peta dari ${situs}?kel=${encodeURIComponent(kd)}. Datanya bersumber dari pengumuman resmi PLN di saluran WhatsApp dan dari media lokal yang rutin memuat jadwal pemadaman di Kota Banjarmasin dan Kabupaten Banjar.
 
 Hormat saya,
-${NAMA}${v('#f-kontak') ? '\n' + v('#f-kontak') : ''}`;
+${NAMA}${v('#f-kontak') ? '\n' + v('#f-kontak') : ''}`,
+    tanggapan: () => `JUDUL:
+Tanggapan atas Jawaban Laporan ${tiket}: Tuntutan tentang Kriteria Giliran dan Ketimpangan Jam Malam Belum Dijawab
+
+ISI TANGGAPAN:
+Terima kasih atas tanggapannya. Namun, tanggapan tersebut belum menjawab satu pun tuntutan dalam laporan saya bernomor ${tiket} tanggal ${tglAwal}, dan tidak menjelaskan pokok aduan, yaitu mengapa beban pemadaman di ULP ${ulp} dibagi tidak merata.
+
+${fakta}
+
+Keterbatasan pasokan menjelaskan perlunya pemadaman, bukan ketimpangan pembagiannya. Jika pengaturan beban dilakukan secara terukur, mohon ukuran dan kriterianya dibuka. Pengalihan ke kanal PLN 123 juga tidak menyelesaikan masalah, karena tidak tertanggapinya pengaduan di kanal-kanal tersebut adalah salah satu pokok laporan saya.
+
+Mohon laporan ini didisposisikan ke PT PLN (Persero) UP3 Banjarmasin dan ULP ${ulp} sebagai unit yang memegang data dan kewenangan penentuan giliran, lalu dijawab tertulis untuk setiap tuntutan. Tanggapan saat ini saya catat sebagai belum menyelesaikan pengaduan, dan bersama tanggapan ini akan menjadi bahan apabila pengaduan saya teruskan kepada Ombudsman RI.
+
+Data lengkap: ${lampiran}
+
+${tutup}`,
+    ombudsman: () => `JUDUL:
+Pengaduan ke PLN UP3 Banjarmasin Tidak Diselesaikan, Ketimpangan Giliran Pemadaman dan Beban Jam Malam Tidak Dijawab
+
+ISI LAPORAN:
+Kepada Ombudsman Republik Indonesia c.q. Perwakilan Kalimantan Selatan.
+
+${identitas} Melalui laporan ini saya mengadukan dugaan maladministrasi oleh PT PLN (Persero) UP3 Banjarmasin, khususnya ULP ${ulp}, berupa pengabaian kewajiban hukum, penundaan berlarut, dan perlakuan yang tidak sama dalam pembagian giliran pemadaman listrik.
+
+Pada ${tglAwal} saya telah menyampaikan pengaduan tertulis kepada PLN melalui SP4N-LAPOR dengan nomor tiket ${tiket}. Pengaduan itu memuat rekap jadwal dari pengumuman resmi PLN beserta tuntutan keterbukaan kriteria giliran per penyulang, rekap frekuensi dan durasi tiap wilayah, rencana aksi dengan tanggal target, realisasi Tingkat Mutu Pelayanan, dan kompensasi. Jawaban yang saya terima tidak menanggapi satu pun tuntutan tersebut.
+
+${fakta}
+
+Saya menduga keadaan ini bertentangan dengan asas persamaan perlakuan, tidak diskriminatif, dan keterbukaan dalam Pasal 4 UU 25/2009 tentang Pelayanan Publik serta kewajiban pengelolaan pengaduan dalam Pasal 36 undang-undang yang sama, dan mengabaikan hak konsumen menurut Pasal 29 UU 30/2009 tentang Ketenagalistrikan dan Pasal 4 UU 8/1999 tentang Perlindungan Konsumen.
+
+Oleh karena itu, saya memohon Ombudsman RI memeriksa laporan ini dan meminta PT PLN (Persero) UP3 Banjarmasin menjawab secara tertulis setiap tuntutan dalam pengaduan saya, terutama kriteria penentuan giliran per penyulang beserta rekap tiap wilayah, rencana aksi dengan penanggung jawab dan tanggal target berakhirnya pemadaman bergilir, serta kompensasi bagi pelanggan terdampak. Saya juga memohon Ombudsman memeriksa penanganan pengaduan saya di SP4N, lalu mengumumkan hasilnya kepada publik.
+
+Sebagai lampiran, saya menyertakan tangkapan layar jawaban PLN di SP4N, teks pengaduan awal, dan rekap grafik serta peta di ${lampiran}.
+
+${tutup}`,
+    pemko: () => `Banjarmasin, ${tl(sekarang().iso)} ${sekarang().iso.slice(0, 4)}
+
+Perihal: Permohonan Pembahasan Kriteria Giliran Pemadaman Listrik dan Keterbukaan Jawaban PLN
+
+Kepada Yth.
+Wali Kota Banjarmasin
+c.q. Bagian Hukum Sekretariat Daerah Kota Banjarmasin
+di Banjarmasin
+
+Tembusan: Ketua DPRD Kota Banjarmasin; Ombudsman Republik Indonesia Perwakilan Kalimantan Selatan.
+
+Dengan hormat,
+
+${identitas} Saya menyampaikan terima kasih atas langkah Pemerintah Kota Banjarmasin menyurati PLN terkait pemadaman listrik yang berulang. Namun, ada satu persoalan yang belum tersentuh, yaitu ketidakadilan pembagian giliran pemadaman antarwilayah.
+
+${fakta}
+
+Sehubungan dengan itu, saya memohon Bapak Wali Kota berkenan membahas hal ini dalam koordinasi dengan PLN. Pertama, meminta PLN membuka kriteria penentuan giliran dan jam pemadaman per penyulang, beserta rekap frekuensi dan durasi pemadaman tiap wilayah di Kota Banjarmasin. Kedua, meminta PLN meratakan giliran, khususnya beban jam malam, dan tidak menjadwalkan pemeliharaan pada jam beban puncak. Ketiga, meminta kompensasi bagi seluruh pelanggan terdampak. Saya juga memohon agar jawaban tertulis PLN kepada Pemerintah Kota dapat dibuka kepada publik.
+
+Rekap jadwal, grafik, dan peta pemadaman dapat dibuka di ${lampiran}. Atas perhatian Bapak Wali Kota, saya ucapkan terima kasih.
+
+${tutup}`
+  };
+  const teks = (TEKS[tipe] || TEKS.awal)();
+  $('#teks-lapor').textContent = teks;
+  const isi = teks.split(/\n(?:ISI LAPORAN|ISI TANGGAPAN):\n/)[1] || teks;
+  $('#hitung-lapor').textContent = `${isi.length.toLocaleString('id-ID')} karakter isi · ${isi.split(/\s+/).filter(Boolean).length.toLocaleString('id-ID')} kata`;
+  document.querySelectorAll('.perlu-tiket').forEach(x => x.hidden = !['tanggapan', 'ombudsman'].includes(tipe));
+  $('#salin-judul').hidden = tipe === 'pemko';
+  const tujuan = tipe === 'ombudsman' ? [CFG.ombudsman_url || 'https://ombudsman.go.id/pengaduan', 'Buka Ombudsman'] : tipe === 'pemko' ? ['', ''] : [CFG.lapor_url || 'https://www.lapor.go.id/', 'Buka lapor.go.id'];
+  const tb = $('#ke-lapor'); tb.hidden = !tujuan[0]; if (tujuan[0]) { tb.href = tujuan[0]; tb.textContent = tujuan[1]; }
 }
 
 function lapor() {
-  ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain'].forEach(id => { const x = store.get(id); if (x) $(id).value = x; });
+  ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain', '#f-tipe', '#f-tiket', '#f-tgl-awal'].forEach(id => { const x = store.get(id); if (x) $(id).value = x; });
   const dp = (store.get('dampak') || '').split('|'); document.querySelectorAll('[name="dampak"]').forEach(x => x.checked = dp.includes(x.value));
   $('#form-lapor').addEventListener('input', tulisLaporan); $('#form-lapor').addEventListener('submit', e => e.preventDefault());
-  if (CFG.lapor_url) $('#ke-lapor').href = CFG.lapor_url;
-  $('#salin').addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText($('#teks-lapor').textContent); $('#status-salin').textContent = 'Tersalin.'; }
-    catch { $('#status-salin').textContent = 'Gagal menyalin; blok teks lalu salin manual.'; }
-  });
+  const salin = async (teks, apa) => { try { await navigator.clipboard.writeText(teks); $('#status-salin').textContent = `${apa} tersalin.`; } catch { $('#status-salin').textContent = 'Gagal menyalin; blok teks lalu salin manual.'; } };
+  const bagian = () => { const t = $('#teks-lapor').textContent, m = /^JUDUL:\n(.*)\n\n(?:ISI LAPORAN|ISI TANGGAPAN):\n([\s\S]*)$/.exec(t); return m ? {judul: m[1], isi: m[2]} : {judul: '', isi: t}; };
+  $('#salin').addEventListener('click', () => salin(bagian().isi, 'Isi'));
+  $('#salin-judul').addEventListener('click', () => salin(bagian().judul, 'Judul'));
+  $('#salin-semua').addEventListener('click', () => salin($('#teks-lapor').textContent, 'Semua teks'));
   $('#cetak').addEventListener('click', () => { document.body.classList.add('cetak-laporan'); window.print(); setTimeout(() => document.body.classList.remove('cetak-laporan'), 500); });
-  $('#hapus-data').addEventListener('click', () => { store.hapus(); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-dampak-lain'].forEach(id => $(id).value = ''); document.querySelectorAll('[name="dampak"]').forEach(x => x.checked = false); tulisLaporan(); wilayahSaya(); $('#status-salin').textContent = 'Data Anda di perangkat ini sudah dihapus.'; });
+  $('#hapus-data').addEventListener('click', () => { store.hapus(); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-dampak-lain', '#f-tiket', '#f-tgl-awal'].forEach(id => $(id).value = ''); document.querySelectorAll('[name="dampak"]').forEach(x => x.checked = false); tulisLaporan(); wilayahSaya(); $('#status-salin').textContent = 'Data Anda di perangkat ini sudah dihapus.'; });
   $('#unduh').addEventListener('click', () => unduh('laporan-sp4n-lapor.txt', $('#teks-lapor').textContent, 'text/plain'));
   $('#csv').addEventListener('click', () => unduh('jadwal-pemadaman-up3-banjarmasin.csv',
     'ulp,tanggal,mulai,selesai,durasi_jam,jam_malam,kelompok,nama_kelompok,alasan\n' + JALL.flatMap(e => e.kelompok.map(kd =>
@@ -634,5 +704,48 @@ function lokasiSaya() {
       $('#hasil-cari').innerHTML = cand.filter(kd => KALL.find(g => g.kode === kd)).map(kd => kartu(kd, [])).join('');
     }, err => { info.textContent = err.code === 1 ? 'Izin lokasi ditolak. Ketik nama jalan Anda saja.' : 'Lokasi tidak didapat. Ketik nama jalan Anda saja.'; }, {enableHighAccuracy: true, timeout: 15000, maximumAge: 300000});
   });
+}
+
+// ===== Lapor padam warga: kiriman ke Apps Script milik pengelola (config.json: laporan_warga_url) =====
+let WARGA = [];
+function warga() {
+  const url = CFG.laporan_warga_url;
+  if (!url || !/^https:\/\/script\.google\.com\//.test(url)) return;   // fitur mati bila belum dipasang
+  $('#warga').hidden = false;
+  const sel = $('#w-kel');
+  sel.innerHTML = KALL.filter(g => JALL.some(e => e.kelompok.includes(g.kode))).map(g => `<option value="${esc(g.kode)}">${esc(g.kode)} · ${esc(nama(g.kode))}</option>`).join('');
+  if (store.get('kel')) sel.value = store.get('kel');
+  let dev = store.get('perangkat'); if (!dev) { dev = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join(''); store.set('perangkat', dev); }
+  $('#form-warga').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const status = ev.submitter?.dataset.status || 'padam';
+    const kunciW = 'w-terakhir-' + status;
+    if (Date.now() - Number(store.get(kunciW) || 0) < 10 * 60e3) { $('#w-status').textContent = 'Terima kasih, laporan Anda sudah tercatat. Kirim lagi setelah 10 menit.'; return; }
+    $('#w-status').textContent = 'Mengirim...';
+    try {
+      await fetch(url, {method: 'POST', mode: 'no-cors', body: new URLSearchParams({kelompok: sel.value, status, perangkat: dev, hp: $('#w-hp').value})});
+      store.set(kunciW, String(Date.now()));
+      WARGA.push({w: new Date().toISOString(), k: sel.value, s: status, d: dev.slice(0, 6)}); wargaRingkas();
+      $('#w-status').textContent = status === 'padam' ? 'Tercatat: padam. Tekan "Sudah menyala" saat listrik kembali.' : 'Tercatat: sudah menyala.';
+    } catch { $('#w-status').textContent = 'Gagal mengirim. Periksa koneksi lalu coba lagi.'; }
+  });
+  const muat = () => fetch(url).then(r => r.json()).then(d => { WARGA = Array.isArray(d.laporan) ? d.laporan : []; wargaRingkas(); }).catch(() => {});
+  muat(); setInterval(muat, 5 * 60e3);
+}
+function wargaRingkas() {
+  // per kelompok, 6 jam terakhir: berapa perangkat berbeda melapor padam, dan apakah ada jadwal yang menaunginya
+  const batas = Date.now() - 6 * 3600e3, per = {};
+  WARGA.filter(x => Date.parse(x.w) >= batas && /^(?:[A-M]|Y[1-9])$/.test(x.k)).sort((a, b) => a.w.localeCompare(b.w)).forEach(x => {
+    const p = per[x.k] ||= {padam: new Set(), nyala: new Set(), akhir: x.w, akhirS: x.s};
+    p[x.s === 'nyala' ? 'nyala' : 'padam'].add(x.d); p.akhir = x.w; p.akhirS = x.s;
+  });
+  const terjadwal = (kd, iso) => { const t = new Date(iso), d = t.toLocaleDateString('sv-SE'), j = t.getHours() + t.getMinutes() / 60;
+    return JALL.some(e => e.tanggal === d && e.kelompok.includes(kd) && j >= e.a - 0.5 && j <= e.b + 0.5); };
+  const baris = Object.entries(per).filter(([, p]) => p.padam.size).sort((a, b) => b[1].padam.size - a[1].padam.size).map(([kd, p]) => {
+    const jam = new Date(p.akhir).toLocaleTimeString('id-ID', {hour: '2-digit', minute: '2-digit'}).replace(':', '.');
+    const luar = !terjadwal(kd, p.akhir);
+    return `<li><div><b>${esc(kd)}</b> · ${esc(nama(kd))}</div><span>${p.padam.size} perangkat melapor padam${p.nyala.size ? `, ${p.nyala.size} melapor sudah menyala` : ''} · terakhir ${esc(jam)}</span>${luar ? '<em class="luar">di luar jadwal</em>' : '<em>sesuai jadwal</em>'}</li>`;
+  });
+  $('#w-ringkas').innerHTML = baris.length ? `<h4>Laporan warga 6 jam terakhir</h4><ul class="w-list">${baris.join('')}</ul><p class="muted">Laporan warga belum diverifikasi. "Di luar jadwal" berarti tidak ada jadwal PLN yang tercatat untuk kelompok itu pada jam tersebut.</p>` : '<p class="muted">Belum ada laporan warga dalam 6 jam terakhir.</p>';
 }
 }

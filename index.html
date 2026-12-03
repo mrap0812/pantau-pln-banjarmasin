@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://cdnjs.cloudflare.com https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://cdnjs.cloudflare.com https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pantau PLN Banjarmasin</title>
 <meta property="og:title" content="Pantau PLN Banjarmasin">
@@ -74,6 +74,18 @@
   </div>
   <div class="lokasi"><button type="button" id="pakai-lokasi" class="ghost">Pakai lokasi saya</button><span class="muted" id="lokasi-info" role="status">Lokasi hanya dipakai di perangkat Anda untuk mencari kelurahan, tidak dikirim ke mana pun.</span></div>
   <div id="hasil-cari" class="hasil"></div>
+  <div id="warga" class="warga" hidden>
+    <h3>Listrik di rumah Anda padam sekarang?</h3>
+    <p class="muted">Laporan warga mencatat padam yang tidak ada di jadwal. Yang dikirim hanya kode kelompok, status, waktu, dan kode acak perangkat; tanpa nama atau lokasi.</p>
+    <form id="form-warga" class="warga-form">
+      <label>Kelompok wilayah<select id="w-kel"></select></label>
+      <input name="hp" id="w-hp" tabindex="-1" autocomplete="off" class="jebakan" aria-hidden="true">
+      <button type="submit" data-status="padam">Padam sekarang</button>
+      <button type="submit" data-status="nyala" class="ghost">Sudah menyala</button>
+      <span id="w-status" role="status"></span>
+    </form>
+    <div id="w-ringkas"></div>
+  </div>
 </section>
 
 <section class="band dark" id="peta">
@@ -149,8 +161,17 @@
 <section class="band dark" id="lapor">
   <h2>Template laporan SP4N-LAPOR</h2>
   <p class="muted">Isi data Anda. Judul, fakta, dan permohonan menyesuaikan wilayah Anda (misalnya wilayah yang sering padam malam vs yang jarang padam), dan tetap memuat fakta bagi pelanggan di wilayah lain. Periksa ulang sebelum mengirim. Data yang Anda ketik hanya tersimpan di perangkat ini (tidak dikirim ke server mana pun) dan bisa dihapus dengan tombol "Hapus data saya".</p>
-  <ol class="langkah"><li>Isi formulir dan pilih wilayah.</li><li>Tekan <b>Salin laporan</b>.</li><li>Buka lapor.go.id, masuk/daftar, tempel di kolom isi laporan, lampirkan grafik atau poster dari situs ini.</li><li>Simpan nomor tiket laporan untuk memantau tanggapan.</li></ol>
+  <ol class="langkah"><li>Isi formulir dan pilih wilayah.</li><li>Tekan <b>Salin judul</b> lalu <b>Salin isi</b>, karena formulir lapor.go.id memisahkan keduanya.</li><li>Buka lapor.go.id, masuk/daftar, tempel di kolom masing-masing, lampirkan grafik atau poster dari situs ini.</li><li>Simpan nomor tiket laporan untuk memantau tanggapan.</li></ol>
   <form id="form-lapor" class="form">
+    <label class="lebar">Jenis surat
+      <select id="f-tipe">
+        <option value="awal">Laporan awal ke PLN (SP4N-LAPOR)</option>
+        <option value="tanggapan">Tanggapan atas jawaban PLN yang tidak menjawab</option>
+        <option value="ombudsman">Laporan ke Ombudsman (bila PLN tidak menyelesaikan)</option>
+        <option value="pemko">Surat ke Wali Kota Banjarmasin</option>
+      </select></label>
+    <label class="perlu-tiket" hidden>Nomor tiket SP4N laporan awal<input id="f-tiket" autocomplete="off" placeholder="mis. 1234567"></label>
+    <label class="perlu-tiket" hidden>Tanggal laporan awal<input id="f-tgl-awal" type="date"></label>
     <label>Nama<input id="f-nama" required autocomplete="name"></label>
     <label>ID pelanggan<input id="f-id" inputmode="numeric" pattern="[0-9]{11,12}" maxlength="12" autocomplete="off" placeholder="11-12 digit, ada di struk token"></label>
     <label>Jenis pelanggan
@@ -170,13 +191,16 @@
     </fieldset>
   </form>
   <div class="aksi">
-    <button id="salin" type="button">Salin laporan</button>
+    <button id="salin-judul" type="button" class="ghost">Salin judul</button>
+    <button id="salin" type="button">Salin isi</button>
+    <button id="salin-semua" type="button" class="ghost">Salin semua</button>
     <button id="unduh" type="button" class="ghost">Unduh .txt</button>
     <button id="cetak" type="button" class="ghost">Cetak / simpan PDF</button>
     <button id="hapus-data" type="button" class="ghost">Hapus data saya</button>
     <a id="ke-lapor" class="ghost btn" href="https://www.lapor.go.id/">Buka lapor.go.id</a>
     <span id="status-salin" role="status"></span>
   </div>
+  <p class="muted" id="hitung-lapor" aria-live="polite"></p>
   <pre id="teks-lapor" class="laporan"></pre>
 </section>
 
