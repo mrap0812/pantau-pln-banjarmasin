@@ -328,3 +328,17 @@ rect[data-tip]{cursor:pointer;transition:opacity .15s}
 .peta-top small{color:#a8a8a8}
 .leaflet-tooltip.label-kel{background:transparent;border:0;box-shadow:none;padding:0;color:#111;font:700 11px/1.1 Archivo,sans-serif;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap}
 .leaflet-tooltip.label-kel::before{display:none}
+/* ===== Statistik tambahan ===== */
+.seg-terang{border-color:var(--line)}.seg-terang button.on{background:var(--ink);color:var(--bg)}
+.bars-kepala{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px;margin-top:2em}
+.bars-kepala .h3{margin:0}
+.bar[data-tip]{cursor:pointer}.bar.disorot .lbl{text-decoration:underline}
+.bar .trk{position:relative}
+.bar .med{position:absolute;top:-3px;bottom:-3px;width:0;border-left:2px dashed var(--ink);opacity:.55}
+.med-leg{display:inline-block;width:0;height:12px;border-left:2px dashed var(--ink);vertical-align:middle;margin-right:4px}
+.banding{border:2px solid var(--line);border-left:6px solid var(--red);padding:12px 16px;margin-top:14px}
+.banding p{margin:2px 0}
+.fig.persegi{min-height:0;aspect-ratio:1/1;max-width:520px}
+.fig.pola{min-height:240px}
+.unduh-grafik{margin-top:6px;font-size:14px}
+svg circle[data-tip]{cursor:pointer}svg.ada-sorot circle[data-tip]:not(.disorot),svg.ada-sorot#pola rect[data-tip]:not(.disorot){opacity:.35}

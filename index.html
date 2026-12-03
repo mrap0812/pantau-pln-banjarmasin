@@ -150,17 +150,35 @@
   <h1 class="sub">Siapa menanggung jam malam?</h1>
   <p class="muted">Total jam padam per kelompok wilayah, dipisah siang (sebelum 18.00) dan malam (18.00-24.00). PLN sendiri menyebut 18.00-21.00 sebagai jam beban puncak.</p>
   <div class="kpi kecil" id="ketimpangan"></div>
+  <div id="saya-banding" class="banding" hidden></div>
+  <div class="bars-kepala">
+    <h2 class="h3">Jam padam per kelompok</h2>
+    <div class="seg seg-terang" id="urut-bar" role="group" aria-label="Urutkan kelompok menurut">
+      <button type="button" data-u="tot">Total jam</button><button type="button" data-u="mal">Jam malam</button><button type="button" data-u="pct">% malam</button><button type="button" data-u="n">Frekuensi</button>
+    </div>
+  </div>
   <div id="bars" class="bars"></div>
+  <h2 class="h3">Seberapa timpang pembagiannya?</h2>
+  <p class="muted">Kurva Lorenz: kelompok diurutkan dari yang paling jarang padam. Bila beban terbagi rata, kurva berimpit dengan garis diagonal; makin melengkung ke bawah, makin timpang.</p>
+  <div class="fig persegi" id="lorenzfig"><svg id="lorenz" role="img" aria-label="Kurva Lorenz pembagian jam padam per ULP"></svg></div>
+  <p class="muted" id="lorenz-teks"></p>
+  <button type="button" class="linkish unduh-grafik" data-svg="lorenz" data-judul="Kurva Lorenz pembagian jam padam">Unduh gambar (PNG)</button>
   <h2 class="h3">Tren harian</h2>
   <p class="muted">Jam padam per hari, dijumlah atas seluruh kelompok wilayah (jam × kelompok). Hari tanpa batang berarti tidak ada pengumuman yang terkumpul, belum tentu tidak padam.</p>
   <div class="fig" id="trenfig"><svg id="tren"></svg></div>
   <div class="legend gelap" id="tren-leg"></div>
+  <button type="button" class="linkish unduh-grafik" data-svg="tren" data-judul="Tren harian jam padam (jam x kelompok)">Unduh gambar (PNG)</button>
   <h2 class="h3">Kalender pemadaman</h2>
   <p class="muted">Setiap sel = jam padam kelompok pada tanggal itu; merah = ada jam malam; * = padam darurat.</p>
   <div class="scroll" tabindex="0" role="region" aria-label="Kalender pemadaman, bisa digeser ke samping"><table id="kalender" class="kal"></table></div>
   <h2 class="h3">Jam berapa listrik dipadamkan?</h2>
   <p class="muted">Jumlah jam-kelompok padam per jam dalam sehari. Merah = 18.00 ke atas.</p>
   <div class="fig" id="jamfig"><svg id="jam"></svg></div>
+  <button type="button" class="linkish unduh-grafik" data-svg="jam" data-judul="Jam berapa listrik dipadamkan (jam-kelompok)">Unduh gambar (PNG)</button>
+  <h2 class="h3">Pola hari dan jam</h2>
+  <p class="muted">Rata-rata jam-kelompok padam per jam, menurut hari dalam seminggu (dibagi jumlah hari berdata untuk hari itu). Makin gelap, makin berat.</p>
+  <div class="fig pola" id="polafig"><svg id="pola" role="img" aria-label="Peta panas hari dan jam padam"></svg></div>
+  <button type="button" class="linkish unduh-grafik" data-svg="pola" data-judul="Pola hari dan jam pemadaman">Unduh gambar (PNG)</button>
 </section>
 
 

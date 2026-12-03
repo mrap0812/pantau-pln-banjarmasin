@@ -71,8 +71,8 @@ function peta() {
   const area = L.geoJSON({type: 'FeatureCollection', features: D.KEL.features.filter(f => f.properties.kelompok.length)}).getBounds();
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   pas(); setTimeout(pas, 300);
-  pilihMetrik = m => { metrik = m; document.querySelectorAll('.seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
-  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
+  pilihMetrik = m => { metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
+  document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   const sel = $('#peta-tgl');
   sel.addEventListener('change', () => { TGL_PETA = sel.value; gayaPeta(); });
   const rj = $('#peta-jam'), tj = $('#peta-jam-teks'), bp = $('#peta-putar');
