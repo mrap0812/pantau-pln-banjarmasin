@@ -85,7 +85,7 @@ function lokasiSaya() {
       const pt = [pos.coords.longitude, pos.coords.latitude], f = (D.KEL?.features || []).find(x => diDalam(pt, x.geometry));
       const dekat = D.KALL.filter(g => g.titik).map(g => ({g, d: Math.hypot((g.titik[0] - pt[0]) * 111, (g.titik[1] - pt[1]) * 111)})).sort((a, b) => a.d - b.d).slice(0, 3);
       if (!f && dekat[0].d > 8) { info.textContent = 'Lokasi Anda di luar wilayah yang dipantau situs ini.'; return; }
-      const kk = [...new Set([...dekat.filter(x => x.d <= 1.5).map(x => x.g.kode), ...(f ? f.properties.kelompok : [])])];
+      const kk = [...new Set([...dekat.filter(x => x.d <= 1.5).map(x => x.g.kode), ...(f ? [...f.properties.kelompok, ...(f.properties.sebagian || [])] : [])])];
       info.textContent = f ? `Anda di ${f.properties.jenis || 'Kel.'} ${f.properties.nama}, Kec. ${f.properties.kecamatan}.` : 'Kelurahan tidak terdeteksi.';
       info.textContent += kk.length ? ` Kemungkinan dilayani kelompok ${kk.join(', ')} (terdekat lebih dulu). Pastikan dengan nama jalan/komplek di kartu.` : ` Kelompok terdekat: ${dekat.map(x => `${x.g.kode} (${x.d.toFixed(1)} km)`).join(', ')}.`;
       const cand = kk.length ? kk : dekat.map(x => x.g.kode);

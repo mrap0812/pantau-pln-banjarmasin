@@ -68,7 +68,7 @@ def dekat(kd, garis):
     pt, r = pusat[kd]
     return garis.centroid.distance(pt) <= r
 
-jalan_feats, panjang = [], {}
+jalan_feats, panjang, panjang_semua = [], {}, {}
 for el in roads:
     nama = el["tags"].get("name")
     if len(el.get("geometry", [])) < 2:
@@ -82,11 +82,12 @@ for el in roads:
     is_bersama = not kh
     jalan_feats.append({"type": "Feature", "properties": {"nama": nama, "kelompok": sorted(kodes), "bersama": is_bersama},
                         "geometry": mapping(bulat(garis))})
-    if kh:
-        for nm, _, poly in kels:
-            if garis.intersects(poly):
-                L = garis.intersection(poly).length * M_PER_DEG
-                for kd in kh:
+    for nm, _, poly in kels:
+        if garis.intersects(poly):
+            L = garis.intersection(poly).length * M_PER_DEG
+            for kd in kodes:
+                panjang_semua[(kd, nm)] = panjang_semua.get((kd, nm), 0) + L
+                if kd in kh:
                     panjang[(kd, nm)] = panjang.get((kd, nm), 0) + L
 
 anggota = {}
@@ -99,9 +100,16 @@ for k in kelompok:
         if poly.contains(pt) or nm in k["kelurahan_tambahan"]:
             anggota.setdefault(nm, set()).add(k["kode"])
 
+# "Sebagian": kelurahan yang dilalui jalan kelompok itu (termasuk jalan "sebagian"/bersama) sepanjang
+# >= 150 m, tetapi tidak cukup untuk dihitung sebagai wilayah kelompok. Di peta diwarnai pudar.
+sebagian = {}
+for (kd, nm), L in panjang_semua.items():
+    if L >= 150 and kd not in anggota.get(nm, set()):
+        sebagian.setdefault(nm, set()).add(kd)
+
 kel_out = [{"type": "Feature",
-            "properties": {"nama": nm, "kecamatan": kc, "jenis": "Kel." if nm in kota else "Desa", "kelompok": sorted(anggota.get(nm, []))},
-            "geometry": mapping(bulat(poly.simplify(0.00004)))} for nm, kc, poly in kels if nm in kota or nm in anggota]
+            "properties": {"nama": nm, "kecamatan": kc, "jenis": "Kel." if nm in kota else "Desa", "kelompok": sorted(anggota.get(nm, [])), "sebagian": sorted(sebagian.get(nm, []))},
+            "geometry": mapping(bulat(poly.simplify(0.00004)))} for nm, kc, poly in kels if nm in kota or nm in anggota or nm in sebagian]
 
 for nama, fc in (("kelurahan", kel_out), ("jalan", jalan_feats)):
     (OUT / f"{nama}.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": fc}, separators=(",", ":")), encoding="utf-8")

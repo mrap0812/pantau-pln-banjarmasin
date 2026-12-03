@@ -114,16 +114,23 @@ function gayaPeta() {
   kelLayer.setStyle(gayaKel); jalanLayer.setStyle(gayaJalan); legenda();
 }
 function maxNilai() { if (metrik === 'hari' && JAM_PETA !== null) return 1; return Math.max(metrik === 'hari' ? 4 : 1, ...urut().map(nilai)); }
+// Kelurahan yang hanya dilintasi jalan kelompok (properti "sebagian") diwarnai pudar dengan garis putus-putus:
+// padamnya mengenai sebagian wilayah, bukan seluruh kelurahan.
+const kelPenuh = f => f.properties.kelompok.filter(k => D.ST[k]);
+const kelSebagian = f => (f.properties.sebagian || []).filter(k => D.ST[k]);
 function gayaKel(f) {
-  const kk = f.properties.kelompok.filter(k => D.ST[k]), v = Math.max(0, ...kk.map(nilai)), saya = store.get('kel');
-  const sorot = SOROT && kk.includes(SOROT), milik = saya && kk.includes(saya), kini = metrik === 'hari' && JAM_PETA === null && kk.some(padamKini);
-  return {fillColor: metrik === 'hari' && JAM_PETA !== null ? (v ? (JAM_PETA >= 18 ? '#e4002b' : '#8f001b') : '#3a3a38') : warna(v, maxNilai()), fillOpacity: kk.length ? (metrik === 'hari' && !v ? .18 : .62) : .12,
-    color: sorot ? '#ffd400' : kini ? '#ffd400' : milik ? '#4da3ff' : '#fff', weight: sorot || kini ? 3.5 : milik ? 3 : 1, dashArray: kini && !sorot ? '4 4' : null};
+  const kk = kelPenuh(f), ks = kelSebagian(f), semua = kk.concat(ks), saya = store.get('kel');
+  const v = Math.max(0, ...kk.map(nilai)), vs = Math.max(0, ...ks.map(nilai)), pudar = !v && vs > 0, isi = pudar ? vs : v;
+  const sorot = SOROT && semua.includes(SOROT), milik = saya && semua.includes(saya), kini = metrik === 'hari' && JAM_PETA === null && semua.some(padamKini);
+  return {fillColor: metrik === 'hari' && JAM_PETA !== null ? (isi ? (JAM_PETA >= 18 ? '#e4002b' : '#8f001b') : '#3a3a38') : warna(isi, maxNilai()),
+    fillOpacity: pudar ? .3 : semua.length ? (metrik === 'hari' && !isi ? .18 : .62) : .12,
+    color: sorot || kini ? '#ffd400' : milik ? '#4da3ff' : pudar ? '#ff8a9a' : '#fff', weight: sorot || kini ? 3.5 : milik ? 3 : pudar ? 1.5 : 1,
+    dashArray: (kini && !sorot) || pudar ? '4 4' : null};
 }
 function tipKel(f) {
-  const kk = f.properties.kelompok.filter(k => D.ST[k]);
-  const v = Math.max(0, ...kk.map(nilai));
-  return `<b>${esc(f.properties.nama)}</b>${kk.length ? `<br>${fmt(v)} ${satuan()}${metrik === 'hari' ? ' padam pada tanggal ini' : metrik === 'malam' ? ' padam malam' : metrik === 'n' ? ' padam' : ' padam total'} · kelompok ${esc(kk.join(', '))}` : '<br>tidak terpetakan'}`;
+  const kk = kelPenuh(f), ks = kelSebagian(f);
+  const v = Math.max(0, ...kk.map(nilai)), vs = Math.max(0, ...ks.map(nilai)), ket = metrik === 'hari' ? ' padam pada tanggal ini' : metrik === 'malam' ? ' padam malam' : metrik === 'n' ? ' padam' : ' padam total';
+  return `<b>${esc(f.properties.nama)}</b>${kk.length ? `<br>${fmt(v)} ${satuan()}${ket} · kelompok ${esc(kk.join(', '))}` : ''}${ks.length ? `<br>Sebagian wilayah: ${fmt(vs)} ${satuan()}${ket} · kelompok ${esc(ks.join(', '))}` : ''}${kk.length || ks.length ? '' : '<br>tidak terpetakan'}`;
 }
 function popupKel(f, ll) {
   const p = f.properties;
@@ -131,14 +138,15 @@ function popupKel(f, ll) {
   const baris = kd => metrik === 'hari'
     ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(jm(e.mulai))}-${esc(jm(e.selesai))}`).join(', ') || 'tidak padam'}${padamKini(kd) ? ' <b style="color:#b45309">· sedang padam</b>' : ''}`
     : `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${D.ST[kd]?.n || 0}×, ${fmt(D.ST[kd]?.tot || 0)} jam (${fmt(D.ST[kd]?.mal || 0)} malam)`;
-  const isi = kk.length ? kk.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>') : 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
+  const ks = (p.sebagian || []).filter(k => D.ST[k]), daftar = a => a.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>');
+  const isi = (kk.length ? daftar(kk) : '') + (ks.length ? `${kk.length ? '<br>' : ''}<i>Sebagian wilayah, hanya di jalan yang disebut pengumuman:</i><br>${daftar(ks)}` : '') || 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
   L.popup({maxWidth: 320}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
 }
 function legenda() {
   const m = maxNilai();
-  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span><span><i style="background:#fff;height:4px;border:1px solid #888"></i>ruas jalan yang padam</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
+  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span><span><i style="background:#fff;height:4px;border:1px solid #888"></i>ruas jalan yang padam</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
   $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}-${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
-    + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span>`
+    + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>`
     + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>sedang padam sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
       : `<span><i style="background:#e4002b;height:4px"></i>jalan, kelompoknya pernah padam malam</span>`)
     + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : '');
