@@ -3,7 +3,7 @@ import {D, $, esc, fmt, tgl, jm, store, nama, tagULP, urut, sekarang, diDalam, m
 import {buka} from './navigasi.js';
 
 let map, kelLayer, jalanLayer, titikLayer, metrik = 'malam';
-const LEAFLET = 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/';
+const LEAFLET = 'assets/vendor/leaflet/';   // Leaflet 1.9.4 (BSD-2), disimpan sendiri
 
 const SKALA = ['#f6e7e9','#f0b8c1','#e97a8c','#e4002b','#8f001b'];
 function warna(v, max) { if (!v) return '#3a3a38'; const i = Math.min(SKALA.length - 1, Math.floor(v / max * SKALA.length)); return SKALA[i]; }
@@ -145,10 +145,10 @@ function legenda() {
 }
 
 export async function mulai() {
-  muatGaya(LEAFLET + 'leaflet.min.css', {integrity: 'sha512-h9FcoyWjHcOcmEVkxOfTLnmZFWIH0iZhZT1H2TbOq55xssQGEJHEaIm+PgoUaZbRvQTNTluNOEfb1ZRy6D3BOw==', crossOrigin: 'anonymous', referrerPolicy: 'no-referrer'});
+  muatGaya(LEAFLET + 'leaflet.min.css');
   $('#map').innerHTML = '<p class="peta-muat">Memuat peta…</p>';
   try {
-    await Promise.all([muatSkrip(LEAFLET + 'leaflet.min.js', {integrity: 'sha512-puJW3E/qXDqYp9IfhAI54BJEaWIfloJ7JWs7OeD5i6ruC9JZL1gERT1wjtwXFlh7CjE7ZJ+/vcRZRkIYIb6p4g==', crossOrigin: 'anonymous', referrerPolicy: 'no-referrer'}), muatKel(), muatJalan()]);
+    await Promise.all([muatSkrip(LEAFLET + 'leaflet.min.js'), muatKel(), muatJalan()]);
   } catch (e) { console.error(e); }
   $('#map').innerHTML = '';
   peta();

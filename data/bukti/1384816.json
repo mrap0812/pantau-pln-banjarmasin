@@ -1,0 +1,64 @@
+{
+ "url": "https://banjarmasin.tribunnews.com/kalsel/1384816/jadwal-pemadaman-listrik-di-banjarmasin-22-november-2026-sungai-andai-mati-lampu",
+ "diambil": "2026-12-03T14:53:20+08:00",
+ "sha256_halaman": "aa32df8e90d7a59992d1b9d6abb961622cdbd7c30d6159bae7ab8ff4e7117896",
+ "pengumuman": "Hari/Tanggal:\n Minggu, 22 November 2026\n 1. Wilayah ULP Lambung Mangkurat\n Estimasi Waktu:\n 11.00 hingga 14.30 Wita\n Titik Wilayah:\n PT Surya Satria\n PM Noor Gg. Manunggal\n Gg. Emas Urai\n Gg. Simpang Rahmat Sebagian dan Sekitarnya\n Estimasi Waktu: 14.00 hingga 17.30 Wita\n Titik Wilayah:\n Pelindo\n Komplek UKA Ujung Sebagian\n Jl. Gub. Subardjo Sebagian dan Sekitarnya\n Estimasi Waktu:\n 17.00 hingga 20.30 Wita\n Titik Wilayah:\n SMA 11\n Jl. Mutiara\n Jl. Akasia\n Jl. Batu Zambrud\n Jl. Baru Merah\n Jl. Batu Safir\n Jl. Baru Virus\n Jl. Anggrek\n Jl. Padat Karya Sebagian\n Jl. Sungai Andai\n Jl. Mawar\n Jl. Kurma\n Jl. Jeruk Purut\n Jl. Cengkeh\n Jl. Arrahman\n Sungai Biuku dan Sekitarnya\n Komp. H. Andir\n Komp. H. Iyus\n Komp. Taekwondo\n Jl. Sultan Adam Seputaran SMAN 5 Sampai Gedung Hafiyun\n Jl. Malkon Temon\n Kp. Mahligai\n Jl. P. Hidayatullah Sebagian dan Sekitarnya\n 2. Wilayah ULP Ahmad Yani\n Estimasi Waktu:\n 11.00 hingga 14.30 Wita\n Titik Wilayah:\n Karya Tani\n Pembina IV\n Komplek D'Padis\n R Land\n Rahayu Ujung\n Sungai Lulut\n Lok Baintan\n Sungai Lenge dan Sekitarnya\n Jl. A. Yani Km 8 - Km 10\n Kantor OJK\n Indosat dan Sekitarnya\n Estimasi Waktu:\n 14.00 hingga 17.30 Wita\n Titik Wilayah:\n Gub. Soebardjo\n Mantuil\n Lingkar Selatan\n Tembus Mantuil\n Basirih\n Antasan Bondan\n Aluh-Aluh Kecil\n Handil Palung\n Handil Bujur\n Tatah Bangkal\n Tatah Layap\n Tatah Hampalam\n Mekarsari Dan Sekitarnya\nEstimasi Waktu:\n 20.00 hingga 23.30 Wita\n Titik Wilayah:\n Jl. Tembus Mantuil\n Jembatan Basirih\n Petro Andalan\n Kompleks 10\n Kelayan B\n Kelayan Selatan\n Jl. KS Tubun dan Sekitarnya\n *",
+ "terbaca": [
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-11-22",
+   "mulai": "11:00",
+   "selesai": "14:30",
+   "kelompok": [
+    "H"
+   ]
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-11-22",
+   "mulai": "14:00",
+   "selesai": "17:30",
+   "kelompok": [
+    "J"
+   ]
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-11-22",
+   "mulai": "17:00",
+   "selesai": "20:30",
+   "kelompok": [
+    "G",
+    "I"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-11-22",
+   "mulai": "11:00",
+   "selesai": "14:30",
+   "kelompok": [
+    "Y4",
+    "Y7"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-11-22",
+   "mulai": "14:00",
+   "selesai": "17:30",
+   "kelompok": [
+    "Y3"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-11-22",
+   "mulai": "20:00",
+   "selesai": "23:30",
+   "kelompok": [
+    "Y6"
+   ]
+  }
+ ]
+}

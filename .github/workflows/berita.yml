@@ -18,8 +18,7 @@ jobs:
           python-version: "3.12"
       - name: Berita PLN Banjarmasin
         run: python alat/ambil_berita.py
-      # Jadwal dari berita TIDAK dijalankan di sini: situs Tribun mengirim halaman kosong ke server GitHub.
-      # Jadwal diperbarui dari laptop lewat perbarui-jadwal.bat (Task Scheduler), lalu didorong ke repo ini.
+      # Jadwal dari berita dan arsip bukti dijalankan oleh jadwal.yml.
       - name: Validasi
         run: python alat/validasi.py
       - name: Simpan jika berubah

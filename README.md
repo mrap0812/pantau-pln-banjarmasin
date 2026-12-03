@@ -9,6 +9,7 @@ Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`)
 | Berkas | Fungsi |
 |---|---|
 | `index.html`, `assets/style.css` | Halaman dengan enam tab (Beranda, Cek wilayah, Peta, Statistik, Lapor, Lainnya); tab dipilih lewat hash, mis. `#peta` |
+| `assets/vendor/` | Leaflet 1.9.4 (BSD-2) dan font Archivo (OFL) disimpan sendiri, tanpa CDN |
 | `assets/js/` | Modul JS tanpa build. `main.js`, `inti.js`, `navigasi.js`, `beranda.js`, `cari.js` dimuat di awal; `peta.js` (+ Leaflet dan GeoJSON), `statistik.js`, `lapor.js`, `lainnya.js` (+ berita), `gim-modul.js` (+ `assets/gim.js`), dan `warga.js` baru dimuat saat tabnya dibuka |
 | `config.json` | Judul, tautan Instagram/saluran WA PLN, tautan lapor.go.id |
 | `data/jadwal.json` | Jadwal terverifikasi |
@@ -23,7 +24,10 @@ Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`)
 `alat/ambil_berita.py` mengambil dari RSS Google News (5 kueri), ANTARA Kalsel, dan RRI Banjarmasin, menyaring kata kunci PLN/listrik + Kalsel, lalu menulis `data/berita.json` (arsip lama dipertahankan, maks. 150).
 Di GitHub, `.github/workflows/berita.yml` menjalankannya tiap 30 menit dan meng-commit hasilnya (Settings → Actions → Workflow permissions → Read and write). Browser tidak bisa membaca RSS langsung (CORS), jadi "realtime" di sini berarti tertunda maksimal ±30 menit. Tribun/Banjarmasin Post memblokir RSS langsung (403), tetapi beritanya tetap masuk lewat Google News.
 
-**Jadwal dari berita** diperbarui dari laptop, bukan dari GitHub Actions, karena Tribun mengirim halaman kosong ke server GitHub. Daftarkan sekali: `schtasks /Create /SC HOURLY /TN "Pantau PLN jadwal" /TR "<folder proyek>\perbarui-jadwal.bat"`. Selama laptop mati, jadwal baru tidak masuk; situs akan menampilkan peringatan bila data lebih dari sehari tidak diperbarui.
+**Jadwal dari berita** diperbarui oleh `.github/workflows/jadwal.yml` tiap jam di GitHub Actions (`alat/jadwal_dari_berita.py`), jadi tidak lagi bergantung pada laptop. `perbarui-jadwal.bat` di laptop tetap bisa dipakai sebagai cadangan.
+Jadwal "schedule" GitHub Actions sering tertunda berjam-jam pada repo kecil. Agar tepat waktu, pasang pemicu cadangan `alat/pemicu-actions.gs` di Google Apps Script (petunjuk ada di kepala berkasnya; butuh fine-grained token dengan izin Actions saja).
+
+**Arsip bukti** (`alat/arsipkan.py`, ikut berjalan di `jadwal.yml`): setiap artikel sumber jadwal disalin faktanya ke `data/bukti/<nomor>.json` (waktu ambil, SHA-256 halaman, daftar pengumuman PLN) dan dikirim ke Wayback Machine. Tanpa kunci, archive.org sering menolak permintaan dari server GitHub; buat kunci gratis di https://archive.org/account/s3.php lalu simpan sebagai secret `IA_S3_ACCESS` dan `IA_S3_SECRET` (Settings > Secrets and variables > Actions).
 
 ## Fitur warga
 

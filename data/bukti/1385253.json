@@ -1,0 +1,61 @@
+{
+ "url": "https://banjarmasin.tribunnews.com/kalsel/1385253/jadwal-pemadaman-listrik-di-banjarmasin-25-november-2026-giliran-pagi-hingga-sore-hari",
+ "diambil": "2026-12-03T14:53:20+08:00",
+ "sha256_halaman": "06c6267e7b1c5f0fd489ac63da68d272562958cbe559d98e0dd040092206f5fa",
+ "pengumuman": "Hari/Tanggal : Rabu, 25 November 2026\n Lambung Mangkurat\n Estimasi Waktu : 10.00 WITA s.d. 13.30 WITA\n Wilayah :\n PT Surya Satria, PM Noor Gg. Manunggal, Gg. Emas Urai, Gg.Simpang Rahmat sebagian, dan sekitarnya\n Gg Karya 5, komplek Abdi persada, Kp.suryanata 2, Gg.SMAN 8, SMAN 8,Kp.warga indah 4, Kp. Graha Sulfana, Kp.Simpang Gusti, Jl.Alalak Utara, Kp.Gemilang raya 2, Jl.Hksn, Kp.Hksn permai, Kp.Anugerah, Kp.AMD permai, Kp.Surya gemilang, Kp.Kebun Jeruk, Kp.kebun Kelapa, Alalak Selatan, Alalak Tengah, Alalak Utara, dan sekitarnya\n Estimasi Waktu : 13.00 WITA s.d. 16.30 WITA\n Wilayah :\n Jl.Teluk Tiram darat, Jl.Teluk Tiram Laut, PT. Kalfish, JI.Antasan Raden, JI.Ampera, Jl.Banyiur,Jl.Keramat basirih, Jl.Gub.subardjo sebagian dan sekitarnya.\n Komp H. Andir, komp. H.lyus, Komp. Taekwondo, JI. Sultan adam seputaran SMAN 5 sampai gedung Hafiyun, Jl. Malkon temon, kp. Mahligai, JI. P. Hidayatullah sebagian dan sekitarnya.\n PM Noor, Sotoyo.S, Gg.20, Purnasakti, Komplek Imam Bonjol, Komplek Ar-Rahman, Komplek Pondok Indah, Komplek Garuda, Komplek Sederhana, Jl Dahlia Raya, Kebun Sayur, Gunung Sari, Cempaka Sari, Cempaka raya, Purnasakti, Intan sari, komplek Wijaya, Gub Soebardjo sebagian dan Pelindo, Komplek UKA ujung sebagian, JI. Gub.Subardjo sebagian dan sekitarnya.\n SMA 11, Jl. Mutiara, Jl. Akasia, Jl. Batu Zambrud, Jl. Baru Merah, Jl. Batu Safir, Jl. Baru Virus, Jl. Anggrek, JI. Padat karya sebagian, JI. Sungai Andai, Jl. Mawar, JI. Kurma, JI. Jeruk Purut, JI. Cengkeh, JI.Arrahman, Sungai Biuku dan sekitarnya\n Ahmad Yani\n Estimasi Waktu : 10.00 WITA s.d. 13.30 WITA\n Wilayah :\n Gub Soebardjo, Mantuil, Lingkar Selatan, Tembus Mantuil, Basirih, Antasan Bondan, Aluh-Aluh Kecil, Handil Palung, Handil Bujur, Tatah Bangkal, Tatah Layap,Tatah Hampalam, Mekarsari dan sekitarnya\n Stadion Lambung Mangkurat, perumahan ABRI, Uvaya, Banjar Indah Permai, Sintuk, Ramin, Kayu kuku, Kayu Balau, Pinang, dan sekitarnya\n Estimasi Waktu : 13.00 WITA s.d.16.30 WITA\n Wilayah :\n JI Ayani Km 8 - km 10, Kantor OJK, Indosat dan sekitarnya\n Perpusda, Mahligai, JI. Ayani KM 4 sampai 10, Manarap, Bunyamin Residence, Handil Satu, Handil Dua, handil bahalang dan sekitarnya\n Estimasi Waktu : 16.00 WITA s.d. 19.30 WITA\n Wilayah :\n Indosat, Telkomsel, Rattan in, Kreasi Rafi, Lima Cahaya, Happy Puppy, Hotel Royal Jelita,Inul Vista, Giant Market, Beruntung, pemurus dalam, Tatah Belayung, Tembikar dan sekitarnya\n JI Tembus Mantuil, Jembatan Basirih, Petro Andalan, Komplek 10, Kelayan B, Kelayan Selatan, JI KS tubun dan sekitarnya",
+ "terbaca": [
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-11-25",
+   "mulai": "10:00",
+   "selesai": "13:30",
+   "kelompok": [
+    "H",
+    "M"
+   ]
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-11-25",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "D",
+    "E",
+    "G",
+    "I",
+    "J"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-11-25",
+   "mulai": "10:00",
+   "selesai": "13:30",
+   "kelompok": [
+    "Y2",
+    "Y3"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-11-25",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "Y1",
+    "Y7"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-11-25",
+   "mulai": "16:00",
+   "selesai": "19:30",
+   "kelompok": [
+    "Y5",
+    "Y6"
+   ]
+  }
+ ]
+}

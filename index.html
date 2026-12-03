@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://cdnjs.cloudflare.com https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pantau PLN Banjarmasin</title>
 <meta property="og:title" content="Pantau PLN Banjarmasin">
@@ -22,9 +22,8 @@
 <link rel="icon" href="assets/ikon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/ikon-192.png">
 <meta name="description" content="Pantauan warga atas jadwal pemadaman bergilir PLN di Banjarmasin (ULP Lambung Mangkurat dan ULP Ahmad Yani): peta, statistik, pola siang-malam, dan template laporan SP4N-LAPOR.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
+<link rel="preload" href="assets/vendor/font/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/vendor/font/archivo.css">
 <link rel="stylesheet" href="assets/style.css">
 <link rel="modulepreload" href="assets/js/inti.js">
 <link rel="modulepreload" href="assets/js/navigasi.js">
@@ -240,6 +239,7 @@
   <h2>Metode dan batasan</h2>
   <ul class="metode">
     <li><b>Sumber:</b> pengumuman resmi PLN ULP Lambung Mangkurat dan ULP Ahmad Yani (UP3 Banjarmasin), baik dari poster/saluran resmi maupun dari artikel berita yang menyalin pengumuman tersebut (diambil otomatis tiap 30 menit; tautan artikelnya dicantumkan). Blok wilayah dari berita yang tidak cocok dengan daftar wilayah yang dikenal tidak ditayangkan. Tiap entri diverifikasi manusia sebelum tayang; poster aslinya ditampilkan di bagian pengumuman.</li>
+    <li><b>Arsip bukti</b>: setiap artikel sumber jadwal otomatis disimpan ke Wayback Machine (archive.org), sehingga tetap bisa dibuktikan beserta tanggal pengambilannya walau artikel aslinya diubah atau dihapus. Tautannya ada di bagian Arsip pengumuman dan di <a href="data/arsip.json">arsip.json</a>.</li>
     <li><b>Jam</b> adalah estimasi waktu dalam pengumuman, bukan durasi padam aktual. Pengumuman yang terbit ganda dicatat sekali.</li>
     <li><b>Kelompok wilayah</b> = blok daftar wilayah yang selalu muncul bersama di pengumuman (kemungkinan satu penyulang). Nama kelompok dibuat pengelola situs.</li>
     <li><b>Perbandingan antar-ULP</b> memakai periode yang sama (data ULP Ahmad Yani yang terkumpul baru mulai 17 Nov 2026). Kode kelompok A-M = ULP Lambung Mangkurat, Y1-Y9 = ULP Ahmad Yani.</li>

@@ -10,13 +10,14 @@ function poster() {
   lb.addEventListener('click', () => { lb.hidden = true; });
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape') lb.hidden = true; });
 }
+let ARSIP = {};
 function posterRender() {
   const semua = poster.semua, rev = D.J.slice().reverse();
   // Jadwal yang berasal dari berita dikelompokkan per artikel: satu kartu ringkas, bukan satu kotak per jam.
   const art = new Map();
   rev.filter(e => !e.poster && e.sumber_url).forEach(e => { const k = e.sumber_url; if (!art.has(k)) art.set(k, {url: k, tanggal: e.tanggal, ev: []}); art.get(k).ev.push(e); });
   const arts = [...art.values()], na = semua ? arts.length : 4;
-  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a></div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
+  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a>${ARSIP[a.url]?.wayback ? ` · <a href="${esc(amanUrl(ARSIP[a.url].wayback))}" rel="noopener noreferrer" target="_blank" title="Salinan berstempel waktu di archive.org">arsip Wayback</a>` : ''}${ARSIP[a.url]?.salinan ? ` · <a href="${esc(ARSIP[a.url].salinan)}" target="_blank" title="Salinan daftar pengumuman, waktu pengambilan, dan sidik SHA-256 halaman">salinan bukti</a>` : ''}</div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
   const list = rev.filter(e => e.poster);
   { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}"></button>
     <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')
@@ -44,6 +45,7 @@ function berita(br) {
 
 export async function mulai() {
   poster(); posterRender(); pada('render', posterRender);
+  getJSON('data/arsip.json').then(a => { ARSIP = a.arsip || {}; posterRender(); }).catch(() => {});
   $('#csv').addEventListener('click', () => unduh('jadwal-pemadaman-up3-banjarmasin.csv',
     'ulp,tanggal,mulai,selesai,durasi_jam,jam_malam,kelompok,nama_kelompok,alasan\n' + D.JALL.flatMap(e => e.kelompok.map(kd =>
       [`"${e.ulp}"`, e.tanggal, e.mulai, e.selesai, e.dur, e.mal, kd, `"${nama(kd)}"`, `"${e.alasan}"`].join(','))).join('\n'), 'text/csv'));
