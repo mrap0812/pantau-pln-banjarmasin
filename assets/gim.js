@@ -43,7 +43,7 @@ window.GimArcade = function (opt) {
     ctx.font = '11px monospace'; ctx.fillStyle = '#d6d6d6'; ctx.fillText('Pilih wilayah di atas, lalu tekan Mulai.', W / 2, 108);
     ctx.fillText('Tiap level = satu malam padam yang benar-benar dijadwalkan.', W / 2, 200); ctx.textAlign = 'left';
   }
-  new ResizeObserver(() => { sesuai(); layarJudul(); }).observe(cv);
+  new ResizeObserver(() => requestAnimationFrame(() => { sesuai(); layarJudul(); })).observe(cv);
   const posisi = e => { const r = cv.getBoundingClientRect(); return {x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H}; };
   const sentuh = matchMedia('(pointer: coarse)').matches;
   const TBL_KIPAS = {x: W - 44, y: H - 44, r: 30}, TBL_JEDA = {x: W - 18, y: 30, r: 13};

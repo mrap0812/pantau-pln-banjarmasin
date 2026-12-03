@@ -8,7 +8,8 @@ Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`)
 
 | Berkas | Fungsi |
 |---|---|
-| `index.html`, `assets/` | Halaman (Leaflet + JS biasa, tanpa build) |
+| `index.html`, `assets/style.css` | Halaman dengan enam tab (Beranda, Cek wilayah, Peta, Statistik, Lapor, Lainnya); tab dipilih lewat hash, mis. `#peta` |
+| `assets/js/` | Modul JS tanpa build. `main.js`, `inti.js`, `navigasi.js`, `beranda.js`, `cari.js` dimuat di awal; `peta.js` (+ Leaflet dan GeoJSON), `statistik.js`, `lapor.js`, `lainnya.js` (+ berita), `gim-modul.js` (+ `assets/gim.js`), dan `warga.js` baru dimuat saat tabnya dibuka |
 | `config.json` | Judul, tautan Instagram/saluran WA PLN, tautan lapor.go.id |
 | `data/jadwal.json` | Jadwal terverifikasi |
 | `data/kelompok.json` | Kelompok wilayah + nama jalan OSM + titik penanda |

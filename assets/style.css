@@ -13,12 +13,10 @@ a{color:inherit}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
 .dark{background:#0e0e0e;color:#f1f1f1;max-width:none;--mut:#a8a8a8;--line:#f1f1f1;--soft:#1b1b1b;--day:#5c5c58}
 .dark>*{max-width:1240px;margin-left:auto;margin-right:auto}
-.top nav{max-width:100%}
 .top{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:2px solid var(--line);display:flex;gap:16px;align-items:center;padding:10px max(5vw,16px)}
 .brand{font-weight:800;font-stretch:112%;text-decoration:none;white-space:nowrap}.brand span{color:var(--red)}
-.scroll{overflow-x:auto;display:flex;gap:4px}.scroll a{flex:none;text-decoration:none;padding:8px 10px;font-size:14px}
-.scroll a:hover{color:var(--red)}
-html{scroll-padding-top:72px}
+.scroll{overflow-x:auto;display:flex;gap:4px}
+html{scroll-padding-top:72px;--bawah:0px}
 .kicker{color:var(--red);font-weight:700;margin:0 0 8px}
 .lede{font-size:18px;max-width:62ch}
 .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));border-top:2px solid var(--line);margin-top:24px}
@@ -108,7 +106,7 @@ button,.btn{font:inherit;font-weight:700;padding:10px 16px;min-height:44px;borde
 #lightbox[hidden]{display:none}
 #lightbox img{max-width:100%;max-height:92vh}
 #lightbox button{position:absolute;top:8px;right:8px;font-size:28px;background:none;border:0}
-@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 6em}.bar .lbl{grid-column:1/-1}.slot{grid-template-columns:1fr}.poster{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.poster figcaption{font-size:12px}.arsip{grid-template-columns:1fr}.top{flex-direction:column;align-items:stretch;gap:4px}.top nav.scroll{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}.top nav.scroll a{padding:10px 12px}}
+@media(max-width:600px){.bar{grid-template-columns:minmax(0,1fr) 6em}.bar .lbl{grid-column:1/-1}.slot{grid-template-columns:1fr}.poster{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.poster figcaption{font-size:12px}.arsip{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:no-preference){.bar .trk>*{transition:width .6s ease}}
 
 .filter{display:flex;flex-wrap:wrap;gap:12px 20px;margin:0 0 18px}
@@ -222,7 +220,48 @@ noscript p{padding:16px;background:#fff3cd;color:#111;margin:0}
 .hero-kanan .wilayah-saya{margin:6px 0 10px}
 .wilayah-saya.kosong{border-style:dashed;font-size:14px;color:var(--mut)}
 @media(max-width:999px){.hero{display:flex;flex-direction:column}.hero>*{order:4}.hero>.kicker{order:0}.hero>.hero-grid{order:1}.hero>.kpi{order:2}.hero>.filter{order:3;margin-top:18px}}
-.top nav a[aria-current]{color:var(--red);box-shadow:inset 0 -3px 0 var(--red)}
-.naik{position:fixed;right:16px;bottom:16px;z-index:1500;width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 22px/1 Archivo,sans-serif;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.2)}
+.naik{position:fixed;right:16px;bottom:calc(16px + var(--bawah));z-index:1500;width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:800 22px/1 Archivo,sans-serif;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.2)}
 .naik[hidden]{display:none}
 @media print{.naik{display:none}}
+
+/* ===== Navigasi tab ===== */
+main>[data-tab][hidden],.filter[hidden]{display:none!important}
+main:focus{outline:none}
+h1[tabindex="-1"]:focus,h2[tabindex="-1"]:focus{outline:none}
+.tab{display:flex;gap:2px;margin-left:auto}
+.tab a{display:flex;align-items:center;gap:6px;text-decoration:none;padding:8px 10px;font-size:14px;font-weight:600;min-height:44px;color:inherit}
+.tab svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tab a:hover{color:var(--red)}
+.tab a[aria-current]{color:var(--red);box-shadow:inset 0 -3px 0 var(--red)}
+@media(max-width:899px){
+  html{--bawah:calc(60px + env(safe-area-inset-bottom))}
+  body{padding-bottom:var(--bawah)}
+  .top{padding-top:max(10px,env(safe-area-inset-top))}
+  .tab{position:fixed;left:0;right:0;bottom:0;z-index:1200;margin:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;
+    background:var(--bg);border-top:2px solid var(--line);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  .tab a{flex-direction:column;justify-content:center;gap:3px;padding:6px 2px;min-height:58px;font-size:11px;line-height:1.1;text-align:center}
+  .tab a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .tab svg{width:22px;height:22px}
+  .tab a[aria-current]{box-shadow:inset 0 3px 0 var(--red)}
+}
+@media(max-width:359px){.tab a{font-size:10px}.tab svg{width:20px;height:20px}}
+.pintasan{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
+.pintasan a{display:grid;gap:4px;align-content:start;border:2px solid var(--line);padding:14px 16px;text-decoration:none;min-height:44px}
+.pintasan a b{font-size:17px;font-stretch:112%}.pintasan a b::after{content:"\00a0→";color:var(--red)}
+.pintasan a span{font-size:14px;color:var(--mut)}
+.pintasan a:hover{border-color:var(--red)}
+.subnav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.subnav a{border:2px solid currentColor;padding:8px 14px;text-decoration:none;font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+.subnav a:hover{color:var(--red)}
+.lainnya-kepala{padding-bottom:0}
+.dark .filter select{background:#0e0e0e;color:#f1f1f1;border-color:#f1f1f1}
+.peta-head .filter{margin:12px 0 0}
+#statistik>.filter,#cek>.filter{margin:14px 0 6px}
+.peta-muat{padding:16px;color:#a8a8a8}
+@media print{.tab,.pintasan{display:none}body{padding-bottom:0}}
+h1.sub{font-size:clamp(24px,3.4vw,36px);border-top:6px solid var(--line);padding-top:.5em;max-width:none}
+h2.h3{font-size:20px;border-top:0;padding-top:0;margin-top:2em}
+.today .h3{margin:6px 0 2px}.kartu .h3{margin:0 0 6px;font-size:22px}.wilayah-saya .h3{margin:0 0 4px}.warga .h3{margin-top:0}
+.w-list+p,.warga h3{font-size:17px}
+.scroll:focus-visible,.laporan:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media(max-width:379px){.tab .panjang{display:none}}
