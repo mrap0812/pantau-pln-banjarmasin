@@ -1,5 +1,5 @@
 // Peta beban pemadaman (Leaflet dimuat hanya saat tab Peta dibuka).
-import {D, $, esc, fmt, tgl, jm, store, nama, tagULP, urut, sekarang, diDalam, muatKel, muatJalan, muatSkrip, muatGaya, pada, halus} from './inti.js';
+import {D, $, esc, fmt, tgl, jm, norm, store, nama, tagULP, urut, sekarang, diDalam, muatKel, muatJalan, muatSkrip, muatGaya, pada, halus} from './inti.js';
 import {buka} from './navigasi.js';
 
 let map, kelLayer, jalanLayer, titikLayer, metrik = 'malam';
@@ -7,7 +7,7 @@ const LEAFLET = 'assets/vendor/leaflet/';   // Leaflet 1.9.4 (BSD-2), disimpan s
 
 const SKALA = ['#f6e7e9','#f0b8c1','#e97a8c','#e4002b','#8f001b'];
 function warna(v, max) { if (!v) return '#3a3a38'; const i = Math.min(SKALA.length - 1, Math.floor(v / max * SKALA.length)); return SKALA[i]; }
-let TGL_PETA = '', SOROT = null, JAM_PETA = null, PUTAR = 0;
+let TGL_PETA = '', SOROT = null, JAM_PETA = null, PUTAR = 0, aturJam = () => {}, pilihMetrik = () => {}, LABEL, TEMU;
 // Mode "Per tanggal" memakai semua jadwal ULP terpilih (tidak dibatasi periode pembanding), agar tiap hari bisa dilihat.
 const evHari = kd => D.JALL.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (D.F.ulp === 'semua' || e.ulp === D.F.ulp));
 const padamJam = (kd, h) => evHari(kd).some(e => h >= e.a && h < e.b);
@@ -33,13 +33,28 @@ function peta() {
   osm.addTo(map);
   kelLayer = L.geoJSON(D.KEL, {style: gayaKel, onEachFeature: (f, l) => {
     l.on('click', ev => popupKel(f, ev.latlng));
-    if (!sentuh) l.bindTooltip(() => tipKel(f), {sticky: true, direction: 'top', opacity: .95});
+    if (!sentuh) { l.bindTooltip(() => tipKel(f), {sticky: true, direction: 'top', opacity: .95});
+      l.on('mouseover', () => l.setStyle({weight: 3, color: '#ffd400'})); l.on('mouseout', () => kelLayer.resetStyle(l)); }
   }}).addTo(map);
   const jalan = jalanLayer = L.geoJSON(D.JALAN, {style: gayaJalan, onEachFeature: (f, l) => l.bindPopup(() => `<b>${esc(f.properties.nama)}</b><br>${f.properties.kelompok.map(kd => `<a href="#cek" data-kode="${esc(kd)}">Kelompok ${esc(kd)}</a>`).join(', ')}${f.properties.bersama ? '<br><i>disebut "sebagian" oleh beberapa kelompok</i>' : ''}`)}).addTo(map);
   const titik = titikLayer = L.layerGroup(D.KALL.filter(g => g.titik).map(g => L.marker([g.titik[1], g.titik[0]], {icon: L.divIcon({className: 'penanda', html: `<span>${esc(g.kode)}</span>`, iconSize: null})})
     .bindPopup(() => `<b>${esc(g.kode)} · ${esc(g.nama)}</b><br>${D.ST[g.kode]?.n || 0}× · ${fmt(D.ST[g.kode]?.tot || 0)} jam · ${fmt(D.ST[g.kode]?.mal || 0)} jam malam<br><a href="#cek" data-kode="${esc(g.kode)}">Lihat jadwal</a> · <a href="https://www.google.com/maps/search/?api=1&query=${g.titik[1]},${g.titik[0]}" rel="noopener noreferrer" target="_blank">Google Maps</a>`))).addTo(map);
   L.control.layers({'Peta jalan': osm, 'Citra satelit': sat}, {'Kelurahan': kelLayer, 'Ruas jalan': jalan, 'Penanda kelompok': titik}).addTo(map);
   L.control.scale({imperial: false}).addTo(map);
+  // nama kelurahan tampil saat diperbesar
+  const lbl = []; kelLayer.eachLayer(l => lbl.push(L.tooltip({permanent: true, direction: 'center', className: 'label-kel', interactive: false}).setLatLng(l.getCenter()).setContent(esc(l.feature.properties.nama))));
+  LABEL = L.layerGroup(lbl);
+  const label = () => { (map.getZoom() >= 14 && map.hasLayer(kelLayer)) ? LABEL.addTo(map) : LABEL.remove(); };
+  map.on('zoomend overlayadd overlayremove', label);
+  // pencarian di peta
+  const nmJalan = [...new Set(D.JALAN.features.map(f => f.properties.nama))].sort((a, b) => a.localeCompare(b));
+  $('#peta-daftar').innerHTML = D.KEL.features.map(f => `<option value="${esc((f.properties.jenis || 'Kel.') + ' ' + f.properties.nama)}">`).join('') + nmJalan.map(n => `<option value="${esc(n)}">`).join('');
+  $('#peta-cari').addEventListener('submit', ev => { ev.preventDefault(); cariPeta($('#peta-q').value); });
+  $('#peta-q').addEventListener('change', () => { if ($('#peta-q').value.trim().length >= 3) cariPeta($('#peta-q').value); });
+  $('#peta-saya').addEventListener('click', () => { const kd = store.get('kel'); if (kd) sorotKelompok(kd); });
+  $('#peta-kini').addEventListener('click', () => { const n = sekarang(); pilihMetrik('hari'); TGL_PETA = n.iso; aturJam(Math.floor(n.jam * 2) / 2); });
+  $('#jam-grafik').addEventListener('click', ev => { const svg = ev.currentTarget.querySelector('svg'); if (!svg) return; const r = svg.getBoundingClientRect(); aturJam(Math.max(0, Math.min(23.5, Math.floor((ev.clientX - r.left) / r.width * 48) / 2))); });
+  $('#peta-top').addEventListener('click', ev => { const b = ev.target.closest('[data-kel]'); if (b) keKel(b.dataset.kel); });
   const wadah = $('#map');
   const kecilkan = () => wadah.classList.toggle('jauh', map.getZoom() < 13.5);
   map.on('zoomend', kecilkan);
@@ -56,14 +71,12 @@ function peta() {
   const area = L.geoJSON({type: 'FeatureCollection', features: D.KEL.features.filter(f => f.properties.kelompok.length)}).getBounds();
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   pas(); setTimeout(pas, 300);
-  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => {
-    document.querySelectorAll('.seg button').forEach(x => { x.classList.toggle('on', x === b); x.setAttribute('aria-pressed', x === b); });
-    metrik = b.dataset.m; gayaPeta();
-  }));
+  pilihMetrik = m => { metrik = m; document.querySelectorAll('.seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
+  document.querySelectorAll('.seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   const sel = $('#peta-tgl');
   sel.addEventListener('change', () => { TGL_PETA = sel.value; gayaPeta(); });
   const rj = $('#peta-jam'), tj = $('#peta-jam-teks'), bp = $('#peta-putar');
-  const setJam = h => { JAM_PETA = h < 0 ? null : h; rj.value = h; tj.textContent = h < 0 ? 'sepanjang hari' : 'pukul ' + jamTeks(h); gayaPeta(); };
+  const setJam = aturJam = h => { JAM_PETA = h < 0 ? null : h; rj.value = h; tj.textContent = h < 0 ? 'sepanjang hari' : 'pukul ' + jamTeks(h); gayaPeta(); };
   rj.addEventListener('input', () => { berhenti(); setJam(Number(rj.value)); });
   const berhenti = () => { clearInterval(PUTAR); PUTAR = 0; bp.textContent = '▶ Putar'; bp.setAttribute('aria-pressed', 'false'); };
   bp.addEventListener('click', () => {
@@ -77,7 +90,52 @@ function peta() {
   wadah.addEventListener('click', ev => { const a = ev.target.closest('[data-kode]'); if (!a) return; ev.preventDefault(); keluarPenuh(); const q = $('#q'); q.value = 'kode:' + a.dataset.kode; q.dispatchEvent(new Event('input')); buka('cek'); });
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape') keluarPenuh(); });
   setInterval(() => { if (metrik === 'hari') gayaPeta(); }, 5 * 60e3);
-  gayaPeta();
+  // ada jadwal hari ini: buka langsung tampilan hari ini
+  if (tglPeta().includes(sekarang().iso)) { TGL_PETA = sekarang().iso; pilihMetrik('hari'); } else gayaPeta();
+}
+
+// ===== pencarian, peringkat, grafik jam =====
+const normPeta = x => norm(x).replace(/\b(achmad|ahmad)\b/g, 'a').replace(/\b(jenderal|jendral|brigadir|brigjend|brigjen|letjen|mayjen|pangeran|haji|h|kh|gubernur|gub|dr|ir|kel|kelurahan|desa)\b/g, ' ').replace(/\s+/g, ' ').trim();
+function keKel(nm) {
+  let lay; kelLayer.eachLayer(l => { if (l.feature.properties.nama === nm) lay = l; }); if (!lay) return;
+  keluarPenuh(); $('#map').scrollIntoView({behavior: halus(), block: 'center'});
+  map.fitBounds(lay.getBounds(), {padding: [30, 30], maxZoom: 15}); popupKel(lay.feature, lay.getCenter());
+}
+function cariPeta(q) {
+  const n = normPeta(q), nk = norm(q).replace(/\b(kel|kelurahan|desa)\b/g, ' ').replace(/\s+/g, ' ').trim(), info = $('#peta-sorot');
+  if (nk.length < 3) return;
+  if (TEMU) { TEMU.remove(); TEMU = null; }
+  let kel = null; kelLayer.eachLayer(l => { const m = norm(l.feature.properties.nama); if (m === nk || (!kel && m.includes(nk))) kel = l; });
+  const jl = n.length >= 3 ? D.JALAN.features.filter(f => normPeta(f.properties.nama).includes(n)) : [];
+  if (kel && (norm(kel.feature.properties.nama) === nk || /^\s*(kel|kelurahan|desa)\b/i.test(q) || !jl.length)) { keKel(kel.feature.properties.nama); info.textContent = ''; return; }
+  if (!jl.length) { info.innerHTML = `"${esc(q)}" belum ada di peta. Peta hanya memuat jalan yang disebut di pengumuman; coba <a href="#cek">Cek wilayah</a> dengan nama komplek atau gang Anda.`; return; }
+  TEMU = L.geoJSON({type: 'FeatureCollection', features: jl}, {style: {color: '#ffd400', weight: 9, opacity: .85}, interactive: false}).addTo(map);
+  const kk = [...new Set(jl.flatMap(f => f.properties.kelompok))].filter(k => D.ST[k]);
+  const nm = [...new Set(jl.map(f => f.properties.nama))];
+  keluarPenuh(); $('#map').scrollIntoView({behavior: halus(), block: 'center'});
+  map.fitBounds(TEMU.getBounds(), {padding: [30, 30], maxZoom: 16});
+  info.innerHTML = `Ditemukan: <b>${esc(nm.slice(0, 3).join(', '))}${nm.length > 3 ? ` dan ${nm.length - 3} lainnya` : ''}</b> · kelompok ${kk.map(k => `<a href="#cek" data-kode="${esc(k)}">${esc(k)}</a>`).join(', ') || '-'}${jl.some(f => f.properties.bersama) ? ' (sebagian ruas)' : ''} <button type="button" class="linkish" id="hapus-temu">hapus</button>`;
+}
+document.addEventListener('click', ev => {
+  if (ev.target.id === 'hapus-temu') { TEMU?.remove(); TEMU = null; $('#peta-sorot').textContent = ''; }
+  const a = ev.target.closest('#peta-sorot [data-kode]'); if (a) { ev.preventDefault(); const q = $('#q'); q.value = 'kode:' + a.dataset.kode; q.dispatchEvent(new Event('input')); buka('cek'); }
+});
+function peringkat() {
+  const jam = metrik === 'hari' && JAM_PETA !== null;
+  const baris = D.KEL.features.map(f => { const kk = kelPenuh(f); return {f, kk, v: Math.max(0, ...kk.map(nilai))}; })
+    .filter(x => x.v > 0).sort((a, b) => b.v - a.v || a.f.properties.nama.localeCompare(b.f.properties.nama)).slice(0, jam ? 15 : 8);
+  $('#peta-top-judul').textContent = jam ? `Kelurahan yang padam pukul ${jamTeks(JAM_PETA)}` : metrik === 'hari' ? `Kelurahan terdampak, ${tgl(TGL_PETA)}`
+    : metrik === 'malam' ? 'Kelurahan dengan jam padam malam terbanyak' : metrik === 'total' ? 'Kelurahan dengan total jam padam terbanyak' : 'Kelurahan paling sering padam';
+  $('#peta-top').innerHTML = baris.length ? baris.map(x => `<li><button type="button" class="linkish" data-kel="${esc(x.f.properties.nama)}">${esc((x.f.properties.jenis || 'Kel.') + ' ' + x.f.properties.nama)}</button>`
+    + `${jam ? '' : ` <b>${fmt(x.v)} ${satuan()}</b>`} <small>kelompok ${esc(x.kk.filter(k => nilai(k) > 0).join(', '))}</small></li>`).join('') : '<li>Tidak ada kelurahan yang terdampak.</li>';
+}
+function grafikJamPeta() {
+  const w = $('#jam-grafik'); if (metrik !== 'hari') return;
+  const ks = urut(), n = []; for (let h = 0; h < 24; h += 0.5) n.push(ks.filter(kd => padamJam(kd, h)).length);
+  const m = Math.max(1, ...n), kini = TGL_PETA === sekarang().iso ? sekarang().jam : null;
+  w.innerHTML = `<svg viewBox="0 0 48 12" preserveAspectRatio="none" role="img" aria-label="Jumlah kelompok padam tiap setengah jam pada tanggal ini; ketuk untuk memilih jam">`
+    + n.map((v, i) => `<rect x="${i + .1}" y="${12 - Math.max(v ? .6 : .15, v / m * 12)}" width=".8" height="${Math.max(v ? .6 : .15, v / m * 12)}" class="${i >= 36 ? 'malam' : ''}${JAM_PETA === i / 2 ? ' pilih' : ''}"><title>${jamTeks(i / 2)}: ${v} kelompok padam</title></rect>`).join('')
+    + (kini !== null ? `<line x1="${kini * 2}" x2="${kini * 2}" y1="0" y2="12" class="kini"/>` : '') + `</svg><div class="gw-jam" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>`;
 }
 function keluarPenuh() { const w = $('#map'); if (w?.classList.contains('penuh')) w.parentElement.querySelector('.peta-tbl')?.click(); }
 export function sorotKelompok(kd) {
@@ -110,8 +168,9 @@ function gayaPeta() {
     if (JAM_PETA !== null) { const pj = urut().filter(kd => padamJam(kd, JAM_PETA)); $('#peta-ringkas').textContent = `Pukul ${jamTeks(JAM_PETA)}: ${pj.length ? pj.length + ' kelompok padam (' + pj.join(', ') + ')' : 'tidak ada kelompok yang terjadwal padam'}.`; }
     else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · sedang padam sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
   }
-  if (!SOROT) $('#peta-sorot').textContent = '';
-  kelLayer.setStyle(gayaKel); jalanLayer.setStyle(gayaJalan); legenda();
+  if (!SOROT && !TEMU) $('#peta-sorot').textContent = '';
+  kelLayer.setStyle(gayaKel); jalanLayer.setStyle(gayaJalan); legenda(); peringkat(); grafikJamPeta();
+  $('#peta-kini').hidden = !t.includes(n.iso); $('#peta-saya').hidden = !store.get('kel');
 }
 function maxNilai() { if (metrik === 'hari' && JAM_PETA !== null) return 1; return Math.max(metrik === 'hari' ? 4 : 1, ...urut().map(nilai)); }
 // Kelurahan yang hanya dilintasi jalan kelompok (properti "sebagian") diwarnai pudar dengan garis putus-putus:
@@ -140,7 +199,7 @@ function popupKel(f, ll) {
     : `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${D.ST[kd]?.n || 0}×, ${fmt(D.ST[kd]?.tot || 0)} jam (${fmt(D.ST[kd]?.mal || 0)} malam)`;
   const ks = (p.sebagian || []).filter(k => D.ST[k]), daftar = a => a.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>');
   const isi = (kk.length ? daftar(kk) : '') + (ks.length ? `${kk.length ? '<br>' : ''}<i>Sebagian wilayah, hanya di jalan yang disebut pengumuman:</i><br>${daftar(ks)}` : '') || 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
-  L.popup({maxWidth: 320}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
+  L.popup({maxWidth: 320, autoPanPaddingTopLeft: [56, 12], autoPanPaddingBottomRight: [12, 12]}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
 }
 function legenda() {
   const m = maxNilai();

@@ -119,10 +119,19 @@
       <button type="button" data-m="malam" class="on" aria-pressed="true">Jam malam</button><button type="button" data-m="total">Total jam</button><button type="button" data-m="n">Frekuensi</button><button type="button" data-m="hari">Per tanggal</button>
     </div>
   </div>
+  <form class="peta-cari" id="peta-cari" role="search">
+    <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
+    <input id="peta-q" list="peta-daftar" placeholder="Cari jalan atau kelurahan, mis. Hasan Basri" autocomplete="off" enterkeyhint="search">
+    <datalist id="peta-daftar"></datalist>
+    <button type="submit">Cari di peta</button>
+    <button type="button" id="peta-kini" class="sekunder" hidden>Padam sekarang</button>
+    <button type="button" id="peta-saya" class="sekunder" hidden>Wilayah saya</button>
+  </form>
   <div id="peta-hari" class="peta-hari" hidden>
     <button type="button" data-geser="-1" aria-label="Tanggal sebelumnya">‹</button>
     <label><span class="sr">Tanggal</span><select id="peta-tgl"></select></label>
     <button type="button" data-geser="1" aria-label="Tanggal berikutnya">›</button>
+    <div class="jam-grafik" id="jam-grafik"></div>
     <label class="jam-peta"><span>Jam</span><input type="range" id="peta-jam" min="-0.5" max="23.5" step="0.5" value="-0.5" aria-describedby="peta-jam-teks"><output id="peta-jam-teks">sepanjang hari</output></label>
     <button type="button" id="peta-putar" class="putar" aria-pressed="false">▶ Putar</button>
     <span id="peta-ringkas" aria-live="polite"></span>
@@ -131,6 +140,10 @@
   <div id="map" role="region" aria-label="Peta pemadaman"></div>
   <p class="muted peta-tips">Arahkan atau ketuk kelurahan untuk rinciannya. Di HP, peta bisa dicubit dua jari, atau tekan ✋ untuk menggeser dengan satu jari.</p>
   <div class="legend" id="legend"></div>
+  <div class="peta-top">
+    <h2 class="h3" id="peta-top-judul">Kelurahan paling terdampak</h2>
+    <ol id="peta-top"></ol>
+  </div>
 </section>
 
 <section class="band" id="statistik" data-tab="statistik" hidden>
