@@ -214,3 +214,11 @@ noscript p{padding:16px;background:#fff3cd;color:#111;margin:0}
 .peta-hari .putar{font-size:15px;min-width:96px;padding:0 12px}
 #peta-ringkas{flex-basis:100%}
 .g-bisu{flex-direction:row!important;display:flex!important;align-items:center;gap:8px;align-self:end;min-height:44px}.g-statistik{font-size:14px;font-variant-numeric:tabular-nums}
+.cari-cepat{margin-top:22px;max-width:620px}
+.cari-cepat label{display:block;font-weight:800;font-size:18px;margin-bottom:8px}
+.cari-cepat div{display:flex;border:3px solid var(--line)}
+.cari-cepat input{flex:1;min-width:0;font:inherit;font-size:17px;padding:12px 14px;border:0;background:var(--bg);color:var(--ink)}
+.cari-cepat button{font:inherit;font-weight:800;padding:0 22px;border:0;background:var(--red);color:#fff;cursor:pointer;min-height:50px}
+.hero-kanan .wilayah-saya{margin:6px 0 10px}
+.wilayah-saya.kosong{border-style:dashed;font-size:14px;color:var(--mut)}
+@media(max-width:999px){.hero{display:flex;flex-direction:column}.hero>*{order:4}.hero>.kicker{order:0}.hero>.hero-grid{order:1}.hero>.kpi{order:2}.hero>.filter{order:3;margin-top:18px}}

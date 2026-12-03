@@ -49,11 +49,17 @@
     <div class="hero-kiri">
       <h1 id="judul-temuan">Memuat data pemadaman...</h1>
       <p class="lede" id="lede"></p>
+      <form class="cari-cepat" id="cari-cepat" role="search">
+        <label for="q-cepat">Kapan wilayah Anda padam?</label>
+        <div><input id="q-cepat" type="search" placeholder="Ketik nama jalan atau komplek, mis. Pondok Metro" autocomplete="off"><button type="submit">Cek</button></div>
+      </form>
     </div>
-    <aside class="today" id="hari-ini" aria-live="polite"></aside>
+    <div class="hero-kanan">
+      <div class="wilayah-saya" id="wilayah-saya"></div>
+      <aside class="today" id="hari-ini" aria-live="polite"></aside>
+    </div>
   </div>
   <div class="kpi" id="kpi"></div>
-  <div class="wilayah-saya" id="wilayah-saya"></div>
   <p class="muted" id="catatan-periode"></p>
   <details class="panduan"><summary>Cara membaca angka di situs ini</summary>
     <ul>

@@ -29,9 +29,9 @@ Promise.all([getJSON('config.json').catch(() => ({})), getJSON('data/jadwal.json
   }).sort((x, y) => (x.tanggal + x.mulai).localeCompare(y.tanggal + y.mulai));
   JALL.forEach(e => e.kelompok.forEach(kd => { if (!KALL.find(g => g.kode === kd)) KALL.push({kode: kd, ulp: e.ulp, nama: 'Kelompok ' + kd, teks: '(belum dipetakan)', jalan: [], jalan_bersama: []}); }));
   const umur = (Date.now() - new Date(j.diperbarui)) / 36e5;
-  $('#catatan-periode').insertAdjacentHTML('beforebegin', `<p class="segar${umur > 30 ? ' basi' : ''}">${umur > 30 ? 'Perhatian: data belum diperbarui lebih dari sehari; jadwal terbaru mungkin belum masuk.' : 'Data diperbarui ' + (umur < 1 ? 'kurang dari 1 jam lalu' : Math.round(umur) + ' jam lalu')}.</p>`);
+  $('#catatan-periode').insertAdjacentHTML('beforebegin', `<p class="segar${umur > 48 ? ' basi' : ''}">${umur > 48 ? `Belum ada jadwal baru selama ${Math.floor(umur / 24)} hari. Bisa jadi memang tidak ada pemadaman, atau pengumumannya belum terkumpul.` : 'Jadwal terakhir masuk ' + (umur < 1 ? 'kurang dari 1 jam lalu' : umur < 24 ? Math.round(umur) + ' jam lalu' : Math.floor(umur / 24) + ' hari lalu')}.</p>`);
   $('#diperbarui').textContent = `Data diperbarui: ${new Date(j.diperbarui).toLocaleString('id-ID',{dateStyle:'long',timeStyle:'short'})} · ${j.unit}`;
-  filterUI(); hitung(); cari(); lokasiSaya(); peta(); lapor(); poster(); berita(br); gim(); render(); warga();
+  filterUI(); hitung(); cari(); cariCepat(); lokasiSaya(); peta(); lapor(); poster(); berita(br); gim(); render(); warga();
 }).catch(err => { $('#judul-temuan').textContent = 'Data belum bisa dimuat. Periksa koneksi internet lalu muat ulang halaman. (Pengelola: jalankan lewat server web, lihat README.)'; console.error(err); });
 
 const ULPS = () => [...new Set(JALL.map(e => e.ulp))];
@@ -102,7 +102,8 @@ function statusHariIni() {
 }
 function wilayahSaya() {
   const el = $('#wilayah-saya'), kd = store.get('kel'), g = KALL.find(x => x.kode === kd);
-  if (!g) { el.innerHTML = `<p>Simpan wilayah Anda agar status dan jadwalnya selalu tampil di sini. <a href="#cek">Cari wilayah saya</a></p>`; return; }
+  if (!g) { el.classList.add('kosong'); el.innerHTML = `<p>Cari wilayah Anda lalu tekan <b>Jadikan wilayah saya</b>, agar status padamnya selalu tampil di sini.</p>`; return; }
+  el.classList.remove('kosong');
   const n = sekarang(), evs = JALL.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => e.tanggal === n.iso && n.jam >= e.a && n.jam < e.b);
   const next = evs.find(e => e.tanggal > n.iso || (e.tanggal === n.iso && e.a > n.jam)), last = evs.filter(e => e.tanggal < n.iso || (e.tanggal === n.iso && e.b <= n.jam)).pop();
   const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(jm(aktif.selesai))}` : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(jm(next.mulai))}-${esc(jm(next.selesai))}</b>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
@@ -167,6 +168,10 @@ function kartu(kd, kel) {
   <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button><button type="button" class="ghost bagikan" data-gambar="${esc(kd)}">Gambar untuk dibagikan</button></p></article>`;
 }
 
+function cariCepat() {
+  const f = $('#cari-cepat'), i = $('#q-cepat'); if (!f) return;
+  f.addEventListener('submit', ev => { ev.preventDefault(); const q = $('#q'); q.value = i.value; q.dispatchEvent(new Event('input')); $('#cek').scrollIntoView({behavior: 'smooth'}); });
+}
 function jarakEdit(a, b) {
   const m = a.length, n = b.length, d = Array.from({length: m + 1}, (_, i) => [i, ...Array(n).fill(0)]);
   for (let j = 1; j <= n; j++) d[0][j] = j;
