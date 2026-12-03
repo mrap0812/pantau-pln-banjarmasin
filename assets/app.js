@@ -293,6 +293,7 @@ function sorotKelompok(kd) {
 function gayaJalan(f) {
   const kd = f.properties.kelompok.filter(k => ST[k]); if (!kd.length) return {opacity: 0, weight: 0};
   const sorot = SOROT && kd.includes(SOROT);
+  if (metrik === 'hari' && JAM_PETA !== null) { const on = kd.some(k => padamJam(k, JAM_PETA)); return on || sorot ? {color: sorot ? '#ffd400' : '#fff', weight: sorot ? 6 : 3.5, dashArray: null, opacity: .95} : {opacity: 0, weight: 0}; }
   if (metrik === 'hari') { const v = Math.max(0, ...kd.map(nilai)); if (!v && !sorot) return {opacity: 0, weight: 0};
     return {color: sorot || kd.some(padamKini) ? '#ffd400' : kd.some(k => evHari(k).some(e => e.mal)) ? '#e4002b' : '#111', weight: sorot ? 6 : 4, dashArray: null, opacity: .95}; }
   const malam = kd.some(k => ST[k].mal > 0);
@@ -316,7 +317,7 @@ function gayaPeta() {
 function maxNilai() { if (metrik === 'hari' && JAM_PETA !== null) return 1; return Math.max(metrik === 'hari' ? 4 : 1, ...urut().map(nilai)); }
 function gayaKel(f) {
   const kk = f.properties.kelompok.filter(k => ST[k]), v = Math.max(0, ...kk.map(nilai)), saya = store.get('kel');
-  const sorot = SOROT && kk.includes(SOROT), milik = saya && kk.includes(saya), kini = metrik === 'hari' && kk.some(padamKini);
+  const sorot = SOROT && kk.includes(SOROT), milik = saya && kk.includes(saya), kini = metrik === 'hari' && JAM_PETA === null && kk.some(padamKini);
   return {fillColor: metrik === 'hari' && JAM_PETA !== null ? (v ? (JAM_PETA >= 18 ? '#e4002b' : '#8f001b') : '#3a3a38') : warna(v, maxNilai()), fillOpacity: kk.length ? (metrik === 'hari' && !v ? .18 : .62) : .12,
     color: sorot ? '#ffd400' : kini ? '#ffd400' : milik ? '#4da3ff' : '#fff', weight: sorot || kini ? 3.5 : milik ? 3 : 1, dashArray: kini && !sorot ? '4 4' : null};
 }
@@ -336,7 +337,7 @@ function popupKel(f, ll) {
 }
 function legenda() {
   const m = maxNilai();
-  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
+  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span><span><i style="background:#fff;height:4px;border:1px solid #888"></i>ruas jalan yang padam</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
   $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}-${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
     + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span>`
     + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>sedang padam sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
