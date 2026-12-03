@@ -208,12 +208,14 @@ function cari() {
 
 const SKALA = ['#f6e7e9','#f0b8c1','#e97a8c','#e4002b','#8f001b'];
 function warna(v, max) { if (!v) return '#3a3a38'; const i = Math.min(SKALA.length - 1, Math.floor(v / max * SKALA.length)); return SKALA[i]; }
-let TGL_PETA = '', SOROT = null;
+let TGL_PETA = '', SOROT = null, JAM_PETA = null, PUTAR = 0;
 // Mode "Per tanggal" memakai semua jadwal ULP terpilih (tidak dibatasi periode pembanding), agar tiap hari bisa dilihat.
 const evHari = kd => JALL.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (F.ulp === 'semua' || e.ulp === F.ulp));
-const nilai = kd => metrik === 'hari' ? evHari(kd).reduce((s, e) => s + e.dur, 0) : metrik === 'malam' ? ST[kd]?.mal || 0 : metrik === 'total' ? ST[kd]?.tot || 0 : ST[kd]?.n || 0;
+const padamJam = (kd, h) => evHari(kd).some(e => h >= e.a && h < e.b);
+const nilai = kd => metrik === 'hari' ? (JAM_PETA !== null ? (padamJam(kd, JAM_PETA) ? 1 : 0) : evHari(kd).reduce((s, e) => s + e.dur, 0)) : metrik === 'malam' ? ST[kd]?.mal || 0 : metrik === 'total' ? ST[kd]?.tot || 0 : ST[kd]?.n || 0;
 const satuan = () => metrik === 'n' ? 'kali' : 'jam';
-const padamKini = kd => { const n = sekarang(); return TGL_PETA === n.iso && evHari(kd).some(e => n.jam >= e.a && n.jam < e.b); };
+const padamKini = kd => { if (JAM_PETA !== null) return padamJam(kd, JAM_PETA); const n = sekarang(); return TGL_PETA === n.iso && padamJam(kd, n.jam); };
+const jamTeks = h => `${String(Math.floor(h)).padStart(2, '0')}.${h % 1 ? '30' : '00'}`;
 const tglPeta = () => [...new Set(JALL.filter(e => F.ulp === 'semua' || e.ulp === F.ulp).map(e => e.tanggal))].sort();
 
 function tombol(html, judul, aksi) {
@@ -261,6 +263,16 @@ function peta() {
   }));
   const sel = $('#peta-tgl');
   sel.addEventListener('change', () => { TGL_PETA = sel.value; gayaPeta(); });
+  const rj = $('#peta-jam'), tj = $('#peta-jam-teks'), bp = $('#peta-putar');
+  const setJam = h => { JAM_PETA = h < 0 ? null : h; rj.value = h; tj.textContent = h < 0 ? 'sepanjang hari' : 'pukul ' + jamTeks(h); gayaPeta(); };
+  rj.addEventListener('input', () => { berhenti(); setJam(Number(rj.value)); });
+  const berhenti = () => { clearInterval(PUTAR); PUTAR = 0; bp.textContent = '▶ Putar'; bp.setAttribute('aria-pressed', 'false'); };
+  bp.addEventListener('click', () => {
+    if (PUTAR) return berhenti();
+    let h = JAM_PETA === null || JAM_PETA >= 23.5 ? 0 : JAM_PETA;
+    bp.textContent = '❚❚ Jeda'; bp.setAttribute('aria-pressed', 'true'); setJam(h);
+    PUTAR = setInterval(() => { h += 0.5; if (h > 23.5) { berhenti(); return; } setJam(h); }, 600);
+  });
   $('#peta-hari').addEventListener('click', ev => { const d = ev.target.closest('[data-geser]'); if (!d) return; const t = tglPeta(), i = t.indexOf(TGL_PETA) + Number(d.dataset.geser); if (t[i]) { TGL_PETA = t[i]; gayaPeta(); } });
   // tautan "Lihat jadwal" di popup → isi pencarian dengan kode kelompok
   wadah.addEventListener('click', ev => { const a = ev.target.closest('[data-kode]'); if (!a) return; ev.preventDefault(); keluarPenuh(); const q = $('#q'); q.value = 'kode:' + a.dataset.kode; q.dispatchEvent(new Event('input')); $('#cek').scrollIntoView({behavior: 'smooth'}); });
@@ -295,16 +307,17 @@ function gayaPeta() {
     const sel = $('#peta-tgl');
     sel.innerHTML = t.slice().reverse().map(d => `<option value="${d}">${esc(tgl(d))}${d === n.iso ? ' (hari ini)' : ''}</option>`).join(''); sel.value = TGL_PETA;
     const kena = urut().filter(kd => evHari(kd).length), kini = kena.filter(padamKini);
-    $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · sedang padam sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
+    if (JAM_PETA !== null) { const pj = urut().filter(kd => padamJam(kd, JAM_PETA)); $('#peta-ringkas').textContent = `Pukul ${jamTeks(JAM_PETA)}: ${pj.length ? pj.length + ' kelompok padam (' + pj.join(', ') + ')' : 'tidak ada kelompok yang terjadwal padam'}.`; }
+    else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · sedang padam sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
   }
   if (!SOROT) $('#peta-sorot').textContent = '';
   kelLayer.setStyle(gayaKel); jalanLayer.setStyle(gayaJalan); legenda();
 }
-function maxNilai() { return Math.max(metrik === 'hari' ? 4 : 1, ...urut().map(nilai)); }
+function maxNilai() { if (metrik === 'hari' && JAM_PETA !== null) return 1; return Math.max(metrik === 'hari' ? 4 : 1, ...urut().map(nilai)); }
 function gayaKel(f) {
   const kk = f.properties.kelompok.filter(k => ST[k]), v = Math.max(0, ...kk.map(nilai)), saya = store.get('kel');
   const sorot = SOROT && kk.includes(SOROT), milik = saya && kk.includes(saya), kini = metrik === 'hari' && kk.some(padamKini);
-  return {fillColor: warna(v, maxNilai()), fillOpacity: kk.length ? (metrik === 'hari' && !v ? .18 : .62) : .12,
+  return {fillColor: metrik === 'hari' && JAM_PETA !== null ? (v ? (JAM_PETA >= 18 ? '#e4002b' : '#8f001b') : '#3a3a38') : warna(v, maxNilai()), fillOpacity: kk.length ? (metrik === 'hari' && !v ? .18 : .62) : .12,
     color: sorot ? '#ffd400' : kini ? '#ffd400' : milik ? '#4da3ff' : '#fff', weight: sorot || kini ? 3.5 : milik ? 3 : 1, dashArray: kini && !sorot ? '4 4' : null};
 }
 function tipKel(f) {
@@ -323,6 +336,7 @@ function popupKel(f, ll) {
 }
 function legenda() {
   const m = maxNilai();
+  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
   $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}-${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
     + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span>`
     + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>sedang padam sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
