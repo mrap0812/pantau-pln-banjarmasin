@@ -31,7 +31,7 @@ Promise.all([getJSON('config.json').catch(() => ({})), getJSON('data/jadwal.json
   const umur = (Date.now() - new Date(j.diperbarui)) / 36e5;
   $('#catatan-periode').insertAdjacentHTML('beforebegin', `<p class="segar${umur > 48 ? ' basi' : ''}">${umur > 48 ? `Belum ada jadwal baru selama ${Math.floor(umur / 24)} hari. Bisa jadi memang tidak ada pemadaman, atau pengumumannya belum terkumpul.` : 'Jadwal terakhir masuk ' + (umur < 1 ? 'kurang dari 1 jam lalu' : umur < 24 ? Math.round(umur) + ' jam lalu' : Math.floor(umur / 24) + ' hari lalu')}.</p>`);
   $('#diperbarui').textContent = `Data diperbarui: ${new Date(j.diperbarui).toLocaleString('id-ID',{dateStyle:'long',timeStyle:'short'})} · ${j.unit}`;
-  filterUI(); hitung(); cari(); cariCepat(); lokasiSaya(); peta(); lapor(); poster(); berita(br); gim(); render(); warga();
+  filterUI(); hitung(); cari(); cariCepat(); navigasi(); lokasiSaya(); peta(); lapor(); poster(); berita(br); gim(); render(); warga();
 }).catch(err => { $('#judul-temuan').textContent = 'Data belum bisa dimuat. Periksa koneksi internet lalu muat ulang halaman. (Pengelola: jalankan lewat server web, lihat README.)'; console.error(err); });
 
 const ULPS = () => [...new Set(JALL.map(e => e.ulp))];
@@ -168,6 +168,19 @@ function kartu(kd, kel) {
   <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button><button type="button" class="ghost bagikan" data-gambar="${esc(kd)}">Gambar untuk dibagikan</button></p></article>`;
 }
 
+function navigasi() {
+  // tandai menu bagian yang sedang dibaca
+  const links = [...document.querySelectorAll('.top nav a[href^="#"]')], peta = new Map(links.map(a => [a.getAttribute('href').slice(1), a]));
+  const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; links.forEach(a => a.removeAttribute('aria-current')); const a = peta.get(e.target.id);
+    if (a) { a.setAttribute('aria-current', 'true'); const nav = a.parentElement; nav.scrollLeft = a.offsetLeft - nav.clientWidth / 2 + a.offsetWidth / 2; } }), {rootMargin: '-45% 0px -50% 0px'});
+  peta.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  // tombol kembali ke atas
+  const naik = document.createElement('button'); naik.type = 'button'; naik.className = 'naik'; naik.setAttribute('aria-label', 'Kembali ke atas'); naik.textContent = '↑'; naik.hidden = true;
+  naik.addEventListener('click', () => { scrollTo({top: 0, behavior: 'smooth'}); $('#q-cepat')?.focus({preventScroll: true}); }); document.body.appendChild(naik);
+  addEventListener('scroll', () => { naik.hidden = scrollY < innerHeight * 1.5; }, {passive: true});
+  // tombol "/" untuk langsung mencari
+  addEventListener('keydown', e => { if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); $('#q-cepat')?.focus(); } });
+}
 function cariCepat() {
   const f = $('#cari-cepat'), i = $('#q-cepat'); if (!f) return;
   f.addEventListener('submit', ev => { ev.preventDefault(); const q = $('#q'); q.value = i.value; q.dispatchEvent(new Event('input')); $('#cek').scrollIntoView({behavior: 'smooth'}); });
