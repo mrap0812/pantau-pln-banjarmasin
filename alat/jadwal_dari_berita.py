@@ -54,7 +54,8 @@ def teks_polos(h):
 
 
 def norm(s):
-    s = s.lower().replace("sotoyo", "sutoyo").replace("sei ", "sungai ").replace("ayani", "a yani").replace("ahmad yani", "a yani")
+    s = s.lower().replace("sotoyo", "sutoyo").replace("sei ", "sungai ").replace("ayani", "a yani").replace("ahmad yani", "a yani").replace("gubernur ", "gub ").replace("gedung ", "ged ")
+    s = re.sub(r"\b([a-z]{2,})\s+(\d)\b", r"\1\2", s)  # "bjm 2" = "bjm2"
     s = re.sub(r"\b(jl|ji|jln|jalan|gg|gang|komp|komplek|kompleks|kp|perum|perumahan|dan|sekitarnya|sebagian|dsk)\b\.?", " ", s)
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
@@ -72,7 +73,9 @@ def cocokkan(blok, kelompok):
         if not b:
             continue
         kena = sum(1 for x in b if f" {x} " in nb)
-        if kena / len(b) >= 0.6 and kena >= 2:
+        # cocok bila sebagian besar butir kelompok disebut, atau artikel menyebut sebagian daftar
+        # (minimal 4 butir) yang jelas milik kelompok itu
+        if (kena / len(b) >= 0.6 and kena >= 2) or (kena >= 4 and kena / len(b) >= 0.35):
             hasil.append((kena / len(b), k["kode"], b))
     terpakai = set()
     for _, _, b in hasil:
@@ -127,7 +130,7 @@ def urai(teks, kelompok, url):
         for i, (awal, u, mulai, selesai, _) in enumerate(pos):
             akhir = pos[i + 1][4] if i + 1 < len(pos) else len(bag)
             blok = bag[awal:akhir]
-            blok = re.split(r"\d\.\s*(?:PLN\s+)?(?:Wilayah\s+)?ULP|\b(Ahmad Yani|Lambung Mangkurat)\s*$|Baca [Jj]uga|Berita [Tt]erkait|\*?Penghentian sementara|PLN terus|Artikel ini", blok)[0]
+            blok = re.split(r"\d\.\s*(?:PLN\s+)?(?:Wilayah\s+)?ULP|\b(Ahmad Yani|Lambung Mangkurat)\s*$|Baca [Jj]uga|Berita [Tt]erkait|\*?Penghentian sementara|PLN terus|PLN menyampaikan|Sumber\s*:|Artikel ini", blok)[0]
             if not u or u == "lain":
                 continue
             ks = [k for k in kelompok if (k.get("ulp") or "Lambung Mangkurat") == u]

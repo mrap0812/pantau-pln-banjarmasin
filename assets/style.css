@@ -195,3 +195,4 @@ noscript p{padding:16px;background:#fff3cd;color:#111;margin:0}
 .lewat-lipat summary{cursor:pointer;font-size:14px;color:var(--mut);padding:8px 0;min-height:32px}
 .kal th.row{position:sticky;left:0;z-index:1;background:var(--bg);box-shadow:2px 0 0 var(--day)}
 @media(max-width:600px){.kal th.row{max-width:9.5em;overflow:hidden;text-overflow:ellipsis}}
+.pola{font-size:14px;margin:6px 0;padding:8px 10px;background:var(--soft)}.pola span{font-weight:800;margin-right:4px}

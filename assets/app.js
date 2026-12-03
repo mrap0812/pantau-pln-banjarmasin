@@ -141,14 +141,37 @@ function indeksCari() {
   return K.map(g => ({g, kel: kelPer[g.kode] || [], hay: norm([g.nama, g.teks, ...(g.jalan || []), ...(g.jalan_bersama || []), ...(kelPer[g.kode] || [])].join(' '))}));
 }
 
+// Pola dari jadwal yang tercatat: sesi tersering, jarak rata-rata, terakhir padam. Deskripsi, bukan ramalan.
+function pola(ev) {
+  const jd = ev.filter(e => e.jenis !== 'darurat');
+  if (jd.length < 2) return '';
+  const hit = {}; jd.forEach(e => { const k = `${jm(e.mulai)}-${jm(e.selesai)}`; hit[k] = (hit[k] || 0) + 1; });
+  const [sesi, nSesi] = Object.entries(hit).sort((a, b) => b[1] - a[1])[0];
+  const hari = [...new Set(jd.map(e => e.tanggal))].sort(), d = (a, b) => (new Date(b) - new Date(a)) / 864e5;
+  const jarak = hari.length > 1 ? d(hari[0], hari[hari.length - 1]) / (hari.length - 1) : 0;
+  const akhir = hari[hari.length - 1], lalu = Math.round(d(akhir, sekarang().iso));
+  const bagian = [`sesi tersering <b>${esc(sesi)}</b> (${nSesi} dari ${jd.length} kali)`];
+  if (hari.length > 2) bagian.push(`rata-rata padam setiap <b>${fmt(jarak)} hari</b>`);
+  bagian.push(lalu > 0 ? `terakhir padam ${lalu} hari lalu (${esc(tgl(akhir))})` : lalu === 0 ? 'terakhir padam hari ini' : `jadwal berikutnya ${esc(tgl(akhir))}`);
+  return `<p class="pola"><span>Pola</span> ${bagian.join(' · ')}.</p>`;
+}
+
 function kartu(kd, kel) {
   const ev = JALL.filter(e => e.kelompok.includes(kd)), g = K.find(x => x.kode === kd);
   const s = {n: ev.length, tot: ev.reduce((a, e) => a + e.dur, 0), mal: ev.reduce((a, e) => a + e.mal, 0), ev};
   return `<article class="kartu"><h3>${esc(kd)} · ${esc(g.nama)}</h3><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}${ev.length ? ` · seluruh jadwal tercatat sejak ${esc(tgl(ev[0].tanggal))}` : ''}</p>
   <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
+  ${pola(s.ev)}
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
   <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
   <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button></p></article>`;
+}
+
+function jarakEdit(a, b) {
+  const m = a.length, n = b.length, d = Array.from({length: m + 1}, (_, i) => [i, ...Array(n).fill(0)]);
+  for (let j = 1; j <= n; j++) d[0][j] = j;
+  for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+  return d[m][n];
 }
 
 function cari() {
@@ -157,8 +180,13 @@ function cari() {
     const idx = indeksCari(), kodeQ = /^kode:(\w+)$/i.exec(q.value.trim()), t = kodeQ ? 'xxx' : norm(q.value);
     if (t.length < 3) { out.innerHTML = ''; return; }
     const kata = t.split(' ');
-    const hit = kodeQ ? idx.filter(x => x.g.kode.toLowerCase() === kodeQ[1].toLowerCase()) : idx.filter(x => kata.every(w => x.hay.includes(w)));
-    out.innerHTML = hit.length ? hit.map(x => kartu(x.g.kode, x.kel)).join('')
+    let hit = kodeQ ? idx.filter(x => x.g.kode.toLowerCase() === kodeQ[1].toLowerCase()) : idx.filter(x => kata.every(w => x.hay.includes(w))), kira = false;
+    if (!hit.length && !kodeQ) {
+      // salah ketik ringan: tiap kata boleh berbeda 1 huruf (kata ≥ 5 huruf boleh 2) dari kata di daftar wilayah
+      const dekat = (w, h) => h.split(' ').some(x => x.startsWith(w) || (Math.abs(x.length - w.length) <= 2 && jarakEdit(w, x) <= (w.length >= 5 ? 2 : 1)));
+      hit = idx.filter(x => kata.every(w => w.length < 3 || dekat(w, x.hay))); kira = hit.length > 0;
+    }
+    out.innerHTML = hit.length ? (kira ? '<p class="muted">Tidak ada yang persis sama; ini hasil yang ejaannya mirip.</p>' : '') + hit.map(x => kartu(x.g.kode, x.kel)).join('')
       : `<p class="muted">Tidak ditemukan pada pengumuman yang tercatat untuk pilihan ULP ini. Coba pilih "Semua ULP"; bila tetap kosong, wilayah Anda mungkin dilayani ULP lain atau belum pernah masuk jadwal.</p>`;
     store.set('q', q.value);
   };
