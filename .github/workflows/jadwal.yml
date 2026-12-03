@@ -18,11 +18,14 @@ jobs:
           python-version: "3.12"
       - name: Jadwal dari berita
         run: python alat/jadwal_dari_berita.py
+      - name: Arsipkan sumber ke Wayback Machine
+        run: python alat/arsipkan.py
+        continue-on-error: true
       - name: Validasi
         run: python alat/validasi.py
       - name: Simpan jika berubah
         run: |
           git config user.name "pantau-bot"
           git config user.email "pantau-bot@users.noreply.github.com"
-          git add data/jadwal.json data/berita_diproses.json data/perlu_tinjau.json
-          git diff --cached --quiet || (git commit -m "data: jadwal dari berita" && git pull --rebase -q origin main && git push)
+          git add data/jadwal.json data/berita_diproses.json data/perlu_tinjau.json data/arsip.json 2>/dev/null || git add data/jadwal.json data/berita_diproses.json data/perlu_tinjau.json
+          git diff --cached --quiet || (git commit -m "data: jadwal dari berita dan arsip bukti" && git pull --rebase -q origin main && git push)
