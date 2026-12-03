@@ -164,7 +164,7 @@ function kartu(kd, kel) {
   ${pola(s.ev)}
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
   <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
-  <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button></p></article>`;
+  <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button><button type="button" class="ghost bagikan" data-gambar="${esc(kd)}">Gambar untuk dibagikan</button></p></article>`;
 }
 
 function jarakEdit(a, b) {
@@ -194,6 +194,7 @@ function cari() {
   q.value = store.get('q') || ''; run();
   document.addEventListener('click', async ev => {
     const pt = ev.target.closest('[data-peta]'); if (pt) sorotKelompok(pt.dataset.peta);
+    const gb = ev.target.closest('[data-gambar]'); if (gb) raporGambar(gb.dataset.gambar, gb);
     if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); }
     const a = ev.target.closest('[data-pilih]'); if (a) { $('#f-kel').value = a.dataset.pilih; tulisLaporan(); }
     const sv = ev.target.closest('[data-simpan]'); if (sv) { store.set('kel', sv.dataset.simpan); sv.textContent = 'Wilayah saya ✓'; wilayahSaya(); isiPilihanGim(); }
@@ -705,6 +706,47 @@ function lokasiSaya() {
     }, err => { info.textContent = err.code === 1 ? 'Izin lokasi ditolak. Ketik nama jalan Anda saja.' : 'Lokasi tidak didapat. Ketik nama jalan Anda saja.'; }, {enableHighAccuracy: true, timeout: 15000, maximumAge: 300000});
   });
 }
+
+// ===== Gambar rapor wilayah 1080x1350 untuk dibagikan ke WA/IG =====
+async function raporGambar(kd, tombol) {
+  const ev = JALL.filter(e => e.kelompok.includes(kd)); if (!ev.length) return;
+  const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+  try { await document.fonts.ready; } catch {}
+  const F = (w, px) => `${w} ${px}px Archivo, system-ui, sans-serif`;
+  const tot = ev.reduce((a, e) => a + e.dur, 0), mal = ev.reduce((a, e) => a + e.mal, 0);
+  const bungkus = (t, maks, px, w) => { x.font = F(w, px); const kata = t.split(' '), baris = []; let b = '';
+    kata.forEach(k => { const c2 = b ? b + ' ' + k : k; if (x.measureText(c2).width > maks && b) { baris.push(b); b = k; } else b = c2; }); if (b) baris.push(b); return baris; };
+  x.fillStyle = '#fff'; x.fillRect(0, 0, W, H); x.fillStyle = '#e4002b'; x.fillRect(0, 0, W, 18);
+  x.fillStyle = '#111'; x.font = F(800, 34); x.fillText('Pantau PLN', 72, 92); x.fillStyle = '#e4002b'; x.fillText('Banjarmasin', 72 + x.measureText('Pantau PLN ').width, 92);
+  x.fillStyle = '#555'; x.font = F(500, 28); x.fillText(`Kelompok ${kd} · ULP ${ulpDari(kd)}`, 72, 150);
+  let y = 214; x.fillStyle = '#111';
+  bungkus(daftarKata(nama(kd).split(' / ')), W - 144, 58, 800).slice(0, 3).forEach(b => { x.font = F(800, 58); x.fillText(b, 72, y); y += 66; });
+  y += 30; x.fillStyle = '#111'; x.fillRect(72, y, W - 144, 4); y += 90;
+  const kpi = [[`${ev.length}×`, 'padam'], [fmt(tot), 'jam padam'], [`${tot ? Math.round(mal / tot * 100) : 0}%`, 'di malam hari']];
+  kpi.forEach(([a, b], i) => { const kx = 72 + i * 320; x.fillStyle = i === 2 ? '#e4002b' : '#111'; x.font = F(800, 84); x.fillText(a, kx, y); x.fillStyle = '#555'; x.font = F(500, 26); x.fillText(b, kx, y + 42); });
+  y += 110;
+  // jalur 24 jam per kejadian (paling baru di atas)
+  const L = 250, R = W - 72, lebar = R - L, daftar = ev.slice(-12).reverse(), tinggi = Math.min(48, Math.floor((H - y - 170) / Math.max(daftar.length, 1)));
+  x.font = F(500, 20); x.fillStyle = '#777'; [0, 6, 12, 18, 24].forEach(h => x.fillText(`${String(h).padStart(2, '0')}.00`, L + lebar * h / 24 - 26, y));
+  if (ev.length > 12) { x.fillStyle = '#777'; x.fillText('12 terbaru', 72, y); }
+  y += 16;
+  daftar.forEach((e, i) => { const yy = y + i * tinggi;
+    x.fillStyle = '#f2f2ef'; x.fillRect(L, yy, lebar, tinggi - 10); x.fillStyle = '#e4002b'; x.globalAlpha = .08; x.fillRect(L + lebar * 18 / 24, yy, lebar * 6 / 24, tinggi - 10); x.globalAlpha = 1;
+    const a = Math.min(e.a, 24), b = Math.min(e.b, 24);
+    if (a < 18) { x.fillStyle = '#555'; x.fillRect(L + lebar * a / 24, yy, lebar * (Math.min(b, 18) - a) / 24, tinggi - 10); }
+    if (b > 18) { x.fillStyle = '#e4002b'; x.fillRect(L + lebar * Math.max(a, 18) / 24, yy, lebar * (b - Math.max(a, 18)) / 24, tinggi - 10); }
+    x.fillStyle = '#111'; x.font = F(600, 22); x.fillText(tgl(e.tanggal), 72, yy + tinggi / 2 + 2); });
+  x.fillStyle = '#555'; x.font = F(500, 24);
+  x.fillText(`Sejak ${tgl(ev[0].tanggal)} · sumber: pengumuman resmi PLN`, 72, H - 96);
+  x.fillStyle = '#111'; x.font = F(700, 26); x.fillText(location.host + location.pathname.replace(/\/$/, '') + `/?kel=${kd}`, 72, H - 54);
+  c.toBlob(async blob => {
+    const file = new File([blob], `pantau-pln-${kd}.png`, {type: 'image/png'});
+    if (navigator.canShare?.({files: [file]}) && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({files: [file], title: 'Rekap padam ' + nama(kd)}); return; } catch (e) { if (e.name === 'AbortError') return; } }
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = file.name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    if (tombol) tombol.textContent = 'Gambar diunduh';
+  }, 'image/png');
+}
+const daftarKata = a => a.length < 2 ? a[0] : a.slice(0, -1).join(', ') + (a.length > 2 ? ', dan ' : ' dan ') + a[a.length - 1];
 
 // ===== Lapor padam warga: kiriman ke Apps Script milik pengelola (config.json: laporan_warga_url) =====
 let WARGA = [];
