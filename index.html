@@ -110,40 +110,43 @@
 </section>
 
 <section class="band dark" id="peta" data-tab="peta" hidden>
-  <div class="peta-head">
-    <div>
-      <h1 class="sub">Peta beban pemadaman</h1>
-      <p class="muted">Warna kelurahan = beban tertinggi di antara kelompok yang melayaninya. Garis = ruas jalan yang disebut di pengumuman.</p>
-    </div>
-    <div class="seg" role="group" aria-label="Ukuran yang diwarnai">
-      <button type="button" data-m="malam" class="on" aria-pressed="true">Jam malam</button><button type="button" data-m="total">Total jam</button><button type="button" data-m="n">Frekuensi</button><button type="button" data-m="hari">Per tanggal</button>
-    </div>
-  </div>
+  <h1 class="sub">Peta beban pemadaman</h1>
+  <p class="muted peta-intro">Merah = wilayah padam. Ketuk kelurahan atau jalan untuk rinciannya.</p>
   <form class="peta-cari" id="peta-cari" role="search">
     <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
-    <input id="peta-q" list="peta-daftar" placeholder="Cari jalan atau kelurahan, mis. Hasan Basri" autocomplete="off" enterkeyhint="search">
+    <input id="peta-q" type="search" list="peta-daftar" placeholder="Cari jalan atau kelurahan" autocomplete="off" enterkeyhint="search">
     <datalist id="peta-daftar"></datalist>
-    <button type="submit">Cari di peta</button>
-    <button type="button" id="peta-kini" class="sekunder" hidden>Padam sekarang</button>
-    <button type="button" id="peta-saya" class="sekunder" hidden>Wilayah saya</button>
+    <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
   </form>
-  <div id="peta-hari" class="peta-hari" hidden>
-    <button type="button" data-geser="-1" aria-label="Tanggal sebelumnya">‹</button>
-    <label><span class="sr">Tanggal</span><select id="peta-tgl"></select></label>
-    <button type="button" data-geser="1" aria-label="Tanggal berikutnya">›</button>
-    <div class="jam-grafik" id="jam-grafik"></div>
-    <label class="jam-peta"><span>Jam</span><input type="range" id="peta-jam" min="-0.5" max="23.5" step="0.5" value="-0.5" aria-describedby="peta-jam-teks"><output id="peta-jam-teks">sepanjang hari</output></label>
-    <button type="button" id="peta-putar" class="putar" aria-pressed="false">▶ Putar</button>
-    <span id="peta-ringkas" aria-live="polite"></span>
+  <div class="peta-alat" role="toolbar" aria-label="Tampilan peta">
+    <div class="seg" role="group" aria-label="Yang diwarnai">
+      <button type="button" data-m="hari">Per tanggal</button><button type="button" data-m="malam" class="on" aria-pressed="true">Jam malam</button><button type="button" data-m="total">Total jam</button><button type="button" data-m="n">Frekuensi</button>
+    </div>
+    <button type="button" id="peta-kini" class="chip" hidden>● Padam sekarang</button>
+    <button type="button" id="peta-saya" class="chip" hidden>Wilayah saya</button>
   </div>
   <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
   <div id="map" role="region" aria-label="Peta pemadaman"></div>
-  <p class="muted peta-tips">Arahkan atau ketuk kelurahan untuk rinciannya. Di HP, peta bisa dicubit dua jari, atau tekan ✋ untuk menggeser dengan satu jari.</p>
+  <div id="peta-hari" class="peta-hari" hidden>
+    <div class="peta-tgl-baris">
+      <button type="button" data-geser="-1" aria-label="Tanggal sebelumnya">‹</button>
+      <label><span class="sr">Tanggal</span><select id="peta-tgl"></select></label>
+      <button type="button" data-geser="1" aria-label="Tanggal berikutnya">›</button>
+      <button type="button" id="peta-putar" class="putar" aria-pressed="false">▶ Putar</button>
+    </div>
+    <div class="jam-wadah">
+      <div class="jam-grafik" id="jam-grafik"></div>
+      <label class="jam-peta"><span class="sr">Jam</span><input type="range" id="peta-jam" min="-0.5" max="23.5" step="0.5" value="-0.5" aria-describedby="peta-jam-teks"></label>
+      <p class="jam-baca"><output id="peta-jam-teks">sepanjang hari</output> · <span id="peta-ringkas" aria-live="polite"></span></p>
+    </div>
+  </div>
   <div class="legend" id="legend"></div>
+  <p class="muted peta-tips">Di HP, cubit dua jari untuk memperbesar, atau tekan ✋ untuk menggeser dengan satu jari. Warna kelurahan = beban tertinggi di antara kelompok yang melayaninya; pudar = hanya sebagian wilayah.</p>
   <div class="peta-top">
     <h2 class="h3" id="peta-top-judul">Kelurahan paling terdampak</h2>
     <ol id="peta-top"></ol>
   </div>
+  <details class="peta-atur"><summary>Pengaturan data: wilayah kerja dan periode</summary><div data-slot-filter></div></details>
 </section>
 
 <section class="band" id="statistik" data-tab="statistik" hidden>

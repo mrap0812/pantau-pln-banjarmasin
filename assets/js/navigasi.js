@@ -29,6 +29,7 @@ function letakkanFilter(tab) {
   if (f.hidden) return;
   const sec = document.getElementById(tab);
   if (tab === 'beranda') { const g = sec.querySelector('.hero-grid'); if (f.nextElementSibling !== g) sec.insertBefore(f, g); return; }
+  const slot = sec.querySelector('[data-slot-filter]'); if (slot) { if (f.parentElement !== slot) slot.appendChild(f); return; }
   const h = sec.querySelector('h1, h2'), sesudah = h.nextElementSibling?.matches('p.muted') ? h.nextElementSibling : h;
   if (sesudah.nextElementSibling !== f) sesudah.after(f);
 }

@@ -9,9 +9,13 @@ const SKALA = ['#f6e7e9','#f0b8c1','#e97a8c','#e4002b','#8f001b'];
 function warna(v, max) { if (!v) return '#3a3a38'; const i = Math.min(SKALA.length - 1, Math.floor(v / max * SKALA.length)); return SKALA[i]; }
 let TGL_PETA = '', SOROT = null, JAM_PETA = null, PUTAR = 0, aturJam = () => {}, pilihMetrik = () => {}, LABEL, TEMU;
 // Mode "Per tanggal" memakai semua jadwal ULP terpilih (tidak dibatasi periode pembanding), agar tiap hari bisa dilihat.
-const evHari = kd => D.JALL.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (D.F.ulp === 'semua' || e.ulp === D.F.ulp));
+// hasil per kelompok disimpan selama satu kali gambar (puluhan kelurahan dan ratusan ruas memakai kelompok yang sama)
+let MEMO = new Map();
+const memo = (k, f) => { if (!MEMO.has(k)) MEMO.set(k, f()); return MEMO.get(k); };
+const evHari = kd => memo('e' + kd + TGL_PETA + D.F.ulp, () => D.JALL.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)));
 const padamJam = (kd, h) => evHari(kd).some(e => h >= e.a && h < e.b);
-const nilai = kd => metrik === 'hari' ? (JAM_PETA !== null ? (padamJam(kd, JAM_PETA) ? 1 : 0) : evHari(kd).reduce((s, e) => s + e.dur, 0)) : metrik === 'malam' ? D.ST[kd]?.mal || 0 : metrik === 'total' ? D.ST[kd]?.tot || 0 : D.ST[kd]?.n || 0;
+const nilai = kd => memo('n' + kd, () => nilai0(kd));
+const nilai0 = kd => metrik === 'hari' ? (JAM_PETA !== null ? (padamJam(kd, JAM_PETA) ? 1 : 0) : evHari(kd).reduce((s, e) => s + e.dur, 0)) : metrik === 'malam' ? D.ST[kd]?.mal || 0 : metrik === 'total' ? D.ST[kd]?.tot || 0 : D.ST[kd]?.n || 0;
 const satuan = () => metrik === 'n' ? 'kali' : 'jam';
 const padamKini = kd => { if (JAM_PETA !== null) return padamJam(kd, JAM_PETA); const n = sekarang(); return TGL_PETA === n.iso && padamJam(kd, n.jam); };
 const jamTeks = h => `${String(Math.floor(h)).padStart(2, '0')}.${h % 1 ? '30' : '00'}`;
@@ -28,7 +32,7 @@ function peta() {
   const sentuh = L.Browser.mobile;
   // Di HP, peta tidak ikut tergeser saat jari menggulir halaman; geser diaktifkan lewat tombol ✋ atau dicubit dua jari.
   map = L.map('map', {scrollWheelZoom: false, zoomSnap: 0.25, preferCanvas: true, dragging: !sentuh, tap: false}).setView([-3.31, 114.59], 13);
-  const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
+  const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, className: 'tile-abu', attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
   const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: 'Citra © Esri'});
   osm.addTo(map);
   kelLayer = L.geoJSON(D.KEL, {style: gayaKel, onEachFeature: (f, l) => {
@@ -157,6 +161,7 @@ function gayaJalan(f) {
   return {color: sorot ? '#ffd400' : malam ? '#e4002b' : '#111', weight: sorot ? 6 : f.properties.bersama ? 3 : 4.5, dashArray: f.properties.bersama && !sorot ? '6 5' : null, opacity: .9};
 }
 function gayaPeta() {
+  MEMO = new Map();
   const t = tglPeta(), n = sekarang();
   if (!t.includes(TGL_PETA)) TGL_PETA = t.includes(n.iso) ? n.iso : t[t.length - 1] || '';
   const hari = metrik === 'hari';
@@ -165,7 +170,7 @@ function gayaPeta() {
     const sel = $('#peta-tgl');
     sel.innerHTML = t.slice().reverse().map(d => `<option value="${d}">${esc(tgl(d))}${d === n.iso ? ' (hari ini)' : ''}</option>`).join(''); sel.value = TGL_PETA;
     const kena = urut().filter(kd => evHari(kd).length), kini = kena.filter(padamKini);
-    if (JAM_PETA !== null) { const pj = urut().filter(kd => padamJam(kd, JAM_PETA)); $('#peta-ringkas').textContent = `Pukul ${jamTeks(JAM_PETA)}: ${pj.length ? pj.length + ' kelompok padam (' + pj.join(', ') + ')' : 'tidak ada kelompok yang terjadwal padam'}.`; }
+    if (JAM_PETA !== null) { const pj = urut().filter(kd => padamJam(kd, JAM_PETA)); $('#peta-ringkas').textContent = pj.length ? `${pj.length} kelompok padam (${pj.join(', ')})` : 'tidak ada kelompok yang terjadwal padam'; }
     else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · sedang padam sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
   }
   if (!SOROT && !TEMU) $('#peta-sorot').textContent = '';
