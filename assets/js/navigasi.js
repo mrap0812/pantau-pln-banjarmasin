@@ -38,7 +38,7 @@ function tampil(pindah = true) {
   let tab = TAB_DARI[id] || el?.closest('[data-tab]')?.dataset.tab;
   if (!tab) { if (el) return; tab = 'beranda'; }     // mis. tautan "langsung ke isi": biarkan browser yang mengurus
   const ganti = tab !== aktif;
-  document.querySelectorAll('main > [data-tab]').forEach(s => { s.hidden = s.dataset.tab !== tab; });
+  document.querySelectorAll('main > [data-tab]').forEach(s => { s.hidden = s.dataset.tab !== tab; if (ganti && aktif && !s.hidden) { s.classList.remove('masuk'); void s.offsetWidth; s.classList.add('masuk'); } });
   document.querySelectorAll('.tab a[data-ke]').forEach(a => a.dataset.ke === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   letakkanFilter(tab);
   document.title = JUDUL[tab] ? `${JUDUL[tab]} · ${JUDUL_DASAR}` : JUDUL_DASAR;

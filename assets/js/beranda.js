@@ -1,5 +1,6 @@
 // Beranda: filter, temuan utama, status hari ini, wilayah saya, pengingat.
 import {D, $, esc, fmt, tgl, jm, store, unduh, nama, namaKalimat, tagULP, urut, sekarang, ULPS, awalBersama, hitung, render, pada} from './inti.js';
+import {hitungNaik, waktuWita, sisa, kurangiGerak} from './gerak.js';
 
 export function filterUI() {
   const u = $('#f-ulp'), p = $('#f-periode');
@@ -25,7 +26,8 @@ export function hero() {
     [fmt(totJam / ks.length), 'jam padam rata-rata per wilayah'],
     [`${fmt(sb.tot / sr.tot)}×`, 'wilayah terberat dibanding teringan', 1],
     [`${Math.round(totMal / totJam * 100)}%`, 'jam padam terjadi malam hari (18.00-24.00)', 1]
-  ].map(([v, t, m]) => `<div class="${m ? 'merah' : ''}"><b>${esc(v)}</b><span>${esc(t)}</span></div>`).join('');
+  ].map(([v, t, m]) => `<div class="${m ? 'merah' : ''}"><b data-naik>${esc(v)}</b><span>${esc(t)}</span></div>`).join('');
+  hitungNaik($('#kpi'));
   statusHariIni();
 }
 
@@ -34,15 +36,31 @@ function statusHariIni() {
   let hariIni = D.J.filter(e => e.tanggal === n.iso), label = 'Jadwal hari ini';
   if (!hariIni.length) { const next = D.J.find(e => e.tanggal > n.iso); if (next) { hariIni = D.J.filter(e => e.tanggal === next.tanggal); label = 'Jadwal berikutnya, ' + tgl(next.tanggal); } }
   if (!hariIni.length) { const last = D.J[D.J.length - 1]; hariIni = D.J.filter(e => e.tanggal === last.tanggal); label = 'Jadwal terakhir yang tercatat, ' + tgl(last.tanggal); }
-  const st = e => e.tanggal !== n.iso ? '' : n.jam >= e.a && n.jam < e.b ? '<em class="live">sedang padam</em>' : n.jam < e.a ? '<em class="nanti">akan datang</em>' : '<em class="lewat">selesai</em>';
-  const slot = e => `<div class="slot"><time>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`;
+  const now = Date.now(), A = e => waktuWita(e.tanggal, e.a), B = e => waktuWita(e.tanggal, e.b);
+  const st = e => e.tanggal !== n.iso ? '' : n.jam >= e.a && n.jam < e.b
+    ? `<em class="live">sedang padam</em><span class="hitung" data-awal="${A(e)}">nyala dalam <b data-sampai="${B(e)}">${sisa(B(e) - now)}</b><span class="prog" aria-hidden="true"><i></i></span></span>`
+    : n.jam < e.a ? `<em class="nanti">akan datang</em><span class="hitung">mulai dalam <b data-sampai="${A(e)}">${sisa(A(e) - now)}</b></span>` : '<em class="lewat">selesai</em>';
+  const slot = e => `<div class="slot" id="slot-${esc(e.id)}"><time>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`;
   const bsk = new Date(n.iso + 'T00:00:00'); bsk.setDate(bsk.getDate() + 1); const isoB = bsk.toLocaleDateString('sv-SE');
   const besok = label === 'Jadwal hari ini' ? D.JALL.filter(e => e.tanggal === isoB && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)) : [];
   // slot yang sudah selesai hari ini dilipat, agar yang sedang dan akan padam langsung terlihat
   const isHariIni = label === 'Jadwal hari ini', lewat = isHariIni ? hariIni.filter(e => n.jam >= e.b) : [], aktif = isHariIni ? hariIni.filter(e => n.jam < e.b) : hariIni;
-  $('#hari-ini').innerHTML = `<h2 class="h3">${esc(label)}</h2>` + (aktif.length ? aktif.map(slot).join('') : '<p class="muted">Semua jadwal hari ini sudah selesai.</p>')
+  const terbuka = $('#hari-ini .lewat-lipat')?.open;
+  $('#hari-ini').innerHTML = `<h2 class="h3">${esc(label)}</h2>` + garisWaktu(hariIni, isHariIni ? n.iso : null) + (aktif.length ? aktif.map(slot).join('') : '<p class="muted">Semua jadwal hari ini sudah selesai.</p>')
     + (lewat.length ? `<details class="lewat-lipat"><summary>${lewat.length} jadwal hari ini sudah selesai</summary>${lewat.map(slot).join('')}</details>` : '') + (besok.length ? `<h2 class="h3 besok">Besok, ${esc(tgl(isoB))}</h2>` + besok.map(slot).join('') : '');
+  if (terbuka) $('#hari-ini .lewat-lipat').open = true;
   wilayahSaya();
+}
+
+// garis waktu 24 jam: tiap jadwal satu balok; jadwal yang bertumpuk jamnya ditaruh di lajur berbeda
+function garisWaktu(evs, isoHariIni) {
+  if (!evs.length) return '';
+  const lajur = [], pos = evs.slice().sort((a, b) => a.a - b.a).map(e => { let i = lajur.findIndex(akhir => akhir <= e.a); if (i < 0) i = lajur.push(0) - 1; lajur[i] = e.b; return [e, i]; });
+  const n = sekarang(), seg = pos.map(([e, i]) => { const b = Math.min(e.b, 24), kls = [e.mal ? 'malam' : '', isoHariIni && n.jam >= e.b ? 'lewat' : '', isoHariIni && n.jam >= e.a && n.jam < e.b ? 'live' : ''].join(' ');
+    return `<button type="button" class="gw-seg ${kls}" style="left:${e.a / 24 * 100}%;width:${(b - e.a) / 24 * 100}%;--l:${i}" data-slot="slot-${esc(e.id)}" aria-label="${esc(jm(e.mulai) + '-' + jm(e.selesai) + ', kelompok ' + e.kelompok.join(', '))}"><span>${esc(e.kelompok.join(' '))}</span></button>`; }).join('');
+  const kini = isoHariIni ? `<i class="gw-kini" data-kini="${waktuWita(isoHariIni, 0)}" style="left:${n.jam / 24 * 100}%"></i>` : '';
+  return `<div class="garis-waktu" style="--n:${lajur.length}"><div class="gw-bidang"><div class="gw-malam" title="Jam malam 18.00-24.00"></div>${seg}${kini}</div>
+    <div class="gw-jam" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div></div>`;
 }
 export function wilayahSaya() {
   const el = $('#wilayah-saya'), kd = store.get('kel'), g = D.KALL.find(x => x.kode === kd);
@@ -50,7 +68,9 @@ export function wilayahSaya() {
   el.classList.remove('kosong');
   const n = sekarang(), evs = D.JALL.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => e.tanggal === n.iso && n.jam >= e.a && n.jam < e.b);
   const next = evs.find(e => e.tanggal > n.iso || (e.tanggal === n.iso && e.a > n.jam)), last = evs.filter(e => e.tanggal < n.iso || (e.tanggal === n.iso && e.b <= n.jam)).pop();
-  const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(jm(aktif.selesai))}` : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(jm(next.mulai))}-${esc(jm(next.selesai))}</b>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
+  const now = Date.now(), A = waktuWita(next?.tanggal || n.iso, next?.a || 0), B = aktif ? waktuWita(aktif.tanggal, aktif.b) : 0;
+  const status = aktif ? `<b class="live">Sedang padam</b> sampai ${esc(jm(aktif.selesai))}<span class="hitung besar" data-awal="${waktuWita(aktif.tanggal, aktif.a)}">nyala dalam <b data-sampai="${B}">${sisa(B - now)}</b><span class="prog" aria-hidden="true"><i></i></span></span>`
+    : next ? `Padam berikutnya: <b>${esc(tgl(next.tanggal))}, ${esc(jm(next.mulai))}-${esc(jm(next.selesai))}</b><span class="hitung besar">mulai dalam <b data-sampai="${A}">${sisa(A - now)}</b></span>` : 'Belum ada jadwal padam berikutnya yang diumumkan.';
   el.innerHTML = `<p class="kicker">Wilayah saya</p><h2 class="h3">${esc(kd)} · ${esc(g.nama)} <small>(ULP ${esc(g.ulp || 'Lambung Mangkurat')})</small></h2>
     <p>${status}${last ? `<br><span class="muted">Terakhir: ${esc(tgl(last.tanggal))}, ${esc(jm(last.mulai))}-${esc(jm(last.selesai))} · total ${evs.length} kali tercatat</span>` : ''}</p>
     <div class="aksi"><button type="button" id="ingatkan" class="ghost">Ingatkan saya</button><button type="button" id="ics" class="ghost">Tambah ke kalender</button><a class="btn ghost" href="#cek">Ganti wilayah</a></div><p class="muted" id="ingat-info" role="status"></p>`;
@@ -89,6 +109,14 @@ export function catatanPeriode() {
 }
 export function mulai() {
   filterUI();
+  // ketuk balok garis waktu: loncat ke baris jadwalnya
+  $('#hari-ini').addEventListener('click', ev => {
+    const b = ev.target.closest('.gw-seg'); if (!b) return;
+    const el = document.getElementById(b.dataset.slot); if (!el) return;
+    const lipat = el.closest('details'); if (lipat) lipat.open = true;
+    el.scrollIntoView({block: 'nearest', behavior: kurangiGerak() ? 'auto' : 'smooth'});
+    el.classList.remove('kedip'); void el.offsetWidth; el.classList.add('kedip');
+  });
   pada('render', () => { catatanPeriode(); hero(); });
   pada('kel', wilayahSaya);
 }
