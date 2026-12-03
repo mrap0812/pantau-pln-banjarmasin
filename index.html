@@ -135,10 +135,12 @@
   <p class="muted">Arcade satir. Setiap level adalah satu jadwal padam asli wilayah Anda, berurutan, dan makin sulit. Bertahan sampai listrik menyala, lalu lanjut ke malam berikutnya.</p>
   <div class="gim-atur">
     <label>Wilayah saya<select id="g-kel"></select></label>
+    <label>Tingkat<select id="g-tingkat"><option value="santai">Santai</option><option value="normal" selected>Normal</option><option value="sulit">Sulit</option></select></label>
+    <label class="g-bisu"><input type="checkbox" id="g-bisu"> Tanpa suara</label>
     <button id="g-mulai" type="button">Mulai</button>
   </div>
   <div class="arena"><canvas id="g-kanvas" tabindex="0" aria-label="Arena gim: keluarga di ruang gelap, nyamuk, dan lilin"></canvas>
-    <p class="g-kontrol"><b>Kontrol:</b> panah/WASD bergerak · tahan Spasi untuk mengipas dan menepuk nyamuk · P jeda. Di HP: sentuh untuk berjalan, tahan untuk mengipas. Ambil <b>L</b> lilin, <b>E</b> es batu, <b>P</b> powerbank. Kalah bila satu anggota keluarga mencapai gerah 100.</p>
+    <p class="g-kontrol"><b>Kontrol:</b> panah/WASD bergerak · tahan Spasi untuk mengipas dan menepuk nyamuk · P jeda. Di HP: sentuh layar untuk berjalan, tahan tombol kuning KIPAS untuk mengipas, tombol kanan atas untuk jeda. Ambil <b>L</b> lilin, <b>E</b> es batu, <b>P</b> powerbank. Kalah bila satu anggota keluarga mencapai gerah 100.</p>
     <p class="g-rekor" id="g-rekor"></p></div>
   <div id="g-hasil" class="g-hasil" hidden></div>
   <div id="lencana" class="lencana"></div>

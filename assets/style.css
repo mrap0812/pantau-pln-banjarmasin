@@ -213,3 +213,4 @@ noscript p{padding:16px;background:#fff3cd;color:#111;margin:0}
 .jam-peta output{min-width:9em;font-variant-numeric:tabular-nums;font-weight:700}
 .peta-hari .putar{font-size:15px;min-width:96px;padding:0 12px}
 #peta-ringkas{flex-basis:100%}
+.g-bisu{flex-direction:row!important;display:flex!important;align-items:center;gap:8px;align-self:end;min-height:44px}.g-statistik{font-size:14px;font-variant-numeric:tabular-nums}

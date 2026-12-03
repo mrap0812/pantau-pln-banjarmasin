@@ -16,6 +16,14 @@ window.GimArcade = function (opt) {
     menang: ['Listrik menyala. Anak sudah tidur, nasi sudah dingin.', 'Lampu kembali. Keluarga selamat, kesabaran tidak.']
   };
   const pilih = a => a[Math.floor(Math.random() * a.length)];
+  const suara = (() => { let ac = null; const bisu = () => opt.bisu && opt.bisu();
+    const nada = (f, d, tipe = 'square', v = .05, f2) => { if (!ac || bisu()) return; const t = ac.currentTime, o = ac.createOscillator(), g = ac.createGain();
+      o.type = tipe; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + d); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(g).connect(ac.destination); o.start(t); o.stop(t + d); };
+    return {buka() { try { ac ||= new (window.AudioContext || window.webkitAudioContext)(); if (ac.state === 'suspended') ac.resume(); } catch {} },
+      tepuk: () => nada(900, .06, 'square', .04, 300), gigit: () => { nada(140, .18, 'sawtooth', .05); navigator.vibrate?.(40); },
+      ambil: () => { nada(660, .08, 'triangle', .06); setTimeout(() => nada(990, .1, 'triangle', .06), 70); },
+      nyala: () => nada(220, .35, 'sine', .06, 880), menang: () => [523, 659, 784, 1047].forEach((f, i) => setTimeout(() => nada(f, .14, 'triangle', .06), i * 110)),
+      kalah: () => { nada(330, .5, 'sawtooth', .05, 90); navigator.vibrate?.([60, 40, 120]); } }; })();
   const key = {}; let ptr = null, S = null, raf = 0, last = 0;
 
   function sesuai() {
@@ -37,9 +45,19 @@ window.GimArcade = function (opt) {
   }
   new ResizeObserver(() => { sesuai(); layarJudul(); }).observe(cv);
   const posisi = e => { const r = cv.getBoundingClientRect(); return {x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H}; };
-  cv.addEventListener('pointerdown', e => { ptr = posisi(e); ptr.tahan = true; cv.setPointerCapture(e.pointerId); e.preventDefault(); });
-  cv.addEventListener('pointermove', e => { if (ptr) Object.assign(ptr, posisi(e)); });
-  ['pointerup', 'pointercancel'].forEach(t => cv.addEventListener(t, () => { if (ptr) ptr.tahan = false; ptr = null; }));
+  const sentuh = matchMedia('(pointer: coarse)').matches;
+  const TBL_KIPAS = {x: W - 44, y: H - 44, r: 30}, TBL_JEDA = {x: W - 18, y: 30, r: 13};
+  let kipasSentuh = null;
+  cv.addEventListener('pointerdown', e => {
+    const q = posisi(e); e.preventDefault(); suara.buka();
+    if (S && S.fase !== 'selesai' && sentuh) {
+      if (dist(q, TBL_JEDA) < TBL_JEDA.r + 8) { S.jeda = !S.jeda; return; }
+      if (dist(q, TBL_KIPAS) < TBL_KIPAS.r + 10) { kipasSentuh = e.pointerId; return; }
+    }
+    ptr = q; ptr.id = e.pointerId; ptr.tahan = !sentuh; cv.setPointerCapture(e.pointerId);
+  });
+  cv.addEventListener('pointermove', e => { if (ptr && e.pointerId === ptr.id) Object.assign(ptr, posisi(e)); });
+  ['pointerup', 'pointercancel'].forEach(t => cv.addEventListener(t, e => { if (e.pointerId === kipasSentuh) { kipasSentuh = null; return; } if (ptr) ptr.tahan = false; ptr = null; }));
   addEventListener('keydown', e => {
     if (!S || S.fase === 'selesai' || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
     if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) e.preventDefault();
@@ -52,13 +70,14 @@ window.GimArcade = function (opt) {
     const ev = opt.events[i], malam = ev.mal > 0, darurat = ev.jenis === 'darurat';
     S.ev = ev; S.lv = i; S.t = 0; S.durasi = clamp(ev.dur * 16, 30, 75);
     S.keluarga = KELUARGA.map(([n, x, y]) => ({n, x, y, heat: 15}));
-    S.nyamuk = []; S.item = []; S.lilin = 100; S.stamina = 100; S.nyala = 0; S.palsuT = rnd(10, S.durasi - 8);
-    S.laju = 1.9 + i * 0.45 + (darurat ? 0.8 : 0); S.spawn = (malam ? 1.1 : 0.5) + i * 0.22;
+    S.nyamuk = []; S.item = []; S.tepukLv = 0; S.lilin = 100; S.stamina = 100; S.nyala = 0; S.palsuT = rnd(10, S.durasi - 8);
+    const tk = {santai: .7, normal: 1, sulit: 1.3}[opt.tingkat ? opt.tingkat() : 'normal'] || 1;
+    S.laju = (1.9 + i * 0.45 + (darurat ? 0.8 : 0)) * tk; S.spawn = ((malam ? 1.1 : 0.5) + i * 0.22) * tk;
     S.fase = 'intro'; S.introT = 2.6; S.pesan = pilih(QUIP.mulai); S.pesanT = 4;
   }
   function mulai(events) {
     if (events) opt.events = events;
-    S = {skor: 0, combo: 1, p: {x: 240, y: 230}, jeda: false};
+    S = {skor: 0, combo: 1, p: {x: 240, y: 230}, jeda: false, tepuk: 0, ambil: 0, gigit: 0, comboMaks: 1};
     level(0); cancelAnimationFrame(raf); last = performance.now(); raf = requestAnimationFrame(loop);
   }
 
@@ -70,11 +89,11 @@ window.GimArcade = function (opt) {
     let dx = (key.ArrowRight || key.KeyD ? 1 : 0) - (key.ArrowLeft || key.KeyA ? 1 : 0), dy = (key.ArrowDown || key.KeyS ? 1 : 0) - (key.ArrowUp || key.KeyW ? 1 : 0);
     if (ptr) { const vx = ptr.x - p.x, vy = ptr.y - p.y, d = Math.hypot(vx, vy); if (d > 6) { dx = vx / d; dy = vy / d; } }
     const m = Math.hypot(dx, dy) || 1; p.x = clamp(p.x + dx / m * cepat * dt, 16, W - 16); p.y = clamp(p.y + dy / m * cepat * dt, 70, H - 14);
-    const kipas = (key.Space || (ptr && ptr.tahan)) && S.stamina > 2;
+    const kipas = (key.Space || (ptr && ptr.tahan) || kipasSentuh !== null) && S.stamina > 2;
     S.kipas = kipas;
     S.stamina = clamp(S.stamina + (kipas ? -15 : 16) * dt, 0, 100);
     // listrik palsu
-    if (S.palsuT > 0 && S.t >= S.palsuT) { S.palsuT = -1; S.nyala = 3; S.pesan = pilih(QUIP.palsu); S.pesanT = 4; }
+    if (S.palsuT > 0 && S.t >= S.palsuT) { S.palsuT = -1; S.nyala = 3; suara.nyala(); S.pesan = pilih(QUIP.palsu); S.pesanT = 4; }
     if (S.nyala > 0) S.nyala -= dt;
     // lilin
     S.lilin = clamp(S.lilin - dt * (4.2 + S.lv * 0.4), 0, 100);
@@ -82,7 +101,7 @@ window.GimArcade = function (opt) {
     if (Math.random() < dt * 0.12 && S.item.length < 3) S.item.push({j: Math.random() < 0.5 ? 'es' : 'powerbank', x: rnd(30, 450), y: rnd(90, 250), u: 8});
     S.item = S.item.filter(i => { i.u -= dt; if (dist(i, p) < 16) {
       if (i.j === 'lilin') S.lilin = 100; if (i.j === 'es') S.keluarga.forEach(k => k.heat = Math.max(0, k.heat - 25)); if (i.j === 'powerbank') S.stamina = 100;
-      S.skor += 25; return false; } return i.u > 0; });
+      S.skor += 25; S.ambil++; suara.ambil(); return false; } return i.u > 0; });
     // keluarga
     const nyala = S.nyala > 0;
     S.keluarga.forEach(k => {
@@ -95,15 +114,15 @@ window.GimArcade = function (opt) {
     S.nyamuk = S.nyamuk.filter(n => {
       const k = S.keluarga[n.tgt], vx = k.x - n.x, vy = k.y - 14 - n.y, d = Math.hypot(vx, vy) || 1;
       n.f += dt * 30; n.x += vx / d * n.v * dt + Math.sin(n.f) * 0.8; n.y += vy / d * n.v * dt + Math.cos(n.f * 1.3) * 0.8;
-      if (kipas && dist(n, p) < 30) { S.skor += Math.round(10 * S.combo); S.combo = Math.min(8, S.combo + 0.5); if (Math.random() < 0.15) { S.pesan = pilih(QUIP.nyamuk); S.pesanT = 2; } return false; }
-      if (d < 10) { k.heat = Math.min(100, k.heat + 9); S.combo = 1; if (Math.random() < 0.3) { S.pesan = pilih(QUIP.gigit); S.pesanT = 2; } return false; }
+      if (kipas && dist(n, p) < 30) { S.skor += Math.round(10 * S.combo); S.combo = Math.min(8, S.combo + 0.5); S.comboMaks = Math.max(S.comboMaks, S.combo); S.tepuk++; suara.tepuk(); if (Math.random() < 0.15) { S.pesan = pilih(QUIP.nyamuk); S.pesanT = 2; } return false; }
+      if (d < 10) { k.heat = Math.min(100, k.heat + 9); S.combo = 1; S.gigit++; suara.gigit(); if (Math.random() < 0.3) { S.pesan = pilih(QUIP.gigit); S.pesanT = 2; } return false; }
       return true;
     });
     S.skor += dt * 2;
     if (S.keluarga.some(k => k.heat >= 100)) return akhir(true);
     if (S.t >= S.durasi) {
       const bonus = Math.round(S.keluarga.reduce((a, k) => a + (100 - k.heat), 0) + S.lilin);
-      S.skor += bonus; S.fase = 'antara'; S.introT = 3.2; S.pesan = `${pilih(QUIP.menang)} Bonus +${bonus}`; S.pesanT = 3.2;
+      S.skor += bonus; suara.menang(); S.fase = 'antara'; S.introT = 3.2; S.pesan = `${pilih(QUIP.menang)} Bonus +${bonus}`; S.pesanT = 3.2;
     }
   }
   function antara(dt) {
@@ -111,8 +130,8 @@ window.GimArcade = function (opt) {
     if (S.introT <= 0) { if (S.lv + 1 < opt.events.length) level(S.lv + 1); else akhir(false); }
   }
   function akhir(kalah) {
-    S.fase = 'selesai'; cancelAnimationFrame(raf); gambar();
-    opt.onSelesai({skor: Math.round(S.skor), kalah, level: S.lv + 1, total: opt.events.length, ev: S.ev, korban: kalah ? S.keluarga.find(k => k.heat >= 100).n : null});
+    S.fase = 'selesai'; cancelAnimationFrame(raf); gambar(); if (kalah) suara.kalah(); else suara.menang();
+    opt.onSelesai({tepuk: S.tepuk, ambil: S.ambil, gigit: S.gigit, comboMaks: S.comboMaks, skor: Math.round(S.skor), kalah, level: S.lv + 1, total: opt.events.length, ev: S.ev, korban: kalah ? S.keluarga.find(k => k.heat >= 100).n : null});
   }
 
   function jam() { const ev = S.ev, x = ev.a + (ev.b - ev.a) * clamp(S.t / S.durasi, 0, 1), h = Math.floor(x), mm = Math.floor((x - h) * 60);
@@ -165,14 +184,19 @@ window.GimArcade = function (opt) {
     ctx.fillStyle = '#fff'; ctx.fillText('LILIN', 410, 11); ctx.fillStyle = '#444'; ctx.fillRect(444, 4, 32, 8); ctx.fillStyle = '#ffb13b'; ctx.fillRect(444, 4, S.lilin * 0.32, 8);
     if (S.pesanT > 0 && S.pesan) { ctx.font = '10px monospace'; const w = ctx.measureText(S.pesan).width + 12;
       ctx.fillStyle = 'rgba(0,0,0,.75)'; ctx.fillRect(W / 2 - w / 2, H - 22, w, 16); ctx.fillStyle = '#fff'; ctx.fillText(S.pesan, W / 2 - w / 2 + 6, H - 10); }
+    if (sentuh && S.fase !== 'selesai') {
+      ctx.globalAlpha = kipasSentuh !== null ? .9 : .55; ctx.fillStyle = '#f2c14e'; ctx.beginPath(); ctx.arc(TBL_KIPAS.x, TBL_KIPAS.y, TBL_KIPAS.r, 0, 7); ctx.fill();
+      ctx.globalAlpha = 1; ctx.fillStyle = '#111'; ctx.font = 'bold 10px monospace'; ctx.textAlign = 'center'; ctx.fillText('KIPAS', TBL_KIPAS.x, TBL_KIPAS.y + 4);
+      ctx.fillStyle = 'rgba(255,255,255,.75)'; ctx.beginPath(); ctx.arc(TBL_JEDA.x, TBL_JEDA.y, TBL_JEDA.r, 0, 7); ctx.fill(); ctx.fillStyle = '#111'; ctx.fillRect(TBL_JEDA.x - 4, TBL_JEDA.y - 5, 3, 10); ctx.fillRect(TBL_JEDA.x + 1, TBL_JEDA.y - 5, 3, 10); ctx.textAlign = 'left';
+    }
     if (S.fase === 'intro' || S.jeda) { ctx.fillStyle = 'rgba(0,0,0,.7)'; ctx.fillRect(0, 0, W, H); ctx.fillStyle = '#fff'; ctx.textAlign = 'center';
       ctx.font = 'bold 18px monospace'; ctx.fillText(S.jeda ? 'JEDA' : `MALAM ${S.lv + 1}`, W / 2, 110);
-      ctx.font = '11px monospace'; ctx.fillText(S.jeda ? 'Tekan P atau ketuk untuk lanjut' : `${opt.tgl(S.ev.tanggal)} · ${S.ev.mulai}-${S.ev.selesai}${S.ev.jenis === 'darurat' ? ' · DARURAT' : ''}`, W / 2, 132);
+      ctx.font = '11px monospace'; ctx.fillText(S.jeda ? (sentuh ? 'Ketuk tombol jeda untuk lanjut' : 'Tekan P atau klik untuk lanjut') : `${opt.tgl(S.ev.tanggal)} · ${S.ev.mulai}-${S.ev.selesai}${S.ev.jenis === 'darurat' ? ' · DARURAT' : ''}`, W / 2, 132);
       if (!S.jeda) ctx.fillText('Kipasi keluarga, tepuk nyamuk, jaga lilin tetap menyala.', W / 2, 152); ctx.textAlign = 'left'; }
   }
   function loop(now) {
     const dt = Math.min(0.05, (now - last) / 1000); last = now;
-    if (S.jeda && ptr) S.jeda = false;
+    if (S.jeda && ptr && !sentuh) S.jeda = false;
     update(dt); antara(dt); if (S.fase === 'selesai') return; gambar(); raf = requestAnimationFrame(loop);
   }
   if (/[?&]debug\b/.test(location.search)) window.__gim = () => S;
