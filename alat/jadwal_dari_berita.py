@@ -115,22 +115,30 @@ def urai(teks, kelompok, url):
         sebelum = re.findall(r"ULP\s+([A-Z][A-Za-z.]*(?:\s+[A-Z][a-z]+)?)", teks[max(0, mulai_p - 150): mulai_p])
         ulp_awal = ULP.get(sebelum[-1].lower().strip(" ."), "lain") if sebelum else None
         # tandai pergantian ULP dan blok waktu
-        pola = re.compile(r"(Lambung Mangkurat|Ahmad Yani|A\.\s?Yani)(?=[\s:]*(?:Banjarmasin)?[\s:]*Estimasi)"
-                          r"|(?:ULP|PLN|Kota|Kabupaten)\s+(Banjarbaru|Martapura|Gambut|Marabahan|Batulicin|Pelaihari|Rantau|Kandangan|Barabai|Amuntai|Tanjung|Kotabaru|Banjar\b)"
-                          r"|Estimasi Waktu\s*:?\s*(\d{1,2})[.:](\d{2})\s*(?:WITA)?\s*(?:s\.?\s*/?\s*d\.?|hingga|sampai|-|–)\s*(\d{1,2})[.:](\d{2})\s*(?:WITA)?\s*(?:(?:Titik\s+)?Wilayah\s*:)?", re.I)
+        # Format yang dikenali: "Lambung Mangkurat ... Estimasi Waktu: 10.00 - 13.30" dan
+        # "3. PLN ULP AHMAD YANI (BANJARMASIN) / Sesi 1 (Pukul 16.00 WITA s.d. 19.30 WITA)".
+        # "Pukul" harus berhuruf besar agar kalimat biasa ("khususnya pada pukul 18.00-21.00") tidak terbaca sebagai sesi.
+        pola = re.compile(r"(?P<ulp>Lambung Mangkurat|Ahmad Yani|A\.\s?Yani)(?=[\s:]*(?:Banjarmasin)?[\s:]*Estimasi)"
+                          r"|ULP\s+(?P<ulp2>Lambung Mangkurat|Ahmad Yani|A\.\s?Yani)\b"
+                          r"|(?:ULP|PLN|Kota|Kabupaten)\s+(?P<lain>Banjarbaru|Martapura|Gambut|Marabahan|Batulicin|Pelaihari|Rantau|Kandangan|Barabai|Amuntai|Tanjung|Kotabaru|Banjar\b)"
+                          r"|(?:Estimasi Waktu\s*:?\s*(?:Pukul\s*)?|(?:Sesi\s*\d+\s*\(\s*)?(?-i:Pukul)\s*)(?P<h1>\d{1,2})[.:](?P<m1>\d{2})\s*(?:WITA)?\s*(?:s\.?\s*/?\s*d\.?|hingga|sampai|-|–)\s*(?P<h2>\d{1,2})[.:](?P<m2>\d{2})\s*(?:WITA)?\s*\)?\s*(?:(?:Titik\s+)?Wilayah\s*:)?", re.I)
+        akhir_artikel = re.search(r"\bSumber\s*:|Berita Terkait|Rekomendasi untuk Anda", bag)
+        if akhir_artikel:  # daftar berita terkait di bawah artikel juga memuat "Pukul ..." di judulnya
+            bag = bag[:akhir_artikel.start()]
         ulp, pos, cur = ulp_awal, [], None
         for m in pola.finditer(bag):
-            if m.group(2):  # ULP lain (Banjarbaru, Gambut, ...): lewati bloknya
+            if m.group("lain"):  # ULP lain (Banjarbaru, Gambut, ...): lewati bloknya
                 ulp = "lain"
                 continue
-            if m.group(1):
-                ulp = ULP.get(m.group(1).lower().replace("  ", " "), m.group(1))
+            if m.group("ulp") or m.group("ulp2"):
+                nm = m.group("ulp") or m.group("ulp2")
+                ulp = ULP.get(re.sub(r"\s+", " ", nm.lower()), nm)
                 continue
-            pos.append((m.end(), ulp, f"{int(m.group(3)):02d}:{m.group(4)}", f"{int(m.group(5)):02d}:{m.group(6)}", m.start()))
+            pos.append((m.end(), ulp, f"{int(m.group('h1')):02d}:{m.group('m1')}", f"{int(m.group('h2')):02d}:{m.group('m2')}", m.start()))
         for i, (awal, u, mulai, selesai, _) in enumerate(pos):
             akhir = pos[i + 1][4] if i + 1 < len(pos) else len(bag)
             blok = bag[awal:akhir]
-            blok = re.split(r"\d\.\s*(?:PLN\s+)?(?:Wilayah\s+)?ULP|\b(Ahmad Yani|Lambung Mangkurat)\s*$|Baca [Jj]uga|Berita [Tt]erkait|\*?Penghentian sementara|PLN terus|PLN menyampaikan|Sumber\s*:|Artikel ini", blok)[0]
+            blok = re.split(r"\d\.\s*(?:PLN\s+)?(?:Wilayah\s+)?ULP|\b(Ahmad Yani|Lambung Mangkurat)\s*$|Baca [Jj]uga|Berita [Tt]erkait|\*?Penghentian sementara|Itulah (?:sejumlah|daftar)|PLN terus|PLN menyampaikan|Sumber\s*:|Artikel ini", blok)[0]
             if not u or u == "lain":
                 continue
             ks = [k for k in kelompok if (k.get("ulp") or "Lambung Mangkurat") == u]
