@@ -1,0 +1,28 @@
+name: Perbarui jadwal dari berita
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: perbarui-data
+  cancel-in-progress: false
+jobs:
+  jadwal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Jadwal dari berita
+        run: python alat/jadwal_dari_berita.py
+      - name: Validasi
+        run: python alat/validasi.py
+      - name: Simpan jika berubah
+        run: |
+          git config user.name "pantau-bot"
+          git config user.email "pantau-bot@users.noreply.github.com"
+          git add data/jadwal.json data/berita_diproses.json data/perlu_tinjau.json
+          git diff --cached --quiet || (git commit -m "data: jadwal dari berita" && git pull --rebase -q origin main && git push)
