@@ -47,7 +47,7 @@ function statusHariIni() {
     : n.jam < e.a ? `<em class="nanti">akan datang</em><span class="hitung">mulai dalam <b data-sampai="${A(e)}">${sisa(A(e) - now)}</b></span>` : '<em class="lewat">selesai</em>';
   const slot = e => `<div class="slot" id="slot-${esc(e.id)}"><time>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`;
   const bsk = new Date(n.iso + 'T00:00:00'); bsk.setDate(bsk.getDate() + 1); const isoB = bsk.toLocaleDateString('sv-SE');
-  const besok = label === 'Jadwal hari ini' ? D.JALL.filter(e => e.tanggal === isoB && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)) : [];
+  const besok = label === 'Jadwal hari ini' ? D.J.filter(e => e.tanggal === isoB && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)) : [];
   // slot yang sudah selesai hari ini dilipat, agar yang sedang dan akan padam langsung terlihat
   const isHariIni = label === 'Jadwal hari ini', lewat = isHariIni ? hariIni.filter(e => n.jam >= e.b) : [], aktif = isHariIni ? hariIni.filter(e => n.jam < e.b) : hariIni;
   const lanjutan = sambungan.length ? '<p>Lanjutan dari kemarin · WITA</p>' + sambungan.map(slot).join('') : '';
@@ -108,10 +108,9 @@ setInterval(() => {
 }, 60000);
 
 export function catatanPeriode() {
-  $('#f-periode').disabled = D.F.ulp !== 'semua';
   if (!D.J.length) { $('#catatan-periode').textContent = ''; return; }
-  $('#catatan-periode').textContent = D.F.ulp === 'semua' && D.F.periode === 'bersama'
-    ? `Dibandingkan pada periode yang sama untuk semua ULP: ${tgl(awalBersama())} s.d. ${tgl(D.J[D.J.length - 1].tanggal)}. Data ULP Lambung Mangkurat sebelum tanggal itu tidak dihitung agar perbandingan adil.`
+  $('#catatan-periode').textContent = D.F.periode === 'bersama'
+    ? `Dibandingkan pada periode yang sama untuk semua ULP: ${tgl(awalBersama())} s.d. ${tgl(D.J[D.J.length - 1].tanggal)}. Pilih Seluruh data untuk menyertakan catatan yang lebih lama.`
     : `Periode data: ${tgl(D.J[0].tanggal)} s.d. ${tgl(D.J[D.J.length - 1].tanggal)}.`;
 }
 export function mulai() {

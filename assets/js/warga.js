@@ -7,8 +7,14 @@ function warga() {
   if (!url || !/^https:\/\/script\.google\.com\//.test(url)) return;   // fitur mati bila belum dipasang
   $('#warga').hidden = false;
   const sel = $('#w-kel');
-  sel.innerHTML = D.KALL.filter(g => D.JALL.some(e => e.kelompok.includes(g.kode))).map(g => `<option value="${esc(g.kode)}">${esc(g.kode)} · ${esc(nama(g.kode))}</option>`).join('');
-  if (store.get('kel')) sel.value = store.get('kel');
+  const pilihan = () => {
+    const lama = sel.value || store.get('kel');
+    sel.innerHTML = D.K.filter(g => D.J.some(e => e.kelompok.includes(g.kode))).map(g => `<option value="${esc(g.kode)}">${esc(g.kode)} · ${esc(nama(g.kode))}</option>`).join('');
+    if ([...sel.options].some(o=>o.value===lama)) sel.value = lama;
+    wargaRingkas();
+  };
+  pilihan();
+  pada('render', pilihan);
   let dev = store.get('perangkat'); if (!dev) { dev = Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join(''); store.set('perangkat', dev); }
   $('#form-warga').addEventListener('submit', async ev => {
     ev.preventDefault();
@@ -29,14 +35,16 @@ function warga() {
 function wargaRingkas() {
   // per kelompok, 6 jam terakhir: berapa perangkat berbeda melapor padam, dan apakah ada jadwal yang menaunginya
   const batas = Date.now() - 6 * 3600e3, per = {};
-  WARGA.filter(x => Date.parse(x.w) >= batas && /^(?:[A-M]|Y[1-9])$/.test(x.k)).sort((a, b) => a.w.localeCompare(b.w)).forEach(x => {
+  WARGA.filter(x => D.ST[x.k] && Date.parse(x.w) >= batas && /^(?:[A-M]|Y[1-9])$/.test(x.k)).sort((a, b) => a.w.localeCompare(b.w)).forEach(x => {
     const p = per[x.k] ||= {padam: new Set(), nyala: new Set(), akhir: x.w, akhirS: x.s};
     p[x.s === 'nyala' ? 'nyala' : 'padam'].add(x.d); p.akhir = x.w; p.akhirS = x.s;
   });
-  const terjadwal = (kd, iso) => { const t = new Date(iso), d = t.toLocaleDateString('sv-SE'), j = t.getHours() + t.getMinutes() / 60;
-    return D.JALL.some(e => e.tanggal === d && e.kelompok.includes(kd) && j >= e.a - 0.5 && j <= e.b + 0.5); };
+  const terjadwal = (kd, iso) => D.J.some(e => {
+    const jam = (Date.parse(iso) - Date.parse(e.tanggal+'T00:00:00+08:00')) / 36e5;
+    return e.kelompok.includes(kd) && jam >= e.a - 0.5 && jam <= e.b + 0.5;
+  });
   const baris = Object.entries(per).filter(([, p]) => p.padam.size).sort((a, b) => b[1].padam.size - a[1].padam.size).map(([kd, p]) => {
-    const jam = new Date(p.akhir).toLocaleTimeString('id-ID', {hour: '2-digit', minute: '2-digit'}).replace(':', '.');
+    const jam = new Date(p.akhir).toLocaleTimeString('id-ID', {hour: '2-digit', minute: '2-digit', timeZone:'Asia/Makassar'}).replace(':', '.');
     const luar = !terjadwal(kd, p.akhir);
     return `<li><div><b>${esc(kd)}</b> · ${esc(nama(kd))}</div><span>${p.padam.size} perangkat melapor padam${p.nyala.size ? `, ${p.nyala.size} melapor sudah menyala` : ''} · terakhir ${esc(jam)}</span>${luar ? '<em class="luar">di luar jadwal</em>' : '<em>sesuai jadwal</em>'}</li>`;
   });

@@ -24,8 +24,8 @@ function tulisLaporan() {
     ? `Wilayah Saya Padam ${s.n} Kali${pct === 100 ? ' dan Semuanya di Malam Hari' : `, ${pct}% di Malam Hari`}, Sementara ${pendek(ringan).replace(' / ', ' dan ')} Hanya ${fmt(U.S[ringan].tot)} Jam. Giliran Pemadaman PLN ULP ${ulp} Timpang dan Pengaduan Diabaikan`
     : `Pemadaman Bergilir PLN ULP ${ulp} Timpang, Terpusat pada Jam Malam, dan Pengaduan Pelanggan Tak Ditanggapi`;
   const P = [];  // paragraf isi
-  P.push(`Saya merekap seluruh pengumuman resmi PLN ULP ${ulp} di saluran WhatsApp-nya, dilengkapi pemberitaan media lokal yang menyalin pengumuman tersebut, untuk periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026. Berikut hasil rekapitulasinya.`);
-  P.push(`Wilayah saya mengalami pemadaman ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00-24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00-24.00` : 'tidak satu pun pada pukul 18.00-24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}-${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
+  P.push(`Saya menggunakan jadwal ULP ${ulp} yang terkumpul dari pengumuman PLN dan pemberitaan media untuk periode ${tl(U.awal)} ${U.awal.slice(0,4)} sampai ${tl(U.akhir)} ${U.akhir.slice(0,4)}. Durasi berikut merupakan estimasi berdasarkan jadwal yang tersedia.`);
+  P.push(`Wilayah saya tercatat dalam jadwal pemadaman sebanyak ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00-24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00-24.00` : 'tidak satu pun pada pukul 18.00-24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}-${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
   const tambahan = [];
   if (terlama && s.n > 1) tambahan.push(`pemadaman terlama selama ${fmt(terlama.dur)} jam (${tl(terlama.tanggal)})`);
   if (beruntun.length) tambahan.push(`pemadaman lebih dari sekali dalam sehari pada ${beruntun.join(', ')}`);
@@ -68,7 +68,7 @@ function tulisLaporan() {
   const NAMA = v('#f-nama') || '[nama]', tipe = v('#f-tipe') || 'awal', tiket = v('#f-tiket') || '[nomor tiket]';
   const tglAwal = v('#f-tgl-awal') ? tl(v('#f-tgl-awal')) + ' ' + v('#f-tgl-awal').slice(0, 4) : '[tanggal laporan awal]';
   const identitas = `Saya ${NAMA}, pelanggan ${v('#f-jenis')} PLN${v('#f-id') ? ` dengan ID pelanggan ${v('#f-id')}` : ''}, beralamat di ${v('#f-alamat') || '[alamat]'}, Banjarmasin.`;
-  const fakta = `Berdasarkan pengumuman resmi PLN ULP ${ulp} periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026, wilayah saya dipadamkan ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'seluruhnya' : pct + '%'}${s.mal ? '' : ' tidak satu pun'} pada pukul 18.00-24.00${ringan && ringan !== kd ? `, sementara ${nw(ringan)} hanya padam ${U.S[ringan].n} kali selama ${fmt(U.S[ringan].tot)} jam` : ''}.${tanpaMalam.length ? ` Sebanyak ${tanpaMalam.length} dari ${n} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00.` : ''}${GX.length > 1 ? ` Indeks Gini jam padam (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah) tercatat ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}.` : ''} Kriteria pembagian ini tidak pernah diumumkan.`;
+  const fakta = `Berdasarkan jadwal ULP ${ulp} yang terkumpul untuk periode ${tl(U.awal)} ${U.awal.slice(0,4)} sampai ${tl(U.akhir)} ${U.akhir.slice(0,4)}, wilayah saya dijadwalkan padam ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'seluruhnya' : pct + '%'}${s.mal ? '' : ' tidak satu pun'} pada pukul 18.00-24.00${ringan && ringan !== kd ? `, sementara ${nw(ringan)} hanya padam ${U.S[ringan].n} kali selama ${fmt(U.S[ringan].tot)} jam` : ''}.${tanpaMalam.length ? ` Sebanyak ${tanpaMalam.length} dari ${n} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00.` : ''}${GX.length > 1 ? ` Indeks Gini jam padam (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah) tercatat ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}.` : ''} Kriteria pembagian ini tidak pernah diumumkan.`;
   const lampiran = `${situs}?kel=${encodeURIComponent(kd)}`;
   const tutup = `Hormat saya,\n${NAMA}${v('#f-kontak') ? '\n' + v('#f-kontak') : ''}`;
   const TEKS = {
@@ -185,6 +185,7 @@ function isiPilihanLapor() {
   sel.innerHTML = ks.map(kd => `<option value="${esc(kd)}">${esc(kd)} · [${esc(SINGKAT[ulpDari(kd)] || '')}] ${esc(nama(kd))}</option>`).join('');
   if (!ks.length) { $('#teks-lapor').textContent = ''; $('#hitung-lapor').textContent = 'Tidak ada sesi dalam filter.'; return; }
   if (k && ks.includes(k)) sel.value = k;
+  else if (k) $('#status-salin').textContent = 'Wilayah sebelumnya di luar filter. Periksa kembali pilihan wilayah sebelum menyalin.';
   tulisLaporan();
 }
 

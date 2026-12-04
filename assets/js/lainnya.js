@@ -52,7 +52,7 @@ function berita(br) {
 }
 
 export async function mulai() {
-  poster(); posterRender(); pada('render', posterRender);
+  poster(); posterRender(); pada('render', () => { posterRender(); gangguanRender(); });
   getJSON('data/arsip.json').then(a => { ARSIP = a.arsip || {}; posterRender(); }).catch(() => {});
   $('#csv').addEventListener('click', () => unduh('jadwal-pemadaman-up3-banjarmasin.csv',
     'ulp,tanggal,mulai,selesai,durasi_jam,jam_malam,kelompok,nama_kelompok,alasan\n' + D.J.flatMap(e => e.kelompok.map(kd =>

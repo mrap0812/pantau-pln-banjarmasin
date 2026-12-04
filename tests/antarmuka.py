@@ -4,7 +4,7 @@ import json
 import threading
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -21,11 +21,11 @@ with sync_playwright() as pw:
         page = browser.new_page(viewport={'width':width,'height':850}, service_workers='block', timezone_id='America/New_York')
         page.set_default_timeout(12000)
         errors = []
-        page.on('pageerror',lambda e:errors.append(str(e)))
+        page.on('pageerror',lambda e:(print('Browser:',e),errors.append(str(e))))
         page.on('console',lambda m: errors.append(m.text) if m.type=='error' and 'Failed to load resource' not in m.text else None)
         page.route('https://**/*',lambda r:r.abort())
         page.goto(base)
-        page.wait_for_function("document.querySelector('#cakupan').textContent.includes('sesi')")
+        expect(page.locator('#cakupan')).to_contain_text('sesi')
         page.select_option('#f-periode','semua')
         page.fill('#q-cepat','Sultan Adam')
         page.press('#q-cepat','Enter')
@@ -46,12 +46,12 @@ with sync_playwright() as pw:
         page.route('**/data/sinkron.json',lambda r:r.fulfill(json=status))
         page.route('**/data/jadwal.json',lambda r:r.fulfill(body=payload,content_type='application/json'))
         page.click('#muat-ulang')
-        page.wait_for_function(f"document.querySelector('#cakupan').textContent.includes('{jumlah+1} sesi')")
+        expect(page.locator('#cakupan')).to_contain_text(f'{jumlah+1} sesi')
         assert page.input_value('#f-nama')=='Uji sinkron'
         assert 'Uji sinkron' in page.inner_text('#teks-lapor')
         status['hash']['jadwal']='0'*64
         page.click('#muat-ulang')
-        page.wait_for_function("document.querySelector('#sumber-data').textContent.includes('tertunda')")
+        expect(page.locator('#sumber-data')).to_contain_text('tertunda')
         assert f'{jumlah+1} sesi' in page.inner_text('#cakupan')
         assert not errors, errors
         print('Enam tab, filter, pembaruan dan penolakan versi campur lulus',width)

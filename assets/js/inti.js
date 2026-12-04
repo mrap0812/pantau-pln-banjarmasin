@@ -20,11 +20,12 @@ const getJSON = u => fetch(u, {cache:'no-cache'}).then(r => { if (!r.ok) throw n
 const ULPS = () => [...new Set(D.JALL.map(e => e.ulp))];
 const awalBersama = () => ULPS().map(u => D.JALL.find(e => e.ulp === u).tanggal).sort().pop();
 function hitung() {
-  const dari = D.F.periode === 'bersama' && D.F.ulp === 'semua' ? awalBersama() : '';
+  const dari = D.F.periode === 'bersama' ? awalBersama() : '';
   D.J = D.JALL.filter(e => (D.F.ulp === 'semua' || e.ulp === D.F.ulp) && e.tanggal >= dari);
   const cakupan = $('#cakupan');
   if (cakupan) cakupan.textContent = (D.F.ulp === 'semua' ? 'Semua ULP' : 'ULP '+D.F.ulp) +
     (D.J.length ? ' · '+tgl(D.J[0].tanggal)+' – '+tgl(D.J.at(-1).tanggal)+' · '+D.J.length+' sesi dalam filter' : ' · Belum ada sesi');
+  D.GANGGUAN = (D.semuaGangguan || []).filter(e => (D.F.ulp === 'semua' || e.ulp === D.F.ulp) && e.tanggal >= dari);
   D.K = D.KALL.filter(g => D.F.ulp === 'semua' || (g.ulp || 'Lambung Mangkurat') === D.F.ulp);
   D.ST = {}; D.K.forEach(g => D.ST[g.kode] = {n:0, tot:0, mal:0, ev:[]});
   D.J.forEach(e => e.kelompok.forEach(kd => { const s = D.ST[kd]; if (!s) return; s.n++; s.tot += e.dur; s.mal += e.mal; s.ev.push(e); }));

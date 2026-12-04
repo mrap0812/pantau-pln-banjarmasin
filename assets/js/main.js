@@ -1,4 +1,4 @@
-import {D, $, getJSON, jam, hitung, render, siarkan, esc, amanUrl, tgl, ULPS} from './inti.js';
+import {D, $, getJSON, jam, hitung, render, siarkan, esc, amanUrl, tgl} from './inti.js';
 import * as beranda from './beranda.js';
 import * as cari from './cari.js';
 import {mulaiNavigasi, siapNavigasi} from './navigasi.js';
@@ -26,14 +26,15 @@ function kondisi() {
   const s = D.sinkron, offline = !navigator.onLine || salinan;
   const lambat = !s?.diperiksa || Date.now() - Date.parse(s.diperiksa) > 2 * 36e5;
   const lama = !paket?.jadwal.diperbarui || Date.now() - Date.parse(paket.jadwal.diperbarui) > 48 * 36e5;
-  const masalah = gagal || offline || lambat || lama || s?.gagal?.length || s?.selisih?.length ||
+  const belum = Object.values(s?.artikel || {}).filter(x => x === 'Tanggal belum ada di jadwal').length;
+  const masalah = belum || gagal || offline || lambat || lama || s?.gagal?.length || s?.selisih?.length ||
     Object.values(s?.akses || {}).some(x => x.gagal);
   $('.kondisi').classList.toggle('waspada', !!masalah);
   $('#sumber-data').textContent = !aktif ? 'Data belum tersedia' : offline ? 'Salinan tersimpan atau koneksi terputus' :
     gagal ? 'Pembaruan tertunda' : lambat ? 'Pemeriksaan sumber belum mutakhir' :
     lama ? 'Jadwal belum diperbarui selama 48 jam' : 'Jadwal Banjarmasin · WITA';
   $('#usia-data').textContent = aktif ? 'Jadwal diperbarui ' + jamLokal(paket.jadwal.diperbarui) +
-    '. Waktu padam dan menyala adalah perkiraan.' : 'Periksa koneksi lalu coba lagi.';
+    '. Waktu padam dan menyala adalah perkiraan.' + (belum ? ' Ada '+belum+' berita dengan tanggal yang belum tercatat. Lihat pantauan sumber.' : '') : 'Periksa koneksi lalu coba lagi.';
   $('#muat-ulang').textContent = sibuk ? 'Memeriksa…' : gagal ? 'Coba lagi' : 'Perbarui';
   $('#muat-ulang').disabled = sibuk;
 }
@@ -83,7 +84,7 @@ function terapkan(next) {
   if (jadwalBerubah) {
     D.JALL = semua;
     D.KALL = [...grup.values()];
-    D.GANGGUAN = j.gangguan || [];
+    D.semuaGangguan = j.gangguan || [];
     $('#diperbarui').textContent = 'Data diperbarui ' + jamLokal(j.diperbarui) + ' · ' + j.unit;
     if (!aktif) {
       beranda.mulai();
@@ -98,6 +99,11 @@ function terapkan(next) {
   siarkan('sumber');
 }
 
+// Simpan satu paket publik utuh agar pergantian deployment tidak mencampur versi saat offline.
+async function simpanPaket(data) {
+  const cache = await caches.open('pantau-salinan-utuh');
+  await cache.put('data/salinan-utuh',new Response(JSON.stringify(data)));
+}
 async function periksa(paksa = false) {
   if (sibuk || (!paksa && document.hidden)) return;
   sibuk = true;
@@ -118,12 +124,22 @@ async function periksa(paksa = false) {
         });
     }));
     if (berikut.berita === null && s) berikut.sinkron = null;
-    if (!aktif || !s || !berikut.sinkron || JSON.stringify(s)!==JSON.stringify(paket.sinkron)) terapkan(berikut);
+    if (!aktif || !s || !berikut.sinkron || JSON.stringify(s)!==JSON.stringify(paket.sinkron)) {
+      terapkan(berikut);
+      if (berikut.sinkron && !keadaan.salinan) simpanPaket(berikut).catch(()=>{});
+    }
     salinan = keadaan.salinan;
     gagal = !berikut.berita;
   } catch (err) {
     gagal = true;
     console.warn('Pembaruan tertunda',err);
+    if (!aktif) {
+      try {
+        const cache = await caches.open('pantau-salinan-utuh');
+        const lama = await cache.match('data/salinan-utuh');
+        if (lama) { salinan = true; terapkan(await lama.json()); }
+      } catch { /* Belum ada salinan utuh. */ }
+    }
     if (!aktif) $('#judul-temuan').textContent = 'Jadwal belum dapat dimuat. Silakan coba lagi.';
   } finally {
     sibuk = false;
