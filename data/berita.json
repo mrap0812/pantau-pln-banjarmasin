@@ -1,8 +1,7 @@
 {
- "diperbarui": "2026-12-04T16:20:01.922027+00:00",
+ "diperbarui": "2026-12-04T18:49:40.759835+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -794,7 +793,7 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 15 November 2026, Kantor OJK Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzBQdk9iMm1fNFFqQ09NOFp3eVI1R1FwQmdQV1ZuQWJwUUFEMnNRTEtjSTh5WmpnOXdZSk9QNHlLeUhhaG1aQnZhOHdIaVBHR0x1bHRhcEtJSDFWVll5ajNDY2EwckNsamJmQ3JhVVIwVG5qcV9mZ3FURFRTU3FydTB6R3FqRE13T29YYmF0TWxabG1tVWF1b3VYVDlpaFMyRk5jcy1TbG80RlRIbHcyVEZ1ak5PTEdlUVV1MnpibjY5cGVySTRv",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-11-15T13:23:27+00:00",
+   "terbit": "2026-11-15T08:00:00+00:00",
    "ringkas": ""
   },
   {

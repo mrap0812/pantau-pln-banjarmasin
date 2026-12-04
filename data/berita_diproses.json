@@ -26,16 +26,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1386135/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-2-desember-2026-perhatikan-durasi-waktu": "2026-12-02T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": "2026-12-03T10:59+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": "2026-12-03T14:42+08:00",
- "https://poroskalimantan.com/dprd-kapuas-soroti-pemadaman-listrik-bergilir-pln-diminta-terbuka-kepada-masyarakat/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "e3c24e576343e48a142fefd4bb96370ab687451c97c9185917aec0561bef2c2a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:07 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386386/pemadaman-listrik-di-kalsel-teng-digugat-ke-ptun-banjarmasin-putus-perkara-17-desember": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "3152ad8624043f835953f5c1509ee629f11a453fd3737871b0bb1d899d1a584e",
@@ -377,7 +367,7 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
+   "If-Modified-Since": "Fri, 04 Dec 2026 17:35:36 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -558,10 +548,7 @@
   "sha": "057593afdd13b785c5ce5ec4b28f351b2e46c04f02e87962af0edb6c60affcea",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15b9f-661d009835328\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:20 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
@@ -729,6 +716,46 @@
   "http": {
    "If-Modified-Since": "Fri, 04 Dec 2026 17:06:04 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "89a509be709a63227ff3b1d80b5691a31df4264e9d6b9f4b931ba37e5d1e8589",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "341191ce5da376f3f3405ecfd44caac9c8de8925fa78d8a25e44789b7c1b9bcf",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "c5770fe65883613537412fe7463646a05b9e9820106e4fb8a0d73df94fb39a65",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "222ac34a357813cda5608081a27af3781343b64e0de6f7a3afa09cd9617d2a4c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/dprd-kapuas-soroti-pemadaman-listrik-bergilir-pln-diminta-terbuka-kepada-masyarakat/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
