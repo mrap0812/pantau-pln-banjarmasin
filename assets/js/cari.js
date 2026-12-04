@@ -33,6 +33,8 @@ export function kartu(kd, kel) {
   const s = {n: ev.length, tot: ev.reduce((a, e) => a + e.dur, 0), mal: ev.reduce((a, e) => a + e.mal, 0), ev};
   return `<article class="kartu"><h2 class="h3">${esc(kd)} · ${esc(g.nama)}</h2><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}${ev.length ? ` · dalam filter sejak ${esc(tgl(ev[0].tanggal))}` : ''}</p>
   <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
+  ${(D.sinkron?.sebagian || []).filter(x=>x.kelompok===kd).slice(0,3).map(x=>
+    `<p><b>Perlu konfirmasi wilayah</b> · ${esc(x.tanggal)} ${esc(x.jam)} WITA. ${esc(x.rincian)}. <a href="${esc(amanUrl(x.url))}" target="_blank" rel="noopener noreferrer">Periksa berita</a></p>`).join('')}
   ${pola(s.ev)}
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
   <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${!e.poster && e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>

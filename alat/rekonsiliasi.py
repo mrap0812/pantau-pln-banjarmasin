@@ -80,7 +80,15 @@ def cocok(rows, proses, berita, hari, antre):
         kosong = sorted(set(ulp) - per_hari.get(t,set()))
         if kosong:
             celah.append(dict(tanggal=t, ulp=kosong))
-    return dict(artikel=artikel, selisih=selisih, celah=celah, antre=len(antre))
+    sebagian = []
+    for b in antre:
+        m = re.match(r'Sebagian ([A-Z]+\d*) \(', b.get('teks_tak_dikenal',''))
+        if not m:
+            continue
+        sebagian.append(dict(kelompok=m[1], tanggal=b['tanggal'], jam=b['mulai']+'–'+b['selesai'],
+                             rincian=b['teks_tak_dikenal'], url=b['sumber_url']))
+    return dict(artikel=artikel, selisih=selisih, celah=celah, antre=len(antre),
+                sebagian=sorted(sebagian,key=lambda x:x['tanggal'],reverse=True))
 
 
 def simpan(akses=None):

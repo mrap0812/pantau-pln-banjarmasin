@@ -43,3 +43,11 @@ class Sinkron(unittest.TestCase):
             self.assertIn('lanjutan',isi)
             self.assertNotIn('Berita Sebelumnya',isi)
             get.assert_called_once_with(dasar+'?page=2',jb.UA)
+
+    def test_sebagian_tidak_menambah_statistik(self):
+        grup = [{'kode':'A','teks':'Meranti, Perdagangan, Simpang Gusti, Mawar, Melati, Anggrek'}]
+        teks = 'Selasa (1/12/2026) Pukul 16.00 sampai 19.30 Meranti, Perdagangan, Simpang Gusti'
+        sesi, antre = jb.wilayah_tanpa_label(teks, grup, URL)
+        self.assertFalse(sesi)
+        r = cocok([],{},[],HARI,antre)
+        self.assertEqual(r['sebagian'][0]['kelompok'],'A')
