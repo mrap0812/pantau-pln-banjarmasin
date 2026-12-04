@@ -8,24 +8,30 @@ const median = a => { const s = [...a].sort((x, y) => x - y), n = s.length; retu
 const persen = s => s.tot ? Math.round(s.mal / s.tot * 100) : 0;
 function bars() {
   const f = URUT[urutBar], ks = urut().sort((a, b) => f(D.ST[b]) - f(D.ST[a]) || D.ST[b].tot - D.ST[a].tot);
-  const m = Math.max(1, ...ks.map(k => D.ST[k].tot)), saya = store.get('kel'), med = median(ks.map(k => D.ST[k].tot));
+  const saya = store.get('kel'), med = median(ks.map(k => D.ST[k].tot));
+  const nilai = ks.map(k => f(D.ST[k])), tengah = median(nilai);
+  const skala = urutBar === 'pct' ? 1 : Math.max(...nilai, 1);
+  const satuan = x => urutBar === 'pct' ? fmt(x * 100) + '%' : fmt(x) + (urutBar === 'n' ? ' sesi' : ' jam');
+  const atas = ks.filter(k => f(D.ST[k]) === nilai[0]);
+  $('#baca-bar').textContent = ks.length ? 'Tertinggi ' + satuan(nilai[0]) + ' (' + atas.join(', ') +
+    '). Median ' + satuan(tengah) + ' dari ' + ks.length + ' kelompok. ' +
+    (urutBar === 'pct' ? 'Persentase menunjukkan bagian durasi malam dari seluruh jam tiap kelompok.' : '') : 'Belum ada kelompok untuk dibandingkan.';
   const nilaiV = s => urutBar === 'mal' ? `${fmt(s.mal)} j malam` : urutBar === 'pct' ? `${persen(s)}% malam` : urutBar === 'n' ? `${s.n}× padam` : `${s.n}× · ${fmt(s.tot)} j`;
   document.querySelectorAll('#urut-bar button').forEach(b => { b.classList.toggle('on', b.dataset.u === urutBar); b.setAttribute('aria-pressed', b.dataset.u === urutBar); });
   $('#bars').innerHTML = ks.map((kd, i) => { const s = D.ST[kd];
     const tip = `${kd} · ${nama(kd)}: ${s.n}× padam, ${fmt(s.tot)} jam (${fmt(s.mal)} jam malam, ${persen(s)}%)${s.n ? `, rata-rata ${fmt(s.tot / s.n)} jam sekali padam` : ''}`;
     return `<div class="bar ${kd === saya ? 'saya' : ''}" style="--i:${Math.min(i, 14)}" data-tip="${esc(tip)}"><span class="lbl">${esc(kd)} · ${esc(tagULP(kd) + nama(kd))}</span>
-    <span class="trk"><span class="d" style="width:${(s.tot - s.mal) / m * 100}%"></span><span class="n" style="width:${s.mal / m * 100}%"></span><i class="med" style="left:${med / m * 100}%"></i></span>
+    <span class="trk"><span class="d" style="width:${(urutBar === "tot" ? s.tot - s.mal : 0) / skala * 100}%"></span><span class="n" style="width:${(urutBar === "tot" ? s.mal : f(s)) / skala * 100}%"></span><i class="med" style="left:${tengah / skala * 100}%"></i></span>
     <span class="v">${nilaiV(s)}</span></div>`; }).join('')
-    + `<p class="muted"><span style="color:var(--red)">■</span> malam (18.00-24.00) · <span style="color:var(--day)">■</span> siang/sore · <span class="med-leg"></span> median ${fmt(med)} jam · ketuk batang untuk rinciannya</p>`;
+    + `<p class="muted">${urutBar === 'tot' ? '<span style="color:var(--red)">■</span> malam · <span style="color:var(--day)">■</span> siang/sore · ' : ''}<span class="med-leg"></span> median ${satuan(tengah)} · pilih batang untuk rincian</p>`;
   pasangTip($('#bars'));
   // wilayah saya dibanding kelompok lain
   const b = $('#saya-banding'), s = D.ST[saya];
-  b.hidden = !s;
-  if (s) {
-    const rank = ks.indexOf(saya) + 1, malamUrut = [...ks].sort((a, c) => D.ST[c].mal - D.ST[a].mal).indexOf(saya) + 1;
+  b.hidden = !s?.n;
+  if (s?.n) {
+    const malamUrut = ks.filter(k => D.ST[k].mal > s.mal).length + 1;
     b.innerHTML = `<p class="kicker">Wilayah saya: ${esc(saya)} · ${esc(nama(saya))}</p><p><b>${fmt(s.tot)} jam</b> padam dalam ${s.n} kali, <b>${persen(s)}%</b> di jam malam. `
-      + `Itu <b>${med ? fmt(s.tot / med) + '×' : '-'}</b> median semua kelompok, peringkat <b>${[...ks].sort((a, c) => D.ST[c].tot - D.ST[a].tot).indexOf(saya) + 1}</b> dari ${ks.length} untuk total jam dan <b>${malamUrut}</b> untuk jam malam.</p>`;
-    void rank;
+      + `Itu <b>${med ? fmt(s.tot / med) + '×' : '-'}</b> median semua kelompok, peringkat <b>${ks.filter(k => D.ST[k].tot > s.tot).length + 1}</b> dari ${ks.length} untuk total jam dan <b>${malamUrut}</b> untuk jam malam.</p>`;
   }
 }
 

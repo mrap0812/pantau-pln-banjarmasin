@@ -18,17 +18,17 @@ export function hero() {
   const ks = urut();
   if (!D.J.length || !ks.length) { $('#judul-temuan').textContent = 'Belum ada jadwal pada pilihan ini.'; $('#lede').textContent = ''; $('#kpi').innerHTML = ''; $('#hari-ini').innerHTML = ''; return; }
   const berat = ks.slice().sort((a, b) => D.ST[b].mal - D.ST[a].mal || D.ST[b].tot - D.ST[a].tot)[0];
-  const ringan = ks.slice().sort((a, b) => D.ST[a].tot - D.ST[b].tot)[0];
-  const sb = D.ST[berat], sr = D.ST[ringan];
+  const total = ks.map(k => D.ST[k].tot), minimum = Math.min(...total);
+  const sb = D.ST[berat];
   const totJam = D.J.reduce((s, e) => s + e.dur * e.kelompok.length, 0), totMal = D.J.reduce((s, e) => s + e.mal * e.kelompok.length, 0);
-  const tanpaMalam = ks.filter(kd => D.ST[kd].mal === 0).length;
-  $('#judul-temuan').textContent = `${namaKalimat(berat)}: ${sb.n} kali padam, ${Math.round(sb.mal / sb.tot * 100)}% di malam hari`;
-  $('#lede').textContent = `Sementara ${namaKalimat(ringan)} hanya ${sr.n} kali (${fmt(sr.tot)} jam). ${tanpaMalam} dari ${ks.length} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00, padahal 18.00-21.00 adalah jam yang paling dibutuhkan rumah tangga.`;
+
+  $('#judul-temuan').textContent = 'Jadwal pemadaman Banjarmasin';
+  $('#lede').textContent = sb.mal ? `Dalam periode pilihan, ${namaKalimat(berat)} mencatat ${fmt(sb.mal)} jam terjadwal pada malam hari, tertinggi di antara ${ks.length} kelompok. Durasi aktual bisa berbeda.` : 'Belum ada sesi malam dalam periode pilihan.';
   const hari = new Set(D.J.map(e => e.tanggal)).size;
   $('#kpi').innerHTML = [
-    [D.J.length, `pengumuman padam dalam ${hari} hari`],
+    [D.J.length, `sesi tercatat pada ${hari} hari`],
     [fmt(totJam / ks.length), 'jam padam rata-rata per wilayah'],
-    [`${fmt(sb.tot / sr.tot)}×`, 'wilayah terberat dibanding teringan', 1],
+    [minimum ? `${fmt(Math.max(...total) / minimum)}×` : '—', 'rasio total jam tertinggi terhadap terendah', 1],
     [`${Math.round(totMal / totJam * 100)}%`, 'jam padam terjadi malam hari (18.00-24.00)', 1]
   ].map(([v, t, m]) => `<div class="${m ? 'merah' : ''}"><b data-naik>${esc(v)}</b><span>${esc(t)}</span></div>`).join('');
   hitungNaik($('#kpi'));
@@ -52,7 +52,7 @@ function statusHariIni() {
   const isHariIni = label === 'Jadwal hari ini', lewat = isHariIni ? hariIni.filter(e => n.jam >= e.b) : [], aktif = isHariIni ? hariIni.filter(e => n.jam < e.b) : hariIni;
   const lanjutan = sambungan.length ? '<p>Lanjutan dari kemarin · WITA</p>' + sambungan.map(slot).join('') : '';
   const terbuka = $('#hari-ini .lewat-lipat')?.open;
-  $('#hari-ini').innerHTML = `<h2 class="h3">${esc(label)}</h2>` + lanjutan + (hariIni.length ? garisWaktu(hariIni, isHariIni ? n.iso : null) : "") + (aktif.length ? aktif.map(slot).join('') : sambungan.length ? '' : '<p class="muted">Semua jadwal hari ini sudah selesai.</p>')
+  $('#hari-ini').innerHTML = `<h2 class="h3">${esc(label)} · WITA</h2>` + lanjutan + (hariIni.length ? garisWaktu(hariIni, isHariIni ? n.iso : null) : "") + (aktif.length ? aktif.map(slot).join('') : sambungan.length ? '' : '<p class="muted">Semua rentang waktu yang diumumkan hari ini telah lewat.</p>')
     + (lewat.length ? `<details class="lewat-lipat"><summary>${lewat.length} jadwal hari ini sudah selesai</summary>${lewat.map(slot).join('')}</details>` : '') + (besok.length ? `<h2 class="h3 besok">Besok, ${esc(tgl(isoB))}</h2>` + besok.map(slot).join('') : '');
   if (terbuka && lewat.length) $('#hari-ini .lewat-lipat').open = true;
   wilayahSaya();

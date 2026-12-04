@@ -32,12 +32,12 @@ export function kartu(kd, kel) {
   const ev = D.J.filter(e => e.kelompok.includes(kd)), g = D.K.find(x => x.kode === kd);
   const s = {n: ev.length, tot: ev.reduce((a, e) => a + e.dur, 0), mal: ev.reduce((a, e) => a + e.mal, 0), ev};
   return `<article class="kartu"><h2 class="h3">${esc(kd)} · ${esc(g.nama)}</h2><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}${ev.length ? ` · dalam filter sejak ${esc(tgl(ev[0].tanggal))}` : ''}</p>
-  <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
+  <div class="angka"><span><b>${s.n}×</b> sesi</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
   ${(D.sinkron?.sebagian || []).filter(x=>x.kelompok===kd).slice(0,3).map(x=>
     `<p><b>Perlu konfirmasi wilayah</b> · ${esc(x.tanggal)} ${esc(x.jam)} WITA. ${esc(x.rincian)}. <a href="${esc(amanUrl(x.url))}" target="_blank" rel="noopener noreferrer">Periksa berita</a></p>`).join('')}
   ${pola(s.ev)}
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
-  <ul class="daftar">${s.ev.map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${e.poster ? ` · <a href="${esc(amanUrl(e.poster))}" rel="noopener noreferrer" target="_blank">poster PLN</a>` : ''}${e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
+  <p class="muted">Jadwal terbaru di atas · estimasi WITA</p><ul class="daftar">${[...s.ev].reverse().map(e => `<li class="${e.mal ? 'm' : ''}">${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}${e.jenis === 'darurat' ? ' · padam darurat' : ''}${e.poster ? ` · <a href="${esc(amanUrl(e.poster))}" rel="noopener noreferrer" target="_blank">poster PLN</a>` : ''}${e.sumber_url ? ` · <a href="${esc(amanUrl(e.sumber_url))}" rel="noopener noreferrer" target="_blank">sumber berita</a>` : ''}</li>`).join('')}</ul>
   <p><a class="btn ghost" href="#lapor" data-pilih="${esc(kd)}">Buat laporan untuk wilayah ini</a><button type="button" class="ghost bagikan" data-simpan="${esc(kd)}">${store.get('kel') === kd ? 'Wilayah saya ✓' : 'Jadikan wilayah saya'}</button><button type="button" class="ghost bagikan" data-bagi="${esc(kd)}">Bagikan</button><button type="button" class="ghost bagikan" data-peta="${esc(kd)}">Lihat di peta</button><button type="button" class="ghost bagikan" data-gambar="${esc(kd)}">Gambar untuk dibagikan</button></p></article>`;
 }
 
@@ -73,11 +73,11 @@ function cari() {
     }
     const idx = indeksCari();
     const kata = t.split(' ');
-    let hit = kodeQ ? idx.filter(x => x.g.kode.toLowerCase() === kodeQ[1].toLowerCase()) : idx.filter(x => kata.every(w => x.hay.includes(w))), kira = false;
+    let hit = kodeQ ? idx.filter(x => x.g.kode.toLowerCase() === kodeQ[1].toLowerCase()) : idx.filter(x => kata.every(w => /^\d+$/.test(w) ? x.kata.includes(w) : x.hay.includes(w))), kira = false;
     if (!hit.length && !kodeQ && kata.some(w => w.length >= 3)) {
       // salah ketik ringan: tiap kata boleh berbeda 1 huruf (kata ≥ 5 huruf boleh 2) dari kata di daftar wilayah
       const dekat = (w, h) => h.some(x => x.startsWith(w) || (Math.abs(x.length - w.length) <= 2 && jarakEdit(w, x) <= (w.length >= 5 ? 2 : 1)));
-      hit = idx.filter(x => kata.every(w => w.length < 3 || dekat(w, x.kata))); kira = hit.length > 0;
+      hit = idx.filter(x => kata.every(w => /^\d+$/.test(w) ? x.kata.includes(w) : w.length < 3 || dekat(w, x.kata))); kira = hit.length > 0;
     }
     out.innerHTML = hit.length ? (kira ? '<p class="muted">Tidak ada yang persis sama; ini hasil yang ejaannya mirip.</p>' : '') + hit.map(x => kartu(x.g.kode, x.kel)).join('')
       : `<p class="muted">Tidak ditemukan pada pengumuman yang tercatat untuk pilihan ULP ini. Coba pilih "Semua ULP"; bila tetap kosong, wilayah Anda mungkin dilayani ULP lain atau belum pernah masuk jadwal.</p>`;

@@ -42,15 +42,24 @@ let batas = innerWidth < 700 ? 10 : 25;
 function berita(br) {
   gangguanRender();
   const info = $('#berita-info'), ol = $('#daftar-berita'), q = $('#qb'), lagi = $('#berita-lagi');
-  if (!br || !br.berita?.length) { info.textContent = 'Berita belum tersedia. Jalankan alat/ambil_berita.py atau aktifkan GitHub Actions (lihat README).'; return; }
+  if (!br || !br.berita?.length) { info.textContent = 'Berita belum tersedia. Coba tombol Perbarui atau buka direktori portal.'; return; }
   const rel = iso => { if (!iso) return ''; const m = (Date.now() - new Date(iso)) / 6e4;
     return m < 60 ? `${Math.max(1, Math.round(m))} menit lalu` : m < 1440 ? `${Math.round(m / 60)} jam lalu` : new Date(iso).toLocaleDateString('id-ID', {day: 'numeric', month: 'short', year: 'numeric'}); };
   info.textContent = `${br.berita.length} berita dari Google News, ANTARA, RRI, dan media lokal · diperbarui otomatis ${rel(br.diperbarui)}. Judul dan isi milik media masing-masing.`;
 
-  const tampil = () => { const t = norm(q.value), list = br.berita.filter(b => !t || norm(b.judul + ' ' + b.sumber).includes(t));
+  const jenis = $('#jenis-berita');
+  const tampil = () => {
+    const kata = q.value.toLowerCase().trim().split(/\s+/);
+    const list = br.berita.filter(b => {
+      const teks = (b.judul + ' ' + b.sumber).toLowerCase();
+      return kata.every(k => teks.includes(k)) && (!jenis.value ||
+        (jenis.value === 'cocok' ? D.sinkron?.artikel?.[b.url] === 'Sesi cocok' :
+          /jadwal|pemadaman bergilir|giliran padam/i.test(b.judul)));
+    });
+    $('#jumlah-berita').textContent = list.length + ' dari ' + br.berita.length + ' berita';
     ol.innerHTML = list.slice(0, batas).map(b => `<li><time datetime="${esc(b.terbit || '')}">${esc(rel(b.terbit))}</time><div>${/jadwal pemadaman|jadwal padam|pemadaman bergilir/i.test(b.judul) ? '<span class="tag">jadwal</span>' : ''}<a href="${esc(amanUrl(b.url))}" rel="noopener noreferrer" target="_blank">${esc(b.judul)}</a><small>${esc(b.sumber)}</small>${D.sinkron?.artikel?.[b.url] ? '<strong class="status-artikel">'+esc(D.sinkron.artikel[b.url])+'</strong>' : ''}</div></li>`).join('') || '<li><span></span><span class="muted">Tidak ada yang cocok.</span></li>';
     lagi.hidden = list.length <= batas; };
-  q.oninput = () => { batas = 25; tampil(); }; lagi.onclick = () => { batas += 25; tampil(); }; tampil();
+  jenis.onchange = q.oninput = () => { batas = 25; tampil(); }; lagi.onclick = () => { batas += 25; tampil(); }; tampil();
 }
 
 export async function mulai() {
