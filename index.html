@@ -53,7 +53,7 @@
   <button class="ghost" id="muat-ulang" type="button">Perbarui</button>
 </div>
 <details class="band panel-sinkron">
-  <summary id="ringkas-sinkron">Pantauan sumber dan kelengkapan jadwal</summary>
+  <summary id="ringkas-sinkron">Pantauan sumber sedang dimuat. Jika tampilan lama masih muncul, muat ulang halaman.</summary>
   <div id="rincian-sinkron"></div>
 </details>
 <p id="cakupan" class="band muted" aria-live="polite"></p>
@@ -197,13 +197,13 @@
 
 <section class="band lainnya-kepala" id="lainnya" data-tab="lainnya" hidden>
   <h1 class="sub">Lainnya</h1>
-  <p class="muted">Berita terbaru, arsip pengumuman resmi PLN, gim satir, serta metode dan data terbuka situs ini.</p>
+  <p class="muted">Berita terbaru, arsip pengumuman dan sumber jadwal, gim satir, serta metode dan data terbuka situs ini.</p>
   <nav class="subnav" aria-label="Bagian di halaman ini"><a href="#berita">Berita</a><a href="#publikasi">Arsip pengumuman</a><a href="#gim">Gim satir</a><a href="#metode">Metode dan data</a></nav>
 </section>
 
 <section class="band" id="berita" data-tab="lainnya" hidden>
   <h2>Berita PLN Banjarmasin</h2>
-  <p class="muted">Berita mencakup semua ULP. Label menunjukkan apakah rincian berita sudah cocok dengan jadwal. Tanggal yang sama saja belum memastikan wilayah dan jamnya sama.</p>
+  <p class="muted">Berita mencakup semua ULP. Label menunjukkan apakah rincian berita sudah cocok dengan jadwal. Tanggal yang sama saja belum memastikan wilayah dan jamnya sama. Tautan perantara Google News dapat berstatus belum tertaut meskipun jadwal sudah masuk dari artikel langsung. Jumlah berita yang belum cocok tidak sama dengan jumlah sesi yang hilang.</p>
   <p class="muted" id="berita-info">Memuat…</p>
   <div class="cari"><label for="qb" class="sr">Saring berita</label><input id="qb" type="search" placeholder="saring: padam, Ombudsman, Asam-Asam…"></div>
   <ol id="daftar-berita" class="berita"></ol>
@@ -283,16 +283,16 @@
 <section class="band" id="metode" data-tab="lainnya" hidden>
   <h2>Metode dan batasan</h2>
   <ul class="metode">
-    <li><b>Sumber:</b> pengumuman resmi PLN ULP Lambung Mangkurat dan ULP Ahmad Yani (UP3 Banjarmasin), baik dari poster/saluran resmi maupun dari artikel berita yang menyalin pengumuman tersebut (diambil otomatis tiap 30 menit; tautan artikelnya dicantumkan). Blok wilayah dari berita yang tidak cocok dengan daftar wilayah yang dikenal tidak ditayangkan. Tiap entri diverifikasi manusia sebelum tayang; poster aslinya ditampilkan di bagian pengumuman.</li>
-    <li><b>Arsip bukti</b>: setiap artikel sumber jadwal otomatis disimpan ke Wayback Machine (archive.org), sehingga tetap bisa dibuktikan beserta tanggal pengambilannya walau artikel aslinya diubah atau dihapus. Tautannya ada di bagian Arsip pengumuman dan di <a href="data/arsip.json">arsip.json</a>.</li>
+    <li><b>Sumber jadwal.</b> Situs warga ini menghimpun pengumuman PLN dan pemberitaan tentang ULP Lambung Mangkurat serta Ahmad Yani. Sistem dapat menerbitkan hasil pencocokan otomatis tanpa pemeriksaan manusia. Kecocokan sebagian ditandai untuk ditinjau dan tidak otomatis menambah jam seluruh kelompok. Periksa pengumuman terbaru PLN untuk memastikan perubahan.</li>
+    <li><b>Arsip bukti.</b> Sistem mencoba menyimpan ringkasan fakta dan meminta pengarsipan melalui Wayback Machine. Ketersediaannya bergantung pada akses penerbit dan layanan arsip. Lihat tautan yang tersedia di bagian Arsip atau <a href="data/arsip.json">daftar bukti</a>.</li>
     <li><b>Jam</b> adalah estimasi waktu dalam pengumuman, bukan durasi padam aktual. Pengumuman yang terbit ganda dicatat sekali.</li>
     <li><b>Kelompok wilayah</b> = blok daftar wilayah yang selalu muncul bersama di pengumuman (kemungkinan satu penyulang). Nama kelompok dibuat pengelola situs.</li>
-    <li><b>Perbandingan antar-ULP</b> memakai periode yang sama (dimulai saat semua ULP sudah memiliki catatan). Kode kelompok A-M = ULP Lambung Mangkurat, Y1-Y9 = ULP Ahmad Yani.</li>
+    <li><b>Periode bersama</b> dimulai saat semua ULP sudah memiliki catatan. Pilih Seluruh data untuk memasukkan tanggal yang lebih awal. Filter berlaku untuk perhitungan jadwal, termasuk laporan dan CSV. Berita dan pantauan sumber tetap mencakup semua wilayah.</li>
     <li><b>Peta</b>: batas kelurahan/desa BIG 2026 (Kota Banjarmasin dan kecamatan sekitar di Kab. Banjar); ruas jalan OpenStreetMap yang namanya cocok dengan pengumuman. Pemetaan jalan → kelurahan adalah perkiraan, bukan peta jaringan PLN. Banyak gang/komplek belum ada di OpenStreetMap.</li>
     <li><b>Cakupan</b>: hanya ULP yang pengumumannya sudah dikumpulkan. Wilayah yang dilayani ULP lain tidak tercakup, jadi absen di sini ≠ tidak pernah padam.</li>
     <li><b>Gim</b> bernada satir dan merupakan simulasi berdasarkan jadwal asli, bukan klaim tentang kejadian di rumah tertentu. Bagian lain situs ini disajikan apa adanya.</li>
     <li><b>Indeks ketimpangan (Gini)</b>: 0 = jam padam terbagi rata ke semua kelompok, 1 = seluruh beban jatuh ke satu kelompok. Dihitung per ULP dari total jam padam tiap kelompok pada periode terpilih.</li>
-    <li><b>Berita</b>: diambil otomatis tiap 30 menit dari Google News, ANTARA Kalsel, dan RRI Banjarmasin (RSS), disaring kata kunci PLN/listrik + Kalsel. Judul dan tautan milik media masing-masing; situs ini tidak menyalin isi berita.</li>
+    <li><b>Pembaruan.</b> Penarikan berita dijadwalkan setiap lima menit. Tab yang terbuka dan terlihat memeriksa perubahan setiap dua menit. Antrean publikasi, gangguan sumber dan pemeriksaan wilayah dapat menambah jeda. Waktu pemeriksaan sumber berbeda dari waktu perubahan jadwal. Buka Pantauan sumber di atas untuk memeriksa cakupan.</li>
     <li><b>Data terbuka</b>: <a href="data/jadwal.json">jadwal.json</a> · <a href="data/kelompok.json">kelompok.json</a> · <a href="data/berita.json">berita.json</a> · <button id="csv" class="linkish" type="button">unduh CSV</button></li>
   </ul>
   <p class="muted" id="diperbarui"></p>
