@@ -98,3 +98,11 @@ class Berita(unittest.TestCase):
             jb.main()
             self.assertFalse(json.loads(p.read_text())['jadwal'])
             self.assertIn('pembatalan', (d/'perlu_tinjau.json').read_text())
+
+    def test_narasi(self):
+        grup = [{'kode':'A','teks':'Meranti, Simpang Gusti, Perdagangan'}]
+        isi = 'Pukul 9.00 WITA sampai 12.30 WITA Meranti, Perdagangan, Simpang Gusti'
+        self.assertFalse(jb.wilayah_tanpa_label('04 Desember 2026 - 10:10 WITA '+isi, grup, URL)[0])
+        hasil, _ = jb.wilayah_tanpa_label('Jumat (4/12/2026) '+isi, grup, URL)
+        self.assertEqual(hasil[0]['mulai'], '09:00')
+        self.assertEqual(hasil[0]['kelompok'], ['A'])

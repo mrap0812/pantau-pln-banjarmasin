@@ -139,16 +139,49 @@ def urai(teks, kelompok, url):
     return entri, tinjau
 
 
+def wilayah_tanpa_label(teks, kelompok, url):
+    """Format naratif. Tanggal harus disebut dalam kalimat hari, bukan cap publikasi."""
+    hari = r'(?:senin|selasa|rabu|kamis|jum[’\x27]?at|sabtu|minggu|hari ini|tanggal)'
+    bulan = '|'.join(BULAN)
+    tgl = rf'(?:\d{{1,2}}\s+(?:{bulan})\s+\d{{4}}|\d{{1,2}}[/-]\d{{1,2}}[/-]\d{{4}})'
+    tanggal = {tanggal_dari(m) for m in re.findall(hari + r'[\s,(]*(' + tgl + ')', teks, re.I)}
+    if len(tanggal) != 1:
+        return [], []
+    waktu = re.compile(r'\bpukul\s+(\d{1,2})[.:](\d\d)\s*(?:WITA)?\s*(?:sampai|hingga|s\.?d\.?|[-–—])\s*(\d{1,2})[.:](\d\d)', re.I)
+    sesi = list(waktu.finditer(teks))
+    hasil, cek = [], []
+    kamus = {k['kode']: set(butir(k['teks'])) for k in kelompok}
+    for i, m in enumerate(sesi):
+        akhir = sesi[i+1].start() if i+1 < len(sesi) else len(teks)
+        blok = re.split(r'Baca juga|Berita terkait|Rekomendasi untuk Anda|Artikel terkait', teks[m.end():akhir], flags=re.I)[0]
+        isi = ' ' + norm(blok) + ' '
+        for k in kelompok:
+            kata = kamus[k['kode']]
+            cocok = {x for x in kata if ' '+x+' ' in isi}
+            if len(cocok) < 3 or len(cocok) < .6 * len(kata):
+                continue
+            lain = set().union(*(v for kode,v in kamus.items() if kode != k['kode']))
+            if len(cocok - lain) < 2:
+                continue
+            e = dict(ulp=k.get('ulp') or 'Lambung Mangkurat', tanggal=next(iter(tanggal)),
+                     mulai=f'{int(m[1]):02d}:{m[2]}', selesai=f'{int(m[3]):02d}:{m[4]}',
+                     kelompok=[k['kode']], sumber_url=url)
+            hasil.append(e)
+    return hasil, cek
+
+
 def indeks(url):
     try:
         h = ambil(url)
-        if url.startswith(_T):
-            return sorted({u for u in POLA_ARTIKEL.findall(h) if RELEVAN.search(u)},
-                          key=lambda u: -int(re.search(r'/(\d+)/', u).group(1)))
         links = re.findall(r"""href\s*=\s*["']([^"']+)""", h, re.I)
-        urls = (kanon(urljoin(url, html.unescape(x))) for x in links)
-        return list(dict.fromkeys(u for u in urls if penerbit(u) and TOPIK.search(u)
-                                  and not re.search(r'/(tag|category|author)/', u)))
+        urls = [kanon(urljoin(url, html.unescape(x))) for x in links]
+        if url.startswith(_T):
+            urls.extend(POLA_ARTIKEL.findall(h))
+            cocok = {u.split('?')[0] for u in urls if u.startswith(_T + '/') and RELEVAN.search(u[len(_T):])
+                     and TOPIK.search(u) and re.search(r'/\d{5,}/', u)}
+            return sorted(cocok, key=lambda u: -int(re.search(r'/(\d{5,})/', u).group(1)))
+        return list(dict.fromkeys(u for u in urls if penerbit(u) and TOPIK.search(u.split('?')[0]) and not re.search(r'pemadaman-(api|karhutla|kebakaran)', u)
+                                  and not re.search(r'/(tag|category|author|search|page)/', u)))[:12]
     except Exception as exc:
         print('Indeks gagal:', url, type(exc).__name__)
         return []
@@ -161,7 +194,8 @@ def temukan():
     items = json.loads(berita.read_text(encoding='utf-8'))['berita'] if berita.exists() else []
     feeds = [kanon(b['url']) for b in items if penerbit(b['url']) and TOPIK.search(b['judul'])]
     with ThreadPoolExecutor(max_workers=3) as pool:
-        daftar = list(pool.map(indeks, INDEKS + ['https://' + h + '/' for h in LOKAL]))
+        lokal = [f'https://{h}/{q}' for h in LOKAL for q in ('', '?s=pemadaman+listrik')]
+        daftar = list(pool.map(indeks, INDEKS + lokal))
     # Bergiliran antarindeks agar satu media tidak memenuhi seluruh kuota.
     return list(dict.fromkeys(u for baris in zip_longest(feeds, *daftar) for u in baris if u))
 
@@ -186,8 +220,6 @@ def main():
     diproses = json.loads(pdiproses.read_text(encoding='utf-8')) if pdiproses.exists() else {}
     sekarang = datetime.now(WITA)
     urls = temukan()
-    if not urls:
-        print('::warning::Tidak ada kandidat artikel dari seluruh indeks')
     def umur(u):
         cat = diproses.get(u)
         if not cat:
@@ -195,6 +227,8 @@ def main():
         awal = cat if isinstance(cat, str) else cat['awal']
         return (sekarang - datetime.fromisoformat(awal)).total_seconds() / 3600
 
+    if not sys.argv[-1].startswith('http'):
+        urls = list(dict.fromkeys(urls + [u for u in diproses if penerbit(u) and 0 <= umur(u) <= 72]))
     # Cek ulang artikel baru selama 72 jam. Sisakan ruang bagi artikel yang belum dibaca.
     baru = [u for u in urls if u not in diproses]
     # Artikel lama yang gagal terus tidak boleh menghalangi kandidat berikutnya.
@@ -210,7 +244,7 @@ def main():
         ulang = [u for u in urls if u in diproses][:6]
     target = urls[:25] if KERING or sys.argv[-1].startswith('http') else (baru[:13] + ulang + baru[13:])[:25]
     berubah, semua_tinjau, sukses = False, [], 0
-    versi = hashlib.sha256(json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
+    versi = hashlib.sha256(Path(__file__).read_bytes() + json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
     with ThreadPoolExecutor(max_workers=3) as pool:
         def syarat(url):
             cat = diproses.get(url)
@@ -241,10 +275,16 @@ def main():
                 cat.update(http=http, versi=versi)
                 continue
             entri, tinjauan = urai(teks, kelompok, url)
+            naratif = False
+            if not url.startswith(_T + '/') and not re.search(r'(?i)\btanggal\s*:', teks):
+                alternatif, _ = wilayah_tanpa_label(teks, kelompok, url)
+                if alternatif:
+                    entri = alternatif
+                    naratif = True
             if '--wajib-sumber' in sys.argv:
                 print('Sumber', url, 'sesi', len(entri), 'blok', len(tinjauan))
                 for baris in teks.splitlines():
-                    if re.search(r'\bULP\b|\b(?:pukul|jam|tanggal)\b|\d[.:]\d\d\s*(?:WITA|[-–])', baris, re.I):
+                    if re.search(r'\bULP\b|\b(?:senin|selasa|rabu|kamis|jumat|sabtu|minggu|pukul|jam|tanggal)\b|\d[.:]\d\d\s*(?:WITA|[-–])', baris, re.I):
                         print('  Format', baris.strip()[:90])
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)
@@ -254,7 +294,7 @@ def main():
             if revisi:
                 semua_tinjau.append(tinjau({'sumber_url':url}, 'Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: ' + str(sorted(hilang))))
             # Pada media tambahan, tanggal publikasi saja tidak cukup sebagai tanggal padam.
-            eksplisit = url.startswith(_T + '/') or re.search(r'(?i)\btanggal\s*:', teks)
+            eksplisit = naratif or url.startswith(_T + '/') or re.search(r'(?i)\btanggal\s*:', teks)
             if not entri and not tinjauan:
                 semua_tinjau.append(tinjau({'sumber_url':url}, 'Format atau wilayah belum dikenali'))
             for e in entri:
@@ -274,6 +314,8 @@ def main():
                                   sha=sidik, fakta=kini, tahan=revisi, http=http, versi=versi)
     if '--wajib-sumber' in sys.argv and not sukses:
         raise SystemExit('Tidak ada artikel yang berhasil dibaca pada simulasi ini')
+    if not urls:
+        print('::warning::Tidak ada kandidat artikel dari seluruh indeks')
     if target and not sukses:
         print('::warning::Semua pengambilan artikel gagal')
     print(f'Kandidat {len(urls)}, berhasil dibaca {sukses}/{len(target)}, perlu tinjau {len(semua_tinjau)}')
