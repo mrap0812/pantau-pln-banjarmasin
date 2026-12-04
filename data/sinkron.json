@@ -1,15 +1,23 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 6
+   "dibaca": 1,
+   "gagal": 0
   },
-  "jejakrekam.com": {
-   "dibaca": 0,
-   "gagal": 5
+  "pojokbanua.com": {
+   "dibaca": 2,
+   "gagal": 0
+  },
+  "prudensi.com": {
+   "dibaca": 2,
+   "gagal": 0
   },
   "wartabanjar.com": {
    "dibaca": 2,
+   "gagal": 0
+  },
+  "wartaniaga.com": {
+   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -86,8 +94,15 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-04T15:49:44.681224+00:00",
+ "berita": "2026-12-04T16:20:01.922027+00:00",
  "celah": [
+  {
+   "tanggal": "2026-12-05",
+   "ulp": [
+    "Ahmad Yani",
+    "Lambung Mangkurat"
+   ]
+  },
   {
    "tanggal": "2026-12-03",
    "ulp": [
@@ -114,13 +129,14 @@
    ]
   }
  ],
- "diperiksa": "2026-12-04T23:50:29+08:00",
+ "diperiksa": "2026-12-05T00:20:25+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "6ab2ad56979b10d572643ea373c94d14cbdc477f7993cfc2fc25ef5f31079388",
+  "berita": "41e74a90d02918400ffb7ca415494b73e29910ddf2a1b4dc31d53b40e296700e",
   "jadwal": "320785ca930956c339b7e3e396aadf841e2df9d2af084cba23bb26015877221c",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },

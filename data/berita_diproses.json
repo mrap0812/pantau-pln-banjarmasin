@@ -271,14 +271,6 @@
   "http": {},
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "a5d1cb8597facc1e9c8b171d4b93376a6b6f9ca8df4b0f25bcabb2813c27de58",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "55343e71b9efae92c8a26c5ea0704dac64b779f35178bab1a1c3c66a6f7f7c00",
@@ -543,8 +535,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"156bb-661d00abfee4a\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:41 GMT"
+   "If-None-Match": "\"156bb-661d10ec7c67f\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 16:06:24 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -714,10 +706,7 @@
   "sha": "cbe7d1c2d4ae5ac7775bc99f7643ee060234bfdb3c85f49e13414049fd52586c",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"15549-661d0409ee291\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 15:08:45 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
@@ -738,6 +727,14 @@
   "http": {
    "If-Modified-Since": "Fri, 04 Dec 2026 15:08:48 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "eb2cef021f0fe3860bb24ef6c1e370b2da5eaf5ff52d17d839bf0c05e4ed76ce",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
