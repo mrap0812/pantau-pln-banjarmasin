@@ -688,7 +688,9 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 19:20:07 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
@@ -696,7 +698,9 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 19:20:10 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
@@ -725,25 +729,9 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "6e3dfa0c78f87959ebe9d46a536ee5d2a6240305a0eaacf98fa7144d0fefe98c",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
   "awal": "2026-12-05T03:49+08:00",
   "sha": "47970fc9a038635ee3ed05ded2bbf5c52123345fc206794695bc2fc7935e71ae",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "dfa79417c604e58d96f6901188a97fafa86636017037827b2585fbaf6e887aae",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -757,6 +745,22 @@
   "http": {
    "If-Modified-Since": "Fri, 04 Dec 2026 20:20:17 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "0164735c5c49eacf1ab724436962b01f91dc4e6b2557da71f38e1ef5c589e7ae",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "1eadb464c0e8de8822fcecafee36ddf6be4f57345a73d2b98507eb7ce3dc3ded",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
