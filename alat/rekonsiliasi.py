@@ -6,7 +6,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
-from sumber_berita import kanon
+from sumber_berita import PORTAL, kanon
 from gabung_jadwal import interval
 
 DATA = Path(__file__).resolve().parents[1] / 'data'
@@ -87,7 +87,7 @@ def cocok(rows, proses, berita, hari, antre):
             continue
         sebagian.append(dict(kelompok=m[1], tanggal=b['tanggal'], jam=b['mulai']+'–'+b['selesai'],
                              rincian=b['teks_tak_dikenal'], url=b['sumber_url']))
-    return dict(artikel=artikel, selisih=selisih, celah=celah, antre=len(antre),
+    return dict(portal=PORTAL, artikel=artikel, selisih=selisih, celah=celah, antre=len(antre),
                 sebagian=sorted(sebagian,key=lambda x:x['tanggal'],reverse=True))
 
 

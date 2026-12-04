@@ -5,12 +5,19 @@ from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, build_opener, Request
 
 TRIBUN = 'banjarmasin.tribunnews.com'
+RADAR = 'radarbanjarmasin.jawapos.com'
 LOKAL = {
+    'jejakrekam.com': 'Jejak Rekam',
+    'wartaniaga.com': 'Warta Niaga',
+    'pojokbanua.com': 'Pojok Banua',
+    'prudensi.com': 'Prudensi',
     'wartabanjar.com': 'Warta Banjar',
     'kalimantanpost.com': 'Kalimantan Post',
     'poroskalimantan.com': 'Poros Kalimantan',
 }
-HOST = {TRIBUN, *LOKAL, 'kalsel.antaranews.com', 'rri.co.id'}
+PORTAL = {**LOKAL, TRIBUN: 'Banjarmasin Post', RADAR: 'Radar Banjarmasin',
+          'kalsel.antaranews.com': 'ANTARA Kalsel', 'rri.co.id': 'RRI'}
+HOST = set(PORTAL)
 TOPIK = re.compile(r'pemadaman|listrik[ -]padam|padam[ -]bergilir|pemeliharaan[ -]jaringan', re.I)
 
 

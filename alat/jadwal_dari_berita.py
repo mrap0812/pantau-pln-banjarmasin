@@ -4,7 +4,7 @@ import rekonsiliasi
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
 from urllib.parse import urljoin, urlsplit
-from sumber_berita import LOKAL, TOPIK, unduh, halaman, kanon, lengkap, penerbit
+from sumber_berita import RADAR, LOKAL, TOPIK, unduh, halaman, kanon, lengkap, penerbit
 from gabung_jadwal import gabung, tinjau
 import html
 import json
@@ -206,7 +206,7 @@ def temukan():
     feeds = [kanon(b['url']) for b in items if penerbit(b['url']) and TOPIK.search(b['judul'])]
     with ThreadPoolExecutor(max_workers=3) as pool:
         lokal = [f'https://{h}/{q}' for h in LOKAL for q in ('', '?s=pemadaman+listrik')]
-        daftar = list(pool.map(indeks, INDEKS + lokal))
+        daftar = list(pool.map(indeks, INDEKS + [f"https://{RADAR}/"] + lokal))
     # Bergiliran antarindeks agar satu media tidak memenuhi seluruh kuota.
     kandidat = [kanon(u) for u in manual if penerbit(u)]
     kandidat.extend(u for baris in zip_longest(feeds, *daftar) for u in baris if u)

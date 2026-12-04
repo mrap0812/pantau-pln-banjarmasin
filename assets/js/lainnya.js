@@ -12,6 +12,8 @@ function poster() {
 }
 let ARSIP = {};
 function posterRender() {
+  $('#portal').innerHTML = Object.entries(D.sinkron?.portal || {}).map(([host, label]) =>
+    `<li><a href="${esc(amanUrl('https://' + host + '/'))}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></li>`).join('');
   const semua = poster.semua, rev = D.J.slice().reverse();
   // Jadwal yang berasal dari berita dikelompokkan per artikel: satu kartu ringkas, bukan satu kotak per jam.
   const art = new Map();
