@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-04T14:33:57.787008+00:00",
+ "diperbarui": "2026-12-04T14:42:35.795009+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN akselerasi tambahan kapasitas pembangkit di Kalimantan",
+   "url": "https://kalsel.antaranews.com/berita/548579/pln-akselerasi-tambahan-kapasitas-pembangkit-di-kalimantan",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-04T14:20:01+00:00",
+   "ringkas": "PT PLN (Persero) mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pemeliharaan sejumlah unit pembangkit guna memperkuat pasokan listrik pada Sistem Interkoneksi Kalimantan. Selain itu, PLN ..."
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
@@ -178,6 +185,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-02T05:27:42+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "\"Jadwal Padam yang Tak Pasti: Saat Listrik Jadi Soal Hukum\" Halaman 1",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGdVcllYZDc4Tl9Pb0JQVVdJV25Na2tjTU96QzRHY0F3amU4eUNnTWpncmJjVUg3QmtDM3ZUZTBzNS1YYmRYZzQzdm02VmZ3Z3dwdVVIeVl4WURoVmpQM3dJdldOT19IU2N1RXdHWWQyc1IxR25ONlRlOEJ4bVY2WW1QUEpZcmIwTzZKdldmS3FZeVYzTVpKNnZfbkJkS1pwdzhtT1FqWHNVYlRHWjN4cWZhRGFheTJRSGNIOFdYcXl1QQ",
+   "sumber": "Kompasiana.com",
+   "terbit": "2026-12-02T04:27:43+00:00",
    "ringkas": ""
   },
   {
@@ -1039,20 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzhxV3VMMWVISVJ2UXEtajV4QThOMldzLWZ0UUU4aDROX2JaSjNJSEptNVFfTGM2Q1VNSEw0WTV4Y1ByZEQxQjhfWHhjNHhSSzVuX21CMGowLTBQaUxwY25BMzBtanp3RjhwZjZHZ1E2UmYzeXYyT1Y0ajl3UEVMalJGS1ljSVNjdmVJbnlhc1hBNTFaYThyWXBkM2hQVGlQYWJHVm9tczVrcWRoUHVwbXNvVG5PYXZhUWVaZXZtc2stdGxzN0RveEVKc01sWW8",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-06T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Listrik di Kotabaru Sering Padam, DPRD Panggil PLN Minta Penjelasan Terkait Pemadaman Bergilir",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM20zX0RKOUwxanVjNnF4Rll5cG94RWFTVnhZWThLWXZPWjNzVWhlc0lVQ3BLaUo5em9sSWJVUWVHMFVlY0thbnhIdDI5MHVXUERJajJ2TVlVME9BbmVwek1OblZNXzF5ZGFjamlOS1J1SjhnMWw2cWNNTktQQWNWak5LYTNkSWEta1E",
-   "sumber": "Rilis Kalimantan",
-   "terbit": "2026-10-06T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 5 Oktober 2026, Banua Anyar Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDJ3aE5UY0N3anpsWlBpcnJ6Ukh6UEZzMmVFdF90TzlQM1h3cFo2bFNyUkR4bXF3MS1aZDlzdVdEeDktWHFSZTBCTHdnd21jZGczX0lHaTdCbS1yV0Rqc2h6MTR0YkpzUl9hQWRielp0VkZsVG1oMEtScmNyaG5Qc0VhNFVhTWcybmE0c0Z4Rk5tbjFmekFDeTRaVE5ha3lFY3NHcjdfelN6TnBnV2JHcmg4NTROTGdoa001czVTN0JITGJldWc",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-05T07:00:00+00:00",
    "ringkas": ""
   }
  ]
