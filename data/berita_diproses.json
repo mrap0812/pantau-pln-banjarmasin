@@ -364,7 +364,7 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 17:35:36 GMT"
+   "If-Modified-Since": "Fri, 04 Dec 2026 21:37:38 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -725,16 +725,6 @@
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 18:50:12 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
-  "awal": "2026-12-05T03:49+08:00",
-  "sha": "47970fc9a038635ee3ed05ded2bbf5c52123345fc206794695bc2fc7935e71ae",
-  "fakta": [],
-  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -759,6 +749,14 @@
  "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "bda0b8e2fd24b91f4c192d4385ef19b34eea8dab8ef2476c8cb68d792c320a2c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "24efafca660ed16cc4e81aa5a9b30b2febc5b96fb7c4f8d0aa543073647f1c72",
   "fakta": [],
   "tahan": false,
   "http": {},
