@@ -1,11 +1,13 @@
 """Kumpulkan berita PLN/listrik Banjarmasin dari RSS -> data/berita.json.
 
 Tanpa pustaka luar (cukup Python 3.9+). Dijalankan otomatis oleh GitHub Actions
-tiap 30 menit (.github/workflows/berita.yml), atau manual: python alat/ambil_berita.py
+dengan target tiap 5 menit (.github/workflows/berita.yml), atau manual: python alat/ambil_berita.py
 
 Situs statis tidak bisa membaca RSS langsung dari browser (diblokir CORS),
 jadi berita diambil di sisi server lalu disimpan sebagai JSON.
 """
+from concurrent.futures import ThreadPoolExecutor
+from sumber_berita import LOKAL, kanon
 import email.utils
 import html
 import json
@@ -32,6 +34,7 @@ FEED_LAIN = [
     ("ANTARA Kalsel", "https://kalsel.antaranews.com/rss/terkini.xml"),
     ("RRI Banjarmasin", "https://rri.co.id/banjarmasin/rss"),
 ]
+FEED_LAIN.extend((nama, f"https://{host}/feed/") for host, nama in LOKAL.items())
 TOPIK = re.compile(r"\b(pln|listrik|padam|pemadaman|pembangkit|pltu|kelistrikan|token|tarif listrik|gardu|blackout)\b", re.I)
 LOKASI = re.compile(r"banjarmasin|kalsel|kalimantan selatan|banjarbaru|martapura|kab(upaten)?\.? banjar|batola|barito kuala|asam.asam|kalimantan", re.I)
 
@@ -40,7 +43,7 @@ def ambil(url, coba=2):
     for i in range(coba):
         try:
             req = urllib.request.Request(url, headers=UA)
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with urllib.request.urlopen(req, timeout=10) as r:
                 return r.read(5_000_000)  # batasi ukuran respons
         except Exception:
             if i == coba - 1:
@@ -80,37 +83,42 @@ def baca(xml, sumber_bawaan, saring_lokasi):
     return hasil
 
 
+def satu(feed):
+    nama, url, lokal = feed
+    try:
+        return baca(ambil(url), nama, lokal), None
+    except Exception as exc:
+        return [], f'{nama}: {type(exc).__name__}'
+
+
+def gabung(items):
+    # Judul yang sama pada penerbit berbeda tetap berguna sebagai bukti.
+    unik = {}
+    for b in items:
+        url = kanon(b['url'])
+        if url:
+            unik.setdefault(url, dict(b, url=url))
+    return sorted(unik.values(), key=lambda b: (b.get('terbit') or '', b['url']), reverse=True)[:150]
+
+
 def main():
+    feeds = [('Google News', GNEWS + urllib.parse.quote(q), False) for q in KUERI]
+    feeds.extend((nama, url, True) for nama, url in FEED_LAIN)
     semua, gagal = [], []
-    for q in KUERI:
-        try:
-            semua += baca(ambil(GNEWS + urllib.parse.quote(q)), "Google News", False)
-        except Exception as e:
-            gagal.append(f"Google News '{q}': {type(e).__name__}")
-    for nama, url in FEED_LAIN:
-        try:
-            semua += baca(ambil(url), nama, True)
-        except Exception as e:
-            gagal.append(f"{nama}: {type(e).__name__}")
-
-    lama = []
-    if OUT.exists():
-        try:
-            lama = json.loads(OUT.read_text(encoding="utf-8")).get("berita", [])
-        except Exception:
-            pass
-    unik, kunci = [], set()
-    for b in semua + lama:  # baru dulu; arsip lama dipertahankan
-        k = re.sub(r"[^a-z0-9]", "", b["judul"].lower())[:70]
-        if k in kunci:
-            continue
-        kunci.add(k)
-        unik.append(b)
-    unik.sort(key=lambda b: b.get("terbit") or "", reverse=True)
-    OUT.write_text(json.dumps({"diperbarui": datetime.now(timezone.utc).isoformat(), "gagal": gagal,
-                               "berita": unik[:150]}, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(unik[:150])} berita; gagal: {gagal or '-'}")
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for items, error in pool.map(satu, feeds):
+            semua.extend(items)
+            if error:
+                gagal.append(error)
+    lama = json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {}
+    berita = gabung(semua + lama.get('berita', []))
+    if berita != lama.get('berita') or gagal != lama.get('gagal'):
+        hasil = dict(diperbarui=datetime.now(timezone.utc).isoformat(), gagal=gagal, berita=berita)
+        OUT.write_text(json.dumps(hasil, ensure_ascii=False, indent=1), encoding='utf-8')
+    print(f'{len(berita)} berita; gagal: {gagal or "-"}')
+    if len(gagal) == len(feeds):
+        print('::warning::Semua RSS gagal. Menggunakan arsip dan indeks penerbit.')
 
 
-if __name__ == "__main__":
+if __name__ == '__main__':
     main()

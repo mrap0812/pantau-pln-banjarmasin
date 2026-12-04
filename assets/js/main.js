@@ -4,6 +4,8 @@ import * as beranda from './beranda.js';
 import * as cari from './cari.js';
 import {mulaiNavigasi, siapNavigasi} from './navigasi.js';
 
+let adaIsian = false;
+document.addEventListener('input', e => { if (e.isTrusted) adaIsian = true; }, true);
 mulaiNavigasi();
 $('#muat-ulang').onclick = () => location.reload();
 let salinan = false;
@@ -27,15 +29,46 @@ Promise.all([getJSON('config.json').catch(() => ({})), dataUtama('data/jadwal.js
   const cap = Number.isFinite(+waktu) ? waktu.toLocaleString('id-ID', {
     dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Makassar'
   }) + ' WITA' : 'tidak diketahui';
+  let tersedia = false, memeriksa = false, terakhir = Date.now();
+  async function periksa() {
+    if (document.hidden || !navigator.onLine || tersedia || memeriksa || Date.now() - terakhir < 60000) return;
+    memeriksa = true;
+    terakhir = Date.now();
+    try {
+      const r = await fetch('data/jadwal.json', {cache:'no-cache'});
+      if (!r.ok || r.headers.has('X-Pantau-Salinan')) return;
+      const data = await r.json();
+      if (Array.isArray(data.jadwal) && Date.parse(data.diperbarui) > +waktu) {
+        const berandaDiam = ['', '#beranda'].includes(location.hash) && !document.hidden &&
+          !adaIsian && document.activeElement === document.body && !document.querySelector('dialog[open]');
+        if (berandaDiam) {
+          location.reload();
+          return;
+        }
+        tersedia = true;
+        kondisi();
+      }
+    } catch { /* Pertahankan tampilan saat koneksi terganggu. */ }
+    finally { memeriksa = false; }
+  }
+  setInterval(periksa, 120000);
+  document.addEventListener('visibilitychange', periksa);
+  addEventListener('online', periksa);
   function kondisi() {
+    if (tersedia) {
+      $('#sumber-data').textContent = 'Jadwal baru tersedia';
+      $('#usia-data').textContent = 'Muat ulang untuk melihat perubahan. Simpan dulu isian laporan Anda.';
+      $('#muat-ulang').textContent = 'Muat jadwal';
+      return;
+    }
     const lama = !Number.isFinite(+waktu) || Date.now() - waktu > 48 * 36e5;
     const offline = !navigator.onLine;
     $('.kondisi').classList.toggle('waspada', lama || offline || salinan);
     $('#sumber-data').textContent = salinan ? 'Menggunakan salinan tersimpan' :
       offline ? 'Koneksi terputus' : 'Jadwal Banjarmasin · WITA';
     $('#usia-data').textContent = 'Pembaruan data ' + cap +
-      (lama ? '. Belum ada data terkini.' : '') +
-      (offline || salinan ? ' Tekan Perbarui saat terhubung.' : ' Waktu padam dan menyala adalah perkiraan.');
+      (lama ? '. Belum ada data terkini' : '') +
+      (offline || salinan ? '. Tekan Perbarui saat terhubung.' : '. Jadwal dapat berasal dari ekstraksi berita. Waktu padam dan menyala adalah perkiraan.');
   }
   $('#diperbarui').textContent = 'Data diperbarui: ' + cap + ' · ' + j.unit;
   kondisi();

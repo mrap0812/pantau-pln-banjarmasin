@@ -1,7 +1,7 @@
 /**
  * Pemicu cadangan untuk GitHub Actions (opsional).
  * Jadwal GitHub Actions ("schedule") sering tertunda berjam-jam pada repo kecil. Skrip ini, dijalankan di
- * Google Apps Script, memanggil workflow "Perbarui jadwal dari berita" tiap 30 menit lewat API resmi GitHub.
+ * Google Apps Script, memanggil workflow "Perbarui berita dan jadwal" tiap 30 menit lewat API resmi GitHub.
  *
  * Pasang:
  * 1. Buat fine-grained token di GitHub: Settings > Developer settings > Personal access tokens > Fine-grained.
@@ -10,7 +10,7 @@
  * 3. Jalankan fungsi pasang() sekali (izinkan aksesnya). Selesai. Untuk berhenti, jalankan copot().
  */
 const REPO = 'mrap0812/pantau-pln-banjarmasin';
-const WORKFLOW = ['jadwal.yml', 'berita.yml'];
+const WORKFLOW = ['berita.yml'];
 
 function picu() {
   const token = PropertiesService.getScriptProperties().getProperty('GITHUB_TOKEN');

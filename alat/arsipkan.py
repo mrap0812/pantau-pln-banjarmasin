@@ -56,9 +56,14 @@ def wayback_ada(url):
     return s.get("url", "").replace("http://", "https://") if s.get("available") else None
 
 
+def identitas(url):
+    m = re.search(r"^https://banjarmasin[.]tribunnews[.]com/.*?/(\d+)/", url)
+    return m.group(1) if m else hashlib.sha256(url.encode()).hexdigest()[:20]
+
+
 def salinan_fakta(url, kelompok):
     """Simpan blok pengumuman (fakta) dan sidik halaman; kembalikan path relatif berkas bukti."""
-    h = JB.ambil(url + "?page=all")
+    h = JB.ambil(JB.lengkap(url))
     teks = JB.teks_polos(h)
     a = max(teks.find("BANJARMASINPOST.CO.ID"), 0)
     z = re.search(r"\bSumber\s*:|Berita Terkait", teks[a:])
@@ -70,7 +75,7 @@ def salinan_fakta(url, kelompok):
     daftar = re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t]+\n", "\n", daftar)).strip()
     daftar = "\n".join(x for x in daftar.split("\n") if not x.strip().startswith("Baca juga"))
     entri, _ = JB.urai(teks, kelompok, url)
-    nomor = re.search(r"/(\d+)/", url).group(1)
+    nomor = identitas(url)
     bukti = {"url": url, "diambil": datetime.now(WITA).isoformat(timespec="seconds"), "sha256_halaman": hashlib.sha256(h.encode()).hexdigest(),
              "pengumuman": daftar[:20000], "terbaca": [{k: e[k] for k in ("ulp", "tanggal", "mulai", "selesai", "kelompok")} for e in entri]}
     p = DATA / "bukti" / f"{nomor}.json"
@@ -85,7 +90,7 @@ def main():
     p = DATA / "arsip.json"
     arsip = json.loads(p.read_text(encoding="utf-8")) if p.exists() else {"arsip": {}}
     A = arsip["arsip"]
-    urls = sorted({e["sumber_url"] for e in jadwal["jadwal"] if e.get("sumber_url")}, key=lambda u: -int(re.search(r"/(\d+)/", u).group(1)))
+    urls = sorted({u for e in jadwal["jadwal"] for u in [e.get("sumber_url"), *e.get("bukti_berita", {})] if u and JB.penerbit(u)}, reverse=True)
     ubah = 0
     # 1. salinan fakta untuk semua yang belum punya (murah, dari situs sumber langsung)
     for u in urls:

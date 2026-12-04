@@ -1,4 +1,4 @@
-name: Perbarui jadwal dari berita
+name: Arsip bukti jadwal
 on:
   schedule:
     - cron: "17 * * * *"
@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: perbarui-data
+  group: arsip-bukti
   cancel-in-progress: false
 jobs:
   jadwal:
@@ -16,8 +16,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Jadwal dari berita
-        run: python alat/jadwal_dari_berita.py
       - name: Arsip bukti (salinan fakta + Wayback Machine)
         run: python alat/arsipkan.py
         continue-on-error: true
@@ -30,5 +28,5 @@ jobs:
         run: |
           git config user.name "pantau-bot"
           git config user.email "pantau-bot@users.noreply.github.com"
-          git add data/jadwal.json data/berita_diproses.json data/perlu_tinjau.json data/arsip.json data/bukti
-          git diff --cached --quiet || (git commit -m "data: jadwal dari berita dan arsip bukti" && git pull --rebase -q origin main && git push)
+          git add data/arsip.json data/bukti
+          git diff --cached --quiet || (git commit -m "data: arsip bukti" && git pull --rebase -q origin main && git push)
