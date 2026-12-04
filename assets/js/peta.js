@@ -80,6 +80,7 @@ function peta() {
   if (sentuh) tombol('✋', 'Aktifkan geser peta dengan satu jari', b => { const on = !map.dragging.enabled(); on ? map.dragging.enable() : map.dragging.disable(); b.classList.toggle('on', on); b.title = on ? 'Matikan geser peta' : 'Aktifkan geser peta dengan satu jari'; }).addTo(map);
   const area = L.geoJSON({type: 'FeatureCollection', features: D.KEL.features.filter(f => f.properties.kelompok.length)}).getBounds();
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
+  $('#luas').onclick = () => { map.closePopup(); pas(); };
   pas(); setTimeout(pas, 300);
   pilihMetrik = m => { metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));

@@ -157,6 +157,12 @@ Rekap jadwal, grafik, dan peta pemadaman dapat dibuka di ${lampiran}. Atas perha
 ${tutup}`
   };
   const teks = (TEKS[tipe] || TEKS.awal)();
+  const cek = [];
+  if (!$('#f-nama').value.trim()) cek.push('nama');
+  if (!$('#f-id').validity.valid) cek.push('format ID pelanggan');
+  if (['tanggapan','ombudsman'].includes(tipe) && !$('#f-tiket').value.trim()) cek.push('nomor tiket awal');
+  $('#periksa-surat').textContent = (cek.length ? 'Periksa ' + cek.join(', ') + '. ' : '') +
+    'Cocokkan jam dan dampak dengan pengalaman Anda. Menyalin atau mengunduh surat tidak mengirim laporan.';
   $('#teks-lapor').textContent = teks;
   const isi = teks.split(/\n(?:ISI LAPORAN|ISI TANGGAPAN):\n/)[1] || teks;
   $('#hitung-lapor').textContent = `${isi.length.toLocaleString('id-ID')} karakter isi · ${isi.split(/\s+/).filter(Boolean).length.toLocaleString('id-ID')} kata`;
@@ -167,6 +173,7 @@ ${tutup}`
 }
 
 function lapor() {
+  $('#pratinjau').onclick = ev => { ev.preventDefault(); $('#teks-lapor').focus(); $('#periksa-surat').scrollIntoView(); };
   ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain', '#f-tipe', '#f-tiket', '#f-tgl-awal'].forEach(id => { const x = store.get(id); if (x) $(id).value = x; });
   const dp = (store.get('dampak') || '').split('|'); document.querySelectorAll('[name="dampak"]').forEach(x => x.checked = dp.includes(x.value));
   $('#form-lapor').addEventListener('input', tulisLaporan); $('#form-lapor').addEventListener('submit', e => e.preventDefault());

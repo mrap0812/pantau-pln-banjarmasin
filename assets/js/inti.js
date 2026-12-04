@@ -10,7 +10,7 @@ const HARI = ['Minggu','Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
 const tgl = d => { const x = new Date(d + 'T00:00:00'); return `${HARI[x.getDay()]}, ${x.getDate()} ${x.toLocaleString('id-ID',{month:'short'})}`; };
 const jm = t => String(t).replace(':', '.');
 const tglPendek = d => { const x = new Date(d + 'T00:00:00'); return `${x.getDate()}/${x.getMonth()+1}`; };
-const norm = s => String(s).toLowerCase().replace(/\bsei\b/g, 'sungai').replace(/\bkp\.?\s/g, 'komplek ').replace(/\bayani\b/g, 'a yani').replace(/\bahmad yani\b/g, 'a yani').replace(/\b(jl|jalan|gg|gang|komp|komplek|kp|perum|perumahan|sebagian|dan|sekitarnya)\b\.?/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+const norm = s => String(s).toLowerCase().replace(/\b(?:brigjen[d]?|brigadir jenderal)\b/g,' ').replace(/\bkayu\s*tangi\b/g,'kayutangi').replace(/\bkayutangi\s+ii\b/g,'kayutangi 2').replace(/\bkayutangi\s+i\b/g,'kayutangi 1').replace(/\bsei\b/g, 'sungai').replace(/\bkp\.?\s/g, 'komplek ').replace(/\bayani\b/g, 'a yani').replace(/\bahmad yani\b/g, 'a yani').replace(/\b(jl|jalan|gg|gang|komp|komplek|kp|perum|perumahan|sebagian|dan|sekitarnya)\b\.?/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 const amanUrl = u => { try { const x = new URL(u, location.href); return ['http:', 'https:'].includes(x.protocol) ? x.href : '#'; } catch { return '#'; } };
 const kecil = p => String(p || '').replace('assets/poster/', 'assets/poster/kecil/');
 const store = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} }, hapus(){ try { Object.keys(localStorage).filter(k => !k.startsWith('rekor-')).forEach(k => localStorage.removeItem(k)); } catch {} } };

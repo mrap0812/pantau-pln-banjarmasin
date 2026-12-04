@@ -33,11 +33,26 @@ with sync_playwright() as pw:
         sesi = page.locator('#hasil-cari li').filter(has=page.locator('a[href$="2026-12-04-1700.webp"]'))
         expect(sesi).to_have_count(1)
         expect(sesi.locator('a[href*="/1386405/"]')).to_have_count(1)
+        page.fill('#q','Kayu Tangi I')
+        expect(sesi).to_have_count(1)
         for tab,sel in [('peta','.leaflet-container'),('statistik','#lorenz'),('lainnya','#daftar-berita li'),('lapor','#f-kel')]:
             page.goto(base+'#'+tab)
             page.wait_for_selector(sel)
+            if tab == 'peta':
+                page.click('#luas')
+            if tab == 'statistik':
+                for mode in ['n','mal','pct','tot']:
+                    page.click('#urut-bar [data-u="'+mode+'"]')
+                    expect(page.locator('#baca-bar')).to_contain_text('Median')
+                    if mode == 'n':
+                        assert page.locator('#bars .n').first.evaluate('e => parseFloat(e.style.width)') == 100
             if tab == "lainnya":
+                page.select_option('#jenis-berita','jadwal')
+                expect(page.locator('#jumlah-berita')).to_contain_text('berita')
+                page.select_option('#jenis-berita','')
                 expect(page.locator('#portal a[href*="radarbanjarmasin"]')).to_have_count(1)
+        page.click('#pratinjau')
+        expect(page.locator('#periksa-surat')).to_contain_text('Cocokkan')
         page.fill('#f-nama','Uji sinkron')
         page.select_option('#f-ulp','Lambung Mangkurat')
         assert 'Uji sinkron' in page.inner_text('#teks-lapor')

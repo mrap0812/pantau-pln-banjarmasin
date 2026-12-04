@@ -69,7 +69,7 @@
       <p class="lede" id="lede"></p>
       <form class="cari-cepat" id="cari-cepat" role="search">
         <label for="q-cepat">Kapan wilayah Anda padam?</label>
-        <div><input id="q-cepat" required enterkeyhint="search" type="search" placeholder="Ketik nama jalan atau komplek, mis. Pondok Metro" aria-keyshortcuts="/" autocomplete="off"><button type="submit">Cek</button></div>
+        <div><input id="q-cepat" required enterkeyhint="search" type="search" placeholder="Jalan atau komplek" aria-keyshortcuts="/" autocomplete="off"><button type="submit">Cek</button></div>
       </form>
     </div>
     <div class="hero-kanan">
@@ -121,7 +121,7 @@
 
 <section class="band dark" id="peta" data-tab="peta" hidden>
   <h1 class="sub">Peta beban pemadaman</h1>
-  <p class="muted peta-intro">Merah = wilayah padam. Ketuk kelurahan atau jalan untuk rinciannya.</p>
+  <p class="muted peta-intro">Warna mengikuti ukuran yang dipilih. Ketuk kelurahan atau jalan untuk melihat rincian jadwal. Peta tidak menunjukkan kondisi listrik aktual.</p>
   <form class="peta-cari" id="peta-cari" role="search">
     <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
     <input id="peta-q" type="search" list="peta-daftar" placeholder="Cari jalan atau kelurahan" autocomplete="off" enterkeyhint="search">
@@ -132,7 +132,8 @@
     <div class="seg" role="group" aria-label="Yang diwarnai">
       <button type="button" data-m="hari">Per tanggal</button><button type="button" data-m="malam" class="on" aria-pressed="true">Jam malam</button><button type="button" data-m="total">Total jam</button><button type="button" data-m="n">Frekuensi</button>
     </div>
-    <button type="button" id="peta-kini" class="chip" hidden>● Padam sekarang</button>
+    <button type="button" id="peta-kini" class="chip" hidden>Jadwal saat ini</button>
+    <button type="button" class="chip" id="luas">Lihat seluruh peta</button>
     <button type="button" id="peta-saya" class="chip" hidden>Wilayah saya</button>
   </div>
   <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
@@ -160,8 +161,8 @@
 </section>
 
 <section class="band" id="statistik" data-tab="statistik" hidden>
-  <h1 class="sub">Siapa menanggung jam malam?</h1>
-  <p class="muted">Total jam padam per kelompok wilayah, dipisah siang (sebelum 18.00) dan malam (18.00-24.00). PLN sendiri menyebut 18.00-21.00 sebagai jam beban puncak.</p>
+  <h1 class="sub">Bandingkan jadwal antarwilayah</h1>
+  <p class="muted">Pilih ukuran untuk mengubah urutan dan panjang batang. Durasi mengikuti pengumuman. Malam dihitung mulai pukul 18.00 hingga tengah malam WITA.</p>
   <div class="kpi kecil" id="ketimpangan"></div>
   <div id="saya-banding" class="banding" hidden></div>
   <div class="bars-kepala">
@@ -170,6 +171,7 @@
       <button type="button" data-u="tot">Total jam</button><button type="button" data-u="mal">Jam malam</button><button type="button" data-u="pct">% malam</button><button type="button" data-u="n">Frekuensi</button>
     </div>
   </div>
+  <p id="baca-bar" class="insight" aria-live="polite"></p>
   <div id="bars" class="bars"></div>
   <h2 class="h3">Seberapa timpang pembagiannya?</h2>
   <p class="muted">Kurva Lorenz: kelompok diurutkan dari yang paling jarang padam. Bila beban terbagi rata, kurva berimpit dengan garis diagonal; makin melengkung ke bawah, makin timpang.</p>
@@ -210,6 +212,7 @@
   </details>
   <p class="muted" id="berita-info">Memuat…</p>
   <div class="cari"><label for="qb" class="sr">Saring berita</label><input id="qb" type="search" placeholder="saring: padam, Ombudsman, Asam-Asam…"></div>
+  <div class="pilih-berita"><label>Tampilkan <select id="jenis-berita"><option value="">Semua berita</option><option value="jadwal">Judul tentang jadwal</option><option value="cocok">Sesi cocok dengan data</option></select></label><output id="jumlah-berita"></output></div>
   <ol id="daftar-berita" class="berita"></ol>
   <p><button id="berita-lagi" type="button" class="ghost" hidden>Tampilkan lebih banyak</button></p>
 </section>
@@ -223,9 +226,10 @@
 </section>
 
 <section class="band dark" id="lapor" data-tab="lapor" hidden>
-  <h1 class="sub">Template laporan SP4N-LAPOR</h1>
+  <h1 class="sub">Susun laporan pemadaman</h1>
   <p class="muted">Isi data Anda. Judul, fakta, dan permohonan menyesuaikan wilayah Anda (misalnya wilayah yang sering padam malam vs yang jarang padam), dan tetap memuat fakta bagi pelanggan di wilayah lain. Periksa ulang sebelum mengirim. Perhitungan mengikuti filter aktif dan dapat berubah saat jadwal diperbarui. Data yang Anda ketik hanya tersimpan di perangkat ini (tidak dikirim ke server mana pun) dan bisa dihapus dengan tombol "Hapus data saya".</p>
   <ol class="langkah"><li>Isi formulir dan pilih wilayah.</li><li>Tekan <b>Salin judul</b> lalu <b>Salin isi</b>, karena formulir lapor.go.id memisahkan keduanya.</li><li>Buka lapor.go.id, masuk/daftar, tempel di kolom masing-masing, lampirkan grafik atau poster dari situs ini.</li><li>Simpan nomor tiket laporan untuk memantau tanggapan.</li></ol>
+  <a class="lompat" href="#teks-lapor" id="pratinjau">Lihat draf surat ↓</a>
   <form id="form-lapor" class="form">
     <label class="lebar">Jenis surat
       <select id="f-tipe">
@@ -254,6 +258,7 @@
       <label class="lebar">Dampak lain<input id="f-dampak-lain" maxlength="300" placeholder="mis. toko tutup lebih awal, kehilangan omzet ±Rp…"></label>
     </fieldset>
   </form>
+  <h2 class="h3">Periksa sebelum mengirim</h2><p id="periksa-surat" class="insight"></p>
   <div class="aksi">
     <button id="salin-judul" type="button" class="ghost">Salin judul</button>
     <button id="salin" type="button">Salin isi</button>
