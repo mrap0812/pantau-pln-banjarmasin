@@ -3,6 +3,7 @@
 Jalankan: python alat/validasi.py   (otomatis di GitHub Actions setiap push)
 """
 from datetime import date
+from gabung_jadwal import interval
 import json
 import re
 import sys
@@ -51,16 +52,24 @@ for e in jadwal["jadwal"]:
             galat.append(f"{i}: poster {p} tidak ditemukan")
         elif not (AKAR / p.replace("assets/poster/", "assets/poster/kecil/")).exists():
             peringatan.append(f"{i}: gambar kecil belum dibuat (jalankan alat/buat_gambar_kecil.py)")
-# tabrakan: kelompok sama, waktu tumpang-tindih, hari sama
+# Tolak penghitungan ganda, termasuk interval yang melintasi tengah malam.
+wilayah = {k["kode"]: k.get("ulp") or "Lambung Mangkurat" for k in kelompok}
 per = {}
 for e in jadwal["jadwal"]:
+    if e.get("status") != "terverifikasi":
+        continue
+    try:
+        a,b = interval(e)
+    except (KeyError, TypeError, ValueError):
+        galat.append(f"{e.get('id')}: rentang waktu tidak sah")
+        continue
     for k in e.get("kelompok", []):
-        per.setdefault((k, e["tanggal"]), []).append(e)
-for (k, t), es in per.items():
-    es.sort(key=lambda x: x["mulai"])
-    for a, b in zip(es, es[1:]):
-        if b["mulai"] < a["selesai"] and "darurat" not in (a.get("jenis"), b.get("jenis")):
-            peringatan.append(f"{k} {t}: {a['id']} dan {b['id']} tumpang-tindih")
+        if wilayah.get(k) != (e.get("ulp") or "Lambung Mangkurat"):
+            galat.append(f"{e.get('id')}: ULP tidak cocok untuk {k}")
+        for c,d,lain in per.setdefault(k, []):
+            if max(a,c) < min(b,d):
+                galat.append(f"{k}: {lain} dan {e.get('id')} tumpang-tindih")
+        per[k].append((a,b,e.get('id')))
 
 for x in peringatan:
     print("PERINGATAN:", x)

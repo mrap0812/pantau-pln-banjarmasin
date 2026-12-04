@@ -150,12 +150,13 @@ def wilayah_tanpa_label(teks, kelompok, url):
         return [], []
     waktu = re.compile(r'\bpukul\s+(\d{1,2})[.:](\d\d)\s*(?:WITA)?\s*(?:sampai|hingga|s\.?d\.?|[-–—])\s*(\d{1,2})[.:](\d\d)', re.I)
     sesi = list(waktu.finditer(teks))
-    hasil = []
+    hasil, cek = [], []
     kamus = {k['kode']: set(butir(k['teks'])) for k in kelompok}
     for i, m in enumerate(sesi):
         akhir = sesi[i+1].start() if i+1 < len(sesi) else len(teks)
         blok = re.split(r'Baca juga|Berita terkait|Rekomendasi untuk Anda|Artikel terkait', teks[m.end():akhir], flags=re.I)[0]
         isi = ' ' + norm(blok) + ' '
+        awal = len(hasil)
         for k in kelompok:
             kata = kamus[k['kode']]
             cocok = {x for x in kata if ' '+x+' ' in isi}
@@ -168,7 +169,11 @@ def wilayah_tanpa_label(teks, kelompok, url):
                      mulai=f'{int(m[1]):02d}:{m[2]}', selesai=f'{int(m[3]):02d}:{m[4]}',
                      kelompok=[k['kode']], sumber_url=url)
             hasil.append(e)
-    return hasil, []
+        if len(hasil) == awal:
+            cek.append(tinjau(dict(tanggal=next(iter(tanggal)), mulai=f'{int(m[1]):02d}:{m[2]}',
+                                   selesai=f'{int(m[3]):02d}:{m[4]}', sumber_url=url),
+                              'Kelompok belum cocok atau di luar cakupan. ' + blok.strip()[:180]))
+    return hasil, cek
 
 
 def indeks(url):
@@ -323,7 +328,8 @@ def main():
             entri, tinjauan = urai(teks, kelompok, url)
             naratif = False
             if not url.startswith(_T + '/') and not re.search(r'(?i)\btanggal\s*:', teks):
-                alternatif, _ = wilayah_tanpa_label(teks, kelompok, url)
+                alternatif, cek = wilayah_tanpa_label(teks, kelompok, url)
+                tinjauan.extend(cek)
                 if alternatif:
                     entri = alternatif
                     naratif = True

@@ -20,7 +20,8 @@ def cek():
             return r.read()
     def lokal(path):
         return git('show',sha+':'+path)
-    for path in ['data/sinkron.json','index.html','assets/js/main.js','sw.js']:
+    modul = git('ls-tree','-r','--name-only',sha,'assets/js').decode().splitlines()
+    for path in ['data/sinkron.json','index.html','assets/style.css','sw.js',*modul]:
         if publik(path) != lokal(path):
             raise ValueError(path+' belum sesuai')
     for nama, sidik in json.loads(lokal('data/sinkron.json'))['hash'].items():

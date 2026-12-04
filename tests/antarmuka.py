@@ -45,7 +45,7 @@ with sync_playwright() as pw:
         status['hash']['jadwal'] = hashlib.sha256(payload.encode()).hexdigest()
         page.route('**/data/sinkron.json',lambda r:r.fulfill(json=status))
         page.route('**/data/jadwal.json',lambda r:r.fulfill(body=payload,content_type='application/json'))
-        page.click('#muat-ulang')
+        page.evaluate("document.dispatchEvent(new Event('visibilitychange'))")
         expect(page.locator('#cakupan')).to_contain_text(f'{jumlah+1} sesi')
         assert page.input_value('#f-nama')=='Uji sinkron'
         assert 'Uji sinkron' in page.inner_text('#teks-lapor')

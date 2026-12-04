@@ -50,6 +50,13 @@ function jarakEdit(a, b) {
   return d[m][n];
 }
 
+let lokasi = null;
+function tampilLokasi() {
+  const cocok = lokasi.filter(kd => D.K.some(g => g.kode === kd));
+  $('#jumlah-hasil').textContent = cocok.length ? '' : 'Wilayah terdekat di luar filter. Pilih Semua ULP.';
+  $('#hasil-cari').innerHTML = cocok.map(kd => kartu(kd, [])).join('');
+}
+
 function cari() {
   const q = $('#q'), out = $('#hasil-cari');
   const run = () => {
@@ -74,7 +81,7 @@ function cari() {
       : `<p class="muted">Tidak ditemukan pada pengumuman yang tercatat untuk pilihan ULP ini. Coba pilih "Semua ULP"; bila tetap kosong, wilayah Anda mungkin dilayani ULP lain atau belum pernah masuk jadwal.</p>`;
     info.textContent = hit.length + ' kelompok wilayah ditemukan' + (kira ? ' berdasarkan kemiripan ejaan.' : '.');
   };
-  q.addEventListener('input', run);
+  q.addEventListener('input', () => { lokasi = null; run(); });
   q.value = store.get('q') || ''; run();
   document.addEventListener('click', async ev => {
     const pt = ev.target.closest('[data-peta]'); if (pt) { const m = await buka('peta'); m?.sorotKelompok(pt.dataset.peta); }
@@ -97,13 +104,12 @@ function lokasiSaya() {
     navigator.geolocation.getCurrentPosition(pos => {
       const pt = [pos.coords.longitude, pos.coords.latitude], f = (D.KEL?.features || []).find(x => diDalam(pt, x.geometry));
       const dekat = D.KALL.filter(g => g.titik).map(g => ({g, d: Math.hypot((g.titik[0] - pt[0]) * 111, (g.titik[1] - pt[1]) * 111)})).sort((a, b) => a.d - b.d).slice(0, 3);
-      if (!f && dekat[0].d > 8) { info.textContent = 'Lokasi Anda di luar wilayah yang dipantau situs ini.'; return; }
+      if (!f && (!dekat.length || dekat[0].d > 8)) { info.textContent = 'Lokasi Anda di luar wilayah yang dipantau situs ini.'; return; }
       const kk = [...new Set([...dekat.filter(x => x.d <= 1.5).map(x => x.g.kode), ...(f ? [...f.properties.kelompok, ...(f.properties.sebagian || [])] : [])])];
       info.textContent = f ? `Anda di ${f.properties.jenis || 'Kel.'} ${f.properties.nama}, Kec. ${f.properties.kecamatan}.` : 'Kelurahan tidak terdeteksi.';
       info.textContent += kk.length ? ` Kemungkinan dilayani kelompok ${kk.join(', ')} (terdekat lebih dulu). Pastikan dengan nama jalan/komplek di kartu.` : ` Kelompok terdekat: ${dekat.map(x => `${x.g.kode} (${x.d.toFixed(1)} km)`).join(', ')}.`;
-      const cand = kk.length ? kk : dekat.map(x => x.g.kode);
-      $('#jumlah-hasil').textContent = '';
-      $('#hasil-cari').innerHTML = cand.filter(kd => D.K.find(g => g.kode === kd)).map(kd => kartu(kd, [])).join('');
+      lokasi = kk.length ? kk : dekat.map(x => x.g.kode);
+      tampilLokasi();
     }, err => { info.textContent = err.code === 1 ? 'Izin lokasi ditolak. Ketik nama jalan Anda saja.' : 'Lokasi tidak didapat. Ketik nama jalan Anda saja.'; }, {enableHighAccuracy: true, timeout: 15000, maximumAge: 300000});
   });
 }
@@ -150,7 +156,7 @@ async function raporGambar(kd, tombol) {
 
 export function mulai() {
   cari(); cariCepat(); lokasiSaya();
-  const q = $('#q'), ulang = () => q.dispatchEvent(new Event('input'));
+  const q = $('#q'), ulang = () => lokasi ? tampilLokasi() : q.dispatchEvent(new Event('input'));
   pada('render', ulang);
   // nama kelurahan ikut dicari setelah batas wilayah termuat; berkasnya baru diunduh saat orang mulai mencari
   const kel = () => muatKel().then(k => { if (k && q.value.trim().length >= 3) ulang(); });

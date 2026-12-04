@@ -12,14 +12,20 @@ let TGL_PETA = '', SOROT = null, JAM_PETA = null, PUTAR = 0, aturJam = () => {},
 // hasil per kelompok disimpan selama satu kali gambar (puluhan kelurahan dan ratusan ruas memakai kelompok yang sama)
 let MEMO = new Map();
 const memo = (k, f) => { if (!MEMO.has(k)) MEMO.set(k, f()); return MEMO.get(k); };
-const evHari = kd => memo('e' + kd + TGL_PETA + D.F.ulp, () => D.J.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)));
+const esok = t => new Date(Date.parse(t+'T00:00:00Z')+86400000).toISOString().slice(0,10);
+const evHari = kd => memo('e'+kd+TGL_PETA+D.F.ulp, () => D.J.flatMap(e => {
+  if (!e.kelompok.includes(kd)) return [];
+  if (e.tanggal === TGL_PETA) return e.b <= 24 ? [e] : [{...e,b:24,selesai:'24:00',dur:24-e.a}];
+  if (e.b > 24 && esok(e.tanggal) === TGL_PETA) return [{...e,a:0,b:e.b-24,mulai:'00:00',dur:e.b-24,mal:0}];
+  return [];
+}));
 const padamJam = (kd, h) => evHari(kd).some(e => h >= e.a && h < e.b);
 const nilai = kd => memo('n' + kd, () => nilai0(kd));
 const nilai0 = kd => metrik === 'hari' ? (JAM_PETA !== null ? (padamJam(kd, JAM_PETA) ? 1 : 0) : evHari(kd).reduce((s, e) => s + e.dur, 0)) : metrik === 'malam' ? D.ST[kd]?.mal || 0 : metrik === 'total' ? D.ST[kd]?.tot || 0 : D.ST[kd]?.n || 0;
 const satuan = () => metrik === 'n' ? 'kali' : 'jam';
 const padamKini = kd => { if (JAM_PETA !== null) return padamJam(kd, JAM_PETA); const n = sekarang(); return TGL_PETA === n.iso && padamJam(kd, n.jam); };
 const jamTeks = h => `${String(Math.floor(h)).padStart(2, '0')}.${h % 1 ? '30' : '00'}`;
-const tglPeta = () => [...new Set(D.J.filter(e => D.F.ulp === 'semua' || e.ulp === D.F.ulp).map(e => e.tanggal))].sort();
+const tglPeta = () => [...new Set(D.J.flatMap(e => e.b > 24 ? [e.tanggal,esok(e.tanggal)] : [e.tanggal]))].sort();
 
 function tombol(html, judul, aksi) {
   const C = L.Control.extend({onAdd() { const b = L.DomUtil.create('button', 'peta-tbl'); b.type = 'button'; b.innerHTML = html; b.title = judul; b.setAttribute('aria-label', judul);
@@ -171,7 +177,7 @@ function gayaPeta() {
     sel.innerHTML = t.slice().reverse().map(d => `<option value="${d}">${esc(tgl(d))}${d === n.iso ? ' (hari ini)' : ''}</option>`).join(''); sel.value = TGL_PETA;
     const kena = urut().filter(kd => evHari(kd).length), kini = kena.filter(padamKini);
     if (JAM_PETA !== null) { const pj = urut().filter(kd => padamJam(kd, JAM_PETA)); $('#peta-ringkas').textContent = pj.length ? `${pj.length} kelompok padam (${pj.join(', ')})` : 'tidak ada kelompok yang terjadwal padam'; }
-    else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · sedang padam sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
+    else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · dalam jadwal sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
   }
   if (!SOROT && !TEMU) $('#peta-sorot').textContent = '';
   kelLayer.setStyle(gayaKel); jalanLayer.setStyle(gayaJalan); legenda(); peringkat(); grafikJamPeta();
@@ -200,7 +206,7 @@ function popupKel(f, ll) {
   const p = f.properties;
   const kk = p.kelompok.filter(k => D.ST[k]);
   const baris = kd => metrik === 'hari'
-    ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(jm(e.mulai))}-${esc(jm(e.selesai))}`).join(', ') || 'tidak padam'}${padamKini(kd) ? ' <b style="color:#b45309">· sedang padam</b>' : ''}`
+    ? `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${evHari(kd).map(e => `${esc(jm(e.mulai))}-${esc(jm(e.selesai))}`).join(', ') || 'tidak ada jadwal tercatat'}${padamKini(kd) ? ' <b style="color:#b45309">· terjadwal padam</b>' : ''}`
     : `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${D.ST[kd]?.n || 0}×, ${fmt(D.ST[kd]?.tot || 0)} jam (${fmt(D.ST[kd]?.mal || 0)} malam)`;
   const ks = (p.sebagian || []).filter(k => D.ST[k]), daftar = a => a.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>');
   const isi = (kk.length ? daftar(kk) : '') + (ks.length ? `${kk.length ? '<br>' : ''}<i>Sebagian wilayah, hanya di jalan yang disebut pengumuman:</i><br>${daftar(ks)}` : '') || 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
@@ -211,7 +217,7 @@ function legenda() {
   if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span><span><i style="background:#fff;height:4px;border:1px solid #888"></i>ruas jalan yang padam</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
   $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}-${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
     + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>`
-    + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>sedang padam sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
+    + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>dalam jadwal sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
       : `<span><i style="background:#e4002b;height:4px"></i>jalan, kelompoknya pernah padam malam</span>`)
     + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : '');
 }

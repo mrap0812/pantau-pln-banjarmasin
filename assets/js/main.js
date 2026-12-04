@@ -48,11 +48,12 @@ function panel(s) {
   }
   const akses = Object.entries(s.akses || {});
   const beda = s.selisih || [], kosong = s.celah || [], rss = s.gagal || [];
+  const tertunda = Object.values(s.artikel || {}).filter(x => x !== 'Sesi cocok' && x !== 'Sumber tercatat').length;
   const gagal = rss.length + akses.filter(([,x]) => x.gagal).length;
   $('#ringkas-sinkron').textContent = 'Pantauan sumber · ' + jamLokal(s.diperiksa) +
-    ' · ' + beda.length + ' rincian belum cocok' + (gagal ? ' · ada kendala akses' : '');
+    ' · ' + tertunda + ' berita belum sepenuhnya cocok' + (gagal ? ' · ada kendala akses' : '');
   const daftar = (xs, fn, kosong) => xs.length ? '<ul>'+xs.map(x=>'<li>'+fn(x)+'</li>').join('')+'</ul>' : '<p>'+kosong+'</p>';
-  isi.innerHTML = '<p>Waktu pemeriksaan dicatat setidaknya sekali per jam selama proses berjalan. Berita terakhir berubah ' +
+  isi.innerHTML = '<p>Waktu di atas adalah pemeriksaan sumber yang terakhir dicatat. Jika hasil sama, pencatatan berikutnya menunggu sekitar satu jam. Berita terakhir berubah ' +
     esc(jamLokal(s.berita)) + '. Ada <b>' + esc(s.antre) + '</b> blok dalam antrean pemeriksaan.</p>' +
     '<div class="grid-status"><div><h3>Akses penerbit</h3>' +
     daftar(akses, ([host,x])=>esc(host)+' · '+esc(x.dibaca)+' terbaca, '+esc(x.gagal)+' gagal', 'Belum ada hasil pembacaan artikel.') +
@@ -61,7 +62,7 @@ function panel(s) {
     daftar(kosong, x=>esc(tgl(x.tanggal))+' · '+esc(x.ulp.join(', ')), 'Semua tanggal memiliki entri untuk setiap ULP.') +
     '</div></div><h3>Rincian artikel yang belum cocok</h3>' +
     daftar(beda.slice(0,30), x=>esc([x.tanggal,x.jam,x.ulp,x.kelompok].join(' · '))+
-      ' · <a target="_blank" rel="noopener noreferrer" href="'+esc(amanUrl(x.url))+'">Sumber</a>', 'Tidak ada selisih pada fakta yang berhasil dibaca.') +
+      ' · <a target="_blank" rel="noopener noreferrer" href="'+esc(amanUrl(x.url))+'">Sumber</a>', 'Tidak ada selisih pada rincian yang berhasil dibaca. Artikel yang belum terbaca tetap perlu diperiksa.') +
     '<p><a href="#berita">Periksa status tiap berita</a> · <a href="data/sinkron.json">Semua hasil pencocokan</a> · <a href="data/perlu_tinjau.json">Antrean pemeriksaan</a> · <a href="https://github.com/mrap0812/pantau-pln-banjarmasin/actions/workflows/berita.yml">Riwayat publikasi</a></p>';
 }
 
@@ -124,7 +125,7 @@ async function periksa(paksa = false) {
         });
     }));
     if (berikut.berita === null && s) berikut.sinkron = null;
-    if (!aktif || !s || !berikut.sinkron || JSON.stringify(s)!==JSON.stringify(paket.sinkron)) {
+    if (paksa || !aktif || !s || !berikut.sinkron || JSON.stringify(s)!==JSON.stringify(paket.sinkron)) {
       terapkan(berikut);
       if (berikut.sinkron && !keadaan.salinan) simpanPaket(berikut).catch(()=>{});
     }
