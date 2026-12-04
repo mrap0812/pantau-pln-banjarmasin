@@ -1,15 +1,23 @@
 {
  "akses": {
-  "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 3
+  "kalimantanpost.com": {
+   "dibaca": 1,
+   "gagal": 0
   },
   "pojokbanua.com": {
+   "dibaca": 2,
+   "gagal": 0
+  },
+  "poroskalimantan.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "prudensi.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -121,7 +129,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T00:50:14+08:00",
+ "diperiksa": "2026-12-05T01:21:13+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
