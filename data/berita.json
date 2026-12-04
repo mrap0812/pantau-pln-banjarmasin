@@ -1,7 +1,8 @@
 {
- "diperbarui": "2026-12-04T18:49:40.759835+00:00",
+ "diperbarui": "2026-12-04T20:19:54.795516+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -199,6 +200,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-02T05:27:42+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "\"Jadwal Padam yang Tak Pasti: Saat Listrik Jadi Soal Hukum\" Halaman all",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ",
+   "sumber": "Kompasiana.com",
+   "terbit": "2026-12-02T04:27:43+00:00",
    "ringkas": ""
   },
   {
@@ -1046,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnI2TkpnVXJucGxFNVRIcENnTWQwT0dyazVHaWl0Qm8wUlpqaTR5Vk5ITWFLc2NZLUlaMjVjbjFESVhJaHlDTHFVUlB3cXVtRVVwanlFRXlkdGU0VzlYMGhsVFFJZE1tRHFaWFhFZ2lkdEN4MDJXLWxLdV9tU2FyX3FsdUFqbWMzNk1sM2JWRUl2R01vM0RfZkg2enFES3BENEpyWUpUOE1wX3cwTm9PNF9od2xzVzdFdmE4",
    "sumber": "Klikkalsel.com",
    "terbit": "2026-10-16T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Wilayah Terdampak Pemadaman Listrik di Banjarmasin dan Gambut Kamis 15 Oktober 2026, ULM Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWEU1Tnd0LUtmVXdOcnRNbnhTdjRqVG5DazhDWEc2SFN2T0hqcWlJR1hueDNuNDYtM0NTMHVqdjE2SXlyQTNwN1owaFRGeDlnU0VXZEg1M2ZlSmI5WXFiRXd6WG8xSG1MbldNb3JjTDdxMVo4SVhUTmJFVnFpZXRLQWxaUG5Ic2VCWGZtdmhSZTdEVkxHdzlacjJGTEFSN2FlYXJJYTBLaVoyYUVHeHdfZnNCci0xeFlCVXVTY19yb2xYd0FKSFNPSzZXMG5URUtqT0dTMkJoSGVueG95ckZrdkh3",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-15T07:00:00+00:00",
    "ringkas": ""
   }
  ]
