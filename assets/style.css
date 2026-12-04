@@ -362,3 +362,18 @@ svg circle[data-tip]{cursor:pointer}svg.ada-sorot circle[data-tip]:not(.disorot)
 .peta-atur summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .peta-atur .filter{margin-top:8px}
 @media(max-width:600px){#map{height:58vh;min-height:340px}.peta-alat .seg{flex:1 1 100%}.peta-alat .seg button{padding:10px}}
+
+/* Status sumber tetap terlihat saat berpindah tab. */
+.band.kondisi{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px;font-size:.9rem;border-bottom:1px solid var(--day)}
+.kondisi [role=status]{border-inline-start:4px solid light-dark(#00756b,#53d6bd);padding-inline-start:12px}
+.kondisi.waspada [role=status]{border-color:light-dark(#ad5400,#ffc05a)}
+#usia-data{color:var(--mut)}
+#muat-ulang{flex:none;min-height:44px}
+.cari-cepat input{font-size:1rem;min-height:46px}
+:focus-visible{outline:3px solid light-dark(#075dbb,#78caff);outline-offset:3px}
+@media(max-width:520px){
+  .band.kondisi{align-items:flex-start}
+  #muat-ulang{padding:8px;font-size:.875rem}
+  .hero-grid .hero-kiri{display:flex;flex-direction:column}
+  .hero-kiri .cari-cepat{order:-1;margin:0 0 22px}
+}

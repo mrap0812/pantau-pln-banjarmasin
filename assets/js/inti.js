@@ -35,7 +35,11 @@ const namaKalimat = kd => { const a = nama(kd).split(' / '); const t = a.length 
   return t + (D.F.ulp === 'semua' ? ` (ULP ${ulpDari(kd)})` : ''); };
 const urut = () => D.K.map(g => g.kode).filter(kd => D.ST[kd] && D.ST[kd].n);
 
-const sekarang = () => { const d = new Date(); return {iso: d.toLocaleDateString('sv-SE'), jam: d.getHours() + d.getMinutes() / 60}; };
+// Banjarmasin selalu UTC+8. Gunakan komponen UTC agar zona perangkat tidak berpengaruh.
+const sekarang = (ms = Date.now()) => {
+  const d = new Date(ms + 8 * 36e5);
+  return {iso: d.toISOString().slice(0, 10), jam: d.getUTCHours() + d.getUTCMinutes() / 60};
+};
 
 function statULP(u) {
   const JU = D.JALL.filter(e => e.ulp === u), S = {};
