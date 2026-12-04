@@ -160,7 +160,7 @@ def wilayah_tanpa_label(teks, kelompok, url):
         for k in kelompok:
             kata = kamus[k['kode']]
             cocok = {x for x in kata if ' '+x+' ' in isi}
-            if len(cocok) < 3 or len(cocok) < .6 * len(kata):
+            if len(cocok) < 3:
                 continue
             lain = set().union(*(v for kode,v in kamus.items() if kode != k['kode']))
             if len(cocok - lain) < 2:
@@ -168,6 +168,9 @@ def wilayah_tanpa_label(teks, kelompok, url):
             e = dict(ulp=k.get('ulp') or 'Lambung Mangkurat', tanggal=next(iter(tanggal)),
                      mulai=f'{int(m[1]):02d}:{m[2]}', selesai=f'{int(m[3]):02d}:{m[4]}',
                      kelompok=[k['kode']], sumber_url=url)
+            if len(cocok) < .6 * len(kata):
+                cek.append(tinjau(e, f"Sebagian {k['kode']} ({len(cocok)}/{len(kata)} nama). Periksa cakupan: " + ', '.join(sorted(cocok))))
+                continue
             hasil.append(e)
         if len(hasil) == awal:
             cek.append(tinjau(dict(tanggal=next(iter(tanggal)), mulai=f'{int(m[1]):02d}:{m[2]}',
@@ -212,7 +215,9 @@ def temukan():
 
 def isi_artikel(h):
     bagian = re.search(r'<article\b[^>]*>(.*?)</article>', h, re.I | re.S)
-    return bagian.group(1) if bagian else h
+    isi = bagian.group(1) if bagian else h
+    # Jangan sisipkan judul berita lain di tengah sesi yang bersambung ke halaman berikut.
+    return re.split(r'Berita Sebelumnya|Berita Selanjutnya', isi, maxsplit=1, flags=re.I)[0]
 
 
 def artikel(url, syarat):
@@ -225,14 +230,19 @@ def artikel(url, syarat):
         # Ikuti hanya halaman bernomor yang tertaut pada artikel yang sama.
         dasar = url.split('?')[0].rstrip('/') + '/'
         bagian = [isi_artikel(h)]
+        links = set()
+        kini = url
         for nomor in range(2, 9):
-            links = {urljoin(dasar, html.unescape(x)).split('#')[0].rstrip('/')
-                     for x in re.findall(r"""href\s*=\s*["']([^"']+)""", h, re.I)}
-            lanjut = next((u for u in [dasar+str(nomor), dasar+'?page='+str(nomor)]
+            links.update(urljoin(kini, html.unescape(x)).split('#')[0]
+                     for x in re.findall(r"""href\s*=\s*["']([^"']+)""", h, re.I))
+            opsi = [dasar+str(nomor)+'/', dasar+str(nomor),
+                    dasar.rstrip('/')+'?page='+str(nomor), dasar+'?page='+str(nomor)]
+            lanjut = next((u for u in opsi
                            if u in links), None)
             if not lanjut:
                 break
-            h = halaman(lanjut + ('/' if '?' not in lanjut else ''), UA)
+            kini = lanjut
+            h = halaman(lanjut, UA)
             if not h:
                 raise ValueError('Halaman lanjutan kosong')
             bagian.append(isi_artikel(h))
@@ -284,6 +294,11 @@ def main():
         ulang = [u for u in urls if u in diproses][:6]
     target = urls[:25] if KERING or sys.argv[-1].startswith('http') else (baru[:13] + ulang + baru[13:])[:25]
     akses = {}
+    if not sys.argv[-1].startswith('http'):
+        # Setelah aturan berubah, dahulukan pembacaan ulang URL tambahan yang masih baru.
+        tambahan = DATA / 'sumber_tambahan.json'
+        prioritas = json.loads(tambahan.read_text(encoding='utf8')) if tambahan.exists() else []
+        target = list(dict.fromkeys([u for u in prioritas if u in urls and umur(u) <= 72][:4] + target))[:25]
     awal_sesi = len(jadwal['jadwal'])
     def jumlah_bukti():
         return sum(len(e.get('bukti_berita', {})) for e in jadwal['jadwal'])
@@ -334,6 +349,9 @@ def main():
                     entri = alternatif
                     naratif = True
             print('Hasil', url, fakta(entri))
+            if '--wajib-sumber' in sys.argv:
+                print('Rentang terbaca', re.findall(r'(?i)pukul\s+(\d{1,2}[.:]\d{2})',teks)[:24],
+                      'perlu dicek', [(x['mulai'],x['teks_tak_dikenal'][:45]) for x in tinjauan])
 
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)

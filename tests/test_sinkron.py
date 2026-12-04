@@ -34,3 +34,12 @@ class Sinkron(unittest.TestCase):
             isi,_ = jb.artikel(URL,{})
             self.assertIn('akhir',isi)
             get.assert_called_once_with(URL+'2/',jb.UA)
+
+    def test_query_tanpa_garis_miring(self):
+        dasar = URL.rstrip('/')
+        h = '<article>awal Berita Sebelumnya</article><a href="'+dasar+'?page=2">2</a>'
+        with patch.object(jb,'unduh',return_value=(h,{})), patch.object(jb,'halaman',return_value='<article>lanjutan</article>') as get:
+            isi,_ = jb.artikel(URL,{})
+            self.assertIn('lanjutan',isi)
+            self.assertNotIn('Berita Sebelumnya',isi)
+            get.assert_called_once_with(dasar+'?page=2',jb.UA)
