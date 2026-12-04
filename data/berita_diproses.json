@@ -46,99 +46,6 @@
   },
   "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
  },
- "https://poroskalimantan.com/buntut-pemadaman-bergilir-pln-uid-kalselteng-didesak-audit-manajemen-dan-penuhi-janji-normalisasi-listrik/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "04d18ca4f28c4b75940687c95ec0a17c77dc0c15f3cbb86d48b7a47f1f789406",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "9054be2e30085fc47730cb65e107023713600f9d736757acddddb6e43fecd2ac",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:07 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "04d18ca4f28c4b75940687c95ec0a17c77dc0c15f3cbb86d48b7a47f1f789406",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://poroskalimantan.com/dprd-kapuas-minta-pln-beri-kompensasi-pelanggan-terdampak-pemadaman/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "e3c24e576343e48a142fefd4bb96370ab687451c97c9185917aec0561bef2c2a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "dd9e18e894a5b272891456aa8991c77cd9b10bb9b57c12cd223c6fb16312b52b",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-01",
-    "16:00",
-    "19:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-01",
-    "16:00",
-    "19:30",
-    "Y6"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-01",
-    "21:00",
-    "23:30",
-    "Y4"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "df4c1d2bd6abcd0e330f868d699dc93f13117a73faed66f0954b228c4d2929e8",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-04",
-    "17:00",
-    "20:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-04",
-    "20:00",
-    "23:00",
-    "Y6"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://wartabanjar.com/2026/11/30/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjarbaru-dan-batola-termasuk-uniska": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "84a0dad0ade844a2531597d26c0d78d26cf754e4961387e2047aff9408977017",
@@ -395,5 +302,274 @@
   "tahan": false,
   "http": {},
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
+ },
+ "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "55343e71b9efae92c8a26c5ea0704dac64b779f35178bab1a1c3c66a6f7f7c00",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-01",
+    "16:00",
+    "19:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-01",
+    "16:00",
+    "19:30",
+    "Y6"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-01",
+    "21:00",
+    "23:30",
+    "Y4"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "7d27d049b02f7cfb753475f57ed062052e4bbc8976332ac2e01da46ebc64d4b1",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-04",
+    "17:00",
+    "20:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-04",
+    "20:00",
+    "23:00",
+    "Y6"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "79dce547e27321d764cf1f6292e32f23112dde1b1f564bc50bd4f16e1940f490",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"82938-1796396011;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "7cb56fa20a4c39e1c10b3ced1a2b565e99182081434bd6ae63a777eed0ce14b4",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 11:29:00 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "06a858c26a8d94c01d3f429beca7c3a41f45ccfda9295e46e16d48d7d7f4d29d",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"14ad9-661d00a15bfb1\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:30 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "f1a84944b08b0239e668db521992caec7c9642c815d98a4c6aece012879f76c9",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"82939-1796396013;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "1302c4a587ca20949c31b0e084ef522cd07f4b837252d132f86e50edd70b1a3d",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 13:32:42 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/dampak-pemadaman-listrik-internet-lemot-ganggu-konten-kreator-hingga-umkm/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "0a88222a230f781e75289e3d8cb8f1e5d758c6fce154a038d921b1c03da1d087",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 11:46:45 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/ekti-imanuel-soroti-pemadaman-listrik-dalam-pembahasan-rapbd-2027/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "f604e6ac503023ee4024a3790a139b9d772c0eab31d418db6db7099010e618b7",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"14e05-661d00a353282\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:32 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/balikpapan-hingga-samarinda-terdampak-pemadaman-listrik-12-november-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "fc195d035573ad746c8e978da0981142ce68a3f6807cec89f7f95fef8cfe3a1e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"16997-661d00a3ff46d\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:33 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "0ea0c4351898c54953271cb5db3b51824888a5cab5cb6fd405dd3c4880630510",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"82941-1796396018;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "10992e9fef61d5188e11ba8fbaa5923651ad67e38bd052e2a2000fb121ea82fd",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:34 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "e9cf075ebbe5ad6ee398c9b6ded345967002a443fa1d1f3e49a01448a3b8a500",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"1756e-661d00a5c4675\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:35 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/gugatan-pemadaman-pln-final-48-halaman-masyarakat-tuntut-kompensasi-otomatis-dan-ganti-kerugian/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "e65d48e0d81b5abec7c640d019d75f63d40c35b5a5f081dd5ad07da33303b388",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"82942-1796396019;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "5ea9d5b8a239d9c9b1adcddc1f4fb952ba8640982307f2e88cc43073e1f454bf",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 11:26:03 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/buntut-pemadaman-bergilir-pln-uid-kalselteng-didesak-audit-manajemen-dan-penuhi-janji-normalisasi-listrik/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "8dfef8b20ca747131b95020ab4261b276c3af5541711eaef6d76f34ecd503c7f",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "7b5d7d378dca3b8f3323661c7d594c1abbe6341829c282b038c7d8ae9918ce95",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:07 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "8dfef8b20ca747131b95020ab4261b276c3af5541711eaef6d76f34ecd503c7f",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/dprd-kapuas-minta-pln-beri-kompensasi-pelanggan-terdampak-pemadaman/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "6cf5e5f9d99e2e308b66c0ff2d16ce438c33d3e392377c8d143a579ed90b7768",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"17254-661d00ab259b6\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:40 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "ec1685e5964067eba8b99f8a08337c44e758bec54820a9b870cd1f0778f0f258",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"82943-1796396023;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "a4ed2d87e6c3b2853a8317f4b11801a37a7ecc84c625f196a634231623a2e4a7",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 11:45:15 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "96f945110be2d59fc77a84be7e95c6d02ff08292d31515fe8418e83ccea22203",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"156bb-661d00abfee4a\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:41 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

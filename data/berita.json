@@ -1,7 +1,8 @@
 {
- "diperbarui": "2026-12-04T14:42:35.795009+00:00",
+ "diperbarui": "2026-12-04T14:58:46.222808+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -34,6 +35,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jelang Nataru, Daya Mampu Pasok PLTD Kudangan Meningkat Jadi 1.275 kW",
+   "url": "https://pojokbanua.com/jelang-nataru-daya-mampu-pasok-pltd-kudangan-meningkat-jadi-1-275-kw/",
+   "sumber": "Pojok Banua",
+   "terbit": "2026-12-04T08:15:47+00:00",
+   "ringkas": "POJOKBANUA, LAMANDAU – PLN Services melalui Unit Pelaksana Kalimantan 2 memastikan kesiapan operasional pembangkit diesel tambahan berdaya mampu pasok 400 kW di PLTD Kudangan, Kabupaten Lamandau, Kalimantan Tengah. Pembangkit tersebut mengg"
+  },
+  {
    "judul": "PLN Services Tambah Daya Mampu Pasok PLTD Kudangan Jadi 1.275 kW Jelang Nataru",
    "url": "https://poroskalimantan.com/pln-services-tambah-daya-mampu-pasok-pltd-kudangan-jadi-1-275-kw-jelang-nataru/",
    "sumber": "Poros Kalimantan",
@@ -53,6 +61,13 @@
    "sumber": "Kalimantan Post",
    "terbit": "2026-12-04T07:06:06+00:00",
    "ringkas": "BANJARBARU, Kalimantanpost.com – PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan guna memperkuat pasokan..."
+  },
+  {
+   "judul": "PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan",
+   "url": "https://wartaniaga.com/pln-kebut-tambahan-kapasitas-pembangkit-di-kalimantan/",
+   "sumber": "Warta Niaga",
+   "terbit": "2026-12-04T05:15:56+00:00",
+   "ringkas": "Wartaniaga.com, Banjarbaru-PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan […] The post PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan first appeared on WARTAN"
   },
   {
    "judul": "PLN Proses Verifikasi Kompensasi Pemadaman Listrik di Kalsel, Pelanggan Bisa Dapat Potongan Tagihan dan Token",
@@ -811,6 +826,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 10 November 2026, Giliran Sore hingga Malam",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkJ0TlcydVJucFBOcDRwY09hOU50d1VSRjJVOG55enZlRjBGTkNaWGVkX0haU04tWkVlZ3EyUklvZlBfc1F5SHlIbzYwSzNHbFoyb0xmclZWS3Y0U2Z1NUVjUVRzQU1IbUQ2aWhvQTRfU19IZlVscC1xdDdxMUJDT2NIRzRwZ1pYdlZZa1gzOGQybXZ1NjA1WGt1TzZ3QzlMTmg1clZpZXR3dUJjd3RTcnljaFNFUVMxQ09Ccnd6WldKbUV2dnE1S0Y5QW4",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-10T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 10 November 2026, Sultan Adam Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckNtZ1VYckE5Y2c2TjJFN0JRdHZMT3ZwQWtad1Rhb3hoakh4OVBpVjd0ZUVuR0pramxJWkp4ckNYRE9FeEI5QnluekE5LWJMY2VwWlZfbnlrMk90UGN5UnBFbWg2anZLQnA5dUxEMHd5UU1JRXZOVUlzRVUxSUJrX1E0S2ladEFoZ1dfMWYyX29fejBUUDFQM2pBYnhrcHNFbDNOTTFQY0xTRTFxOFBjS3lHOWJVTXk2TGZhdTZTenowYm11X3MtVQ",
    "sumber": "Tribunnews.com",
@@ -972,6 +994,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Cek Wilayah Banjarmasin hingga Gambut Terdampak Pemadaman Listrik Kamis 22 Oktober 2026, Sesi Malam",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN0lObVdVMG94RFh6VXRUbTZmWWZmbTBfWmxvcGR1R2FnalB5OW9USGFlU0lSMG5Vd2lVZ18xbUl2enhSRXZEcC1rVEp1el9lZ3BDN2xRWHZUZFpmV19zQ01zdmdHNnVtWU1lQzVPMzZ0V2pHb1ZNbnpkZHJwMGltTHcySGdjNkVOMDUwOENVbXlYbVBIa2tMbzB0WV9DSjk4MGR0Y2I1OW84S1BzLUp4QkdtbDZjaW82eWVmZGhpRXFjU3V1S2JydUtob3owYVZxZFV4YUdFT1R2S1Z2M3lrcnhR",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-10-22T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Mahasiswa Geruduk Gedung DPRD Kalsel, Sorot Karhutla, Kelangkaan BBM, Air Pam dan Pemadaman Listrik",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNek5BZUJBb1Y4MnlyS3NzRE1lX09HeGVlMXF3OG9kdzh4cGxTMnFTTEhueHZBZkpVUUtJWndIRUFDX0FEMm9Hcm81U2lzUkVjYmZiNFVleWNWcFNjZXg0MmtKeGJrWW0xazJ1WXg1XzQ2TTh2RHAtNUN6NW9sTFQ0ZjFKOWRySFlaa0hvZVpFaGZ5NGQ2LUxrdVhDWklBM2VZUFlZaExQVmNZcGpoUmJEQ2d5WmkwR0tRTFhyVF9qblBHTlNwdm9TRVNzZWtQSzJ3ZGRzOUlLNA",
    "sumber": "tribrata tv",
@@ -993,6 +1022,20 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 19 Oktober 2026, Kayutangi Terdampak Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ1pTQkZkVXIxQjA2Zlk1YkJOUk5sTmhncEJCLWtUWkJ4M0ZKTXM0NlB3NVVLYV9NV1dHSk5EeFkwbUQybzRuTEdGZ3ZNZ1h0YmFua1IwZEJ2VUtmZDVacEpoaVJwZEt4alYxdWUxUldlTDNRSjNwbENHWWJWdXljVUd3dFNuMlgyS0dfdmRidEV5STctSWsxUUFUV3dZQzdYd0F5eGJrR1FFQmJadk9ZRTJRV1Utclp3dEZTNE9zRkdWZnBNUXdUX29Jb1pIMWpGckE",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-10-19T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel, Sabtu 17 Oktober 2026, Area Kayu Tangi Banjarmasin Terdampak",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWJERW5xUEFXVnJTc0RCYy1UU3VrZ0tFZWZ0YVdZQ0tVWExra2tWd0VZbnpYRjJ2N3hkMnRtcVMwSTRsZkxsa1B5LUZIT1NxQXpzSVIxazhXLWpuRnFBNE9JYTJmQm41c3drS2FXcHZBSmhIbVFoVU1OOXFNU3l5Z2ZxdlZLaV9uUnpQb1Y4RDE5TG9pTVFuV0NYMkVwalhhNGk0SEhoQzVfbFdfZ3ZkNG1YaF9udEhHYTN1czlTcGRqaG1hWThUSGh6QmlPNEYyek02X3NUQ2tzYVpH",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-10-17T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "BEM UI Turun ke Kalsel, Soroti Empat Bulan Kabut Asap Karhutla Hingga Pemadaman Listrik Bergilir",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnI2TkpnVXJucGxFNVRIcENnTWQwT0dyazVHaWl0Qm8wUlpqaTR5Vk5ITWFLc2NZLUlaMjVjbjFESVhJaHlDTHFVUlB3cXVtRVVwanlFRXlkdGU0VzlYMGhsVFFJZE1tRHFaWFhFZ2lkdEN4MDJXLWxLdV9tU2FyX3FsdUFqbWMzNk1sM2JWRUl2R01vM0RfZkg2enFES3BENEpyWUpUOE1wX3cwTm9PNF9od2xzVzdFdmE4",
    "sumber": "Klikkalsel.com",
@@ -1000,59 +1043,17 @@
    "ringkas": ""
   },
   {
+   "judul": "Wilayah Terdampak Pemadaman Listrik di Banjarmasin dan Gambut Kamis 15 Oktober 2026, ULM Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWEU1Tnd0LUtmVXdOcnRNbnhTdjRqVG5DazhDWEc2SFN2T0hqcWlJR1hueDNuNDYtM0NTMHVqdjE2SXlyQTNwN1owaFRGeDlnU0VXZEg1M2ZlSmI5WXFiRXd6WG8xSG1MbldNb3JjTDdxMVo4SVhUTmJFVnFpZXRLQWxaUG5Ic2VCWGZtdmhSZTdEVkxHdzlacjJGTEFSN2FlYXJJYTBLaVoyYUVHeHdfZnNCci0xeFlCVXVTY19yb2xYd0FKSFNPSzZXMG5URUtqT0dTMkJoSGVueG95ckZrdkh3",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-10-15T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Ironi Batu Bara: Listrik Padam, Kesehatan Terancam",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tbURYWnFqaHpmX0Q3ZE9SRV9LRTJYVHFLRDhpM3M3Mnl5X3E3eHE3X1o0SmlnVXBuQ2FFak84WWc5T1NxU1ZPWHo1RVdRX2JVVTFmMkhEV1N0TjItdjM2YXhkTy1TcklBcGwzMFhkYWRyWjNxc1dJSzd3",
    "sumber": "Prohealth.id",
    "terbit": "2026-10-14T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal dan Daftar Wilayah Terdampak Pemadaman Listrik di Banjarmasin 13 Oktober 2026, Cek di A Yani",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDRKUmpjSGlCVGVjM1NIbGRCMjZGYzRCeWxJWUwzVGVMX3FFQm91azEtV2ViODNPbWJSYUMxVzhKaUdsM1J6b1liQkRUS2JfM0JBdzhPdWc4TFR6a0xMN2xLVGg2Yy1FbzZaVC1yS3B4SU44ODdSaHMxLTY2NG9yeWd2UEYxbWQzb0VVSkRZX3FJamJTaXJCTDFzU1QzQUI5NWI1SnFCbG5VVThfZ3VsYXlPUHg1MjVqdF93OVRjcWZaM3cwUTkxa3EtZmJsNFVyRXJiNG9GY24",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-13T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kota Banjarmasin Hari ini Sampai Jam 10 Malam",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjNWR3l6RzVCZTRaYjNsTl9HYW12UTNCOW1FcVk5bGtwbVlneVppMmNZSmkzY29QT1puN3ZtaHFsRktJYlN4cmVqb0p1bk1CMnJPYzdiMkpyeUkzZlF2S2F1R3h3V00yMHFRS3FEcy1NbXpYX0xobU9sX0Z4VkE4bS1fbk9IRHVHVVZZT25hNFAxSGc4SXI5a2lCV0I2amNkTzRwT003YUcxVFlxS29J",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-10-12T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Daftar Wilayah Terdampak Pemadaman Listrik di Banjarmasin 12 Oktober 2026, Terbagi Beberapa Wilayah",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFMyOEJRX0JINGk1c1JmLW5lYVpOR1lsaHZUTEFTWXVnUHdYWG9GZTVUZ0IzbklTcmpoZExueWJjX1g0c2JZRDJtRFBSSFJpZDJsM194V2tETFo5UkVqQkI4akxpLW1jREFLVE5vdVZtMjFGSmVsUkVlbEU0cHR3LTVTTmNaMWU0N2h5eFdmZW1RSERRcFNQSC1qVlV1S2t6NzFET2JoQmNLbC1sdUJpSUhOWEQyc210LVFrckp3X1NKRzhsQjlNODBXcGhuNUpZOVJ5Y1RueWtDQ1Vfd3NWZk9R",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-12T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik Kalsel 10 Oktober, Cek Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXZnOXhLQ1QxdFJqWHA3WjRIQUZmT2NycGkzSDNzQUdkdmtRY1RRbndDVE53S1BwdjJ1MHUwRUxBNTBDR2ZjQkpOUzdrRHhZS3NTSVRMVi1VRUptd1FnejEyckNWRWpTaS1LLVpsOXNXTmJCLWR6V2diWWIxYVUxY1V1N3R5U3hZcG9EZjFXSQ",
-   "sumber": "PRUDENSI",
-   "terbit": "2026-10-10T02:48:24+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "KY Pantau Sidang Gugatan Pemadaman Listrik di PTUN Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXJOY2NONXp6RThKdm5MYWUxdVIxY09xVmZreUhvY0RONERxYm9kNWNrUVFtNU42Z3Y5cjFNZjRkRV9GWHdUS1ZPVHBOTUFXaDZRMjZMb2JYM2w3ZVJXSDQtdmNybDdpLVBzcjhWbmQ3MU9SNmNVakppM0lXc0Vzbm9hRWd5Z0dWdktkbTNnellzWHNmMGdKbTdPTDJrbjFTelE2NmNiOHNOekVzcVNjRGNsX19YTE9haUNscDZyaw",
-   "sumber": "Komisi Yudisial",
-   "terbit": "2026-10-08T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 8 Oktober 2026, Ponpes Al Falah Banjarbaru Ikut Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNnVSd3Q0Z3BkTGV5VkVLWmxjblFTSmlOdTkwd3FGUkEzb1V2RkNFMFRtSFdwZkY4S0doYmZ3Uy1qbjVBd0VNUFduX1FSM3Zud1MxTHFQVjU3bXNYMjcxRHRhaEk4UnNxa1FhZjRKOFBzczdiaFZacWZPUGlQbU9WdnJOQWxIZC1Kc2s5Y0h0Vk1GdEhvV3M1aENXRTVhcEREcnpSUnMzRjUtTWF0WDR6MjFMZXlhczJrTjIxbmhiZkNYaU5yTXNhYmcwXzMzY0NTSHFWMGkxZ1NVU1Utd0E",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-08T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 6 Oktober 2026, Hampir Seluruh Kota Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzhxV3VMMWVISVJ2UXEtajV4QThOMldzLWZ0UUU4aDROX2JaSjNJSEptNVFfTGM2Q1VNSEw0WTV4Y1ByZEQxQjhfWHhjNHhSSzVuX21CMGowLTBQaUxwY25BMzBtanp3RjhwZjZHZ1E2UmYzeXYyT1Y0ajl3UEVMalJGS1ljSVNjdmVJbnlhc1hBNTFaYThyWXBkM2hQVGlQYWJHVm9tczVrcWRoUHVwbXNvVG5PYXZhUWVaZXZtc2stdGxzN0RveEVKc01sWW8",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-06T07:00:00+00:00",
    "ringkas": ""
   }
  ]
