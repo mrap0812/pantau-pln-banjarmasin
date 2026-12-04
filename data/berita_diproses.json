@@ -26,16 +26,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1386135/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-2-desember-2026-perhatikan-durasi-waktu": "2026-12-02T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": "2026-12-03T10:59+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": "2026-12-03T14:42+08:00",
- "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "49e287f9c74f2a2e9039baeb50362e8c0dcb7a07eea2771be1a8f588e5719a57",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:06 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
  "https://poroskalimantan.com/dprd-kapuas-soroti-pemadaman-listrik-bergilir-pln-diminta-terbuka-kepada-masyarakat/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "e3c24e576343e48a142fefd4bb96370ab687451c97c9185917aec0561bef2c2a",
@@ -512,10 +502,7 @@
   "sha": "48d07a299978435ca1642ba6e88e44e51d8a11929c3f8da1833a7e2a57200f58",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"14e06-661d017ddf26f\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:57:21 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
@@ -543,10 +530,7 @@
   "sha": "23a45c9a09af6076b8edac8dad8aaa5a4e6bb776310aba57d25a562b2abbd4d4",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"15298-661d04026570d\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 15:08:37 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
@@ -734,6 +718,16 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Fri, 04 Dec 2026 17:32:28 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 17:06:04 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
