@@ -24,6 +24,7 @@ UA = {"User-Agent": "Mozilla/5.0 (pantau-pln-banjarmasin; warga)"}
 
 GNEWS = "https://news.google.com/rss/search?hl=id&gl=ID&ceid=ID:id&q="
 KUERI = [
+    'listrik Banjarmasin ("Pondok Metro" OR Kayutangi OR "Hasan Basri")',
     'PLN Banjarmasin',
     'pemadaman listrik Banjarmasin',
     'pemadaman bergilir Kalsel',

@@ -27,12 +27,17 @@ with sync_playwright() as pw:
         page.goto(base)
         expect(page.locator('#cakupan')).to_contain_text('sesi')
         page.select_option('#f-periode','semua')
-        page.fill('#q-cepat','Sultan Adam')
+        page.fill('#q-cepat','Pondok Metro')
         page.press('#q-cepat','Enter')
         page.wait_for_selector('#hasil-cari .kartu')
+        sesi = page.locator('#hasil-cari li').filter(has=page.locator('a[href$="2026-12-04-1700.webp"]'))
+        expect(sesi).to_have_count(1)
+        expect(sesi.locator('a[href*="/1386405/"]')).to_have_count(1)
         for tab,sel in [('peta','.leaflet-container'),('statistik','#lorenz'),('lainnya','#daftar-berita li'),('lapor','#f-kel')]:
             page.goto(base+'#'+tab)
             page.wait_for_selector(sel)
+            if tab == "lainnya":
+                expect(page.locator('#portal a[href*="radarbanjarmasin"]')).to_have_count(1)
         page.fill('#f-nama','Uji sinkron')
         page.select_option('#f-ulp','Lambung Mangkurat')
         assert 'Uji sinkron' in page.inner_text('#teks-lapor')

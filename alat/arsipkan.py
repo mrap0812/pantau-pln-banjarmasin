@@ -75,6 +75,8 @@ def salinan_fakta(url, kelompok):
     daftar = re.sub(r"\n\s*\n+", "\n", re.sub(r"[ \t]+\n", "\n", daftar)).strip()
     daftar = "\n".join(x for x in daftar.split("\n") if not x.strip().startswith("Baca juga"))
     entri, _ = JB.urai(teks, kelompok, url)
+    if not daftar.strip() and not entri:
+        raise ValueError("Tidak ada rincian untuk diarsipkan")
     nomor = identitas(url)
     bukti = {"url": url, "diambil": datetime.now(WITA).isoformat(timespec="seconds"), "sha256_halaman": hashlib.sha256(h.encode()).hexdigest(),
              "pengumuman": daftar[:20000], "terbaca": [{k: e[k] for k in ("ulp", "tanggal", "mulai", "selesai", "kelompok")} for e in entri]}
@@ -95,7 +97,14 @@ def main():
     # 1. salinan fakta untuk semua yang belum punya (murah, dari situs sumber langsung)
     for u in urls:
         if A.get(u, {}).get("salinan"):
-            continue
+            try:
+                lama = json.loads((DATA / "bukti" / (identitas(u) + ".json")).read_text(encoding="utf8"))
+                if lama.get("pengumuman", "").strip() or lama.get("terbaca"):
+                    continue
+            except (OSError, ValueError):
+                pass
+            del A[u]["salinan"]
+            ubah += 1
         try:
             A.setdefault(u, {})["salinan"] = salinan_fakta(u, kelompok)
             ubah += 1
