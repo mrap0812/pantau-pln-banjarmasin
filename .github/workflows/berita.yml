@@ -1,16 +1,17 @@
 name: Perbarui berita dan jadwal
 on:
+  push:
+    branches: [main]
+    paths: ['alat/**', 'assets/**', 'index.html', 'sw.js', 'data/**', '.github/workflows/berita.yml']
   schedule:
     - cron: "3-59/5 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
-concurrency:
-  group: perbarui-data
-  cancel-in-progress: false
 jobs:
   perbarui:
-    timeout-minutes: 12
+    concurrency: perbarui-data
+    timeout-minutes: 18
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -20,19 +21,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest discover -s tests -p "test_*.py"
-      - name: Berita PLN Banjarmasin
-        run: python alat/ambil_berita.py
-      - name: Ekstrak dan gabungkan jadwal
-        run: python alat/jadwal_dari_berita.py
-      - name: Validasi
-        run: python alat/validasi.py
-      - name: Simpan jika berubah
-        run: |
-          git config user.name "pantau-bot"
-          git config user.email "pantau-bot@users.noreply.github.com"
-          git add data/berita.json data/jadwal.json data/berita_diproses.json data/perlu_tinjau.json
-          git diff --cached --quiet || (git commit -m "data: perbarui berita" && git pull --rebase -q origin main && git push origin HEAD:main)
-      - name: Ringkasan
-        if: always()
-        run: |
-          python -c "import json; print('Antrean tinjauan:',len(json.load(open('data/perlu_tinjau.json'))['blok']))" >> "$GITHUB_STEP_SUMMARY"
+      - name: Publikasikan data tervalidasi
+        run: bash alat/terbit.sh
+  verifikasi:
+    needs: perbarui
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cocokkan berkas publik dengan main
+        run: python alat/verifikasi_pages.py
+        env:
+          GH_TOKEN: ${{ github.token }}

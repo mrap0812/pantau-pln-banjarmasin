@@ -1,5 +1,6 @@
 """Ekstraksi multisumber. Gunakan --kering untuk simulasi tanpa menulis data."""
 import hashlib
+import rekonsiliasi
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
 from urllib.parse import urljoin
@@ -249,6 +250,7 @@ def main():
     if '--wajib-sumber' in sys.argv:
         ulang = [u for u in urls if u in diproses][:6]
     target = urls[:25] if KERING or sys.argv[-1].startswith('http') else (baru[:13] + ulang + baru[13:])[:25]
+    akses = {}
     awal_sesi = len(jadwal['jadwal'])
     def jumlah_bukti():
         return sum(len(e.get('bukti_berita', {})) for e in jadwal['jadwal'])
@@ -264,9 +266,13 @@ def main():
                     if k in ('If-None-Match', 'If-Modified-Since')}
 
         for url, hasil in zip(target, pool.map(artikel, target, map(syarat, target))):
+            host = url.split('/')[2]
+            catatan = akses.setdefault(host, {'dibaca':0, 'gagal':0})
             if hasil is None:
+                catatan['gagal'] += 1
                 continue
             teks, http = hasil
+            catatan['gagal' if teks == '' else 'dibaca'] += 1
             if teks is None:
                 sukses += 1
                 print('Tidak berubah (304):', url.split('/')[2])
@@ -292,7 +298,9 @@ def main():
                 if alternatif:
                     entri = alternatif
                     naratif = True
-            print('Hasil', url.split('/')[2], 'kandidat kelompok/sesi', len(fakta(entri)))
+            print('Hasil', url, fakta(entri))
+            if '--wajib-sumber' in sys.argv and 'wartabanjar.com/2026/12/01/' in url:
+                print('Blok 1 Des:', [(x['mulai'],x['teks_tak_dikenal'][:170]) for x in tinjauan])
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)
             hilang = {tuple(x) for x in cat.get('fakta', [])} - set(kini)
@@ -330,6 +338,8 @@ def main():
     if KERING:
         print(semua_tinjau)
         return
+    if DATA == rekonsiliasi.DATA:
+        (DATA.parent / 'akses-siklus.json').write_text(json.dumps(akses), encoding='utf8')
     if berubah:
         jadwal["jadwal"].sort(key=lambda e: (e["tanggal"], e["mulai"], e.get("ulp", "")))
         jadwal["diperbarui"] = sekarang.isoformat(timespec="seconds")
