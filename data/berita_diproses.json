@@ -301,10 +301,7 @@
   "sha": "fc195d035573ad746c8e978da0981142ce68a3f6807cec89f7f95fef8cfe3a1e",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"16997-661d00a3ff46d\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:33 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
@@ -373,9 +370,7 @@
   "sha": "7b5d7d378dca3b8f3323661c7d594c1abbe6341829c282b038c7d8ae9918ce95",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:07 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
@@ -548,7 +543,10 @@
   "sha": "057593afdd13b785c5ce5ec4b28f351b2e46c04f02e87962af0edb6c60affcea",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"15ba0-661d5db2b93f9\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 21:49:53 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
