@@ -730,25 +730,35 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "222ac34a357813cda5608081a27af3781343b64e0de6f7a3afa09cd9617d2a4c",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/dprd-kapuas-soroti-pemadaman-listrik-bergilir-pln-diminta-terbuka-kepada-masyarakat/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 18:50:12 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "6e3dfa0c78f87959ebe9d46a536ee5d2a6240305a0eaacf98fa7144d0fefe98c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "47970fc9a038635ee3ed05ded2bbf5c52123345fc206794695bc2fc7935e71ae",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "dfa79417c604e58d96f6901188a97fafa86636017037827b2585fbaf6e887aae",
   "fakta": [],
   "tahan": false,
   "http": {},
