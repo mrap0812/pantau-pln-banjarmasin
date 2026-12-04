@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: python -m unittest discover -s tests -p "test_*.py"
       - name: Berita PLN Banjarmasin
         run: python alat/ambil_berita.py
       - name: Ekstrak dan gabungkan jadwal
@@ -33,4 +34,5 @@ jobs:
           git diff --cached --quiet || (git commit -m "data: perbarui berita" && git pull --rebase -q origin main && git push origin HEAD:main)
       - name: Ringkasan
         if: always()
-        run: python -c "import json;d=json.load(open('data/perlu_tinjau.json'));print('Blok perlu ditinjau:',len(d['blok']));[print('-',b['ulp'],b['tanggal'],b['mulai'],b['teks_tak_dikenal'][:150]) for b in d['blok']]" >> $GITHUB_STEP_SUMMARY || true
+        run: |
+          python -c "import json; print('Antrean tinjauan:',len(json.load(open('data/perlu_tinjau.json'))['blok']))" >> "$GITHUB_STEP_SUMMARY"

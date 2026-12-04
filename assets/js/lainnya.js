@@ -15,9 +15,16 @@ function posterRender() {
   const semua = poster.semua, rev = D.J.slice().reverse();
   // Jadwal yang berasal dari berita dikelompokkan per artikel: satu kartu ringkas, bukan satu kotak per jam.
   const art = new Map();
-  rev.filter(e => !e.poster && e.sumber_url).forEach(e => { const k = e.sumber_url; if (!art.has(k)) art.set(k, {url: k, tanggal: e.tanggal, ev: []}); art.get(k).ev.push(e); });
+  for (const e of rev) {
+    const bukti = {...e.bukti_berita};
+    if (e.sumber_url && !bukti[e.sumber_url]) bukti[e.sumber_url] = e.kelompok;
+    for (const [url, kelompok] of Object.entries(bukti)) {
+      if (!art.has(url)) art.set(url, {url, tanggal:e.tanggal, ev:[]});
+      art.get(url).ev.push({...e, kelompok, ulp:e.ulp || 'Lambung Mangkurat'});
+    }
+  }
   const arts = [...art.values()], na = semua ? arts.length : 4;
-  $('#arsip-berita').innerHTML = arts.length ? `<h3>Dari berita (salinan pengumuman PLN)</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a>${ARSIP[a.url]?.wayback ? ` · <a href="${esc(amanUrl(ARSIP[a.url].wayback))}" rel="noopener noreferrer" target="_blank" title="Salinan berstempel waktu di archive.org">arsip Wayback</a>` : ''}${ARSIP[a.url]?.salinan ? ` · <a href="${esc(ARSIP[a.url].salinan)}" target="_blank" title="Salinan daftar pengumuman, waktu pengambilan, dan sidik SHA-256 halaman">salinan bukti</a>` : ''}</div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
+  $('#arsip-berita').innerHTML = arts.length ? `<h3>Sumber berita per jadwal</h3><ul class="arsip">${arts.slice(0, na).map(a => `<li><div><b>${esc(tgl(a.tanggal))}</b> <a href="${esc(amanUrl(a.url))}" rel="noopener noreferrer" target="_blank">artikel sumber</a>${ARSIP[a.url]?.wayback ? ` · <a href="${esc(amanUrl(ARSIP[a.url].wayback))}" rel="noopener noreferrer" target="_blank" title="Salinan berstempel waktu di archive.org">arsip Wayback</a>` : ''}${ARSIP[a.url]?.salinan ? ` · <a href="${esc(ARSIP[a.url].salinan)}" target="_blank" title="Salinan daftar pengumuman, waktu pengambilan, dan sidik SHA-256 halaman">salinan bukti</a>` : ''}</div><ul>${a.ev.slice().sort((x, y) => x.mulai.localeCompare(y.mulai) || x.ulp.localeCompare(y.ulp)).map(e => `<li class="${e.mal ? 'm' : ''}"><span>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</span> ${esc(SINGKAT[e.ulp] || e.ulp)} · ${esc(e.kelompok.join(', '))}</li>`).join('')}</ul></li>`).join('')}</ul>` : '';
   const list = rev.filter(e => e.poster);
   { $('#poster').innerHTML = (list.length ? '<h3>Poster resmi</h3>' : '') + (semua ? list : list.slice(0, 10)).map(e => `<figure><button data-img="${esc(e.poster)}" aria-label="Perbesar pengumuman ${esc(e.tanggal)}"><img loading="lazy" decoding="async" width="300" height="467" src="${esc(kecil(e.poster))}" alt="Pengumuman PLN ${esc(tgl(e.tanggal))} ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}"></button>
     <figcaption><b>${esc(tgl(e.tanggal))} · ${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</b>${e.jenis === 'darurat' ? '<span style="color:var(--red)">DARURAT</span> · ' : ''}ULP ${esc(e.ulp)} · Kelompok ${esc(e.kelompok.join(', '))} · ${esc(e.alasan)}</figcaption></figure>`).join('')

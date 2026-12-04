@@ -27,7 +27,32 @@ Promise.all([getJSON('config.json').catch(() => ({})), dataUtama('data/jadwal.js
   const cap = Number.isFinite(+waktu) ? waktu.toLocaleString('id-ID', {
     dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Makassar'
   }) + ' WITA' : 'tidak diketahui';
+  let tersedia = false, memeriksa = false, terakhir = Date.now();
+  async function periksa() {
+    if (document.hidden || !navigator.onLine || tersedia || memeriksa || Date.now() - terakhir < 60000) return;
+    memeriksa = true;
+    terakhir = Date.now();
+    try {
+      const r = await fetch('data/jadwal.json', {cache:'no-cache'});
+      if (!r.ok || r.headers.has('X-Pantau-Salinan')) return;
+      const data = await r.json();
+      if (Array.isArray(data.jadwal) && Date.parse(data.diperbarui) > +waktu) {
+        tersedia = true;
+        kondisi();
+      }
+    } catch { /* Pertahankan tampilan saat koneksi terganggu. */ }
+    finally { memeriksa = false; }
+  }
+  setInterval(periksa, 120000);
+  document.addEventListener('visibilitychange', periksa);
+  addEventListener('online', periksa);
   function kondisi() {
+    if (tersedia) {
+      $('#sumber-data').textContent = 'Jadwal baru tersedia';
+      $('#usia-data').textContent = 'Muat ulang untuk melihat perubahan. Simpan dulu isian laporan Anda.';
+      $('#muat-ulang').textContent = 'Muat jadwal';
+      return;
+    }
     const lama = !Number.isFinite(+waktu) || Date.now() - waktu > 48 * 36e5;
     const offline = !navigator.onLine;
     $('.kondisi').classList.toggle('waspada', lama || offline || salinan);
