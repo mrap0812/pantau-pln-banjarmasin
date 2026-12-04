@@ -30,7 +30,9 @@
   "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": {
    "salinan": "data/bukti/1386269.json"
   },
-  "https://banjarmasin.tribunnews.com/kalsel/1386405/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-4-desember-2026-durasi-35-jam": {},
+  "https://banjarmasin.tribunnews.com/kalsel/1386405/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-4-desember-2026-durasi-35-jam": {
+   "salinan": "data/bukti/1386405.json"
+  },
   "https://wartabanjar.com/2026/11/30/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjarbaru-dan-batola-termasuk-uniska": {
    "wayback": "https://web.archive.org/web/20261204151939/https://wartabanjar.com/2026/11/30/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjarbaru-dan-batola-termasuk-uniska",
    "waktu_wayback": "2026-12-04T23:19+08:00"
@@ -44,5 +46,5 @@
    "waktu_wayback": "2026-12-04T22:53+08:00"
   }
  },
- "diperbarui": "2026-12-04T23:20+08:00"
+ "diperbarui": "2026-12-05T01:20+08:00"
 }
