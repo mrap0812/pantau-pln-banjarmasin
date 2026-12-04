@@ -1,68 +1,83 @@
 {
- "diperbarui": "2026-12-04T13:49:53.604094+00:00",
+ "diperbarui": "2026-12-04T14:33:57.787008+00:00",
  "gagal": [
-  "RRI Banjarmasin: HTTPError"
+  "RRI Banjarmasin: HTTPError",
+  "Warta Banjar: HTTPError"
  ],
  "berita": [
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-04T09:25:01+00:00",
    "ringkas": ""
   },
   {
    "judul": "Komisi III DPRD Kalsel Tunggu Kehadiran Langsung GM PLN Bahas Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3Z1eDRTOTd5TnR5QkcyZzVJVXByemJUb3pCTjh4TE5iWDdNTjJQMDJtWGVpclBNZjFBWjdRZ2IzUGU3VEQ4UEVXV2ZJUElrZms0RE9JNkNib1ROMTB4dHdXaVM3VnctM0EzanhLUFlpOGlfT0JpemhuWmo2MHluLWU5Q3FZY19mVjlNUDU3MlJwWURDN1JUZGhfUWJEOGpTOVhvR1ZHejBnMEZwWTQ2QjR0b0hGNzZKSTBUZlAyTUtIYnZIS0tDVTBBMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3Z1eDRTOTd5TnR5QkcyZzVJVXByemJUb3pCTjh4TE5iWDdNTjJQMDJtWGVpclBNZjFBWjdRZ2IzUGU3VEQ4UEVXV2ZJUElrZms0RE9JNkNib1ROMTB4dHdXaVM3VnctM0EzanhLUFlpOGlfT0JpemhuWmo2MHluLWU5Q3FZY19mVjlNUDU3MlJwWURDN1JUZGhfUWJEOGpTOVhvR1ZHejBnMEZwWTQ2QjR0b0hGNzZKSTBUZlAyTUtIYnZIS0tDVTBBMA",
    "sumber": "RRI.co.id",
    "terbit": "2026-12-04T09:06:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Tanahbumbu, Simak Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-04T08:27:27+00:00",
    "ringkas": ""
   },
   {
+   "judul": "PLN Services Tambah Daya Mampu Pasok PLTD Kudangan Jadi 1.275 kW Jelang Nataru",
+   "url": "https://poroskalimantan.com/pln-services-tambah-daya-mampu-pasok-pltd-kudangan-jadi-1-275-kw-jelang-nataru/",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-04T08:10:15+00:00",
+   "ringkas": "LAMANDAU, Poros Kalimantan – PLN Services melalui Unit Pelaksana Kalimantan 2 mengoperasikan satu unit pembangkit diesel tambahan berdaya mampu pasok 400 kW di Pembangkit Listrik Tenaga Diesel (PLTD) Kudangan, Kabupaten Lamandau, Kalimantan"
+  },
+  {
    "judul": "Pemadaman Listrik di Kalsel-Teng Digugat ke PTUN Banjarmasin, Putus Perkara 17 Desember",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ29LYjd4cWRXcWsxTS1DdlJsWVVRdS1RZkM4M1RZeHBkWTExUzRPM3hrWHp6RXJDVG9IOTNSNF9IakxDcndsbFIxMU1Gbk1Pc1hOYUZ2bHBDRzZEdU9icFFfQ2tXQ29QR081VVFlZXJTV3pXaU5qdDc5c3g2R3lZc0FXYW92RW56YV9FTVpVQnpZMnNwYVU5VzZlMGZMSlJ2ZC03QW1DeUp1ZEU5dFY5N0I3MHQxY3JSWnBTeE00ZkNwVHNCbmY4cDNwaDZuMFRmeEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ29LYjd4cWRXcWsxTS1DdlJsWVVRdS1RZkM4M1RZeHBkWTExUzRPM3hrWHp6RXJDVG9IOTNSNF9IakxDcndsbFIxMU1Gbk1Pc1hOYUZ2bHBDRzZEdU9icFFfQ2tXQ29QR081VVFlZXJTV3pXaU5qdDc5c3g2R3lZc0FXYW92RW56YV9FTVpVQnpZMnNwYVU5VzZlMGZMSlJ2ZC03QW1DeUp1ZEU5dFY5N0I3MHQxY3JSWnBTeE00ZkNwVHNCbmY4cDNwaDZuMFRmeEE",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-04T07:33:32+00:00",
    "ringkas": ""
   },
   {
+   "judul": "PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan",
+   "url": "https://kalimantanpost.com/2026/12/pln-kebut-tambahan-kapasitas-pembangkit-di-kalimantan/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-04T07:06:06+00:00",
+   "ringkas": "BANJARBARU, Kalimantanpost.com – PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan guna memperkuat pasokan..."
+  },
+  {
    "judul": "PLN Proses Verifikasi Kompensasi Pemadaman Listrik di Kalsel, Pelanggan Bisa Dapat Potongan Tagihan dan Token",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1EzV2NLZlh3eW1ydnJNWmtzNjV2ZGV2UWFGZmxsaFVVZE9HMEluUkwtTjFfVXRhckY2NjJDNHE5Q0taaHlkWXRtanF0RFRfNWVTNFpLeGtlSjgtZDdlZGdtNVVQdExPS2t1cEtiYVBROE1GSTgweUo2VGlRR0tUSTFOTWkyX3NFNkoydS1QRUVLYzdoa0pmQzcxSTJtU1pORE9qbkJBUVNqdlkwcU9iY2tXQmxRbUF6RzdPeUYtUldwWGtUTjBfWVlR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1EzV2NLZlh3eW1ydnJNWmtzNjV2ZGV2UWFGZmxsaFVVZE9HMEluUkwtTjFfVXRhckY2NjJDNHE5Q0taaHlkWXRtanF0RFRfNWVTNFpLeGtlSjgtZDdlZGdtNVVQdExPS2t1cEtiYVBROE1GSTgweUo2VGlRR0tUSTFOTWkyX3NFNkoydS1QRUVLYzdoa0pmQzcxSTJtU1pORE9qbkJBUVNqdlkwcU9iY2tXQmxRbUF6RzdPeUYtUldwWGtUTjBfWVlR",
    "sumber": "Redaksi 8",
    "terbit": "2026-12-04T04:01:23+00:00",
    "ringkas": ""
   },
   {
    "judul": "Defisit Daya Picu Pemadaman Bergilir di Kalsel, PLN UID Kalselteng Targetkan Listrik Normal Jelang Nataru",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSW81T25GRVBZQUN2NXpYQ2FOOXJJN0dmU0ZlRWNUcFlIQUVaRm5VbHhDRUlDY3kxUjJNU3hnYjdOVEZNMGViV2xUSUpVSk5xT2oxbHNSQnQ4N1NYV3RWVXVvVU12U2dMQUdqajM1M2VXMENCcERpMzlIM1AwcjJPMUhRS3FqMXZKaW54T3c0Z0RTSnVZZ1BzdlVfd0lVYTF3SGpFcmQ3S1lTX0F3RHJRSHI1TFJUNjRmZTVGTzJ4Mmh6eG5r?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSW81T25GRVBZQUN2NXpYQ2FOOXJJN0dmU0ZlRWNUcFlIQUVaRm5VbHhDRUlDY3kxUjJNU3hnYjdOVEZNMGViV2xUSUpVSk5xT2oxbHNSQnQ4N1NYV3RWVXVvVU12U2dMQUdqajM1M2VXMENCcERpMzlIM1AwcjJPMUhRS3FqMXZKaW54T3c0Z0RTSnVZZ1BzdlVfd0lVYTF3SGpFcmQ3S1lTX0F3RHJRSHI1TFJUNjRmZTVGTzJ4Mmh6eG5r",
    "sumber": "Redaksi 8",
    "terbit": "2026-12-04T03:52:49+00:00",
    "ringkas": ""
   },
   {
    "judul": "PLN Kalselteng diharapkan beri kenyamanan warga Banua",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUpvQy1sXzdMRTd2Y0M1UmJkS3B3X3UzdFdqMm5WNFZuOFh2RVZMOUdmemwyTVYzUk5DQUh5dURTc1drNjZHUF9KcnQ5dHI1OGsyZTg0NTY3RERoa1d1eGZ3Wm1CSWZCU2NwekItMW1xSm5ZNWR6T3EwX2NfMld4TGNiWW02M21keURjaksxNHgzckJaV3ZQeGNzWVNiUdIBowFBVV95cUxQQm0yenViM1h4TFNTVE16OVJuRHRJLUd2NHRwVUE5enNNX2dWb1RPMF8tUUoyRUh6LWVWRElsUWs2NnMzRDRRSTR5Q1R5cERRbFR4d0NQOTF2WWVYNk9YZGNkVFN0STBoRmY0bWF2aFBicTlBRlBVWnEtY08xRm1vUjRndzh5bU1yTk9IeVdwSDR6cE9EU1VScEp4ZXVKZS15OGJB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUpvQy1sXzdMRTd2Y0M1UmJkS3B3X3UzdFdqMm5WNFZuOFh2RVZMOUdmemwyTVYzUk5DQUh5dURTc1drNjZHUF9KcnQ5dHI1OGsyZTg0NTY3RERoa1d1eGZ3Wm1CSWZCU2NwekItMW1xSm5ZNWR6T3EwX2NfMld4TGNiWW02M21keURjaksxNHgzckJaV3ZQeGNzWVNiUdIBowFBVV95cUxQQm0yenViM1h4TFNTVE16OVJuRHRJLUd2NHRwVUE5enNNX2dWb1RPMF8tUUoyRUh6LWVWRElsUWs2NnMzRDRRSTR5Q1R5cERRbFR4d0NQOTF2WWVYNk9YZGNkVFN0STBoRmY0bWF2aFBicTlBRlBVWnEtY08xRm1vUjRndzh5bU1yTk9IeVdwSDR6cE9EU1VScEp4ZXVKZS15OGJB",
    "sumber": "ANTARA News",
    "terbit": "2026-12-04T02:23:55+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru Batola, Padam 8 Jam",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-12-04T01:55:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Listrik Kalselteng Masih Padam Berjam-jam: Nasib Hak Warga Menanti Putusan Gugatan Krisis Listrik!",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXI3QmZuNGd0YjNWN2l0LUV6RlBCMDJZaGhreTdiMVlxQkNxNzhPSFRPSExJaTgxNm55Y0lpbDk5bkNVamNoekdEQnczX01KNlAtSTJYeWpNdmZnQWJRenp5NlJQSkFPUkM1bjA5NmlNYW40QkdaWGV6UHNIQXBmY0d0VUpYTGktT2hkaUFZNy1nVlJDaTcwZDVobkJ6RGtaN3JKbHdFR3hCMDFDdVZIV3JoeE9teFFMUTQ4QQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXI3QmZuNGd0YjNWN2l0LUV6RlBCMDJZaGhreTdiMVlxQkNxNzhPSFRPSExJaTgxNm55Y0lpbDk5bkNVamNoekdEQnczX01KNlAtSTJYeWpNdmZnQWJRenp5NlJQSkFPUkM1bjA5NmlNYW40QkdaWGV6UHNIQXBmY0d0VUpYTGktT2hkaUFZNy1nVlJDaTcwZDVobkJ6RGtaN3JKbHdFR3hCMDFDdVZIV3JoeE9teFFMUTQ4QQ",
    "sumber": "Wartaniaga.com",
    "terbit": "2026-12-04T01:42:33+00:00",
    "ringkas": ""
@@ -76,56 +91,56 @@
   },
   {
    "judul": "GMPD Gelar Aksi di Banjarbaru Soal Pemadaman Listrik, Ini Penjelasan Manajemen PLN UID Kalselteng",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQS1OaVE4ZDJwZExwYW8tdFNiMjY4ZURkZjE5T0YwbEpwZnJBdjQ1SW5SU2dqT0VYRF9iRG94Q0E5TDM1SEZaWFFoSnF4M2o3TkVfanhsbkx6M0s0SFJyVTF6YXN2dHdMSHZLZlA1RFJEaTk0aVhMUmxMNkZxdUE1blNjSExiNHNOVThPLUxDNFVjWkhUc2x1OC1GWllKdGc5aWVBeEh5VnYtUkVnZHRQZ3I3dHRVekdjYUhDWnVGb0lsTHRiYzdFOUM5N3N1cHJmR211NWNnN2wxVEZMN0ln?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQS1OaVE4ZDJwZExwYW8tdFNiMjY4ZURkZjE5T0YwbEpwZnJBdjQ1SW5SU2dqT0VYRF9iRG94Q0E5TDM1SEZaWFFoSnF4M2o3TkVfanhsbkx6M0s0SFJyVTF6YXN2dHdMSHZLZlA1RFJEaTk0aVhMUmxMNkZxdUE1blNjSExiNHNOVThPLUxDNFVjWkhUc2x1OC1GWllKdGc5aWVBeEh5VnYtUkVnZHRQZ3I3dHRVekdjYUhDWnVGb0lsTHRiYzdFOUM5N3N1cHJmR211NWNnN2wxVEZMN0ln",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T14:46:08+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik Bergilir Masih Terjadi, Aliansi Masyarakat Demo PLN Kalselteng",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQV9XMUxkSzBaRzJXaUR0Y2w4UGVpTmpBcnltS213aFRtYTZLM2w0UnNKOTlZOE1JQjhrYW9xemlFYVcyNzNCSExkc2NONWlJVVo3emZWeGtCaC1ObTMwam84OHdoZm5zQjdVa05GR3kzUEk0dmJyNkJ5dEhPRzVnaGJBR1oyZGlJZnhOWUNoa2d4TVd1R0tHWHpKaC0yM1NSTTZlQVdn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQV9XMUxkSzBaRzJXaUR0Y2w4UGVpTmpBcnltS213aFRtYTZLM2w0UnNKOTlZOE1JQjhrYW9xemlFYVcyNzNCSExkc2NONWlJVVo3emZWeGtCaC1ObTMwam84OHdoZm5zQjdVa05GR3kzUEk0dmJyNkJ5dEhPRzVnaGJBR1oyZGlJZnhOWUNoa2d4TVd1R0tHWHpKaC0yM1NSTTZlQVdn",
    "sumber": "PojokBanua.com",
    "terbit": "2026-12-03T11:15:53+00:00",
    "ringkas": ""
   },
   {
    "judul": "FDM Banjarmasin Serahkan Rapor Merah PLN Kalselteng ke Pusat, Desak Audit dan Evaluasi Pejabat",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckRXVEZ6SThUaVRBaDktYWxCZEwxY2tLN1hNMTdXQmt5ZmZEWVY4emNLYk5XQkZfaEpxazg3TzBSTkQ1TGw4UWtDcUNMdnlMN1FwZS1jOXBweGdQeWdBTS1aZ1M3SUV0X0J3c1BGZllIdTNOMFdEUE9qLTlsZ3g5OUtsTmdza0ZaUEk1b0lVWG1QQTF0SUVHekx5MDE1OEU2WU56VFZscm12eUxHRlkzRQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOckRXVEZ6SThUaVRBaDktYWxCZEwxY2tLN1hNMTdXQmt5ZmZEWVY4emNLYk5XQkZfaEpxazg3TzBSTkQ1TGw4UWtDcUNMdnlMN1FwZS1jOXBweGdQeWdBTS1aZ1M3SUV0X0J3c1BGZllIdTNOMFdEUE9qLTlsZ3g5OUtsTmdza0ZaUEk1b0lVWG1QQTF0SUVHekx5MDE1OEU2WU56VFZscm12eUxHRlkzRQ",
    "sumber": "Kantor Berita Kalimantan",
    "terbit": "2026-12-03T11:05:46+00:00",
    "ringkas": ""
   },
   {
    "judul": "Rosehan Desak PLN Buka-bukaan Soal Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmZKNVZsenhiVVVYY2FPTjM0UnJ0S2QxTEtpOE8za2ZCeGNRRTlCVnZDYXRCRkRqWTMyaUVYMXV1VU8ySTBVMXBjYlVBd2VTQkJVd0x5dmRjWTk0QzI2Y3hfckdOVzU0cl9yNENKckR0c0oxcnJ6bmYxUXdnck02RWJSb2xaNVlvSGZQejNqQktjN1FOS0Zkd21saHZ0dGotekJUaTNwSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmZKNVZsenhiVVVYY2FPTjM0UnJ0S2QxTEtpOE8za2ZCeGNRRTlCVnZDYXRCRkRqWTMyaUVYMXV1VU8ySTBVMXBjYlVBd2VTQkJVd0x5dmRjWTk0QzI2Y3hfckdOVzU0cl9yNENKckR0c0oxcnJ6bmYxUXdnck02RWJSb2xaNVlvSGZQejNqQktjN1FOS0Zkd21saHZ0dGotekJUaTNwSQ",
    "sumber": "RRI.co.id",
    "terbit": "2026-12-03T10:29:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "FDM Banjarmasin Desak Audit PLN Kalselteng, Imbas Pemadaman Listrik Berkepanjangan",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGRVR3RtYmlPSV9TdGFCeFZsQUY5OG9UMWVQR25HeGhNWG9ENWE3LWluaU5CZk9NUnE2MUhxdUFETFlTdVd1TlJ6REFpb09yT2ZjdnAtY0RuSU1ENmFWbWh0cDhLbXF3dVhSaEgtb1RxeDdTNVRSa0lMNzJYM3ljenRXYjhFbHA5ZnpjdVFsTVpUZXFES1d2NnloWlBaMk1oQUZ1TUUwQ19veWhObFg0by1NdWdsMVkzZnZyNkRqQkFhd2NFOGhBNU1wcw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGRVR3RtYmlPSV9TdGFCeFZsQUY5OG9UMWVQR25HeGhNWG9ENWE3LWluaU5CZk9NUnE2MUhxdUFETFlTdVd1TlJ6REFpb09yT2ZjdnAtY0RuSU1ENmFWbWh0cDhLbXF3dVhSaEgtb1RxeDdTNVRSa0lMNzJYM3ljenRXYjhFbHA5ZnpjdVFsTVpUZXFES1d2NnloWlBaMk1oQUZ1TUUwQ19veWhObFg0by1NdWdsMVkzZnZyNkRqQkFhd2NFOGhBNU1wcw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T08:34:21+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarmasin Kamis 3 Desember 2026, Durasi Sampai Malam",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T06:17:30+00:00",
    "ringkas": ""
   },
   {
    "judul": "Korsleting Listrik Diduga Picu Kebakaran Tiga Rumah di Sungai Bilu Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakZnT01mTzFPaWlBY3c3QjBpQ2ZIZWwtSEFjSUtaT0NVOUpFVTJ3MUZvNDNJSXRYbXBOcllXRXlaVVUtajRGNUl4QTM4OE5KcTJSbExpVmtmSU9XdnVCS1FZeWZIeGdRVTlEcEJMYTdybXhNTzczWE5BU3E2QkMzS21ycldwR0FvdXo0OFIxT0dsbU9jZHBTSEl3bGpHdWFNZ3pSS3NIVnZvcGt2NkJ1UWEycnRtLUNDRzFoQl9aNGV5bWFsN29R?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNakZnT01mTzFPaWlBY3c3QjBpQ2ZIZWwtSEFjSUtaT0NVOUpFVTJ3MUZvNDNJSXRYbXBOcllXRXlaVVUtajRGNUl4QTM4OE5KcTJSbExpVmtmSU9XdnVCS1FZeWZIeGdRVTlEcEJMYTdybXhNTzczWE5BU3E2QkMzS21ycldwR0FvdXo0OFIxT0dsbU9jZHBTSEl3bGpHdWFNZ3pSS3NIVnZvcGt2NkJ1UWEycnRtLUNDRzFoQl9aNGV5bWFsN29R",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T02:51:04+00:00",
    "ringkas": ""
   },
   {
    "judul": "PLN ULP Kotabaru Kalsel Umumkan Mati Lampu Hari Ini 3 Desember 2026, Listrik Padam hingga Malam",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1hGZ3VTdjlvVWJ5TEt3dHpKaDNyU0s5eTM3a2w4SGNYVVN5THl1TFhhZ2pDVmVnMW1NeTgwN2tBekZWQ09yZzloeTZQb2VseUhnUFd1UHBtTUNKZmRQZ29MMlJOQTdlRHp3YkZPaTRGc2FWTXdTa3p1dy01WTdTUWRzbnM3WmoteHZDRW1jNmR4VjV4U0NMUTVqMVhXai1HMnlRSmdkNllOQ2hkNzdiVDY4dDNTbWJVNkh4S3FyUzFWdFh1dTYtUU9GNWxZY2xVSFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM1hGZ3VTdjlvVWJ5TEt3dHpKaDNyU0s5eTM3a2w4SGNYVVN5THl1TFhhZ2pDVmVnMW1NeTgwN2tBekZWQ09yZzloeTZQb2VseUhnUFd1UHBtTUNKZmRQZ29MMlJOQTdlRHp3YkZPaTRGc2FWTXdTa3p1dy01WTdTUWRzbnM3WmoteHZDRW1jNmR4VjV4U0NMUTVqMVhXai1HMnlRSmdkNllOQ2hkNzdiVDY4dDNTbWJVNkh4S3FyUzFWdFh1dTYtUU9GNWxZY2xVSFE",
    "sumber": "TribunTrends.com",
    "terbit": "2026-12-03T00:10:14+00:00",
    "ringkas": ""
@@ -139,147 +154,147 @@
   },
   {
    "judul": "FDM Banjarmasin Serahkan “Rapor Merah” PLN ke Kantor Pusat, Desak Audit dan Evaluasi Menyeluruh",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmQzSUF4eFRmZllXUS1WUFUyU0F2VDJQVGlwRDZ6WWNFSlg2aTVtbl93QS1HN0lvOTBMNEZyYmpzN3FPOGQtZzRBZGdPWko3LXFGMWNrTXE4TzFJOHBsamNCaUlNbHA3QVNKVF9XTGZaTkw2d0hiZ05rNWxVSUk0Y2RRUUxPVkVtUU9LaFdxeUFtWVp1THlfRFBYQXltQUJEOWZ6eDBKeS1HdjNTWW1hd1BGQ1R5S3M?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRmQzSUF4eFRmZllXUS1WUFUyU0F2VDJQVGlwRDZ6WWNFSlg2aTVtbl93QS1HN0lvOTBMNEZyYmpzN3FPOGQtZzRBZGdPWko3LXFGMWNrTXE4TzFJOHBsamNCaUlNbHA3QVNKVF9XTGZaTkw2d0hiZ05rNWxVSUk0Y2RRUUxPVkVtUU9LaFdxeUFtWVp1THlfRFBYQXltQUJEOWZ6eDBKeS1HdjNTWW1hd1BGQ1R5S3M",
    "sumber": "jejakrekam.com",
    "terbit": "2026-12-02T13:03:13+00:00",
    "ringkas": ""
   },
   {
    "judul": "‎FDM Banjarmasin Serahkan Rapor Merah PLN UID Kalselteng ke Kantor Pusat, Desak Audit Menyeluruh",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2p1MEh0V2xDcnBZM2dWWFUtZXdBM1JjLW1abnFaN2R2QXZyeVBXMExjLTNVcTA3MVlyY1F3UmhISm5ETHZlVTJVeDZpVGUyZElFX0pzNVBleVBxd2xWTjNrbnVJLWc5alhqRjdVM2E4ZlF1NGx5ZkFsQ0k4ODNRNFR6RWRLWlRxbEhQb3ZpY0M1REs4a3hiLW00Y0p0T2dDbXBqZUc1OWxCcDhkX2tKelpzTkNocDY2X3JsR09HUTNndl9xNThnZzFR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2p1MEh0V2xDcnBZM2dWWFUtZXdBM1JjLW1abnFaN2R2QXZyeVBXMExjLTNVcTA3MVlyY1F3UmhISm5ETHZlVTJVeDZpVGUyZElFX0pzNVBleVBxd2xWTjNrbnVJLWc5alhqRjdVM2E4ZlF1NGx5ZkFsQ0k4ODNRNFR6RWRLWlRxbEhQb3ZpY0M1REs4a3hiLW00Y0p0T2dDbXBqZUc1OWxCcDhkX2tKelpzTkNocDY2X3JsR09HUTNndl9xNThnZzFR",
    "sumber": "Kalimantan Post",
    "terbit": "2026-12-02T12:42:16+00:00",
    "ringkas": ""
   },
   {
    "judul": "PLN Kebut Perbaikan Pembangkit Menjelang Momen Lima Rajab di Martapura",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1ZuYThjbFVNYnZWOWxsODFXclAwb21ITTF3Tm94OEhmRlB5ZnlObzZadGN0ZnZDUFJEd1U2ZHNGRjlxUDJ6S3VtMlFheDBKamtkNnctY1NjelpHXzctQjJKRHkwVWZRNHhiSjhmZVZHcVBuQndGVG1RVUVGNzdqYTdMNTlUaXJSTWI5RTZ6QW0taUdRNW1jX0ZIUGV5aEMyak1wVkluUTQyM0JOaDA3LXB1MG83REotNGZQQVpVdEw1YXfSAcgBQVVfeXFMTUhYYTNGS2lacmpvTzlraVQ4UkpGeWtZVnkzMmFxRU5yaC12SDVHNjJSMnFuUVA4aUduaWxBbHg3NEtfZzJOdG9GX1h4VmNKc0E2dXU1alhCWE9jNGVDOVVUMjB4V2VscjRZR2ZSVHdyT09Qci1tY3hGZWJ0cHRqMXhaQkloSm1KdnBidWFFb051Vl9zU0tjNmdPSFVNVmpWY3NuTzAwU2pSVTZqS0hLTWhWZ2VJd3EtTmhPdC01Tl9kUFk5VDJoaTI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1ZuYThjbFVNYnZWOWxsODFXclAwb21ITTF3Tm94OEhmRlB5ZnlObzZadGN0ZnZDUFJEd1U2ZHNGRjlxUDJ6S3VtMlFheDBKamtkNnctY1NjelpHXzctQjJKRHkwVWZRNHhiSjhmZVZHcVBuQndGVG1RVUVGNzdqYTdMNTlUaXJSTWI5RTZ6QW0taUdRNW1jX0ZIUGV5aEMyak1wVkluUTQyM0JOaDA3LXB1MG83REotNGZQQVpVdEw1YXfSAcgBQVVfeXFMTUhYYTNGS2lacmpvTzlraVQ4UkpGeWtZVnkzMmFxRU5yaC12SDVHNjJSMnFuUVA4aUduaWxBbHg3NEtfZzJOdG9GX1h4VmNKc0E2dXU1alhCWE9jNGVDOVVUMjB4V2VscjRZR2ZSVHdyT09Qci1tY3hGZWJ0cHRqMXhaQkloSm1KdnBidWFFb051Vl9zU0tjNmdPSFVNVmpWY3NuTzAwU2pSVTZqS0hLTWhWZ2VJd3EtTmhPdC01Tl9kUFk5VDJoaTI",
    "sumber": "Radar Banjarmasin",
    "terbit": "2026-12-02T08:06:33+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 2 Desember 2026, Perhatikan Durasi Waktu",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-02T05:27:42+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHhTdGo5RUV4R0t6RjNLZlA4Q3NkSTRKTkJlMi1nVEM1V3hnOHBNSThlV0N5clY4eGlZU3VHWmY5cHNPYzdjRXZjME5hU0tzM2RpemNkdmUxSEp1X3IteHdDOEJDTXdVZ2swTFBwZnlDU3pwY1JYb3ItdjNMQ1hqNDdkaFBWS1ZKU2EzREFCX2hoU1dSTWhzeE5oVk8yUjZudk82SHNkZnBMUm1GYTZ2OWItbFRNVGM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHhTdGo5RUV4R0t6RjNLZlA4Q3NkSTRKTkJlMi1nVEM1V3hnOHBNSThlV0N5clY4eGlZU3VHWmY5cHNPYzdjRXZjME5hU0tzM2RpemNkdmUxSEp1X3IteHdDOEJDTXdVZ2swTFBwZnlDU3pwY1JYb3ItdjNMQ1hqNDdkaFBWS1ZKU2EzREFCX2hoU1dSTWhzeE5oVk8yUjZudk82SHNkZnBMUm1GYTZ2OWItbFRNVGM",
    "sumber": "Warta Banjar",
    "terbit": "2026-12-02T02:20:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 1 Desember 2026, Sekumpul Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazFjUWJyNURmMnJ2M2dwRXhlMGVTdWp5SS1RV2VuN1dXa3RYVFI5ejZkdEhBdnNyMEV4MnFZdExBbl9ESy0xOTYtWUhtSGhZNjNNQ1p6cjY0dDduU1VLSEFENXhsLTdxdkt1M0I3dHpKaU9WN3NLU2VWWDRHdzdNS0Z3dHcyU1d5N2pGd29wQ0ZLRnFYaVBkQkhQa0xzTmxCeWlUcVBiS0xTOHotVW5Ka1RUNVlTTE44ZmhyV3g4eEVLWUY4TWROUi1OSmJnNUZnajNR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazFjUWJyNURmMnJ2M2dwRXhlMGVTdWp5SS1RV2VuN1dXa3RYVFI5ejZkdEhBdnNyMEV4MnFZdExBbl9ESy0xOTYtWUhtSGhZNjNNQ1p6cjY0dDduU1VLSEFENXhsLTdxdkt1M0I3dHpKaU9WN3NLU2VWWDRHdzdNS0Z3dHcyU1d5N2pGd29wQ0ZLRnFYaVBkQkhQa0xzTmxCeWlUcVBiS0xTOHotVW5Ka1RUNVlTTE44ZmhyV3g4eEVLWUY4TWROUi1OSmJnNUZnajNR",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-01T13:41:23+00:00",
    "ringkas": ""
   },
   {
    "judul": "Listrik Sering Padam, Warga Komplek BIRB Banjarmasin Layangkan Teguran ke PLN",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
    "sumber": "Jurnal Banua",
    "terbit": "2026-12-01T09:50:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Masih Sering Padam, Warga Kompleks BIRB Banjarmasin Layangkan Surat Protes dan Teguran ke PT PLN (Persero) ULP 3 A Yani",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEsyd2VWc3ZWQXR6N1R0UHI0THVabFQxRzBETVlfb1BJbERjU1poYm1na1g4N3lHRXVveXlMbTd5VjU3eFoxQ2RXS3NRaXg0Smo4bW5vd1Iwc2NhVnJjcHc1aHJkendZM0Zhc1ctaUlHSjBVWGE2bWRLY2NUeDkxM2FnVlRISlBHX2lJalMzNWpsSmN5Z081bjlHdWQzQzJfMUVpWWF3OXBxNjc4VTdIaTljOXdwaWc0ZFN3VF9VQ3dic3pZekROYkM2UU9MUHJLdWhjcUljRmczbHAzUmJna0o1WnJGRVlKRC1J0gHwAUFVX3lxTE81YlJncVlVY2xHNHlPTjRhUkFCQTFUZ2Utb1ZVNE5xZU1XcEsxX1RhQkR5VTV1bG9IRng3UENUNS1mVFI3QVZfMGNpOU1TQTVvMEl2OGQ2YWMyazBBT2IzVDY1R0xISDhqYk85T2JfWlFpRW5QTm9LOUw0Tjl4VzIzRWVGUzBRbDRpVUhLMG40RURJWFpkQ0U4N2VkWEdzdzhpX3JpVVBQOGdTZlBIcXN4cEUtcFRmVzFyaHk5Njc5LWpCcmRCcUVrTWZYYU1fRXVYM1lQSnY1X1RlM183SjdkTDY2cHN1N1p5MDZNeUE2MQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEsyd2VWc3ZWQXR6N1R0UHI0THVabFQxRzBETVlfb1BJbERjU1poYm1na1g4N3lHRXVveXlMbTd5VjU3eFoxQ2RXS3NRaXg0Smo4bW5vd1Iwc2NhVnJjcHc1aHJkendZM0Zhc1ctaUlHSjBVWGE2bWRLY2NUeDkxM2FnVlRISlBHX2lJalMzNWpsSmN5Z081bjlHdWQzQzJfMUVpWWF3OXBxNjc4VTdIaTljOXdwaWc0ZFN3VF9VQ3dic3pZekROYkM2UU9MUHJLdWhjcUljRmczbHAzUmJna0o1WnJGRVlKRC1J0gHwAUFVX3lxTE81YlJncVlVY2xHNHlPTjRhUkFCQTFUZ2Utb1ZVNE5xZU1XcEsxX1RhQkR5VTV1bG9IRng3UENUNS1mVFI3QVZfMGNpOU1TQTVvMEl2OGQ2YWMyazBBT2IzVDY1R0xISDhqYk85T2JfWlFpRW5QTm9LOUw0Tjl4VzIzRWVGUzBRbDRpVUhLMG40RURJWFpkQ0U4N2VkWEdzdzhpX3JpVVBQOGdTZlBIcXN4cEUtcFRmVzFyaHk5Njc5LWpCcmRCcUVrTWZYYU1fRXVYM1lQSnY1X1RlM183SjdkTDY2cHN1N1p5MDZNeUE2MQ",
    "sumber": "Kalimantan Live",
    "terbit": "2026-12-01T08:26:02+00:00",
    "ringkas": ""
   },
   {
    "judul": "4 Kali Mati Lampu Seminggu! Warga Komplek BIRB Banjarmasin Layangkan Surat Teguran ke PLN, Minta Ganti Rugi",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVkVFWkVObWR4VFNnZW1GdVJ0YjhubkxPalFYVUdvbm05eWpVNS01c2s0WFltY2oyZTI5MURtZEFLNmhVUXBSMjVYLTdHalhSSDdSQVdTNjh2RHBuMWs0ZGYtbHhKTlJXQW9Lblg4RGV1X2w2SjAyNkh5VzctWjc1RGxDOWtYN1M1eUZXTldqY1RJekNWeTEzTGNOZUh3RHFfcTdYZ0hfb0ZzSmpuSXR6MDV2aXpDMzJ3SC1EbHJkZk9zSXFhVDNsWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVkVFWkVObWR4VFNnZW1GdVJ0YjhubkxPalFYVUdvbm05eWpVNS01c2s0WFltY2oyZTI5MURtZEFLNmhVUXBSMjVYLTdHalhSSDdSQVdTNjh2RHBuMWs0ZGYtbHhKTlJXQW9Lblg4RGV1X2w2SjAyNkh5VzctWjc1RGxDOWtYN1M1eUZXTldqY1RJekNWeTEzTGNOZUh3RHFfcTdYZ0hfb0ZzSmpuSXR6MDV2aXpDMzJ3SC1EbHJkZk9zSXFhVDNsWQ",
    "sumber": "jejakrekam.com",
    "terbit": "2026-12-01T06:56:09+00:00",
    "ringkas": ""
   },
   {
    "judul": "ROSEHAN Minta PLN Buka-bukaan soal Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2JpOXFxRnZtdjR4QUFjVU9jWFhESkRvZFZ0TU12eDVIUlhfRzBxMTlBMEVQSTlLOVZ1VUowRWY1V0QxTnRkRmx0MGRPSjZ2R1JQM285cnhteUpmUUNEdkxadkNzUU9PSi1FOS1JUk80Z3J0OVdWZThEMGtkV0Y5OFA3NzRfdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2JpOXFxRnZtdjR4QUFjVU9jWFhESkRvZFZ0TU12eDVIUlhfRzBxMTlBMEVQSTlLOVZ1VUowRWY1V0QxTnRkRmx0MGRPSjZ2R1JQM285cnhteUpmUUNEdkxadkNzUU9PSi1FOS1JUk80Z3J0OVdWZThEMGtkV0Y5OFA3NzRfdw",
    "sumber": "Suar Indonesia",
    "terbit": "2026-12-01T04:31:30+00:00",
    "ringkas": ""
   },
   {
    "judul": "Listrik Padam 6 Kali Saat Shalat Jenazah, Rosehan NB Sentil Janji PLN – Kalimantan Kita",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXdFcElWME9IV1BkQ1hEVndnXzJVV0VFaW9TRU13cnB4cGxFSkJKcjU0TkplMFdvZ3pqb3hXSWpxN3VRb214UlEwY3VYUkR3NjMyS2Q1UzVzWjNMZEhiT0VMLWhGeGQxSTVYNGxra1lwSHc5WlJ5cUtnNzktRXpfVHNRM2V1NGQtMnRpcWhwQlNXRDA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXdFcElWME9IV1BkQ1hEVndnXzJVV0VFaW9TRU13cnB4cGxFSkJKcjU0TkplMFdvZ3pqb3hXSWpxN3VRb214UlEwY3VYUkR3NjMyS2Q1UzVzWjNMZEhiT0VMLWhGeGQxSTVYNGxra1lwSHc5WlJ5cUtnNzktRXpfVHNRM2V1NGQtMnRpcWhwQlNXRDA",
    "sumber": "Kaki News",
    "terbit": "2026-12-01T04:07:10+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarbaru Batola dan Banjarmasin Hari ini Awal Desember",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV",
    "sumber": "Warta Banjar",
    "terbit": "2026-12-01T02:45:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Warga Bontang Terus Mati Lampu, PLN Ungkap Jadwal Normalisasi Pembangkit",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlFFeE9PeXQwRndBU0xVVzhEaWdxYUh5T0Q5RkJDeFdrdk5sS09XVmk4Slh2NS1NUVh6SDc0Y19Dd0VCX0hEdUoyY0pwZTNMWDh1WmhmMTBjUE9rSVZhbTBNRktPVEtQSkpUZXAwel9taFdaY0NSRlhNbHlxWkFxakhpUGE4a2cwMG5ROGloYktyMDV3VFN3TGRpYjZRX182SFdmUWdGVWR0SS15M2ZHUURIbGI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlFFeE9PeXQwRndBU0xVVzhEaWdxYUh5T0Q5RkJDeFdrdk5sS09XVmk4Slh2NS1NUVh6SDc0Y19Dd0VCX0hEdUoyY0pwZTNMWDh1WmhmMTBjUE9rSVZhbTBNRktPVEtQSkpUZXAwel9taFdaY0NSRlhNbHlxWkFxakhpUGE4a2cwMG5ROGloYktyMDV3VFN3TGRpYjZRX182SFdmUWdGVWR0SS15M2ZHUURIbGI",
    "sumber": "EKSPOSKALTIM",
    "terbit": "2026-11-30T19:45:39+00:00",
    "ringkas": ""
   },
   {
    "judul": "Isi Tuntutan Massa Yang Mendatangi PLN Tanjung Kalsel, Singgung Kerugian Akibat Mati Listrik",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVmlobktoVnZLNHotQzNoVWRCckJLTXNOM1BXQXNRMjNsZVpZTUZyMFlFWmdZdWd4RXhSSkZYWno0SC02bEpUZDBkRm9xa08yb0FfYlhLMjloV21RVjExdUU2cmxXMTlobUFuZ3Bva0ozVTdQQWkxVVNlaXhBZGZBRVcxTnNCMEZyZGZzN0ZTeU96SEdsVkczOGF6bHR1Y1hkemhhZ1BERHFhd1d3a2J4cXRpSHdnT2tZZ1NkeGlOWWR1WnE4M3pGZXB4LXlKcUxaQmQ0a0JIaHY?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVmlobktoVnZLNHotQzNoVWRCckJLTXNOM1BXQXNRMjNsZVpZTUZyMFlFWmdZdWd4RXhSSkZYWno0SC02bEpUZDBkRm9xa08yb0FfYlhLMjloV21RVjExdUU2cmxXMTlobUFuZ3Bva0ozVTdQQWkxVVNlaXhBZGZBRVcxTnNCMEZyZGZzN0ZTeU96SEdsVkczOGF6bHR1Y1hkemhhZ1BERHFhd1d3a2J4cXRpSHdnT2tZZ1NkeGlOWWR1WnE4M3pGZXB4LXlKcUxaQmQ0a0JIaHY",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-30T14:00:32+00:00",
    "ringkas": ""
   },
   {
    "judul": "Geram dengan Pemadaman Listrik Bergilir, Sekelompok Massa Datangi PLN Tanjung Tabalong",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekNhcXczbXJ0S3BtT1A3V2JqV2ZSUHI3ZXFCU2ZyaUktRzVCTDdmc2lOTFVhakZqWWs2azlnWFFvTmVUWC1HTElmTjNRalFsNnU2MExzRkhYYk4xOS03RlBNOU1vYTl2eEFDM09yMjd4ajQ5NTJxbnROYzhSVFRMeHA5OTJSSWVEQlM0ZWVsWWQ0Qm5uYUJ4a0FOWFlCRjk5MFZNU05qYUJhS0JQcEVfZGZtR01IQ2J4OTV2VEh5anpxYk1qNkNKLV9QY2JKLWhI?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekNhcXczbXJ0S3BtT1A3V2JqV2ZSUHI3ZXFCU2ZyaUktRzVCTDdmc2lOTFVhakZqWWs2azlnWFFvTmVUWC1HTElmTjNRalFsNnU2MExzRkhYYk4xOS03RlBNOU1vYTl2eEFDM09yMjd4ajQ5NTJxbnROYzhSVFRMeHA5OTJSSWVEQlM0ZWVsWWQ0Qm5uYUJ4a0FOWFlCRjk5MFZNU05qYUJhS0JQcEVfZGZtR01IQ2J4OTV2VEh5anpxYk1qNkNKLV9QY2JKLWhI",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-30T11:25:28+00:00",
    "ringkas": ""
   },
   {
    "judul": "Kebakaran di Lokasi 1 Banjarmasin, Remaja 14 Tahun Diduga Tersengat Listrik",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVG42UFJhV3BDVFdQMFdYZFdHYVAwUG0yaG90aHRNaS04X1g0c1REUWdnUzhkYWRFWDRwVUFDYUNncUJrV1UtMWJrN3RoYXNOczlyVmFHaHRXRUZUOGdxdG56SVBURWlMOWpuZHpoWlMxY1dZa0xlQkxUcHR2c1RCT0dqc2g0N3NaLTJxQ0NaVExVVHFGUldLX2pR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVG42UFJhV3BDVFdQMFdYZFdHYVAwUG0yaG90aHRNaS04X1g0c1REUWdnUzhkYWRFWDRwVUFDYUNncUJrV1UtMWJrN3RoYXNOczlyVmFHaHRXRUZUOGdxdG56SVBURWlMOWpuZHpoWlMxY1dZa0xlQkxUcHR2c1RCT0dqc2g0N3NaLTJxQ0NaVExVVHFGUldLX2pR",
    "sumber": "Dutatv.com",
    "terbit": "2026-11-30T09:35:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFNMmdBLThNakkwNXR6VWtxYmRsYUxvMHo3V0xhUmd0akJFY1pmNElqMEVEb3puMzh0VUl1SWxkSzFlMENTSkVqa3FHUGFtY0R5T2tUVGVxTWt1Ml9kRTZXazM2bDlWMjdsNmNPS281Tjh2ME1tVldfQktvaHRabDBBUEVTcVhhSVBrelVIbE1jRm0wRFJZdVpJLS1MdmRWb3g4OUNOZ0JiUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFNMmdBLThNakkwNXR6VWtxYmRsYUxvMHo3V0xhUmd0akJFY1pmNElqMEVEb3puMzh0VUl1SWxkSzFlMENTSkVqa3FHUGFtY0R5T2tUVGVxTWt1Ml9kRTZXazM2bDlWMjdsNmNPS281Tjh2ME1tVldfQktvaHRabDBBUEVTcVhhSVBrelVIbE1jRm0wRFJZdVpJLS1MdmRWb3g4OUNOZ0JiUQ",
    "sumber": "Habar Kalimantan",
    "terbit": "2026-11-30T07:20:12+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 30 November 2026, Simak Pula Martapura dan Banjarbaru",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-30T03:57:15+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik PT PLN di Banjarmasin Banjarbaru dan Batola, Termasuk Uniska",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmY3RU1BNjBCdGcwZ0JqZVZ0MldwNlpsdUZ3QVNkS1ZlTl9Lanp3TUhkZWtQZjhabGxfSjU1X2g5Qmh4c2dyaEFPT0VXM0FEbEZFUC04WFBydUVyV25wSU55eWNRT0hRa0xpa3NXYXNPMU0yMzZ1NkJ1Z0NqekdHdTFUTkpCdnQ2X2FwazhpR2Y5Y3VuTzdVWEtuc19jOXJma2k2Y1ljWm5KdkItVWg5SGlZTENDWXUtWXpJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmY3RU1BNjBCdGcwZ0JqZVZ0MldwNlpsdUZ3QVNkS1ZlTl9Lanp3TUhkZWtQZjhabGxfSjU1X2g5Qmh4c2dyaEFPT0VXM0FEbEZFUC04WFBydUVyV25wSU55eWNRT0hRa0xpa3NXYXNPMU0yMzZ1NkJ1Z0NqekdHdTFUTkpCdnQ2X2FwazhpR2Y5Y3VuTzdVWEtuc19jOXJma2k2Y1ljWm5KdkItVWg5SGlZTENDWXUtWXpJ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-30T02:10:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Jago Merah di Prona Banjarmasin Diduga Memakan Korban, Anak 14 Tahun Tersetrum",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUdQZUUxQjlKeHQ5NmlEeVpPX05KVFl4UDAtMHlOaDYwZkY1WUVmemJpbVZzUzFfbm1adEFiTWY5V1Fxbm9rd0FmbnpmM0VnUXI0VjRUbUZWT1BXTGk1NXpvUkE1SkdPUUduTDlTT01Mb1k2cE9rdmE1YWlGMWUwc05NTzg0RVZIZ015NFJOSWdVNC1veDNxR0RtZ1QwYkxmdzRpQXZ3aV8zVUtDWGNNTVczbW8tODhiamRib0VuQjlZSU1XMnpvZ1JOc1M2dVhyNGZ3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUdQZUUxQjlKeHQ5NmlEeVpPX05KVFl4UDAtMHlOaDYwZkY1WUVmemJpbVZzUzFfbm1adEFiTWY5V1Fxbm9rd0FmbnpmM0VnUXI0VjRUbUZWT1BXTGk1NXpvUkE1SkdPUUduTDlTT01Mb1k2cE9rdmE1YWlGMWUwc05NTzg0RVZIZ015NFJOSWdVNC1veDNxR0RtZ1QwYkxmdzRpQXZ3aV8zVUtDWGNNTVczbW8tODhiamRib0VuQjlZSU1XMnpvZ1JOc1M2dVhyNGZ3",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-29T06:10:29+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Minggu 29 November 2026, Lebih 3 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-29T03:43:29+00:00",
    "ringkas": ""
@@ -293,7 +308,7 @@
   },
   {
    "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
    "sumber": "ANTARA News Kalsel",
    "terbit": "2026-11-28T14:50:58+00:00",
    "ringkas": ""
@@ -307,16 +322,23 @@
   },
   {
    "judul": "Jadwal Pemadaman Listrik PT PLN Hari ini di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-28T03:15:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Sabtu 28 November 2026, Mulai Jam 12",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-28T02:42:22+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTJ5ZHRYcEswQUJ2Z1Q4QVJPa19iSkozUkdfcHF5bmlER2pGQ3ZSTFZ6OWNqU0tNeFlJZzNUVElaSTI5NFlyVFFTYjJ6UHV0UGF0WWVROVNyYkY4SkYtSnFQdC13SVJSRzVTU0N0N3czQmpFeTl3dzVjYjhQQWRINlpLZXBob2oza1RXVjlhYU5hRzBQcnF3TF82eUxxNGl1M1hXUndyQ1hmX0Zl",
+   "sumber": "ShalokalIndonesia.com",
+   "terbit": "2026-11-27T23:03:39+00:00",
    "ringkas": ""
   },
   {
@@ -328,49 +350,49 @@
   },
   {
    "judul": "Tiga Kecamatan di Tanahbumbu Malam Ini 27 November 2026 Padam Listrik, Ini Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T07:21:02+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarbaru dan Martapura, Jumat 27 November 2026, Sampai Jam 23.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T05:54:12+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T03:58:24+00:00",
    "ringkas": ""
   },
   {
    "judul": "“Tidak Bisa Dianggap Sepele Persoalan Kelistrikan”",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGdoalRDQ2tPOHdrYVVJTnAtMGYwNGo4eVFmYUp0N3NMeHl0MDV4M0RyV3JXVGNNb2ZPOTRpd3NvTlJ2bmxkaG5RNUhHeE40Z3V1OWpVR0p1MUVNMks2Vzlucm0wU1ByQW9WSEtRc2VQSjY4YURvQjVLN0Eydjlqd0lZWno0ajRTWlFDQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGdoalRDQ2tPOHdrYVVJTnAtMGYwNGo4eVFmYUp0N3NMeHl0MDV4M0RyV3JXVGNNb2ZPOTRpd3NvTlJ2bmxkaG5RNUhHeE40Z3V1OWpVR0p1MUVNMks2Vzlucm0wU1ByQW9WSEtRc2VQSjY4YURvQjVLN0Eydjlqd0lZWno0ajRTWlFDQQ",
    "sumber": "Kalimantan Post",
    "terbit": "2026-11-27T03:46:20+00:00",
    "ringkas": ""
   },
   {
    "judul": "Sambut Nataru, PLN UP3 Barabai Siapkan 100 Bibit Pohon untuk Penghijauan",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUo3T2lBeGl5cERUQUFiRm45T3Nia0Izd1FmU3BZRW5pcWVRZXVNX1dnaHVXcG1aV0ZtV2JBSWw0V2FLazFpTW12ejhrQ293TzNZbGtvTkFfSjNnTjV5NlBUS1RnZlJtMXBoNUl6UXF0eUZRVDNPTEVteTdWeGVoU2tQOF92bU1Nc1Z2SGRmYkVGWXFFVmllMTNtZnhaNGNiLWpzZGZuUFhCQmZtTXlKMmZtV2h2RTdkUk9LUnhfcjfSAcYBQVVfeXFMT0FwYnUzOWZublg0dkZtc3Uyb3JYTmJobnVhZzlsQldxV3A5Z0g1YTYtdDVGcTBwQ3RmeUZaakdlcHBnVWk0ams3RF9rQ25nZFlBdklJV2V3N3EwaHRxX3RxR01xXzA5dE5UclpJQnZDeWFUMmZtelNCNnlGbXJfdDA5am1qd2R3ei02T3lzcTNST0xXZHJMYV93dnNfZktWWjd4Sjc4VGN0dTJvNTdnOWkzYkFKbmRIYzVmTlQ0ZDBtTWUwRlN3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUo3T2lBeGl5cERUQUFiRm45T3Nia0Izd1FmU3BZRW5pcWVRZXVNX1dnaHVXcG1aV0ZtV2JBSWw0V2FLazFpTW12ejhrQ293TzNZbGtvTkFfSjNnTjV5NlBUS1RnZlJtMXBoNUl6UXF0eUZRVDNPTEVteTdWeGVoU2tQOF92bU1Nc1Z2SGRmYkVGWXFFVmllMTNtZnhaNGNiLWpzZGZuUFhCQmZtTXlKMmZtV2h2RTdkUk9LUnhfcjfSAcYBQVVfeXFMT0FwYnUzOWZublg0dkZtc3Uyb3JYTmJobnVhZzlsQldxV3A5Z0g1YTYtdDVGcTBwQ3RmeUZaakdlcHBnVWk0ams3RF9rQ25nZFlBdklJV2V3N3EwaHRxX3RxR01xXzA5dE5UclpJQnZDeWFUMmZtelNCNnlGbXJfdDA5am1qd2R3ei02T3lzcTNST0xXZHJMYV93dnNfZktWWjd4Sjc4VGN0dTJvNTdnOWkzYkFKbmRIYzVmTlQ0ZDBtTWUwRlN3",
    "sumber": "Jawa Pos",
    "terbit": "2026-11-27T00:58:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T11:45:23+00:00",
    "ringkas": ""
   },
   {
    "judul": "Sambut Nataru, YBM PLN Salurkan Bantuan Pendidikan 19 Santri Pondok Pesantren Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFFOWXlmRUdWWVE3WEVadDJqMWVobUdJQU9FMnlmMjJ2SU9ZRy12eXVVdkFRUVFYLWpoOGtGcTF1Nmc5YzRpQjEyVU1na0VsZG5SU190Vkg1bTFkeDB2NU82RXl4RzI1eDF4a1cwTVZxb2U3NkNvWDh6c0pfbHVSZ2w1bURmbGQ0dzZrUy1xd1JYbmJtYlY1YVNsa1JjQ1BSOFBpOVJwQTZYeUtNajRWcTB3Z1dIVzM3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFFOWXlmRUdWWVE3WEVadDJqMWVobUdJQU9FMnlmMjJ2SU9ZRy12eXVVdkFRUVFYLWpoOGtGcTF1Nmc5YzRpQjEyVU1na0VsZG5SU190Vkg1bTFkeDB2NU82RXl4RzI1eDF4a1cwTVZxb2U3NkNvWDh6c0pfbHVSZ2w1bURmbGQ0dzZrUy1xd1JYbmJtYlY1YVNsa1JjQ1BSOFBpOVJwQTZYeUtNajRWcTB3Z1dIVzM3",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-26T10:42:00+00:00",
    "ringkas": ""
@@ -384,674 +406,653 @@
   },
   {
    "judul": "Pemadaman Listrik Kembali Berulang, Pemko Banjarmasin Layangkan Surat PLN Tindaklanjuti Gangguan",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkdSQzMyNXNUMFhWS0NaeXdmSzFiTXEtdkVHaldseFlrZzltcXhMdnFiVDc0Tm9LLVl3SERaZC1rcUxHa1d0MnJnX0pDSUhJM1B1QXNOQ3pvWHJXRmFTVlVaNmk2blpSeDctMlFPWUtQbVY4SjZVdl9ST0MwMkc3T2IwNTdsbEFodGpCdktzLWZvWllQVTc4ZU9TSmFBZkpkeHI5dy03VWtGUEVXQU5kR0JRYUtoZi1tS1d0RTlMb3M4Y1U5WTBlZmM3MA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkdSQzMyNXNUMFhWS0NaeXdmSzFiTXEtdkVHaldseFlrZzltcXhMdnFiVDc0Tm9LLVl3SERaZC1rcUxHa1d0MnJnX0pDSUhJM1B1QXNOQ3pvWHJXRmFTVlVaNmk2blpSeDctMlFPWUtQbVY4SjZVdl9ST0MwMkc3T2IwNTdsbEFodGpCdktzLWZvWllQVTc4ZU9TSmFBZkpkeHI5dy03VWtGUEVXQU5kR0JRYUtoZi1tS1d0RTlMb3M4Y1U5WTBlZmM3MA",
    "sumber": "Kalimantan Post",
    "terbit": "2026-11-26T05:12:19+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik di Banjarmasin-Banjarbaru-Martapura, Kamis 26 November 2026, Ini Daerah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenQ2b0hQWjRsZjU1M3pxUDNYWEI5NHBnY1lwSW5GQmE3SUdwc0U5OEVhTEtqQUItbWpjZ3pOSl83Q3hqVHVTT1oxTGVrUDcxb2VRWng1Z3ljQlFpWDNTTzhVY2YxZ3F4a3FxQkVQNEZIaTdxVlBMa2tBVThMSUVpbDJ4QjZUd3NwVDhYZTJ1QTd3TUR1M2FhS04wMW15b0toRUVwVURfYWtPaUMtbS1FQ21QdDl3TGNCTkJPTFRUU0E5MV91V05IOHV5clJhc1pUU3FpVENKMFZpUjhKaHFrNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPenQ2b0hQWjRsZjU1M3pxUDNYWEI5NHBnY1lwSW5GQmE3SUdwc0U5OEVhTEtqQUItbWpjZ3pOSl83Q3hqVHVTT1oxTGVrUDcxb2VRWng1Z3ljQlFpWDNTTzhVY2YxZ3F4a3FxQkVQNEZIaTdxVlBMa2tBVThMSUVpbDJ4QjZUd3NwVDhYZTJ1QTd3TUR1M2FhS04wMW15b0toRUVwVURfYWtPaUMtbS1FQ21QdDl3TGNCTkJPTFRUU0E5MV91V05IOHV5clJhc1pUU3FpVENKMFZpUjhKaHFrNA",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T02:28:13+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik Banjarbaru Banjarmasin dan Batola, Termasuk Uvaya dan Stadion Lambung Mangkurat",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3lsZUFTLXdYako3TWxELUpzX2gwcU9QbkZuNjVsZ2xNZTdWOWFGQW5fanIxN1dmZUU5MnJUa2lCZ29Rck1VV2xUZmJGRGEzZlp3dk5iT0hFZnB2T1UtUS1PNXJhY2tXMmJDbkVYQkU0ZGJ2Z3lHWFdYN1FwdXQ5SXhWUUVhVC13eTd0T1lBdXpneldZbkkteA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3lsZUFTLXdYako3TWxELUpzX2gwcU9QbkZuNjVsZ2xNZTdWOWFGQW5fanIxN1dmZUU5MnJUa2lCZ29Rck1VV2xUZmJGRGEzZlp3dk5iT0hFZnB2T1UtUS1PNXJhY2tXMmJDbkVYQkU0ZGJ2Z3lHWFdYN1FwdXQ5SXhWUUVhVC13eTd0T1lBdXpneldZbkkteA",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-26T02:12:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik di Gambut Marabahan Pelaihari 26 November 2026, Hotel Grand Tan Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmhPSEdidWJPQUZxZ2cyaGdEejVudnZNY182Z2pjaFNoVXhqWFdqMS1EUUhQcllhMzJRTW9iY2RyZ1dRVDgyVVR1MExGc0phWEpDZ1BtZGszMVdmNUFobFFmWXNZMkVXV2FlZHhtZmxNRGpCSTBTN3p2ZVRCMmZ3ajhXQVo2ZDBsbjRMS2ZZYnltcnlVWDJlVGo5YUlOb3ZIeFFxdEdiQkVIbW82Z1NxazFjZWYteWxCWWtqdHd5V2thTmhnWDlnbzlCUXVSYWhMbzNlMndwNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmhPSEdidWJPQUZxZ2cyaGdEejVudnZNY182Z2pjaFNoVXhqWFdqMS1EUUhQcllhMzJRTW9iY2RyZ1dRVDgyVVR1MExGc0phWEpDZ1BtZGszMVdmNUFobFFmWXNZMkVXV2FlZHhtZmxNRGpCSTBTN3p2ZVRCMmZ3ajhXQVo2ZDBsbjRMS2ZZYnltcnlVWDJlVGo5YUlOb3ZIeFFxdEdiQkVIbW82Z1NxazFjZWYteWxCWWtqdHd5V2thTmhnWDlnbzlCUXVSYWhMbzNlMndwNA",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T01:32:19+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Mati Listrik di Tanahbumbu Kalsel Rabu 25 November 2026, Sebagian Wilayah Mantewe Padam",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2hocHdRQ2tyZnJfYXRTOVdqVXEzaTlyak1QeTFsVGVOZHRGcF9zR0JoNzQweW96QXZFbTB1dERqNXJaeE8tcDJmWld5cXAwWjEyeUR0bzdJdDdna0NINXpsckF2TE5fclpSOTVRV1ZNUlpMcTFwZExjVDRibVRtN2RFTXc1ZFVxaUMwNVBmUERjclBFa19ocUtfZXkzTkxqdUpmQUp3MlM5RzFST25VU0lzeTY5alFxSmNYTmZOc0ZBNE5HcGRwY3ZpX3UyeVRFWGFvNko4cmpEaWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2hocHdRQ2tyZnJfYXRTOVdqVXEzaTlyak1QeTFsVGVOZHRGcF9zR0JoNzQweW96QXZFbTB1dERqNXJaeE8tcDJmWld5cXAwWjEyeUR0bzdJdDdna0NINXpsckF2TE5fclpSOTVRV1ZNUlpMcTFwZExjVDRibVRtN2RFTXc1ZFVxaUMwNVBmUERjclBFa19ocUtfZXkzTkxqdUpmQUp3MlM5RzFST25VU0lzeTY5alFxSmNYTmZOc0ZBNE5HcGRwY3ZpX3UyeVRFWGFvNko4cmpEaWc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-25T08:01:01+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru dan Batola Hari ini, Termasuk RSUD Idaman",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1ZWWFNwQVZ5Rm40bkFPTEVndEQwTWdXbWs0R1NVdkRsMVhnYmtvVGd2NU9LTnRsSW5GUF80OGF6T0hWbWxhcHlWc3pxLTFoN3F0Q3hFTHdURGJUOG1mcjB4VU9IcUJpdld6OE9UT1VOY3BQZlFXTEJNZm1mNGh4RVNpdGwtcUlXYTRjUDVWVHdWR0lZMG1ySzBmZXg5YXJCN2FTekRNN21jZE5Lb0hJSENYbGh6bVJqT0FZYTFfUkpLOUZQV3NN?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1ZWWFNwQVZ5Rm40bkFPTEVndEQwTWdXbWs0R1NVdkRsMVhnYmtvVGd2NU9LTnRsSW5GUF80OGF6T0hWbWxhcHlWc3pxLTFoN3F0Q3hFTHdURGJUOG1mcjB4VU9IcUJpdld6OE9UT1VOY3BQZlFXTEJNZm1mNGh4RVNpdGwtcUlXYTRjUDVWVHdWR0lZMG1ySzBmZXg5YXJCN2FTekRNN21jZE5Lb0hJSENYbGh6bVJqT0FZYTFfUkpLOUZQV3NN",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-25T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Informasi Pemadaman Listrik di Martapura dan Banjarbaru 25 November 2026, Giliran Siang",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1Z4Mmt5UTI0Z3dpd1M3TkZ0YWVlMmNUa0NUSkotc3hFZ2VxVXEzZUdxNmJMVEZrREd5U1JWeUJKLXptMTRqUTMtUTJBcUEzenBqVlRfUGJYakhTbDQ1UHBlWFJsODFSZkhBOEcwbzBwS3BhTlpnOHJGYS1ZbWttSGRhN2FzaUNMYkZHWW5WOENqZl82c2pOTUZhUy1FcWg5UVpiRzJBX2hxbnNQVEtIZVgtZEhNSElGSlFGaFNpYTdWLWpOVDFxeWJveVM0akhWeHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1Z4Mmt5UTI0Z3dpd1M3TkZ0YWVlMmNUa0NUSkotc3hFZ2VxVXEzZUdxNmJMVEZrREd5U1JWeUJKLXptMTRqUTMtUTJBcUEzenBqVlRfUGJYakhTbDQ1UHBlWFJsODFSZkhBOEcwbzBwS3BhTlpnOHJGYS1ZbWttSGRhN2FzaUNMYkZHWW5WOENqZl82c2pOTUZhUy1FcWg5UVpiRzJBX2hxbnNQVEtIZVgtZEhNSElGSlFGaFNpYTdWLWpOVDFxeWJveVM0akhWeHc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-25T05:19:27+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 25 November 2026, Giliran Pagi hingga Sore Hari",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-25T05:11:16+00:00",
    "ringkas": ""
   },
   {
    "judul": "Mencari Akar Masalah Listrik di Kalsel",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckxKS1NOODVIUGwwN0tENW1FNlJaSUE0VFR2Rm13NjhCRERRY1NjZkpXaXVlMm5TS2tKZk9RaUNEZnRZNU9UemNBQ3ZaLXZuRXk0OVYwN0tPRHd6ZllrMEEteDZVVi1fWjczR0Rmbkl6SHNTU0FtYWc3UUp3NU9kclBoOVFvMm1aS2doOTlnVnM?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckxKS1NOODVIUGwwN0tENW1FNlJaSUE0VFR2Rm13NjhCRERRY1NjZkpXaXVlMm5TS2tKZk9RaUNEZnRZNU9UemNBQ3ZaLXZuRXk0OVYwN0tPRHd6ZllrMEEteDZVVi1fWjczR0Rmbkl6SHNTU0FtYWc3UUp3NU9kclBoOVFvMm1aS2doOTlnVnM",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T21:50:05+00:00",
    "ringkas": ""
   },
   {
    "judul": "YBM PLN salurkan insentif untuk sembilan pendidik di Banjar",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUk1VmZiY0VLZlBrLWFYQjdpUlRQbzZoVVlJZ1ZrNm96Um5pQVJNZnBoMVE5SXdJSkZNdTRBVEVleUZRakJYXzhaU2NuRTNYMVdrcUo2U1l2LW12YTBKcVJUWkloYU9wSkZ3STJxbWtXUlFsNkc5U1d6dEg5b3c1UnBCaktGcFJibnVNb0U3dmRHaWI2UTdGZGREclZ5YUgzcm96Vjh0MA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUk1VmZiY0VLZlBrLWFYQjdpUlRQbzZoVVlJZ1ZrNm96Um5pQVJNZnBoMVE5SXdJSkZNdTRBVEVleUZRakJYXzhaU2NuRTNYMVdrcUo2U1l2LW12YTBKcVJUWkloYU9wSkZ3STJxbWtXUlFsNkc5U1d6dEg5b3c1UnBCaktGcFJibnVNb0U3dmRHaWI2UTdGZGREclZ5YUgzcm96Vjh0MA",
    "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-24T09:24:41+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik Bergilir di Banjarbaru, Lisa Halaby Temui Manajemen PLN",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0k2MG1ETUIwS2xLQy1rU1UyY1pvYUsxT2JydWEyWHFYXzB4SkNrVlhpeURqdHF6b1A4UGJ2WjJpRUU0T25SVDZIdFNXUFVTZ0QxS284VVB6Vk4yeEZkWnVDME0zd0dvaEJqSHM2RnVEeFJBcUc0aVFUb2JPM196ZFB0ZU9ZXzMxaldST0k5QTFuTzZWbGlva3ZOV2Z2UmFEci0yTHFFeDdXN0lBT3dlWmQ5NmdsQTdZOXRmSURqUlloLXRpME5ROEpSQdIB0AFBVV95cUxOeXdWUDFWR1NYRGdkTzZqcWVwRUwtd3lfeV8wUTFuYTNJWlB0Q3N2SVF1YzNjOG5nTk9YZjNnMjE5aEZzQi1CeHZWNE9veVpmSE1DYkhiM1FTUk84QndxWkZrNEdMX0NPM0dLc0hsdFBNUWl1V1k4cDg4TXZLaERYWURIWHhBb3NpUndmZ1NTZHlpWUR2YlBiU3U5UGVEQlpLMXh1ZExObENrZVlpZzJVUUR1QjlyZXByRm9kSmVIZW8tclFyMG9LckRNWUM2aU92?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0k2MG1ETUIwS2xLQy1rU1UyY1pvYUsxT2JydWEyWHFYXzB4SkNrVlhpeURqdHF6b1A4UGJ2WjJpRUU0T25SVDZIdFNXUFVTZ0QxS284VVB6Vk4yeEZkWnVDME0zd0dvaEJqSHM2RnVEeFJBcUc0aVFUb2JPM196ZFB0ZU9ZXzMxaldST0k5QTFuTzZWbGlva3ZOV2Z2UmFEci0yTHFFeDdXN0lBT3dlWmQ5NmdsQTdZOXRmSURqUlloLXRpME5ROEpSQdIB0AFBVV95cUxOeXdWUDFWR1NYRGdkTzZqcWVwRUwtd3lfeV8wUTFuYTNJWlB0Q3N2SVF1YzNjOG5nTk9YZjNnMjE5aEZzQi1CeHZWNE9veVpmSE1DYkhiM1FTUk84QndxWkZrNEdMX0NPM0dLc0hsdFBNUWl1V1k4cDg4TXZLaERYWURIWHhBb3NpUndmZ1NTZHlpWUR2YlBiU3U5UGVEQlpLMXh1ZExObENrZVlpZzJVUUR1QjlyZXByRm9kSmVIZW8tclFyMG9LckRNWUM2aU92",
    "sumber": "Radar Banjarmasin",
    "terbit": "2026-11-24T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 24 November 2026, Padam hingga Tengah Malam",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0NodjZoazV2VjZzTk53cnh0UWN6SzljbUtoVVFSRW9wbXVnLWJwZjkxVnZNS0g4cmllVVFxMXh0WDlxMk53R0NTNHB5dG94d0gwd3N3Q3pNajhMMzkyMmtiV1JVNXl5TDFtQ1VhaEpwU3J6eVV0dWd1U1NFY1NqTldFbVBsQVhUQ3FycTdVSmZCc05kWGlOREYxUmZhZkVyVEZvSHNMdHpTM2JhQ3VQNUdaRjl0WkxLOTlPNlRuaFlidkw3Wk9Wa21Wc0ZLbjhjcThMNllLV0p4U0o3b2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0NodjZoazV2VjZzTk53cnh0UWN6SzljbUtoVVFSRW9wbXVnLWJwZjkxVnZNS0g4cmllVVFxMXh0WDlxMk53R0NTNHB5dG94d0gwd3N3Q3pNajhMMzkyMmtiV1JVNXl5TDFtQ1VhaEpwU3J6eVV0dWd1U1NFY1NqTldFbVBsQVhUQ3FycTdVSmZCc05kWGlOREYxUmZhZkVyVEZvSHNMdHpTM2JhQ3VQNUdaRjl0WkxLOTlPNlRuaFlidkw3Wk9Wa21Wc0ZLbjhjcThMNllLV0p4U0o3b2c",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T07:14:32+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 24 November 2026, Banua Anyar dan Teluk Tiram Padam",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdTFmQ21tNHU2UDlNNFpFNWplX25aNWZBeVl6VVpjaXdOd2F1dWU2aGZ1MHR0V1Y4ZVJUcVVhSTBUYlM0eFNoSkIyTTJZRE43UFZLYzl5U3VVM3JJcFNYdnRjUHhRLXpjM2VJZy1VQUtYMHNDWmEzZTYySDVqYUZPazRYcWpvLTdiVmF4NWotYTZsbDlFTW5ueFNnWGRVRmlrV2FvTVhOX2RJYzNrQkpzMWpXWFZCb1c5TUNNVDE1b05TSkVhU1NvSW16LTU5bTJqZmctOE96Yw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdTFmQ21tNHU2UDlNNFpFNWplX25aNWZBeVl6VVpjaXdOd2F1dWU2aGZ1MHR0V1Y4ZVJUcVVhSTBUYlM0eFNoSkIyTTJZRE43UFZLYzl5U3VVM3JJcFNYdnRjUHhRLXpjM2VJZy1VQUtYMHNDWmEzZTYySDVqYUZPazRYcWpvLTdiVmF4NWotYTZsbDlFTW5ueFNnWGRVRmlrV2FvTVhOX2RJYzNrQkpzMWpXWFZCb1c5TUNNVDE1b05TSkVhU1NvSW16LTU5bTJqZmctOE96Yw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T06:58:53+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik di Tanahbumbu Selasa 24 November 2026 Siang, Sejumlah Kecamatan Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTNkQjlBUGZFZVJsNWREMzhoYVowak1SVUQ4dTNTM0RFR3ItUFdYZWFGMzh6dlNoZnVnMldFenJ1Tm1rOFdvZXUwbFV2ZUVJV3JPNzVEMHN5dzhGcV80S3Q4VVJ4U0FtVDRMZlcwRGtSYnBrM2RIWDlaRl9hNzlCTHNiaUNHMEQ3VGVPZHFaVkh4MnJOUEVmcGNOaWpsbm9FSFZXRlk5Y0RmdkYxY3BoUlRab200azBuUWNiellwU21Yb1MyT21NV2JRUlBTSl9EcnRleWlOZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTNkQjlBUGZFZVJsNWREMzhoYVowak1SVUQ4dTNTM0RFR3ItUFdYZWFGMzh6dlNoZnVnMldFenJ1Tm1rOFdvZXUwbFV2ZUVJV3JPNzVEMHN5dzhGcV80S3Q4VVJ4U0FtVDRMZlcwRGtSYnBrM2RIWDlaRl9hNzlCTHNiaUNHMEQ3VGVPZHFaVkh4MnJOUEVmcGNOaWpsbm9FSFZXRlk5Y0RmdkYxY3BoUlRab200azBuUWNiellwU21Yb1MyT21NV2JRUlBTSl9EcnRleWlOZw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T05:48:19+00:00",
    "ringkas": ""
   },
   {
    "judul": "Apresiasi Dedikasi Guru Pesantren, YBM PLN Salurkan Insentif untuk 9 Pendidik di Banjar",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHRRRFhIN1FobTlMZHBjV1V0d2hMaWNOMkdvTk9mOGFYR3ZBRlAzZnJRSzNFOVZBdEdmZnpQOE0yZlo3OWRPZFFnek1wQjVkZHhxNVJBeV9LT1kwUUZwRnBDeXY2Mkt0SG9sSXZIbU5lY0YxNGJLN2NlaGtWTmpFb1BkMFdkTjEtNFdTaXFpNWRJRFBjTW1SWUNuYUVCanVZOGV1RDRaOVdQUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHRRRFhIN1FobTlMZHBjV1V0d2hMaWNOMkdvTk9mOGFYR3ZBRlAzZnJRSzNFOVZBdEdmZnpQOE0yZlo3OWRPZFFnek1wQjVkZHhxNVJBeV9LT1kwUUZwRnBDeXY2Mkt0SG9sSXZIbU5lY0YxNGJLN2NlaGtWTmpFb1BkMFdkTjEtNFdTaXFpNWRJRFBjTW1SWUNuYUVCanVZOGV1RDRaOVdQUQ",
    "sumber": "Duta TV",
    "terbit": "2026-11-24T02:11:58+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Listrik Padam di Banjarmasin Banjarbaru dan Batola Hari ini, Termasuk Uvaya dan Banjar Indah",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-24T01:28:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "YBM PLN Salurkan Insentif untuk Dukung Semangat Guru Pesantren",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVd2ZGRhazIxQUtBb1I3Z1RVaXl4dk9nYzc0UVVBYS1MRlR0SlNtTUdsTzFpbExFeVhvcC1ma290dzZweVlDX2VJRVRiRktPQUpiWHFIemd0TFlxU0ZxSnYwT1RwNnRzTUxJWmlNNUZjc2lRYnVhY1pHSmlSbl9ZQjhNUE92a09HenZndXdjUW94NkNqcUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVd2ZGRhazIxQUtBb1I3Z1RVaXl4dk9nYzc0UVVBYS1MRlR0SlNtTUdsTzFpbExFeVhvcC1ma290dzZweVlDX2VJRVRiRktPQUpiWHFIemd0TFlxU0ZxSnYwT1RwNnRzTUxJWmlNNUZjc2lRYnVhY1pHSmlSbl9ZQjhNUE92a09HenZndXdjUW94NkNqcUE",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-23T10:34:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Tabalong Kalsel, Senin 23 November 2026, Pukul 18.00-21.00 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWQwdDI2UTY4ekV5d3dxbWQ3X0NpdFFmVFZwVjg3c0c1Y3BHRjk1c1huZmdaX1lRZTNHZjJubi1Wdjd2S0E0V0hhSnhUN2lSOFdNOW5fSGtqNVJjaXZzQmR1djczSXNyM004VlV3VnFnWXpYaHcyWUk3dlYtd0FiTU5CUHVIb29NQWRESE5wdzRTT2RsemZVejdob0x6VHpad1lob0hOVFJjMnBtNmdfWGVra3Q4Z3lHSU1rNWRDS3lQT3hBU3J3MlRJemtLWkk4MWtv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWQwdDI2UTY4ekV5d3dxbWQ3X0NpdFFmVFZwVjg3c0c1Y3BHRjk1c1huZmdaX1lRZTNHZjJubi1Wdjd2S0E0V0hhSnhUN2lSOFdNOW5fSGtqNVJjaXZzQmR1djczSXNyM004VlV3VnFnWXpYaHcyWUk3dlYtd0FiTU5CUHVIb29NQWRESE5wdzRTT2RsemZVejdob0x6VHpad1lob0hOVFJjMnBtNmdfWGVra3Q4Z3lHSU1rNWRDS3lQT3hBU3J3MlRJemtLWkk4MWtv",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-23T10:03:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Wali Kota Banjarmasin Bagikan 52 Kendaraan Listrik Pengangkut Sampah ke Seluruh Kelurahan",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWVJQzIzYmpMMEpIUkc4NHNfazdBd3NaT1BzWG92YmVOYmdNTmJrYi01NGdFcXk2dHBGSW1YMkpiMV95emdLZ0tZcGN2dU16YkM0ME00NGlTcnc0SFZMVEc3LUFVTlRxUHRkbzNlczU4SGxiTGxMazBMbWRKaTAyc2ZvSWRpSk9yNndJNzlyNHMtaTFfbDNrY2pGNFp4WUg1b3RoblJURkFKT1dWeHZMR2FrX0p3eDlCNHZnZko1QzBFdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWVJQzIzYmpMMEpIUkc4NHNfazdBd3NaT1BzWG92YmVOYmdNTmJrYi01NGdFcXk2dHBGSW1YMkpiMV95emdLZ0tZcGN2dU16YkM0ME00NGlTcnc0SFZMVEc3LUFVTlRxUHRkbzNlczU4SGxiTGxMazBMbWRKaTAyc2ZvSWRpSk9yNndJNzlyNHMtaTFfbDNrY2pGNFp4WUg1b3RoblJURkFKT1dWeHZMR2FrX0p3eDlCNHZnZko1QzBFdw",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-23T07:15:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 23 November 2026, Simak Waktu Pelaksanaan",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2loUzhkekxweWJPQ3BweVE1WldmT2pRU1AtajVtQ0NhVklEbWY4V2xYSnl0cVQ0UDl0VVh6MFB0X25HdWZyb2lhYlUteXROZjMtdzhtcENYaTVBUU1fUFhKTWFzV2EtdmE1VGtzLUhEN0dOWUc2amxvQ2JkcHZDUTk0akRUcks3eXp4TVNOd21Ca0lpeFJFWU5uem04Mkl6aVl5Z3A2bG5VUkZ1TEp6ZUlZVVJDempvR2VZTFlfSWFja19yVnBUNkNn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2loUzhkekxweWJPQ3BweVE1WldmT2pRU1AtajVtQ0NhVklEbWY4V2xYSnl0cVQ0UDl0VVh6MFB0X25HdWZyb2lhYlUteXROZjMtdzhtcENYaTVBUU1fUFhKTWFzV2EtdmE1VGtzLUhEN0dOWUc2amxvQ2JkcHZDUTk0akRUcks3eXp4TVNOd21Ca0lpeFJFWU5uem04Mkl6aVl5Z3A2bG5VUkZ1TEp6ZUlZVVJDempvR2VZTFlfSWFja19yVnBUNkNn",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-23T06:41:03+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 23 November 2026, Tengah Malam Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVRtM0I2T3F4emVYRnpjcDZZd3Q5bml4bHhGa2ZJcm1Zam9kZDR5WGV6WUd0dnk1QS1pbFJXdnVVb0ZkakZpMXpxcnh6Qm1zUHdMT2djekJnMjNQcG5IQmtudGFVMjIyX0dNUnE1Z0RRV2RZRTE2SS1Bck5RNDdhQ1NRRnN4YlR6MHZnc0tRTkhpYy1CT3cyaUdyb0xUS1dUQU1QU040WTVDLTJJQkZqSF91dUhBdmk3VHFSMGY1WFRkX0NhakoyYUdSdDFnbkxIZzE3aGU5YjEyZEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVRtM0I2T3F4emVYRnpjcDZZd3Q5bml4bHhGa2ZJcm1Zam9kZDR5WGV6WUd0dnk1QS1pbFJXdnVVb0ZkakZpMXpxcnh6Qm1zUHdMT2djekJnMjNQcG5IQmtudGFVMjIyX0dNUnE1Z0RRV2RZRTE2SS1Bck5RNDdhQ1NRRnN4YlR6MHZnc0tRTkhpYy1CT3cyaUdyb0xUS1dUQU1QU040WTVDLTJJQkZqSF91dUhBdmk3VHFSMGY1WFRkX0NhakoyYUdSdDFnbkxIZzE3aGU5YjEyZEE",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-23T05:47:30+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Listrik Padam di Banjarmasin Banjarbaru dan Batola, Termasuk Bunyamin Residence",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRTZTMllDVmEyazY3ekl0SkR0ZW9VZVd3QXdIcmdCSG41RDJpYlhnczJ4YkFrMFRwSmoySjJlU2JLX2NLOW1GTUNuNGlnN3FpSjBlT0JMZG95MzFROGYxZjN5ai1FX2dael9VV25xVzBEM21uNDlnbzk5QnhlMWZlUFM0WTZVb21EVmdpLTJTVUNjTl93NW9iVnpzRFBqbmVRa1pWRkRaejUyc3hmUzI1dFJnRThwbjZUTjg0WQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRTZTMllDVmEyazY3ekl0SkR0ZW9VZVd3QXdIcmdCSG41RDJpYlhnczJ4YkFrMFRwSmoySjJlU2JLX2NLOW1GTUNuNGlnN3FpSjBlT0JMZG95MzFROGYxZjN5ai1FX2dael9VV25xVzBEM21uNDlnbzk5QnhlMWZlUFM0WTZVb21EVmdpLTJTVUNjTl93NW9iVnpzRFBqbmVRa1pWRkRaejUyc3hmUzI1dFJnRThwbjZUTjg0WQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-23T02:33:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarbaru dan Martapura, Minggu 22 November 2026, Mulai Jam 5 Sore",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzlNQWFVN0NqWWNVdjBxdFNfVFE0NXU3clBXSW1mU2RINlE0ZE80X1lrM1lJT2FGTTRpNm5iakNVWEdHcGk3OG9YbnpBNk1XaWtSU0EweENYemFuajdaSVJsU1RFclk1ZS1tRWtVc21nMWJtR2pvUkxDZHZ4LXV1dmFKMERMZUo5ODdacVhYZU81LWxHRVN3cXM5UUQ1TTF0bG1NZlRtQzBMMTRSNDR0RW55UWVpMUJIRW0yd1lJRXdaX3JuQzZKSVg2ZG12UUhXU3Rab3Brbi1xVU0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzlNQWFVN0NqWWNVdjBxdFNfVFE0NXU3clBXSW1mU2RINlE0ZE80X1lrM1lJT2FGTTRpNm5iakNVWEdHcGk3OG9YbnpBNk1XaWtSU0EweENYemFuajdaSVJsU1RFclk1ZS1tRWtVc21nMWJtR2pvUkxDZHZ4LXV1dmFKMERMZUo5ODdacVhYZU81LWxHRVN3cXM5UUQ1TTF0bG1NZlRtQzBMMTRSNDR0RW55UWVpMUJIRW0yd1lJRXdaX3JuQzZKSVg2ZG12UUhXU3Rab3Brbi1xVU0",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-22T08:16:06+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 22 November 2026, Sungai Andai Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0Zva3JZczlFRW5oQXNuYWFJRFZublg1V3MwV0RseVFzNUdBNjNSeGpBRzdtY2FVbEJMWjk0cVE0VnZVT2JQeGtnUGVJQmJZdkNLeVZnbVNYM1hkaFV4YWFKTDN0RTltdkRxWi1Uc0czdzlpMlRPaGV2clBOTGhJS3N4aXpZQ3FvcHp5bjlDY2FaSjdsQ3RwdjBmVVBIRVpDTm9FbFd6LUVRZmNsV0RIYlpqcWV3V1hFRUQtN24zYlgyWGx5SnJUSG9R?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0Zva3JZczlFRW5oQXNuYWFJRFZublg1V3MwV0RseVFzNUdBNjNSeGpBRzdtY2FVbEJMWjk0cVE0VnZVT2JQeGtnUGVJQmJZdkNLeVZnbVNYM1hkaFV4YWFKTDN0RTltdkRxWi1Uc0czdzlpMlRPaGV2clBOTGhJS3N4aXpZQ3FvcHp5bjlDY2FaSjdsQ3RwdjBmVVBIRVpDTm9FbFd6LUVRZmNsV0RIYlpqcWV3V1hFRUQtN24zYlgyWGx5SnJUSG9R",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-22T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik Berulang, Pemko Banjarmasin Ultimatum PLN!",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3Qtc0p3bTFVeHhpYjNPM1hKOV84R2NQS29CZUlCZU9Pek5kelM1c1N2ZlB1UUxvMHVpUkVkUFQ1QS1GdXV1ck9OZW5sTlhEWEg2UlBnRm9WcGZfRTJUQnNHNjBmWWliV25tRGk1SkV1WEp2YW1aUVRxaDYteDd2U1FTeTZHUEs2cUR1akhpVXFGTHlCOXlsV05NQzR6MWlNcUVGZEpjdjU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3Qtc0p3bTFVeHhpYjNPM1hKOV84R2NQS29CZUlCZU9Pek5kelM1c1N2ZlB1UUxvMHVpUkVkUFQ1QS1GdXV1ck9OZW5sTlhEWEg2UlBnRm9WcGZfRTJUQnNHNjBmWWliV25tRGk1SkV1WEp2YW1aUVRxaDYteDd2U1FTeTZHUEs2cUR1akhpVXFGTHlCOXlsV05NQzR6MWlNcUVGZEpjdjU",
    "sumber": "RRI.co.id",
    "terbit": "2026-11-22T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik di Banjarmasin, Saat ini Dijadwalkan di Kawasan Gubernur Subardjo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQV9tQldkei1ySXQ3YldSRjN0TVlhRldVeFFNRThwbTduUEVXaXk4YXdGb3Z4WldiMXAyQkJ2cm9CZFgzQ2YyNUE1WDBsd2RzekQtU0pEbUtPYWlDWWpyY1pfTHhrTzZuMU5GdG9hWFZIQW1uQjFMcmJYVGR6eDJGNGZmaWtCUmhWeF93TUVUNUcwSVdfdU9YdEJ2cjdteF9vdGlCbW9GekEyWC1DcUlGZ2VfYkFaaWVt?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQV9tQldkei1ySXQ3YldSRjN0TVlhRldVeFFNRThwbTduUEVXaXk4YXdGb3Z4WldiMXAyQkJ2cm9CZFgzQ2YyNUE1WDBsd2RzekQtU0pEbUtPYWlDWWpyY1pfTHhrTzZuMU5GdG9hWFZIQW1uQjFMcmJYVGR6eDJGNGZmaWtCUmhWeF93TUVUNUcwSVdfdU9YdEJ2cjdteF9vdGlCbW9GekEyWC1DcUlGZ2VfYkFaaWVt",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-22T06:15:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Sabtu 21 November 2026, Berlangsung Hingga Tengah Malam",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWkZEWGtzVmExenhDMEVFQV9EdkJjc2xlM3NJWEEyMVRuV2otNE5DNW5Dd25MdWRxWERxZ2NMTDVrcW44ZUM1T1hoSVJSUm1DUTFhcmNBRm5fNTUtR1Y0b2VtaXJwVHMzaDByVUNNVjNGWG02N200aFF1TllPME1oZXBMMm9FU1dkN3J2UUI5SmhaTFZaNEQyaS1KZVpoNWNDRGwzV2JkTlFYSlV6QnNibEdrdENMd0diQ0xrWjBQUS1NSzREUE1hWGkySWdUaS1tem5KWTBackI4NDVJ?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-21T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru dan Batola, Termasuk Uniska dan ULM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3NJMnp2RzVzTnQwZGVTYzJjZ2tzS25KSUhUQmZ1TFVMb1dLN2YxVlJwdFNXWkUwQ2hoMlRtclpEMmN6SXhseFBCRkRQajBIRmJqelFiUkJOVVBibldQUWx3N2FTZERxclNmTGJiTnVJdThfRTJfUFh2QTMyUEJLTmpyZ01fVld0TDFiLXdSYkhRbHBmRi1YRU9XcUFkWWpLZ1VUVnZ2UnBVYk01S2NHWDFwc2xLc3ppWXl3NQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3NJMnp2RzVzTnQwZGVTYzJjZ2tzS25KSUhUQmZ1TFVMb1dLN2YxVlJwdFNXWkUwQ2hoMlRtclpEMmN6SXhseFBCRkRQajBIRmJqelFiUkJOVVBibldQUWx3N2FTZERxclNmTGJiTnVJdThfRTJfUFh2QTMyUEJLTmpyZ01fVld0TDFiLXdSYkhRbHBmRi1YRU9XcUFkWWpLZ1VUVnZ2UnBVYk01S2NHWDFwc2xLc3ppWXl3NQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-21T08:00:00+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Sabtu 21 November 2026, Berlangsung Hingga Tengah Malam",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWkZEWGtzVmExenhDMEVFQV9EdkJjc2xlM3NJWEEyMVRuV2otNE5DNW5Dd25MdWRxWERxZ2NMTDVrcW44ZUM1T1hoSVJSUm1DUTFhcmNBRm5fNTUtR1Y0b2VtaXJwVHMzaDByVUNNVjNGWG02N200aFF1TllPME1oZXBMMm9FU1dkN3J2UUI5SmhaTFZaNEQyaS1KZVpoNWNDRGwzV2JkTlFYSlV6QnNibEdrdENMd0diQ0xrWjBQUS1NSzREUE1hWGkySWdUaS1tem5KWTBackI4NDVJ",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-21T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru, Sabtu 21 November 2026, Sampai Jam 23.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckloenlIaVpXdlkzZzdMUlk5Y0FUd0hOOXVKaU91RjRfeTM5MzRUR1AwVlpReWFrb0JOT0RueG9FVnA1RHBaZzBzcDc2dDR1c2NSdmlXdkF6YWx3QkZFbUgxWmxhOU1OMnFGNWtCelByTjBvRnVKQ1RCaGdzM0pLVkRyUGFYUnFPWW51aE1wNUZ4WjhmMDdjcFk4NnZST0k0MFU1elhQUWlaNVhPS1RxNzZEeWxpaHNsU0haWkoyWWs1a29adGlwM3N3bnREUklrZnJDemF2UVhud0g5Z1FJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckloenlIaVpXdlkzZzdMUlk5Y0FUd0hOOXVKaU91RjRfeTM5MzRUR1AwVlpReWFrb0JOT0RueG9FVnA1RHBaZzBzcDc2dDR1c2NSdmlXdkF6YWx3QkZFbUgxWmxhOU1OMnFGNWtCelByTjBvRnVKQ1RCaGdzM0pLVkRyUGFYUnFPWW51aE1wNUZ4WjhmMDdjcFk4NnZST0k0MFU1elhQUWlaNVhPS1RxNzZEeWxpaHNsU0haWkoyWWs1a29adGlwM3N3bnREUklrZnJDemF2UVhud0g5Z1FJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-21T05:57:14+00:00",
    "ringkas": ""
   },
   {
    "judul": "Dukung Pendidikan Anak Yatim, YBM PLN UP3 Tanbu Salurkan Santunan dan Bantuan Rumah Belajar Rampa",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVQ0aEpFRFdZWng0bVFtYnBJcnIwb1ZxVFl1VHNiZ2U5SkF5WGFteGR2RzVmT1lxaGpBTnhacGQwOTRDVkJKOU5uQkRxa2NIX0QyMXpza1NqLTZEZ1NZVlItcVgzNGxyVXlPUGlnaVpVTkZUV28xeVlPenlndm1kcXpYNW43OHlzMjFBUHEwbVpCVERUalVlMlpsZXRsM3hJbUpUSGZyQV9wRUp1cDlUZUF2M3RvNWpORkFNX0dZNVJwbkZnT0pibGxGSXMzSnVyeVdMVTl3Wmpnek0?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVQ0aEpFRFdZWng0bVFtYnBJcnIwb1ZxVFl1VHNiZ2U5SkF5WGFteGR2RzVmT1lxaGpBTnhacGQwOTRDVkJKOU5uQkRxa2NIX0QyMXpza1NqLTZEZ1NZVlItcVgzNGxyVXlPUGlnaVpVTkZUV28xeVlPenlndm1kcXpYNW43OHlzMjFBUHEwbVpCVERUalVlMlpsZXRsM3hJbUpUSGZyQV9wRUp1cDlUZUF2M3RvNWpORkFNX0dZNVJwbkZnT0pibGxGSXMzSnVyeVdMVTl3Wmpnek0",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-21T05:31:12+00:00",
    "ringkas": ""
   },
   {
    "judul": "PLN salurkan kendaraan roda tiga dukung pejuang kebersihan lingkungan",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGpyQnRXT3hSTmR0amNuZVlSZkhfQkx2ZTFib1h1VzBkRXh0TGRIRTBjQ3VHMkR3bGVOZ2ZYMm5wN1V5WEJNR0N5My1TNG5GYkUxRnV6Q2JNVkMxZHY5TTdYZlpWQWcxT2YwaFcxaHBNaWpJTi13NjdoQzJHNTZTTEFINUVBSnZrc1VZaE5NM2hQa0VVVlBTRW5aSG5uRC1KdHU3MVJGcG5TbWxsQTlGUVMwZ9IBuAFBVV95cUxQSnA5dWh5dEUtazdhR0dMM1FER3lHT1QydHF2UnZjVl9LcmdqbzgzWVdUd25CajEzM1pjWTNmVmtVV0M1aXQzMUMtSmxjQU51SDIxTUJVNlJwYjZSbnNrVUh6TkdkMmk1QTFRTE8wLV9JZ0RQVW9nQjk0eFB1Y0tfUFFHSmJFekx3UlB3WmotTnFBc2hFbUplTE95Vk5kOHRickVYVGJKbkFLcWo0TGd3VUhLbFFIQlQ2?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGpyQnRXT3hSTmR0amNuZVlSZkhfQkx2ZTFib1h1VzBkRXh0TGRIRTBjQ3VHMkR3bGVOZ2ZYMm5wN1V5WEJNR0N5My1TNG5GYkUxRnV6Q2JNVkMxZHY5TTdYZlpWQWcxT2YwaFcxaHBNaWpJTi13NjdoQzJHNTZTTEFINUVBSnZrc1VZaE5NM2hQa0VVVlBTRW5aSG5uRC1KdHU3MVJGcG5TbWxsQTlGUVMwZ9IBuAFBVV95cUxQSnA5dWh5dEUtazdhR0dMM1FER3lHT1QydHF2UnZjVl9LcmdqbzgzWVdUd25CajEzM1pjWTNmVmtVV0M1aXQzMUMtSmxjQU51SDIxTUJVNlJwYjZSbnNrVUh6TkdkMmk1QTFRTE8wLV9JZ0RQVW9nQjk0eFB1Y0tfUFFHSmJFekx3UlB3WmotTnFBc2hFbUplTE95Vk5kOHRickVYVGJKbkFLcWo0TGd3VUhLbFFIQlQ2",
    "sumber": "ANTARA News Kalsel",
    "terbit": "2026-11-20T11:10:35+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 20 November 2026, Berlangsung Hingga Jam 23.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWXgyYXZBZ0VvcllsV0EyWXFNcWNmRWQzczdQS25TTkpULVBSR3JaZDJIMS1LN2hDWkQ0UWhzVkRzdlh5LTZzdThWTE4tSTVpODJmbXhsYUt3ZThzNnFhaHdGWGt4azd1ZWo3SXhKTkJxenBxM2UtRDNWZmhOSUFxVV9OMkdVd29YZlFGYTNDUEd6R2M0T0FDcTl0MXlrdndSbDNJUnB5OGdiT0dKdXJNY0JPeEVhbHFDRTlKVjFHMUpLSWxUcXVYaXFfVzFtNEM1VjVsNjRDM1gwbHVHWlE?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-20T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik Banjarmasin Banjarbaru Batola, Termasuk ULM",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEppS2tkTmlEZ2pmMC15b3NFcTdFcGhYT0poR0p2OGZncE11aWh5M3NQVGtyckFfcHV3SHQ5dTkzZDFlV0FNZVg3U0NOZG9iaTFkeHpGNk5FWXByVXRrcG8ydlZiZ3F2OEZfRm81NUFmTll5amw3QVNmTExQbVVXSHRGZ2RKNmpyWjlWRGdSLXl3SEFzYThQbjhUVDlUOHpPN0w0cQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEppS2tkTmlEZ2pmMC15b3NFcTdFcGhYT0poR0p2OGZncE11aWh5M3NQVGtyckFfcHV3SHQ5dTkzZDFlV0FNZVg3U0NOZG9iaTFkeHpGNk5FWXByVXRrcG8ydlZiZ3F2OEZfRm81NUFmTll5amw3QVNmTExQbVVXSHRGZ2RKNmpyWjlWRGdSLXl3SEFzYThQbjhUVDlUOHpPN0w0cQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-20T08:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Kamis 19 November 2026, Mulai Jam 10",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNVNjM29XMkIxY1lZdnFDZGRydlpnVFhTcVA0dHdvY3YxOFhuVTBjRzA4MmV3WE9fUVN5dUVXWF92UUxsMGJNWWFJclJTdFpTb3pzZnZYSW5QMXF3dC1aUGgzVWFZbWU4dG1xV1doSWF1c29KNUR2Tkt3M0pZLXVIeEhacnBPZ3haNGxBNjd6WG8wLTY5QTluVEluQmN0MEs3YmUtRVU2WHV6N2JUSHhTeEVEalpCaGxaUjI4Z0xpNWhKV3FnV3c1ZS1GYW1MZkVxc0VXeWlRbG5OWXNNdlZV?oc=5",
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 20 November 2026, Berlangsung Hingga Jam 23.30 Wita",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWXgyYXZBZ0VvcllsV0EyWXFNcWNmRWQzczdQS25TTkpULVBSR3JaZDJIMS1LN2hDWkQ0UWhzVkRzdlh5LTZzdThWTE4tSTVpODJmbXhsYUt3ZThzNnFhaHdGWGt4azd1ZWo3SXhKTkJxenBxM2UtRDNWZmhOSUFxVV9OMkdVd29YZlFGYTNDUEd6R2M0T0FDcTl0MXlrdndSbDNJUnB5OGdiT0dKdXJNY0JPeEVhbHFDRTlKVjFHMUpLSWxUcXVYaXFfVzFtNEM1VjVsNjRDM1gwbHVHWlE",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-11-19T08:00:00+00:00",
+   "terbit": "2026-11-20T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Listrik Padam di Batola Banjarmasin dan Banjarbaru Hari ini, Termasuk Asrama Haji",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQmdRSk5zNi1YRkpzLUFvSHNaVnJidWk0VDRQLWVJa2FIZ3RvLUNSenZwdUw2SmQwd2x3NW9kZDhENWpNTkpqdTNIMG1ITjhEWmJiTlhial9RMnBDZUpETFNJcms4V19wVHVCMUoxcDN5Y0tPMTh2QUwzVW9aSTc4SGp1N2JrOU5mT2xwNzIxVFotM2pmWElIdzI0dzVVTU5sZmZBUEwzQjBmSVVLU29UREJlaDVQX3BVLUllSlFOcw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQmdRSk5zNi1YRkpzLUFvSHNaVnJidWk0VDRQLWVJa2FIZ3RvLUNSenZwdUw2SmQwd2x3NW9kZDhENWpNTkpqdTNIMG1ITjhEWmJiTlhial9RMnBDZUpETFNJcms4V19wVHVCMUoxcDN5Y0tPMTh2QUwzVW9aSTc4SGp1N2JrOU5mT2xwNzIxVFotM2pmWElIdzI0dzVVTU5sZmZBUEwzQjBmSVVLU29UREJlaDVQX3BVLUllSlFOcw",
    "sumber": "Warta Banjar",
+   "terbit": "2026-11-19T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Kamis 19 November 2026, Mulai Jam 10",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNVNjM29XMkIxY1lZdnFDZGRydlpnVFhTcVA0dHdvY3YxOFhuVTBjRzA4MmV3WE9fUVN5dUVXWF92UUxsMGJNWWFJclJTdFpTb3pzZnZYSW5QMXF3dC1aUGgzVWFZbWU4dG1xV1doSWF1c29KNUR2Tkt3M0pZLXVIeEhacnBPZ3haNGxBNjd6WG8wLTY5QTluVEluQmN0MEs3YmUtRVU2WHV6N2JUSHhTeEVEalpCaGxaUjI4Z0xpNWhKV3FnV3c1ZS1GYW1MZkVxc0VXeWlRbG5OWXNNdlZV",
+   "sumber": "Tribunnews.com",
    "terbit": "2026-11-19T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Baru Pemadaman Listrik di Banjarmasin, Gambut, Banjarbaru, Martapura, Kamis 19 November 2026",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaGhSZmxfZkV1d1BGRGd0dW1mM3I2WmNuNUt3UWw1UXdoTm00N1ZOMHpfcUhaeDR3dERhczRNRXI1SExndEp0ZUdvTnF0VzQwM0JsbW9mY0FvQWpJUklZZzFMemNCU2JNS3I4TV84clZsb0FIZGFVQnJzTEJjSVp3cVQzaGh5a0FDWUxlQnpjVkk2aTl1Q0xEVDVOcXlGMnZfdmVaaGlLcUx6cjU0ZE5uSWhOZGFkS2FJbmk1S2JGT2ViQXZYT1NQclV3SE9vajdJLTVWMS00TFRfUkZhTGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaGhSZmxfZkV1d1BGRGd0dW1mM3I2WmNuNUt3UWw1UXdoTm00N1ZOMHpfcUhaeDR3dERhczRNRXI1SExndEp0ZUdvTnF0VzQwM0JsbW9mY0FvQWpJUklZZzFMemNCU2JNS3I4TV84clZsb0FIZGFVQnJzTEJjSVp3cVQzaGh5a0FDWUxlQnpjVkk2aTl1Q0xEVDVOcXlGMnZfdmVaaGlLcUx6cjU0ZE5uSWhOZGFkS2FJbmk1S2JGT2ViQXZYT1NQclV3SE9vajdJLTVWMS00TFRfUkZhTGc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-19T08:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN Salurkan Kendaraan Roda Tiga di Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXVRUXdOcnFvZ1d0Nl9LVFNzYkRSZXBIV29yVldSY0pJYTNNWE5Lb3Nkek5lZG00S09qbGZNVlF5R2d3SUtrb2c1MVpWajFnNWFHa1YwRXFUMGNLV2JLbGJIbmRHUDJWWUtTYzVKNkNraF9oYWtFbGhvMVJibF8xNFExZXltNWZPblV3V1EtSmJyY3FldHhNLXYzX0FPNURhUUUyTkViQzlqZw?oc=5",
-   "sumber": "Redaksi 8",
-   "terbit": "2026-11-18T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN edukasi Keselamatan Ketenagalistrikan kepada Siswa MTsN 7 Tala",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnZycXZXc3ZlOXVkSVY1aWc3ckVoZFFhSHRMREM3d21RMHBsaVdPVjNqZTBwY25XZ1VUMGxyd0s3VVJvOTVsVE9zSlpqZFpTNkcxY1hVdFprMDk1UVNFanp0YjkwRVVPb0Y5ZF8tdUIzLXh3UHNpcUFwX3VDM2o0VHZCZ1hMY1dNbFFIMnR5QlBaMUotMUxXbUxQVlF0dVQ1a0R6SE5WYk02ZmJ2MnRmT0F1bV9iY3p2S0Yxa2pFLTQ4Zzc1UUhPd18xWWdmVTM0aFBNeHVOUDdtcDB3SHFrTjVtOW9GQVUxUHI2Umpn?oc=5",
-   "sumber": "kalselpos",
-   "terbit": "2026-11-18T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 18 November 2026, Purnasakti Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzdDcTJxTzhJbFc0UlBCeU5vdVpHU3RKNWFzNFZHNk9MTGR3UFZPTXdtbHZFVmNLaExuNVBELThuNDRfUmdTcnY0WVFwUXdYaWsxa3JDTTNBRGtnVHpKVlJjQnFlM1prbF9id18yZDY1ME1BcHF6ekFrbTg1WWo5cU1qejljVEtRcGh3Z3JGR3F6MTRTUzNlWGlSVXN2eUJ2Ni1ieVVpLTMzTFJsOGE3WkFkckliUzVBdklUa3BGNHNjOWZiSGhR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdzdDcTJxTzhJbFc0UlBCeU5vdVpHU3RKNWFzNFZHNk9MTGR3UFZPTXdtbHZFVmNLaExuNVBELThuNDRfUmdTcnY0WVFwUXdYaWsxa3JDTTNBRGtnVHpKVlJjQnFlM1prbF9id18yZDY1ME1BcHF6ekFrbTg1WWo5cU1qejljVEtRcGh3Z3JGR3F6MTRTUzNlWGlSVXN2eUJ2Ni1ieVVpLTMzTFJsOGE3WkFkckliUzVBdklUa3BGNHNjOWZiSGhR",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-18T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Listrik Padam di Banjarmasin dan Banjarbaru Hari ini, Termasuk RSUD Idaman",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNExULWZpWEE5dEItbXBzSmh2clViQjhUQXRDNFJiWnloRlA4TklhRFJscHNzcnE5SHB1dWtWOHlzV0l5ODlUZnVnZXhDalhHeEtQcnRrNHd2c1ZqeFJ1T251Q0JzSkN1RDN5SDlWdTdMWldrSFNvR1VOQVRxdWt4aVpMMlJkVWw2bERCZ1pKejhzVWw5SXo4dmo3THNWbV9iMmpWZ3pMWF8tSTZGUEN3eG1XdWYxUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNExULWZpWEE5dEItbXBzSmh2clViQjhUQXRDNFJiWnloRlA4TklhRFJscHNzcnE5SHB1dWtWOHlzV0l5ODlUZnVnZXhDalhHeEtQcnRrNHd2c1ZqeFJ1T251Q0JzSkN1RDN5SDlWdTdMWldrSFNvR1VOQVRxdWt4aVpMMlJkVWw2bERCZ1pKejhzVWw5SXo4dmo3THNWbV9iMmpWZ3pMWF8tSTZGUEN3eG1XdWYxUQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-18T08:00:00+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN Salurkan Kendaraan Roda Tiga di Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXVRUXdOcnFvZ1d0Nl9LVFNzYkRSZXBIV29yVldSY0pJYTNNWE5Lb3Nkek5lZG00S09qbGZNVlF5R2d3SUtrb2c1MVpWajFnNWFHa1YwRXFUMGNLV2JLbGJIbmRHUDJWWUtTYzVKNkNraF9oYWtFbGhvMVJibF8xNFExZXltNWZPblV3V1EtSmJyY3FldHhNLXYzX0FPNURhUUUyTkViQzlqZw",
+   "sumber": "Redaksi 8",
+   "terbit": "2026-11-18T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN salurkan Kendaraan Roda Tiga di Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWnNXV1l1dUNEdjd2ckFfRW9EdUdwZE42WVU5WXAwMno1QlI2MFhoYU0tY1RBbzJ3ZTA3VDc4WnlSR2hxQlY4RnFMVzMyczNEYXAyWnJfMFR1azJ5Y3ZlUG5QcHFHYnRqblU2cFlWdDBXd3IwYmE1VXkwd0NjNjV5SXV6THRhOXhSWFZEdHJndFN1X1N0OHQwR09uMDR5dGRDTXdCR00wZHdBbWozWEhxQXdCSTgwa0JjcnM2b1lKdkkzdld1LVg4bFhjbDJCbEMwc0lUWUY5RUZLYTdGSnEtdmRTVVYwY3Zya0ljNUxGOEhhMGVOZ09vcGZOSS02UQ",
+   "sumber": "kalselpos",
+   "terbit": "2026-11-18T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN edukasi Keselamatan Ketenagalistrikan kepada Siswa MTsN 7 Tala",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnZycXZXc3ZlOXVkSVY1aWc3ckVoZFFhSHRMREM3d21RMHBsaVdPVjNqZTBwY25XZ1VUMGxyd0s3VVJvOTVsVE9zSlpqZFpTNkcxY1hVdFprMDk1UVNFanp0YjkwRVVPb0Y5ZF8tdUIzLXh3UHNpcUFwX3VDM2o0VHZCZ1hMY1dNbFFIMnR5QlBaMUotMUxXbUxQVlF0dVQ1a0R6SE5WYk02ZmJ2MnRmT0F1bV9iY3p2S0Yxa2pFLTQ4Zzc1UUhPd18xWWdmVTM0aFBNeHVOUDdtcDB3SHFrTjVtOW9GQVUxUHI2Umpn",
+   "sumber": "kalselpos",
+   "terbit": "2026-11-18T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Mati Lampu Kalimantan Selatan Hari Ini 18 November 2026: Pelaihari, Rantau hingga Marabahan Padam",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGZsbjVGXzhVeGdBWTU4R1lnYmNYRDRsMFVUbmYzMGpkRlBzR2dPbEUwWUNKYzQwTC1lMUtRNE1LU25hZTVMX2ZoWjhMdmVieVBHMU1zWXBRWlc4NldaYmg0bjdzT3cwYjN1ckxnV1hCbWlVVDhnM2pUd1RoWGUtZzA5bWZkSnRiNE96ekFTenNpWjNGeGc2dFlsNXRBM2k5R2FZcXNBUmtDczFJTHFRYzlEODA3TThYX2F3Qml4eFVaQTBES0dmY3p6SC1tSWRKcER3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGZsbjVGXzhVeGdBWTU4R1lnYmNYRDRsMFVUbmYzMGpkRlBzR2dPbEUwWUNKYzQwTC1lMUtRNE1LU25hZTVMX2ZoWjhMdmVieVBHMU1zWXBRWlc4NldaYmg0bjdzT3cwYjN1ckxnV1hCbWlVVDhnM2pUd1RoWGUtZzA5bWZkSnRiNE96ekFTenNpWjNGeGc2dFlsNXRBM2k5R2FZcXNBUmtDczFJTHFRYzlEODA3TThYX2F3Qml4eFVaQTBES0dmY3p6SC1tSWRKcER3",
    "sumber": "TribunTrends.com",
    "terbit": "2026-11-18T00:25:24+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN Salurkan Kendaraan Roda Tiga di Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNekV4SGVOc08wVEFiYjNXZDhDNGxXTjVScm4yMk1yU242czFJNjdzUXdwMm5lRWlJOVRCOXhfanJCNWgyMU50blh5UmRGWUZRX2xYeDR1amM4TVpzUG56andIb2FSWjNRLXAtblQxenYzNUtSVl9rOVpMZ2Q0TlFELWl1U3RWN2ZyV1d6YmZTZUFVbF9ENWJEaC1zWlgtamJ2UElyTHVEcw",
+   "sumber": "Dutatv.com",
+   "terbit": "2026-11-17T15:41:44+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Edukasi Siswa MTsN 7 Tanah Laut tentang Bahaya dan Keselamatan Listrik",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEFyakJDNWlIUUdZb25PR0RNZU1ZV2c0Wm9SVFJhUGJPM0NuZWdUR3YxeFpVX2xEQXpXaG9oQVdGekNqTUt2TmZxVlhIb2R3X2RmM3AwM2hJODdqZ3duUmFxSkgyYkRlaUJUZDdiQ01mdzIzUXlKVVFTTVhaUmRLOWU5Ty1UTXVXNzZTRlR6bngyaXdkYUxOd0RtTHY2ZHc2WDd2U1ZR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEFyakJDNWlIUUdZb25PR0RNZU1ZV2c0Wm9SVFJhUGJPM0NuZWdUR3YxeFpVX2xEQXpXaG9oQVdGekNqTUt2TmZxVlhIb2R3X2RmM3AwM2hJODdqZ3duUmFxSkgyYkRlaUJUZDdiQ01mdzIzUXlKVVFTTVhaUmRLOWU5Ty1UTXVXNzZTRlR6bngyaXdkYUxOd0RtTHY2ZHc2WDd2U1ZR",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-17T09:25:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "PLN Edukasi Keselamatan Ketenagalistrikan kepada Siswa MTsN 7 Tanah Laut",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmZoWnAxbEZLZy1yMV80WTB2TEVIQmtyQzRhQlY5ajRiQlZmNnZTSkZiUUtRY3dGdDlVYWtrQU5PMHFTaU5YZi1hbjRoY3FsQ3F0R0YyMXFrU1N6TXZDRzNkRXk0a3JOaWFNeXAxLURuV3YyMXRPOGhPMjFxLUFPUGhjamxCcWx6TVk3OHFSWHdZRmJwb0ZUOE1pLTZIVmotVE5hYWMxMloydEpHQVNCS25n?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQmZoWnAxbEZLZy1yMV80WTB2TEVIQmtyQzRhQlY5ajRiQlZmNnZTSkZiUUtRY3dGdDlVYWtrQU5PMHFTaU5YZi1hbjRoY3FsQ3F0R0YyMXFrU1N6TXZDRzNkRXk0a3JOaWFNeXAxLURuV3YyMXRPOGhPMjFxLUFPUGhjamxCcWx6TVk3OHFSWHdZRmJwb0ZUOE1pLTZIVmotVE5hYWMxMloydEpHQVNCS25n",
    "sumber": "RadarSampit.com",
    "terbit": "2026-11-17T09:19:45+00:00",
    "ringkas": ""
   },
   {
    "judul": "PLN salurkan kendaraan roda tiga bagi pejuang lingkungan di Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2xQVS1qZDFmWV9aWFJyTVZVZU5xQ04wTERKazYzaEpMTjk3MENiWEpNQXRzSWd5RWlENUV4NzNDRkZIOHpXQTdUVklBMXlEN2VrZFJwUHpMSFQwMTByYVV0clJ1OHVob3MyelhabERiTWJpbkswYXp0Y2htbnlyVE1nS2k3Yy1SRW05Y2NFTTY2MkFBNEhRb0NuUTRadVZ1dGN0d3Y2TERNYVVZVFlwRnMyaEtKd28?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2xQVS1qZDFmWV9aWFJyTVZVZU5xQ04wTERKazYzaEpMTjk3MENiWEpNQXRzSWd5RWlENUV4NzNDRkZIOHpXQTdUVklBMXlEN2VrZFJwUHpMSFQwMTByYVV0clJ1OHVob3MyelhabERiTWJpbkswYXp0Y2htbnlyVE1nS2k3Yy1SRW05Y2NFTTY2MkFBNEhRb0NuUTRadVZ1dGN0d3Y2TERNYVVZVFlwRnMyaEtKd28",
    "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-17T09:11:04+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN Salurkan Kendaraan Roda Tiga di Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlZ1LWpnczNWZHIxVm1pckkxMXpuWjdfVHZ5Ukg2Y0ZDV3ZBa0tqbkJSZ29rWVBtMDJRSUJCX3FiNUEzYnhVdm1KR3FYUXlYX2NZalhlRmVHM1IxSjM1V2EzNFQ1RlhqalVyMGphWkpTZkQtQmUzYkRtQlBmRFZlcGEwZHYyWUFDYmJUU0hwMy1VcEx6M0RncEw1dnUwWnJPM3MwVHE5N3RMVG4wQXU1U09FWnZSdEZwd2tBVWNXN2F5aGlUQUJBMGZsbw",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-17T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN edukasi siswa MTsN 7 Tanah Laut tentang keselamatan ketenagalistrikan",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3pEVEVEVnlTZGtoVFAxa0lGSVVfMnRaZzFfcV85ZWc1eVFCLXFlT1ZXUFBZQUVpblhCZVRxMUtlZkhEYmhweVNoN1JoQnNLMlpCcnNYSkNrU3d4akUwTXBEVkw1VElmQXFYT3dlRHRua1hremxWMVZhX0FHMXAyVHlGcS1KdkhwbENDTTBObDVkczV1dUdlZmMzMERYOUNYUXo1cGl1NHctYzRCbWg5cXdyNm9Od2Vl0gG-AUFVX3lxTE5IbC1yVDAyLWViNXNENm1WMmRnNjY1eF80YUpXTFM3RW1YLXo3Nm84elBkeWQ2NG1pdm1LY0Z0WVM4LTlTZTJtcS1lTjJOUlh4MHpjLWZZRVVYckVXNHlKN29fX3pLNUtsUHZfcEhITE9YcDgzLUdiN2dhMTRGZWxIR0RxN25Wa1RwWUswNk5sX1liZTlEenhxM2V4cnBhN2hrdnplc1dXcXdpZmxoZWRMVEViTGZQTEdmM1RVWlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3pEVEVEVnlTZGtoVFAxa0lGSVVfMnRaZzFfcV85ZWc1eVFCLXFlT1ZXUFBZQUVpblhCZVRxMUtlZkhEYmhweVNoN1JoQnNLMlpCcnNYSkNrU3d4akUwTXBEVkw1VElmQXFYT3dlRHRua1hremxWMVZhX0FHMXAyVHlGcS1KdkhwbENDTTBObDVkczV1dUdlZmMzMERYOUNYUXo1cGl1NHctYzRCbWg5cXdyNm9Od2Vl0gG-AUFVX3lxTE5IbC1yVDAyLWViNXNENm1WMmRnNjY1eF80YUpXTFM3RW1YLXo3Nm84elBkeWQ2NG1pdm1LY0Z0WVM4LTlTZTJtcS1lTjJOUlh4MHpjLWZZRVVYckVXNHlKN29fX3pLNUtsUHZfcEhITE9YcDgzLUdiN2dhMTRGZWxIR0RxN25Wa1RwWUswNk5sX1liZTlEenhxM2V4cnBhN2hrdnplc1dXcXdpZmxoZWRMVEViTGZQTEdmM1RVWlE",
    "sumber": "ANTARA News",
    "terbit": "2026-11-17T08:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin dan Banjarbaru Mulai Jam 10 Pagi",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZE5NVndiNVdlY1pjZ1laaWNiUUhQWnVKQzVLVDVhRHNIVWR4allRRHpwbFl3SFQ3cHBRNWNVc083MXNiVC1zYnl5MGVfNlNLRkRQanZORXMzdU1PQ3Q5X0tReXQ2MlMyYnZkSndoRXNONms4dGpKWmNNS2pfbHFCREhOcndmOXQ3WERvN2tHNzFXQ29hWWVNUWNBQUg3Z2FPakFLNThzRXlPZjA?oc=5",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-11-17T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Dukung Kebersihan Lingkungan, PLN Salurkan Kendaraan Pengangkut Sampah di Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmJxbGY2VUdTQVJTQ0NIQndXMFRJZXRzYl9EUUxEWTkwZF9fUmEyU3ZYZmFOYUJJcVY2TlY5Vzd3QXlON0xicEp6aGJfS2drS19YRTdpMDFBaHM3UFpNMmxTU2xYdlMweXEtYkJ1T2hxcHFBbkp2QkhCYnZYaGd0X1lEbnprU2ZOYVBYemdIdnY3M25KU0xTSTRGUDlrR01SaHJyZGVzaFdfOXJORFhpRkQ1bw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmJxbGY2VUdTQVJTQ0NIQndXMFRJZXRzYl9EUUxEWTkwZF9fUmEyU3ZYZmFOYUJJcVY2TlY5Vzd3QXlON0xicEp6aGJfS2drS19YRTdpMDFBaHM3UFpNMmxTU2xYdlMweXEtYkJ1T2hxcHFBbkp2QkhCYnZYaGd0X1lEbnprU2ZOYVBYemdIdnY3M25KU0xTSTRGUDlrR01SaHJyZGVzaFdfOXJORFhpRkQ1bw",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-17T08:00:00+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin dan Banjarbaru Mulai Jam 10 Pagi",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZE5NVndiNVdlY1pjZ1laaWNiUUhQWnVKQzVLVDVhRHNIVWR4allRRHpwbFl3SFQ3cHBRNWNVc083MXNiVC1zYnl5MGVfNlNLRkRQanZORXMzdU1PQ3Q5X0tReXQ2MlMyYnZkSndoRXNONms4dGpKWmNNS2pfbHFCREhOcndmOXQ3WERvN2tHNzFXQ29hWWVNUWNBQUg3Z2FPakFLNThzRXlPZjA",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-11-17T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 16 November 2026, Basirih Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdktIR3RJbFExN0ZRdHMybDE5VzJWOUNUNzk2cU0xMGNFRDJ6NkZBdUJnUkNXY2tXLThtOHFnd1NWYW5SWVhFVTZKTVNzR1A4M3JzQTk5dEhqbkp3SEQ3d2lvYjlDRzdMSzlzWVAwMmN3NlVLSlhNZkYwdmVrRTJUcGRseXdoVGZua1d1VVpMTnVwSEh4TVM1YXFQNEFndllybUpabU1wemlZd0h1aDg4MFF3dkFuUXlJNS1mLUpKbU9MclU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdktIR3RJbFExN0ZRdHMybDE5VzJWOUNUNzk2cU0xMGNFRDJ6NkZBdUJnUkNXY2tXLThtOHFnd1NWYW5SWVhFVTZKTVNzR1A4M3JzQTk5dEhqbkp3SEQ3d2lvYjlDRzdMSzlzWVAwMmN3NlVLSlhNZkYwdmVrRTJUcGRseXdoVGZua1d1VVpMTnVwSEh4TVM1YXFQNEFndllybUpabU1wemlZd0h1aDg4MFF3dkFuUXlJNS1mLUpKbU9MclU",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-16T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 15 November 2026, Kantor OJK Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzBQdk9iMm1fNFFqQ09NOFp3eVI1R1FwQmdQV1ZuQWJwUUFEMnNRTEtjSTh5WmpnOXdZSk9QNHlLeUhhaG1aQnZhOHdIaVBHR0x1bHRhcEtJSDFWVll5ajNDY2EwckNsamJmQ3JhVVIwVG5qcV9mZ3FURFRTU3FydTB6R3FqRE13T29YYmF0TWxabG1tVWF1b3VYVDlpaFMyRk5jcy1TbG80RlRIbHcyVEZ1ak5PTEdlUVV1MnpibjY5cGVySTRv?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMzBQdk9iMm1fNFFqQ09NOFp3eVI1R1FwQmdQV1ZuQWJwUUFEMnNRTEtjSTh5WmpnOXdZSk9QNHlLeUhhaG1aQnZhOHdIaVBHR0x1bHRhcEtJSDFWVll5ajNDY2EwckNsamJmQ3JhVVIwVG5qcV9mZ3FURFRTU3FydTB6R3FqRE13T29YYmF0TWxabG1tVWF1b3VYVDlpaFMyRk5jcy1TbG80RlRIbHcyVEZ1ak5PTEdlUVV1MnpibjY5cGVySTRv",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-15T13:23:27+00:00",
    "ringkas": ""
   },
   {
    "judul": "Warga Tanjung Pagar Keluhkan Air Sering Macet dan Listrik Padam",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXM3SG1kRGl6aHAxV3Y4U0FlQjRtZFJGVmFJR29ISEJwNmlDZnR6UzY4ZzFldXhna3U2LUlCWldmRHpOVlIzTmRwdkNXMjVHa2d6MjBlVGFJalM0eUNWRVlsa3AzcXRncDhyZjdZaWZaaEdLNUlSdW9JdXppYUZUdnVOZllwY0djQmxseg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXM3SG1kRGl6aHAxV3Y4U0FlQjRtZFJGVmFJR29ISEJwNmlDZnR6UzY4ZzFldXhna3U2LUlCWldmRHpOVlIzTmRwdkNXMjVHa2d6MjBlVGFJalM0eUNWRVlsa3AzcXRncDhyZjdZaWZaaEdLNUlSdW9JdXppYUZUdnVOZllwY0djQmxseg",
    "sumber": "Rilis Kalimantan",
    "terbit": "2026-11-12T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 12 November 2026, Banjarmasin-Banjarbaru Mulai Jam 10.00",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSU5PQ1Iwa1lfeDdzdDRQR0U3V3M0dm8yT3VmRFFPWWxVdlFIV2djLTgtVXAxbHZfdmNPR3VWcmRVSnl3aHVBYVlPT3ZNdWtadHExM2w4R1Q3M1luN3VxbnQ2N2Vub0t1eVBUXzhfbzdJS2NlaUNrZVlOLXNScmZzUDlUV0hDTGRQZHg1MF9jMGdka0NDSVUteUQyTTlBN1hUQmFreXg2WTBjeHJkTFZWVkZoYzdjdG55VGx2UUgyWWJVSmwxRmZEMm9nbnl5WjgxbHF3dWpIUXlqZW1SekE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSU5PQ1Iwa1lfeDdzdDRQR0U3V3M0dm8yT3VmRFFPWWxVdlFIV2djLTgtVXAxbHZfdmNPR3VWcmRVSnl3aHVBYVlPT3ZNdWtadHExM2w4R1Q3M1luN3VxbnQ2N2Vub0t1eVBUXzhfbzdJS2NlaUNrZVlOLXNScmZzUDlUV0hDTGRQZHg1MF9jMGdka0NDSVUteUQyTTlBN1hUQmFreXg2WTBjeHJkTFZWVkZoYzdjdG55VGx2UUgyWWJVSmwxRmZEMm9nbnl5WjgxbHF3dWpIUXlqZW1SekE",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-12T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Listrik Padam di Batola Banjarmasin dan Banjarbaru Sampai Jam 10 Malam",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWFzcTZFTU14M3VOa3FuNFhBMDB2Wkt5NWFvb3lUTHZpMkU3R2hoR3hqZ3hESlFsUUItWjBqbndYMExXRXR0WFA2VWVLdWF2WnRwenhVN040LXdJaURDaTBRWm9SQzNNTTJ2TEZhSFVjaXBXbXl0R2xGenRjZGhLYUxiS25HbllKWjRXQVFfODhYdTZQc1ZPVkUtSWFidnNXbTFtMkkxOVdHZnNSV3FqZG1R?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWFzcTZFTU14M3VOa3FuNFhBMDB2Wkt5NWFvb3lUTHZpMkU3R2hoR3hqZ3hESlFsUUItWjBqbndYMExXRXR0WFA2VWVLdWF2WnRwenhVN040LXdJaURDaTBRWm9SQzNNTTJ2TEZhSFVjaXBXbXl0R2xGenRjZGhLYUxiS25HbllKWjRXQVFfODhYdTZQc1ZPVkUtSWFidnNXbTFtMkkxOVdHZnNSV3FqZG1R",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-12T03:03:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik PLN di Banjarbaru Banjarmasin dan Batola Hari ini",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanBndG9hZFN4cVRtMmdJaGVhUTl4bElNUnUwbEczODRRcE5qVlNfN21UMmFKVUJqNkktRzJjMmFfdU1aWGJ0cFlKZGNhRmdib0twcUN6VkR4ME1yRkl5akk1WHI5Y3FGYnRDU0tDaG1xZVppWXBlZEJnWjhlMGpYMjdKSk1QNnNlN2NPMEtzaDhFMHZvbXZsNE9UUnNXcm14UFZiNlJCSldDYTZpU1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanBndG9hZFN4cVRtMmdJaGVhUTl4bElNUnUwbEczODRRcE5qVlNfN21UMmFKVUJqNkktRzJjMmFfdU1aWGJ0cFlKZGNhRmdib0twcUN6VkR4ME1yRkl5akk1WHI5Y3FGYnRDU0tDaG1xZVppWXBlZEJnWjhlMGpYMjdKSk1QNnNlN2NPMEtzaDhFMHZvbXZsNE9UUnNXcm14UFZiNlJCSldDYTZpU1E",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-11T03:01:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 10 November 2026, Sultan Adam Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckNtZ1VYckE5Y2c2TjJFN0JRdHZMT3ZwQWtad1Rhb3hoakh4OVBpVjd0ZUVuR0pramxJWkp4ckNYRE9FeEI5QnluekE5LWJMY2VwWlZfbnlrMk90UGN5UnBFbWg2anZLQnA5dUxEMHd5UU1JRXZOVUlzRVUxSUJrX1E0S2ladEFoZ1dfMWYyX29fejBUUDFQM2pBYnhrcHNFbDNOTTFQY0xTRTFxOFBjS3lHOWJVTXk2TGZhdTZTenowYm11X3MtVQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPckNtZ1VYckE5Y2c2TjJFN0JRdHZMT3ZwQWtad1Rhb3hoakh4OVBpVjd0ZUVuR0pramxJWkp4ckNYRE9FeEI5QnluekE5LWJMY2VwWlZfbnlrMk90UGN5UnBFbWg2anZLQnA5dUxEMHd5UU1JRXZOVUlzRVUxSUJrX1E0S2ladEFoZ1dfMWYyX29fejBUUDFQM2pBYnhrcHNFbDNOTTFQY0xTRTFxOFBjS3lHOWJVTXk2TGZhdTZTenowYm11X3MtVQ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-10T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik Banjarmasin Banjarbaru dan Batola Hari ini, Mati Sampai 8 Jam",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWw0UWxSb3pWcS1CekluekpBNGJGSXpRY2NER2Z6Z1VQUDlVenpZa292aFpnWkpkSkF2UUpidW9rdzBWN1F0OVdiSzdQM19LRGtaVDczdmhQMFJDNTVvRnhtZ0JEX3hoRm56b0hHcTZzRTNEYU9PRVpwTmpwQnFqMnJyOTRoYTZTNUtkZWpEa04yV1hHSWpPaGh0YUNrRGIzSUN4UXNsdU1kOEpfbERhOTBTdVllSFgtSHg5TA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOWw0UWxSb3pWcS1CekluekpBNGJGSXpRY2NER2Z6Z1VQUDlVenpZa292aFpnWkpkSkF2UUpidW9rdzBWN1F0OVdiSzdQM19LRGtaVDczdmhQMFJDNTVvRnhtZ0JEX3hoRm56b0hHcTZzRTNEYU9PRVpwTmpwQnFqMnJyOTRoYTZTNUtkZWpEa04yV1hHSWpPaGh0YUNrRGIzSUN4UXNsdU1kOEpfbERhOTBTdVllSFgtSHg5TA",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-10T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 9 November 2026, Berlanjut hingga Malam Hari",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORThJWWJhZklJZjc4QUFoRzJjV0QzNzhoU0Jab2Zjbk1HanJwTWhscUhoY3NWTUdJdHhXOERyZ0tKRG9GNElGTGU5NVdTWklvT2ZTbjMyU09Da0FfNkE4cDl2T01vaTM4bUM3OGRKY3ptZ01tRGw5TXBGMmFKT202UGRNcERNVi1aVzZnc2JraXN3d2o5bkhRa1d6UVN6OUJEMVh1Wjh5MHZud2JHQ1RZUnA1RXJRQkNKTlA3VVo4NXhCYmROUWhuLURMbFYtZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORThJWWJhZklJZjc4QUFoRzJjV0QzNzhoU0Jab2Zjbk1HanJwTWhscUhoY3NWTUdJdHhXOERyZ0tKRG9GNElGTGU5NVdTWklvT2ZTbjMyU09Da0FfNkE4cDl2T01vaTM4bUM3OGRKY3ptZ01tRGw5TXBGMmFKT202UGRNcERNVi1aVzZnc2JraXN3d2o5bkhRa1d6UVN6OUJEMVh1Wjh5MHZud2JHQ1RZUnA1RXJRQkNKTlA3VVo4NXhCYmROUWhuLURMbFYtZw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-09T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Listrik Padam di Banjarmasin Banjarbaru dan Batola Hari ini, Sampai Jam 11 Malam",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR25zWTBzTGFUR2cxZFNXT1BGWjk1NmRCNUhGbE9rM3dlU3RLMjllRDFZTnhlYzFUQXBuN214R2J1ZThseFV1TmxKZnVodDdrZjE5NGZwQ1FhVm1Nc2RfanAyd0pBMVNBSWN4V19tdEJpdWx1SUQ3Vk00OEI5dENIT3JPZ2NzRkV2cFVuM25EVENQajdkTUE5VW40b1E5OUpWVVRmNjFKcHBObTBHdUJXMHR0UmlMRWhrSmVPRnln?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR25zWTBzTGFUR2cxZFNXT1BGWjk1NmRCNUhGbE9rM3dlU3RLMjllRDFZTnhlYzFUQXBuN214R2J1ZThseFV1TmxKZnVodDdrZjE5NGZwQ1FhVm1Nc2RfanAyd0pBMVNBSWN4V19tdEJpdWx1SUQ3Vk00OEI5dENIT3JPZ2NzRkV2cFVuM25EVENQajdkTUE5VW40b1E5OUpWVVRmNjFKcHBObTBHdUJXMHR0UmlMRWhrSmVPRnln",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-09T08:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 6 November 2026, Banjarmasin Mati Lampu Saat Jumatan",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1B2RkhIeTVrb2tmeGp5M2hFT3VRSUlwUGpITFNrc0ZJQktwdmFRcS1SNWpIcHpyWjN1YTRoSENMalltZVpBVnFhNGpWMU9oZUpaVlFmQjZJWVZiZ25va21aZEM0dXQyTHV0MEl1dnhqZnd1dXY5ZFAxOUoya3QwRzMxMm5fMlNlLUVJTEVNUmoyNWF4cFFpNGo1eHliNWxpNlFjZFVXR1p3VnRobFFHa2tleTdCSnZxbjZiUTBMQzdhM3E0SXNmOFE0Z1BqOVpXRjhnWG1Hc1ljQQ?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-06T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarbaru Banjarmasin dan Barito Kuala Hari ini",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkF1dzg1emRjbndFRWNVV21jdWw0V0pseGdRTWdENnpHeFI5dlliLXRaMTJ0Z1Z2eEJhNGtmbDJINkdaWHhpbGVwM1k4d1FTeFdPb0FtSTJfZnZURVcxZVZfaHphUk5HMkNnVVBINFptT2J3NzBRTlZiSDF2VmgxbHNMT24xUnFIckQ1cW9UMVpLWGgyWFJDaWJoMlJOY2JJNGZqN3FDWE5tX0Vkb2J3WA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkF1dzg1emRjbndFRWNVV21jdWw0V0pseGdRTWdENnpHeFI5dlliLXRaMTJ0Z1Z2eEJhNGtmbDJINkdaWHhpbGVwM1k4d1FTeFdPb0FtSTJfZnZURVcxZVZfaHphUk5HMkNnVVBINFptT2J3NzBRTlZiSDF2VmgxbHNMT24xUnFIckQ1cW9UMVpLWGgyWFJDaWJoMlJOY2JJNGZqN3FDWE5tX0Vkb2J3WA",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-06T08:00:00+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 6 November 2026, Banjarmasin Mati Lampu Saat Jumatan",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1B2RkhIeTVrb2tmeGp5M2hFT3VRSUlwUGpITFNrc0ZJQktwdmFRcS1SNWpIcHpyWjN1YTRoSENMalltZVpBVnFhNGpWMU9oZUpaVlFmQjZJWVZiZ25va21aZEM0dXQyTHV0MEl1dnhqZnd1dXY5ZFAxOUoya3QwRzMxMm5fMlNlLUVJTEVNUmoyNWF4cFFpNGo1eHliNWxpNlFjZFVXR1p3VnRobFFHa2tleTdCSnZxbjZiUTBMQzdhM3E0SXNmOFE0Z1BqOVpXRjhnWG1Hc1ljQQ",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-06T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 5 November 2026, Banjarmasin-Banjarbaru Mati Lampu 3,5 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSS1SeEYyVXplX09Ral9jeDRYNktWMTBwUXh2cHBFNDZibXpzVUgtemNJRHRzeFF2c2s5TzlvTFpKeTJ0N3h1eXFBb0s4bEhNbWk3TXdrY0h5SkF1bnEzYnZYMVV1M25qX29fRmpoQXkydXJBaTFfdkd0RlNsZ1JlVXFHak82WGpUWDlHNFNlYUNZeWVIS3lfZ2FFOTdtVDh4aHY4cDgwSzFSdm12cFhUa0cxYVJWVkJZX3hkMXVMV28yMFdrQ3pfU1R6dXlfZjBFb2Rhejd3b3dTTHVKeEUwaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSS1SeEYyVXplX09Ral9jeDRYNktWMTBwUXh2cHBFNDZibXpzVUgtemNJRHRzeFF2c2s5TzlvTFpKeTJ0N3h1eXFBb0s4bEhNbWk3TXdrY0h5SkF1bnEzYnZYMVV1M25qX29fRmpoQXkydXJBaTFfdkd0RlNsZ1JlVXFHak82WGpUWDlHNFNlYUNZeWVIS3lfZ2FFOTdtVDh4aHY4cDgwSzFSdm12cFhUa0cxYVJWVkJZX3hkMXVMV28yMFdrQ3pfU1R6dXlfZjBFb2Rhejd3b3dTTHVKeEUwaw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-05T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Ahli ULM Bongkar Dampak Teknis Pemadaman Listrik Kalsel – Teng di PTUN, LBH BN Kerugian Masyarakat Harus Dipertanggung Jawabkan – Kalimantan Kita",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTI2TTZJQkg3cTFQRFZFSTU4TzNpeXFxQ1JKWGhUVUYyR19fYkMzZUg3eV9lbHU2T1ZCaEV0UUtsLWFUMFpPSnh1T0xXNGctRXZfVXUxWXNaZWxQb2JWSk91X2RuRFMxWldqMms5cVd2U1h0Q01Ma0V3OUlBWk1JaFRDTHd5bURfOFlHalZMNGttc1FaaVFXTWNXWnlkdkxPYWthM2VPS2VSYUN0ekxORXkyZkJiZGZFa0tOby1ZUzFPNkFNdHMzWEFFU0V1QndjalN0NXprcGxzam12WHc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTI2TTZJQkg3cTFQRFZFSTU4TzNpeXFxQ1JKWGhUVUYyR19fYkMzZUg3eV9lbHU2T1ZCaEV0UUtsLWFUMFpPSnh1T0xXNGctRXZfVXUxWXNaZWxQb2JWSk91X2RuRFMxWldqMms5cVd2U1h0Q01Ma0V3OUlBWk1JaFRDTHd5bURfOFlHalZMNGttc1FaaVFXTWNXWnlkdkxPYWthM2VPS2VSYUN0ekxORXkyZkJiZGZFa0tOby1ZUzFPNkFNdHMzWEFFU0V1QndjalN0NXprcGxzam12WHc",
    "sumber": "Kaki News",
    "terbit": "2026-11-05T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Listrik Terus Padam di Banjarmasin, Wakil Wali Kota Sambangi Kantor PLN",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEpBamo1MUhTVFlaOFRoT0Z1bS14aVZnN0NIWXBudXNjNDM1QjdHYXJGZGk2dDRScVllZ2V6OHM1bzRmZFFDdTRzcFhuaThGVXkyMk5fMENUVHZEVGJLNVZ0c09vdlNBUXVETmlZYUVWblBPZTZzUW1XdlZJWENINGhGZXhiSG90ZnUwUGF1Ymg3dnVXcWlQU0Rnakx6UFJtZFBaaFdFeUw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEpBamo1MUhTVFlaOFRoT0Z1bS14aVZnN0NIWXBudXNjNDM1QjdHYXJGZGk2dDRScVllZ2V6OHM1bzRmZFFDdTRzcFhuaThGVXkyMk5fMENUVHZEVGJLNVZ0c09vdlNBUXVETmlZYUVWblBPZTZzUW1XdlZJWENINGhGZXhiSG90ZnUwUGF1Ymg3dnVXcWlQU0Rnakx6UFJtZFBaaFdFeUw",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-04T10:39:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 4 November 2026, Alalak Selatan Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTRtTkI4cjRyQzBwMzRRYVhIYjBSOUR2NmlxRzdxVkRBbF81TEJFYURQbkl4ZWlJY2YxbUctMU1jY1V2V3pNMXp5cTc2OVFQUnZtUm1WSEJyRUx6TzlHcnl3TEJNTTFOYkduSUV5dVdaV0FtVW56dXFmWWVQRkVabnA2RmNscnBVdjdMRUw5TGVjY3lVMzFhT2oyR2NyZ0RzUm14MjhsNk1iSWtBbjJuZFUzVEo5aW5fbExPdFBoVzhFaGxnRmVweXpB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTRtTkI4cjRyQzBwMzRRYVhIYjBSOUR2NmlxRzdxVkRBbF81TEJFYURQbkl4ZWlJY2YxbUctMU1jY1V2V3pNMXp5cTc2OVFQUnZtUm1WSEJyRUx6TzlHcnl3TEJNTTFOYkduSUV5dVdaV0FtVW56dXFmWWVQRkVabnA2RmNscnBVdjdMRUw5TGVjY3lVMzFhT2oyR2NyZ0RzUm14MjhsNk1iSWtBbjJuZFUzVEo5aW5fbExPdFBoVzhFaGxnRmVweXpB",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-04T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Tanpa Padam, PLN Lakukan Online Washing Isolator GI Asam-Asam sebagai Wujud Semangat Hari Pahlawan",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHc1N090VVJLTHVjTHVOSmsySFBnUUJPTjZnaTQzbGFZNGFVbjl3MUJPQ0lBYmwxNjFrN1ZZS1AxM182U0M3bGprMUxvUjlkU0Zjc3dScGxwNjhkNFVSMm96cnppOFhWaW56TzVETXVZNUdkVFlvb2JhSnNoT2d2Y2dPa1dlUTZKZHdJ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHc1N090VVJLTHVjTHVOSmsySFBnUUJPTjZnaTQzbGFZNGFVbjl3MUJPQ0lBYmwxNjFrN1ZZS1AxM182U0M3bGprMUxvUjlkU0Zjc3dScGxwNjhkNFVSMm96cnppOFhWaW56TzVETXVZNUdkVFlvb2JhSnNoT2d2Y2dPa1dlUTZKZHdJ",
    "sumber": "Rilis Kalimantan",
    "terbit": "2026-11-04T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 3 November 2026, Sultan Adam Mati Listrik",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNENiRTFEdkgtRlFJM0NVekZ3MEtYZjZ5Q2lVdDRjQXhVQnBpanNpN2s0ZkhwYTJRLWlhdTdkUGlmRk5YMGIwWk54M2xxY05yR3QxNjdKc01ERU10YmRlUVROYmJ4QS01X2J6TllFSEh4UDVpckV1bGVyV2ZKOE0tbEtnZHJyajQ1MTEyVHBSQ0xpWVliSTBnUnpjQlZLQS1nTWFTR00tN1ZXRFVrcHdORTJkZ1dTc2diOWhNejZWUEpTcHluejBZQThB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNENiRTFEdkgtRlFJM0NVekZ3MEtYZjZ5Q2lVdDRjQXhVQnBpanNpN2s0ZkhwYTJRLWlhdTdkUGlmRk5YMGIwWk54M2xxY05yR3QxNjdKc01ERU10YmRlUVROYmJ4QS01X2J6TllFSEh4UDVpckV1bGVyV2ZKOE0tbEtnZHJyajQ1MTEyVHBSQ0xpWVliSTBnUnpjQlZLQS1nTWFTR00tN1ZXRFVrcHdORTJkZ1dTc2diOWhNejZWUEpTcHluejBZQThB",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-03T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 2 November 2026, Simak Giliran Pagi Hari",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHYtXzd6OURWZ1I4czI4WTZZekdHR3QydnZ4dzZoZTdlZFVuYjl3SDFFaTNnZjJ4OExQMlNTdmFfY0lpMFZCWHg0Y2NaLVFIWHdvWE5VSUVtcW0xcGc2OFo5RTdxN1NTRnpBWmZURy1FUXVQbEVhRWR5VjdBY05pWTUxMEhJUjhmOUg4Yl9qMHplX0p3ZEQ3b195Um5HWnc4RzhxbTlSb1RuODJRUHBHQzNUMVZmd2VPWlZsNExYWndWaUJhbXYyaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHYtXzd6OURWZ1I4czI4WTZZekdHR3QydnZ4dzZoZTdlZFVuYjl3SDFFaTNnZjJ4OExQMlNTdmFfY0lpMFZCWHg0Y2NaLVFIWHdvWE5VSUVtcW0xcGc2OFo5RTdxN1NTRnpBWmZURy1FUXVQbEVhRWR5VjdBY05pWTUxMEhJUjhmOUg4Yl9qMHplX0p3ZEQ3b195Um5HWnc4RzhxbTlSb1RuODJRUHBHQzNUMVZmd2VPWlZsNExYWndWaUJhbXYyaw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-02T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin dan Banjarbaru Sampai Jam 11 Malam",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUhfSDUwMVpyT19vZzY0THVZeWo4UFl4cVVJVm9sbFNYcGpfR2NjSkJfaEZpQVF6Y0dJUGtGVjB5aHRfTDVscmN4cHpMVTlVZ182WHd1ZzBhN0xjYmdfZGxtZWRfQkpCejNROHo2TWUtUEFwLXphdG82Wkd6bFp2Q3ZaaGhScTVZNHpScEtnckRoQ3ZYMXl1a3BRYW9MNG84aXFESl9YYm5iQVJlT2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUhfSDUwMVpyT19vZzY0THVZeWo4UFl4cVVJVm9sbFNYcGpfR2NjSkJfaEZpQVF6Y0dJUGtGVjB5aHRfTDVscmN4cHpMVTlVZ182WHd1ZzBhN0xjYmdfZGxtZWRfQkpCejNROHo2TWUtUEFwLXphdG82Wkd6bFp2Q3ZaaGhScTVZNHpScEtnckRoQ3ZYMXl1a3BRYW9MNG84aXFESl9YYm5iQVJlT2c",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-02T08:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 1 November 2026, Sungai Andai Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3BfSkdtUHVWNzJaYUNiakpSTzhwMndoN092TXVQaUtUb2hKQTRkbnVUNWY5MElsbUhqR0NoY3ZCVDF2aGU0RzBUYTRsT1pHY3lYMHBTUVNYUVB2c3JMb1dMZGxoSXJRTWJsUWE1cURIQW5qVW5RaTN6b2RUZmJQblkyZ1NWYm1aNWdKbFB6bzZ4dnZDMTFTZzhRbnpDM0xjY0M5ZE5WcmVJb0U4R3A5emtrUExLYkpaTGFEdnh3ZWdqQWh2bTZn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3BfSkdtUHVWNzJaYUNiakpSTzhwMndoN092TXVQaUtUb2hKQTRkbnVUNWY5MElsbUhqR0NoY3ZCVDF2aGU0RzBUYTRsT1pHY3lYMHBTUVNYUVB2c3JMb1dMZGxoSXJRTWJsUWE1cURIQW5qVW5RaTN6b2RUZmJQblkyZ1NWYm1aNWdKbFB6bzZ4dnZDMTFTZzhRbnpDM0xjY0M5ZE5WcmVJb0U4R3A5emtrUExLYkpaTGFEdnh3ZWdqQWh2bTZn",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-01T07:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Sabtu 31 Oktober 2026, Banjarmasin Mati Lampu Malam Minggu",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVlvZjZDNzdNSnhSN0lkZXR0b213LUNseER4OUgyYVVkN2VEakFfV0hOMHBpZHo4ZXdsZHlybDZGTDQ3U19HdS1kVGw5bE40VHVsSWNrbE0xWC01MFgya3NRSFB4Snp2bkZMakI5b0VJQTM3OGJYdGlKbEpza2JDMWtDWG5pVllMWHp4OWRIUTFpcjFRSEdQUE1ZZG5ULTdrcnRqbFEwdXRlX2U4YUlqTVd4emdqck5FaTBUUV9lS2stcHg1VnJQWEpDWDgteDFXbFdDZVFFQkEzUQ?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-31T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin dan Banjarbaru Hari ini, Sampai Jam 11 Malam",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUFweVk3dUl4TlVqT0FQeVFlcDdJelgteGNZZHBZaWE2dld5b285ZE14cUhFVWlSYkJJeHRpLTVvN2hNMkp4RXBRZWh3QWpRTU9KUGViM2FxcEhwRDhjOUJFSkpPLWt2eU1vakc0MUVUX3dXbURCaTNPNU40QmVNTW4waVRScVZUREgtUlZuakFtMm9NSUEtUFlFSDJHeTU1SEdoNkRKbmdEaDVIYnVLN214RmZjaGtTUlE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQLUFweVk3dUl4TlVqT0FQeVFlcDdJelgteGNZZHBZaWE2dld5b285ZE14cUhFVWlSYkJJeHRpLTVvN2hNMkp4RXBRZWh3QWpRTU9KUGViM2FxcEhwRDhjOUJFSkpPLWt2eU1vakc0MUVUX3dXbURCaTNPNU40QmVNTW4waVRScVZUREgtUlZuakFtMm9NSUEtUFlFSDJHeTU1SEdoNkRKbmdEaDVIYnVLN214RmZjaGtTUlE",
    "sumber": "Warta Banjar",
    "terbit": "2026-10-31T07:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 30 Oktober 2026, Banjarmasin Mati Lampu Hingga Jam 23.00",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXYyRFI0N1UtdGQ1YUdIOVAyMXptdERGSVhldjdXTlI2XzhjakFsVFc4T2drbkdSTndFWUZzdlhUa2pvcEFnaUZ5UHQxN1o3S1FvbTF5LTljYkF0NzhTeFBIM2hYRm1NWXZsaUFFeWxsQ1RRTlk0YkdYWjVFTE1sRzYycVVuUmY1NnpERkthd2laOTdZdm5KckREWDhyNHVvMDdVYW9VWkdiMGpWNDZEcllqeTRzMGVIZGVfRG5tcW5iU2MtT29wMkduMFc4a0ZoZ3NVbUlDLU5jWmVlV0E?oc=5",
+   "judul": "Jadwal Pemadaman Listrik di Kalsel, Sabtu 31 Oktober 2026, Banjarmasin Mati Lampu Malam Minggu",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWVlvZjZDNzdNSnhSN0lkZXR0b213LUNseER4OUgyYVVkN2VEakFfV0hOMHBpZHo4ZXdsZHlybDZGTDQ3U19HdS1kVGw5bE40VHVsSWNrbE0xWC01MFgya3NRSFB4Snp2bkZMakI5b0VJQTM3OGJYdGlKbEpza2JDMWtDWG5pVllMWHp4OWRIUTFpcjFRSEdQUE1ZZG5ULTdrcnRqbFEwdXRlX2U4YUlqTVd4emdqck5FaTBUUV9lS2stcHg1VnJQWEpDWDgteDFXbFdDZVFFQkEzUQ",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-10-30T07:00:00+00:00",
+   "terbit": "2026-10-31T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Empat Bulan Listrik Padam Bergilir, HMI Samarinda Tuntut Kompensasi ke PLN",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTGJmLXc3WEQ4angtRzZOLV9xcjFsNU04X3ZScmQtWU9wWWJzdG13MkxtX3BFckxSZlp0V2huODh1RGVOTFBxMWZoc1Y2RkVPNDlPV2N2Q1ctSktDRkdHRC1SR1F5SzlQeTVTM3Q4M3dCZk1zR3RZbWJEc0V6WWFaV0NvNWlSalRjT1VnNUJxMmswMzdBdEVPUDJrUGVaSzI3bkZPUmNLUWJIenc0RlRURWxJQi1ZUdIBvgFBVV95cUxOUUxYUWNNUXp1ZjBBcTBQSjFaVW9xZU1lZThMRnlsRGFjZUtEeFU4cEdMUkllSm9kdmFSQklDT1pyMXZPTy1FX2J4YmdpNGtKT2Zpd1Rha3o4YlpCOE1MRWMyQVUzaG15UURGcnVrcThTU1h1dGZhdFplSHRBSXhGR1JUOEZCeXd6bjNhY0k2RUNkZENIU09ZcDZJeGJJdnRjSVI5SkNnYlNFUEtmM0hrbWY0dHh3VnZYSmV0cVZB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTGJmLXc3WEQ4angtRzZOLV9xcjFsNU04X3ZScmQtWU9wWWJzdG13MkxtX3BFckxSZlp0V2huODh1RGVOTFBxMWZoc1Y2RkVPNDlPV2N2Q1ctSktDRkdHRC1SR1F5SzlQeTVTM3Q4M3dCZk1zR3RZbWJEc0V6WWFaV0NvNWlSalRjT1VnNUJxMmswMzdBdEVPUDJrUGVaSzI3bkZPUmNLUWJIenc0RlRURWxJQi1ZUdIBvgFBVV95cUxOUUxYUWNNUXp1ZjBBcTBQSjFaVW9xZU1lZThMRnlsRGFjZUtEeFU4cEdMUkllSm9kdmFSQklDT1pyMXZPTy1FX2J4YmdpNGtKT2Zpd1Rha3o4YlpCOE1MRWMyQVUzaG15UURGcnVrcThTU1h1dGZhdFplSHRBSXhGR1JUOEZCeXd6bjNhY0k2RUNkZENIU09ZcDZJeGJJdnRjSVI5SkNnYlNFUEtmM0hrbWY0dHh3VnZYSmV0cVZB",
    "sumber": "kitamudamedia",
    "terbit": "2026-10-30T07:00:00+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 30 Oktober 2026, Banjarmasin Mati Lampu Hingga Jam 23.00",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXYyRFI0N1UtdGQ1YUdIOVAyMXptdERGSVhldjdXTlI2XzhjakFsVFc4T2drbkdSTndFWUZzdlhUa2pvcEFnaUZ5UHQxN1o3S1FvbTF5LTljYkF0NzhTeFBIM2hYRm1NWXZsaUFFeWxsQ1RRTlk0YkdYWjVFTE1sRzYycVVuUmY1NnpERkthd2laOTdZdm5KckREWDhyNHVvMDdVYW9VWkdiMGpWNDZEcllqeTRzMGVIZGVfRG5tcW5iU2MtT29wMkduMFc4a0ZoZ3NVbUlDLU5jWmVlV0E",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-10-30T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 29 Oktober 2026, Basirih Banjarmasin Jam 17.00-22.00 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPakFzSjd5cWF5VHNFNElfQTN5TXh2TklLTmU5ZlJGWEMzek1IVU56NUhRZU9xeWdnZ3BPajdNOTdkT0p2c1BmNlF4WlppbWV2YnEyb0NyV1ZfV1RTQ3phWTQwaXVUek0xU2I0RnBVeWlnWGJjS2NmWGZJNzFINzlPNnNMYk1TRVREenF5NDJwSHcyY3hmNHJvU0Y5UjFOOU9KUlBxTG0yMk5hRWUtZW1maUJqb25QWWxSWFpNOTdpMDhRWkJvMGNYYnVtQ2FlNEhfdXR0WWJDWHgzQ01rZ2c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPakFzSjd5cWF5VHNFNElfQTN5TXh2TklLTmU5ZlJGWEMzek1IVU56NUhRZU9xeWdnZ3BPajdNOTdkT0p2c1BmNlF4WlppbWV2YnEyb0NyV1ZfV1RTQ3phWTQwaXVUek0xU2I0RnBVeWlnWGJjS2NmWGZJNzFINzlPNnNMYk1TRVREenF5NDJwSHcyY3hmNHJvU0Y5UjFOOU9KUlBxTG0yMk5hRWUtZW1maUJqb25QWWxSWFpNOTdpMDhRWkJvMGNYYnVtQ2FlNEhfdXR0WWJDWHgzQ01rZ2c",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-29T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Sudah Karhutla, Listrik Mati Berkala: Warga Kalselteng Sengsara di Tanah Sumber Energi",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDR4ekFfdWI4S29YOHJqYnlkUGFXaHJMYVUwQ1pOZTRaTko2N3A5MTQ0M3I0ZG02V21rTlN3b1RMaGFyUmpabjdsNnJ0Q1R6aGstYU14RHNFM1dia2ZHaDh4a21VTmNDenNfNlpDSjc5Qm1Mc1VRQzR3UGhqNXd0cERPTURNWmZsRXBWaHpadnR3RmRYWVpiX0tCS0pEQ1huYjJuSm1PRWxfR01MNmw0WkMzQUo?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDR4ekFfdWI4S29YOHJqYnlkUGFXaHJMYVUwQ1pOZTRaTko2N3A5MTQ0M3I0ZG02V21rTlN3b1RMaGFyUmpabjdsNnJ0Q1R6aGstYU14RHNFM1dia2ZHaDh4a21VTmNDenNfNlpDSjc5Qm1Mc1VRQzR3UGhqNXd0cERPTURNWmZsRXBWaHpadnR3RmRYWVpiX0tCS0pEQ1huYjJuSm1PRWxfR01MNmw0WkMzQUo",
    "sumber": "Project Multatuli",
    "terbit": "2026-10-28T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 26 Oktober 2026, Berikut Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1VpVkVCWXpJVzJreGYwT2d0VEpwd3lSbXhvV0FsX3NaOHdfTmJHNklEOGpVLU9pSnNDWGd6cWgyT2duQTZIalRzRzlubGFqU2FkOFlpR0NWQl9MN2JNeTdBaW8xMF8zeFNQR0p4ekRpUzFvTmZpS1FvSW5JMXlfNUZFbEw0QlVYdXV0SXJvOWJaSXZiXy1rRTRwMFRLTU5PUkVySXNoalFvNmZOcnpvRm9nZ3o1cmk5SVgzVWdJWF8yeUdiYkk2cFJ0bw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1VpVkVCWXpJVzJreGYwT2d0VEpwd3lSbXhvV0FsX3NaOHdfTmJHNklEOGpVLU9pSnNDWGd6cWgyT2duQTZIalRzRzlubGFqU2FkOFlpR0NWQl9MN2JNeTdBaW8xMF8zeFNQR0p4ekRpUzFvTmZpS1FvSW5JMXlfNUZFbEw0QlVYdXV0SXJvOWJaSXZiXy1rRTRwMFRLTU5PUkVySXNoalFvNmZOcnpvRm9nZ3o1cmk5SVgzVWdJWF8yeUdiYkk2cFJ0bw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-26T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "YBM PLN Kalselteng Berbagi Paket Nutrisi ke Lansia dan Anak Dhuafa Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazk4cXFpekdLVnZLNXdsX1ZmdERaTThlelc5X2s0SFpnczk3elIzWlpRNFk5Um4wWjZIN2NUUHpoaGg4dFZxUlF0dFpVU3l4U3lTQjhibHY4OWktZlF6THZ5NVNiT3RuMHVkTERiZWhFV2dXNVg5cDR6UDRMZ3RzQklTYnRpQWFKcW16RU50bm5LT1F2SEFwZ1Z4cERlQmhlRkRxUnZzNXAxQVlhejBtSEtFcEs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazk4cXFpekdLVnZLNXdsX1ZmdERaTThlelc5X2s0SFpnczk3elIzWlpRNFk5Um4wWjZIN2NUUHpoaGg4dFZxUlF0dFpVU3l4U3lTQjhibHY4OWktZlF6THZ5NVNiT3RuMHVkTERiZWhFV2dXNVg5cDR6UDRMZ3RzQklTYnRpQWFKcW16RU50bm5LT1F2SEFwZ1Z4cERlQmhlRkRxUnZzNXAxQVlhejBtSEtFcEs",
    "sumber": "Kalteng Ekspres",
    "terbit": "2026-10-26T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Mahasiswa Geruduk Gedung DPRD Kalsel, Sorot Karhutla, Kelangkaan BBM, Air Pam dan Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNek5BZUJBb1Y4MnlyS3NzRE1lX09HeGVlMXF3OG9kdzh4cGxTMnFTTEhueHZBZkpVUUtJWndIRUFDX0FEMm9Hcm81U2lzUkVjYmZiNFVleWNWcFNjZXg0MmtKeGJrWW0xazJ1WXg1XzQ2TTh2RHAtNUN6NW9sTFQ0ZjFKOWRySFlaa0hvZVpFaGZ5NGQ2LUxrdVhDWklBM2VZUFlZaExQVmNZcGpoUmJEQ2d5WmkwR0tRTFhyVF9qblBHTlNwdm9TRVNzZWtQSzJ3ZGRzOUlLNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNek5BZUJBb1Y4MnlyS3NzRE1lX09HeGVlMXF3OG9kdzh4cGxTMnFTTEhueHZBZkpVUUtJWndIRUFDX0FEMm9Hcm81U2lzUkVjYmZiNFVleWNWcFNjZXg0MmtKeGJrWW0xazJ1WXg1XzQ2TTh2RHAtNUN6NW9sTFQ0ZjFKOWRySFlaa0hvZVpFaGZ5NGQ2LUxrdVhDWklBM2VZUFlZaExQVmNZcGpoUmJEQ2d5WmkwR0tRTFhyVF9qblBHTlNwdm9TRVNzZWtQSzJ3ZGRzOUlLNA",
    "sumber": "tribrata tv",
    "terbit": "2026-10-22T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 21 Oktober 2026, Sultan Adam Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2Y3NW1VR1JvcEpCdHlwdW03ZmpIZlFCUGVKOFhCMmQ3dHRxc3Y3RXJNX05qVXBlUUtpRVBDWjFwLWI4bDJMVGx6UUhPZHVSRXB4RkFhM2ZwbVkxN1NWMUhqeElvZEl2SXdvSWdTODZtTVp3bXNKV21rX2pobTlBbHpnanJsZnZidkxUSDkxd3VWY1VSWk91SkVoaGpHV011RXNxUDF3T2FzdUtTdkQ5NTc1Mkx5NTZpdm9SYlBBRUtfN1NrSjJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2Y3NW1VR1JvcEpCdHlwdW03ZmpIZlFCUGVKOFhCMmQ3dHRxc3Y3RXJNX05qVXBlUUtpRVBDWjFwLWI4bDJMVGx6UUhPZHVSRXB4RkFhM2ZwbVkxN1NWMUhqeElvZEl2SXdvSWdTODZtTVp3bXNKV21rX2pobTlBbHpnanJsZnZidkxUSDkxd3VWY1VSWk91SkVoaGpHV011RXNxUDF3T2FzdUtTdkQ5NTc1Mkx5NTZpdm9SYlBBRUtfN1NrSjJn",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-21T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 20 Oktober 2026, Merata di Berbagai Wilayah",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTVCMTdabkgzdFFZbTZSbzN5MTAtZWxvZUhJMXQ2a3hra0xQUFdXcXNjdGE4Qjg3VUxndEJkODRWWm1TYTlsNUdRa1pVWHNucDNhZ2M0Y1BCcU1pdWowZmpSRjljbE5WelNxZTNsNTVxR000enN3RV9kSFppaS1xNHhoMVR4eEZFSjFmNHlSUnhfbU1OaGV0cF9YbmxfUGkwSHdGcGRrQzE4Q1pvN1lmY0FfNnd3TlZkTnR1TWxBY2E4Sm5JZkdVY1psaEs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTVCMTdabkgzdFFZbTZSbzN5MTAtZWxvZUhJMXQ2a3hra0xQUFdXcXNjdGE4Qjg3VUxndEJkODRWWm1TYTlsNUdRa1pVWHNucDNhZ2M0Y1BCcU1pdWowZmpSRjljbE5WelNxZTNsNTVxR000enN3RV9kSFppaS1xNHhoMVR4eEZFSjFmNHlSUnhfbU1OaGV0cF9YbmxfUGkwSHdGcGRrQzE4Q1pvN1lmY0FfNnd3TlZkTnR1TWxBY2E4Sm5JZkdVY1psaEs",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-20T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "BEM UI Turun ke Kalsel, Soroti Empat Bulan Kabut Asap Karhutla Hingga Pemadaman Listrik Bergilir",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnI2TkpnVXJucGxFNVRIcENnTWQwT0dyazVHaWl0Qm8wUlpqaTR5Vk5ITWFLc2NZLUlaMjVjbjFESVhJaHlDTHFVUlB3cXVtRVVwanlFRXlkdGU0VzlYMGhsVFFJZE1tRHFaWFhFZ2lkdEN4MDJXLWxLdV9tU2FyX3FsdUFqbWMzNk1sM2JWRUl2R01vM0RfZkg2enFES3BENEpyWUpUOE1wX3cwTm9PNF9od2xzVzdFdmE4?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnI2TkpnVXJucGxFNVRIcENnTWQwT0dyazVHaWl0Qm8wUlpqaTR5Vk5ITWFLc2NZLUlaMjVjbjFESVhJaHlDTHFVUlB3cXVtRVVwanlFRXlkdGU0VzlYMGhsVFFJZE1tRHFaWFhFZ2lkdEN4MDJXLWxLdV9tU2FyX3FsdUFqbWMzNk1sM2JWRUl2R01vM0RfZkg2enFES3BENEpyWUpUOE1wX3cwTm9PNF9od2xzVzdFdmE4",
    "sumber": "Klikkalsel.com",
    "terbit": "2026-10-16T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Ironi Batu Bara: Listrik Padam, Kesehatan Terancam",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tbURYWnFqaHpmX0Q3ZE9SRV9LRTJYVHFLRDhpM3M3Mnl5X3E3eHE3X1o0SmlnVXBuQ2FFak84WWc5T1NxU1ZPWHo1RVdRX2JVVTFmMkhEV1N0TjItdjM2YXhkTy1TcklBcGwzMFhkYWRyWjNxc1dJSzd3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4tbURYWnFqaHpmX0Q3ZE9SRV9LRTJYVHFLRDhpM3M3Mnl5X3E3eHE3X1o0SmlnVXBuQ2FFak84WWc5T1NxU1ZPWHo1RVdRX2JVVTFmMkhEV1N0TjItdjM2YXhkTy1TcklBcGwzMFhkYWRyWjNxc1dJSzd3",
    "sumber": "Prohealth.id",
    "terbit": "2026-10-14T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal dan Daftar Wilayah Terdampak Pemadaman Listrik di Banjarmasin 13 Oktober 2026, Cek di A Yani",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDRKUmpjSGlCVGVjM1NIbGRCMjZGYzRCeWxJWUwzVGVMX3FFQm91azEtV2ViODNPbWJSYUMxVzhKaUdsM1J6b1liQkRUS2JfM0JBdzhPdWc4TFR6a0xMN2xLVGg2Yy1FbzZaVC1yS3B4SU44ODdSaHMxLTY2NG9yeWd2UEYxbWQzb0VVSkRZX3FJamJTaXJCTDFzU1QzQUI5NWI1SnFCbG5VVThfZ3VsYXlPUHg1MjVqdF93OVRjcWZaM3cwUTkxa3EtZmJsNFVyRXJiNG9GY24?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDRKUmpjSGlCVGVjM1NIbGRCMjZGYzRCeWxJWUwzVGVMX3FFQm91azEtV2ViODNPbWJSYUMxVzhKaUdsM1J6b1liQkRUS2JfM0JBdzhPdWc4TFR6a0xMN2xLVGg2Yy1FbzZaVC1yS3B4SU44ODdSaHMxLTY2NG9yeWd2UEYxbWQzb0VVSkRZX3FJamJTaXJCTDFzU1QzQUI5NWI1SnFCbG5VVThfZ3VsYXlPUHg1MjVqdF93OVRjcWZaM3cwUTkxa3EtZmJsNFVyRXJiNG9GY24",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-13T07:00:00+00:00",
    "ringkas": ""
   },
   {
-   "judul": "Daftar Wilayah Terdampak Pemadaman Listrik di Banjarmasin 12 Oktober 2026, Terbagi Beberapa Wilayah",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFMyOEJRX0JINGk1c1JmLW5lYVpOR1lsaHZUTEFTWXVnUHdYWG9GZTVUZ0IzbklTcmpoZExueWJjX1g0c2JZRDJtRFBSSFJpZDJsM194V2tETFo5UkVqQkI4akxpLW1jREFLVE5vdVZtMjFGSmVsUkVlbEU0cHR3LTVTTmNaMWU0N2h5eFdmZW1RSERRcFNQSC1qVlV1S2t6NzFET2JoQmNLbC1sdUJpSUhOWEQyc210LVFrckp3X1NKRzhsQjlNODBXcGhuNUpZOVJ5Y1RueWtDQ1Vfd3NWZk9R?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-12T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Kota Banjarmasin Hari ini Sampai Jam 10 Malam",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjNWR3l6RzVCZTRaYjNsTl9HYW12UTNCOW1FcVk5bGtwbVlneVppMmNZSmkzY29QT1puN3ZtaHFsRktJYlN4cmVqb0p1bk1CMnJPYzdiMkpyeUkzZlF2S2F1R3h3V00yMHFRS3FEcy1NbXpYX0xobU9sX0Z4VkE4bS1fbk9IRHVHVVZZT25hNFAxSGc4SXI5a2lCV0I2amNkTzRwT003YUcxVFlxS29J?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNjNWR3l6RzVCZTRaYjNsTl9HYW12UTNCOW1FcVk5bGtwbVlneVppMmNZSmkzY29QT1puN3ZtaHFsRktJYlN4cmVqb0p1bk1CMnJPYzdiMkpyeUkzZlF2S2F1R3h3V00yMHFRS3FEcy1NbXpYX0xobU9sX0Z4VkE4bS1fbk9IRHVHVVZZT25hNFAxSGc4SXI5a2lCV0I2amNkTzRwT003YUcxVFlxS29J",
    "sumber": "Warta Banjar",
    "terbit": "2026-10-12T07:00:00+00:00",
    "ringkas": ""
   },
   {
+   "judul": "Daftar Wilayah Terdampak Pemadaman Listrik di Banjarmasin 12 Oktober 2026, Terbagi Beberapa Wilayah",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNcFMyOEJRX0JINGk1c1JmLW5lYVpOR1lsaHZUTEFTWXVnUHdYWG9GZTVUZ0IzbklTcmpoZExueWJjX1g0c2JZRDJtRFBSSFJpZDJsM194V2tETFo5UkVqQkI4akxpLW1jREFLVE5vdVZtMjFGSmVsUkVlbEU0cHR3LTVTTmNaMWU0N2h5eFdmZW1RSERRcFNQSC1qVlV1S2t6NzFET2JoQmNLbC1sdUJpSUhOWEQyc210LVFrckp3X1NKRzhsQjlNODBXcGhuNUpZOVJ5Y1RueWtDQ1Vfd3NWZk9R",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-10-12T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik Kalsel 10 Oktober, Cek Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXZnOXhLQ1QxdFJqWHA3WjRIQUZmT2NycGkzSDNzQUdkdmtRY1RRbndDVE53S1BwdjJ1MHUwRUxBNTBDR2ZjQkpOUzdrRHhZS3NTSVRMVi1VRUptd1FnejEyckNWRWpTaS1LLVpsOXNXTmJCLWR6V2diWWIxYVUxY1V1N3R5U3hZcG9EZjFXSQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXZnOXhLQ1QxdFJqWHA3WjRIQUZmT2NycGkzSDNzQUdkdmtRY1RRbndDVE53S1BwdjJ1MHUwRUxBNTBDR2ZjQkpOUzdrRHhZS3NTSVRMVi1VRUptd1FnejEyckNWRWpTaS1LLVpsOXNXTmJCLWR6V2diWWIxYVUxY1V1N3R5U3hZcG9EZjFXSQ",
    "sumber": "PRUDENSI",
    "terbit": "2026-10-10T02:48:24+00:00",
    "ringkas": ""
   },
   {
    "judul": "KY Pantau Sidang Gugatan Pemadaman Listrik di PTUN Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXJOY2NONXp6RThKdm5MYWUxdVIxY09xVmZreUhvY0RONERxYm9kNWNrUVFtNU42Z3Y5cjFNZjRkRV9GWHdUS1ZPVHBOTUFXaDZRMjZMb2JYM2w3ZVJXSDQtdmNybDdpLVBzcjhWbmQ3MU9SNmNVakppM0lXc0Vzbm9hRWd5Z0dWdktkbTNnellzWHNmMGdKbTdPTDJrbjFTelE2NmNiOHNOekVzcVNjRGNsX19YTE9haUNscDZyaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcXJOY2NONXp6RThKdm5MYWUxdVIxY09xVmZreUhvY0RONERxYm9kNWNrUVFtNU42Z3Y5cjFNZjRkRV9GWHdUS1ZPVHBOTUFXaDZRMjZMb2JYM2w3ZVJXSDQtdmNybDdpLVBzcjhWbmQ3MU9SNmNVakppM0lXc0Vzbm9hRWd5Z0dWdktkbTNnellzWHNmMGdKbTdPTDJrbjFTelE2NmNiOHNOekVzcVNjRGNsX19YTE9haUNscDZyaw",
    "sumber": "Komisi Yudisial",
    "terbit": "2026-10-08T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 8 Oktober 2026, Ponpes Al Falah Banjarbaru Ikut Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNnVSd3Q0Z3BkTGV5VkVLWmxjblFTSmlOdTkwd3FGUkEzb1V2RkNFMFRtSFdwZkY4S0doYmZ3Uy1qbjVBd0VNUFduX1FSM3Zud1MxTHFQVjU3bXNYMjcxRHRhaEk4UnNxa1FhZjRKOFBzczdiaFZacWZPUGlQbU9WdnJOQWxIZC1Kc2s5Y0h0Vk1GdEhvV3M1aENXRTVhcEREcnpSUnMzRjUtTWF0WDR6MjFMZXlhczJrTjIxbmhiZkNYaU5yTXNhYmcwXzMzY0NTSHFWMGkxZ1NVU1Utd0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNnVSd3Q0Z3BkTGV5VkVLWmxjblFTSmlOdTkwd3FGUkEzb1V2RkNFMFRtSFdwZkY4S0doYmZ3Uy1qbjVBd0VNUFduX1FSM3Zud1MxTHFQVjU3bXNYMjcxRHRhaEk4UnNxa1FhZjRKOFBzczdiaFZacWZPUGlQbU9WdnJOQWxIZC1Kc2s5Y0h0Vk1GdEhvV3M1aENXRTVhcEREcnpSUnMzRjUtTWF0WDR6MjFMZXlhczJrTjIxbmhiZkNYaU5yTXNhYmcwXzMzY0NTSHFWMGkxZ1NVU1Utd0E",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-08T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 6 Oktober 2026, Hampir Seluruh Kota Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzhxV3VMMWVISVJ2UXEtajV4QThOMldzLWZ0UUU4aDROX2JaSjNJSEptNVFfTGM2Q1VNSEw0WTV4Y1ByZEQxQjhfWHhjNHhSSzVuX21CMGowLTBQaUxwY25BMzBtanp3RjhwZjZHZ1E2UmYzeXYyT1Y0ajl3UEVMalJGS1ljSVNjdmVJbnlhc1hBNTFaYThyWXBkM2hQVGlQYWJHVm9tczVrcWRoUHVwbXNvVG5PYXZhUWVaZXZtc2stdGxzN0RveEVKc01sWW8?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTzhxV3VMMWVISVJ2UXEtajV4QThOMldzLWZ0UUU4aDROX2JaSjNJSEptNVFfTGM2Q1VNSEw0WTV4Y1ByZEQxQjhfWHhjNHhSSzVuX21CMGowLTBQaUxwY25BMzBtanp3RjhwZjZHZ1E2UmYzeXYyT1Y0ajl3UEVMalJGS1ljSVNjdmVJbnlhc1hBNTFaYThyWXBkM2hQVGlQYWJHVm9tczVrcWRoUHVwbXNvVG5PYXZhUWVaZXZtc2stdGxzN0RveEVKc01sWW8",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-06T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Listrik di Kotabaru Sering Padam, DPRD Panggil PLN Minta Penjelasan Terkait Pemadaman Bergilir",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM20zX0RKOUwxanVjNnF4Rll5cG94RWFTVnhZWThLWXZPWjNzVWhlc0lVQ3BLaUo5em9sSWJVUWVHMFVlY0thbnhIdDI5MHVXUERJajJ2TVlVME9BbmVwek1OblZNXzF5ZGFjamlOS1J1SjhnMWw2cWNNTktQQWNWak5LYTNkSWEta1E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNM20zX0RKOUwxanVjNnF4Rll5cG94RWFTVnhZWThLWXZPWjNzVWhlc0lVQ3BLaUo5em9sSWJVUWVHMFVlY0thbnhIdDI5MHVXUERJajJ2TVlVME9BbmVwek1OblZNXzF5ZGFjamlOS1J1SjhnMWw2cWNNTktQQWNWak5LYTNkSWEta1E",
    "sumber": "Rilis Kalimantan",
    "terbit": "2026-10-06T07:00:00+00:00",
    "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 5 Oktober 2026, Banua Anyar Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDJ3aE5UY0N3anpsWlBpcnJ6Ukh6UEZzMmVFdF90TzlQM1h3cFo2bFNyUkR4bXF3MS1aZDlzdVdEeDktWHFSZTBCTHdnd21jZGczX0lHaTdCbS1yV0Rqc2h6MTR0YkpzUl9hQWRielp0VkZsVG1oMEtScmNyaG5Qc0VhNFVhTWcybmE0c0Z4Rk5tbjFmekFDeTRaVE5ha3lFY3NHcjdfelN6TnBnV2JHcmg4NTROTGdoa001czVTN0JITGJldWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObDJ3aE5UY0N3anpsWlBpcnJ6Ukh6UEZzMmVFdF90TzlQM1h3cFo2bFNyUkR4bXF3MS1aZDlzdVdEeDktWHFSZTBCTHdnd21jZGczX0lHaTdCbS1yV0Rqc2h6MTR0YkpzUl9hQWRielp0VkZsVG1oMEtScmNyaG5Qc0VhNFVhTWcybmE0c0Z4Rk5tbjFmekFDeTRaVE5ha3lFY3NHcjdfelN6TnBnV2JHcmg4NTROTGdoa001czVTN0JITGJldWc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-05T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN UP3 Banjarmasin Mati Lampu Hari Ini 4 Oktober 2026: ULP Ahmad Yani, Banjarbaru, Marabahan Padam",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVlzZWxQbnFzUjlpel93a3J0ME5xdVFiNmlTT3ZtZEFsQWJ4TC03NHMtcXltaWNMQnJYcDFWWGtWMzFTazRCWnZ2RTVYdUVmRVRrZEh5WGhSd3RqX25UVU5lOS1BRXhvRVBaUWlEVGQ5RFBTejNZblNtZWhiZDR0cnhDd2hSaXFSZkFEN3VpSUF4NklPbldHSm9hMWdDVGppUzJSaW9ORFc2c0lRQlhDZFdobWkzTzlzU1FZOFNyYUpNZVVVSEltUVJSaU9iZUVYOXotTA?oc=5",
-   "sumber": "TribunTrends.com",
-   "terbit": "2026-10-04T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 2 Oktober 2026, Kota Banjarmasin Mati Lampu 12 Jam Lebih",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTTZ0bjhIRFNhem15dThKMDlxSHJnVHR0X3VGVW5UUDRJMXJzYlhsbWo5dHZaWkp4ZjNKMGNqY1B3YVV6SEdsVTR4Skx6eHpKYXhjY2hzaUJaWWRNemRuM2ZDbnNMWVhXcElHTEtrLURrTXpMTXpRMkJvYnBCUDZGdUU4VUlVUXNNdjhkM05UM21jSWNpVm1abFowRHR2QUZMamF4amxkVmIwR2xJZERObmRQbWEwVDBGSkc3UDRZYkM0bUZlNnZaZFRMV25ycWI3YTNISzN3TW5vRUxtbHRR?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-02T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 1 Oktober 2026, Banjarmasin-Gambut Mati Lampu Bergantian",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT2tkelUxWHZmYTFxcFhFYVlhdDNkUkh6bnRWSzJQVjZfRHROWElXbS12OUhJbkZmMG1lV3luM2FKQzlQcFBMWFI1U2RUREdsZm1yNWtnRkRlYW5pQU1vQ28tSVpEaGhDOFBXUDBINEliMy1SZkRhcFNuaC1RSEJBRUMweWRLaWhlbzFNNEd2TEhXUjdHS29HM1BqcEI4cE9UcWwyd3d1bWZ1RVZDX2hnYnBhUDl5VV9SdkZMbWdRVm55M29OejZ6TUlKWUs4YXZjendiUG1LX3dNYVRHTUZz?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-01T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik Kamis 1 Oktober 2026, Banjarbaru hingga Banjarmasin Mati Lampu hingga Malam",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWVdfc0xxYi1VajlWUlNtX2VVclpBVjd0bTAzUmd0U2VlWEFEZGFJdWc5eU5YNmN6RjlhdWZ2LUU0S3A2UTd0XzFsdnRrY2NSRlhCNGc5VzNnVXR4Q0I0QWQ4NERVZ2huVkYwb0ZaeFp3cVdpMDhyYlRZUHJ2MlFhQjJmX3kxeElYZlFTWUhJTmtQYm5OcWR1eVJ1ZS01RXdvUzZhbV9WS2hGTWY1UWFvbklPdDRTRlhTVThTckdqWnBsdGdCOHZXWWVuQkdWUkI2SUxDMTZBZi1lVFpyM1BxR1Y1Yw?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-01T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 30 September 2026, Lebih dari 20 Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbXg5alpPYXpDWWRpX19XRUJqWDNER1BTeTZIalhVT2djYUN4REZicDg3azRVU2c0VTZTcUkzRzByOXFCbGR5Qjd0QXNfeGh0WDAzY3pJNFU2cmZldG9GUjk0SS0wOVJDd19rdHBFZGVVd0hXM3kwbkZSdzY3enUydDc3NEJka0ZnTjNHaXhXN3ZISEd1MlhLRUxUMVZfUUJxekZaeHFjVHZ3NGp1MlZUUTVFakxURzRScllLSUt4UjNjQU1iLUtYRnBjblR0TWs1b1JlNVJ3?oc=5",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-09-30T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Cek Mati Lampu PLN UP3 Banjarmasin Hari Ini 30 September 2026: ULP Ahmad Yani, Gambut, Pelaihari",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYVNzc25ONU5TZ1FObzVoclNMM082MGJubDZiUWRtR1NDSGtpcE5LR0pnSEp5cE1ackNOdkVJbklfcW5kTV9nRVhfeU5SLVVtSkJEQ1RZT0NTWHJSLTF4ZHRsdkFiYk1kSWRwWmk5ODhBWjZSUng5MUwzZU5Bb0dPbUdFUG9tWlpDc1MteTdrbG16MTFlRF9MSEhvSkRtamxUOWtGSFd1RDNnUGRUOEl0THE5Mm1QVHJ3bmoxSWRTdXdNdDVJWHo3VDNWRGJ3aE9N?oc=5",
-   "sumber": "TribunTrends.com",
-   "terbit": "2026-09-30T07:00:00+00:00",
    "ringkas": ""
   }
  ]
