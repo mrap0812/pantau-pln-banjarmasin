@@ -77,3 +77,19 @@ class Berita(unittest.TestCase):
             jb.main()
             self.assertEqual(p.read_bytes(), awal)
             self.assertIn('revisi', (d/'perlu_tinjau.json').read_text())
+
+    def test_tanggal_angka(self):
+        self.assertEqual(jb.tanggal_dari('Jumat, 04/12/2026'), '2026-12-04')
+
+    def test_pembatalan_tidak_terbit(self):
+        with tempfile.TemporaryDirectory() as folder, patch.object(jb, 'DATA', Path(folder)), \
+             patch.object(jb, 'temukan', return_value=[URL]), patch.object(jb, 'artikel') as artikel:
+            d = Path(folder)
+            (d/'kelompok.json').write_text('[{"kode":"A","teks":"Meranti, Perdagangan"}]')
+            p = d/'jadwal.json'
+            p.write_text('{"jadwal":[]}')
+            tanggal = jb.datetime.now(jb.WITA).strftime('%d/%m/%Y')
+            artikel.return_value = f'Dibatalkan. ULP Lambung Mangkurat Tanggal: {tanggal} Pukul 10.00-12.00 Meranti, Perdagangan'
+            jb.main()
+            self.assertFalse(json.loads(p.read_text())['jadwal'])
+            self.assertIn('pembatalan', (d/'perlu_tinjau.json').read_text())

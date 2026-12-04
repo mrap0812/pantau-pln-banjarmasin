@@ -77,7 +77,7 @@ def tanggal_dari(t):
     m = re.search(r"(\d{1,2})\s+(" + "|".join(BULAN) + r")\s+(\d{4})", t.lower())
     if m:
         return f"{m.group(3)}-{BULAN[m.group(2)]:02d}-{int(m.group(1)):02d}"
-    m = re.search(r"\((\d{1,2})/(\d{1,2})/(\d{4})\)", t)  # gaya "Sabtu (28/11/2026)"
+    m = re.search(r"\b(\d{1,2})[/-](\d{1,2})[/-](\d{4})\b", t)  # gaya "Sabtu (28/11/2026)"
     return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}" if m else None
 
 

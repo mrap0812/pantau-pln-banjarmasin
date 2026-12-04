@@ -21,7 +21,7 @@ Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`)
 
 ## Berita otomatis
 
-**Pemantauan otomatis.** Workflow `berita.yml` meminta satu siklus tiap lima menit. GitHub dapat menunda atau melewatkan eksekusi. Waktu terbit di media, akses penerbit, antrean pemeriksaan dan publikasi Pages juga memengaruhi jeda. Tab aktif memeriksa perubahan jadwal tiap dua menit dan menawarkan muat ulang agar isian laporan tidak hilang.
+**Pemantauan otomatis.** Workflow `berita.yml` meminta satu siklus tiap lima menit. GitHub dapat menunda atau melewatkan eksekusi. Waktu terbit di media, akses penerbit, antrean pemeriksaan dan publikasi Pages juga memengaruhi jeda. Tab aktif memeriksa perubahan jadwal tiap dua menit dan memuat ulang beranda yang tidak sedang digunakan. Saat ada isian atau pengguna membuka tab lain, aplikasi menawarkan muat ulang agar pekerjaan tidak hilang.
 
 - Penemuan berita memakai Google News, RSS ANTARA Kalsel, RRI Banjarmasin dan percobaan feed Warta Banjar, Kalimantan Post serta Poros Kalimantan. Pengurai membaca tautan HTTPS langsung dari penerbit yang diizinkan, indeks Tribun Banjarmasin dan beranda tiga media lokal tersebut. Tautan perantara Google News hanya untuk daftar berita. Ketersediaan setiap situs dapat berubah.
 - Maksimal 150 berita. Parameter pelacakan dibuang. Artikel berbeda tentang kejadian yang sama tetap bisa muncul sebagai sumber. Jam statistik dihitung per kelompok dan interval WITA. Dua sumber untuk sesi identik menambah bukti, termasuk bila tengah malam ditulis 24:00 atau 00:00. Irisan waktu pada kelompok yang sama masuk antrean. Sesi bersebelahan tetap terpisah.

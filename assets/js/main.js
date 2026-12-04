@@ -4,6 +4,8 @@ import * as beranda from './beranda.js';
 import * as cari from './cari.js';
 import {mulaiNavigasi, siapNavigasi} from './navigasi.js';
 
+let adaIsian = false;
+document.addEventListener('input', e => { if (e.isTrusted) adaIsian = true; }, true);
 mulaiNavigasi();
 $('#muat-ulang').onclick = () => location.reload();
 let salinan = false;
@@ -37,6 +39,12 @@ Promise.all([getJSON('config.json').catch(() => ({})), dataUtama('data/jadwal.js
       if (!r.ok || r.headers.has('X-Pantau-Salinan')) return;
       const data = await r.json();
       if (Array.isArray(data.jadwal) && Date.parse(data.diperbarui) > +waktu) {
+        const berandaDiam = ['', '#beranda'].includes(location.hash) && !document.hidden &&
+          !adaIsian && document.activeElement === document.body && !document.querySelector('dialog[open]');
+        if (berandaDiam) {
+          location.reload();
+          return;
+        }
         tersedia = true;
         kondisi();
       }
