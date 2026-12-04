@@ -237,22 +237,6 @@
   "http": {},
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1384964/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-23-november-2026-tengah-malam-mati-lampu": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "81c45a56b804e46c8e96769c2b8f0b4a02b3c3400a0a1be6b5520650025cb6fa",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1384857/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-minggu-22-november-2026-mulai-jam-5-sore": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "327393a062f86abce1eca96ebb7b5cad857941a7e75d68e49d2cf344b8fbaeae",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "3bf47d7cae4c9e807209b6bb91ec4d8123acc83c41c30e8e4a5202ad52851076",
@@ -261,14 +245,6 @@
   "http": {
    "If-Modified-Since": "Fri, 04 Dec 2026 14:33:06 GMT"
   },
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1367738/hotel-di-banjarbaru-kena-imbas-pemadaman-listrik-bergilir-biaya-operasional-meningkat": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "a944b0f250ad4176b1f167a7bcc4e77b14258e32d6e38b818c20676c135549b5",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1385255/informasi-pemadaman-listrik-di-martapura-dan-banjarbaru-25-november-2026-giliran-siang": {
@@ -569,6 +545,198 @@
   "http": {
    "If-None-Match": "\"156bb-661d00abfee4a\"",
    "If-Modified-Since": "Fri, 04 Dec 2026 14:53:41 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1385117/pemadaman-listrik-di-tanahbumbu-selasa-24-november-2026-siang-sejumlah-kecamatan-terdampak": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "6476db3c97dfbbdd92b40da89173ecb5fe7266dfab17605781dc991db0d3b925",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386288/pemadaman-bergilir-tak-kunjung-usai-fdm-banjarmasin-desak-audit-pln-kalselteng": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "846a2cd2af0daa86717a3ae4217bcef248b8f94888929161c61256d8f655a2df",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1369984/daftar-wilayah-pemadaman-listrik-di-banjarbaru-dan-martapura-selasa-28-juli-2026-mulai-1800-wita": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "5a6252403c2487cdbebf98df03ca2acd20b503656ce73757239bb8fc66d8d4cd",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "9136efb9729f53c1bb899ea12adfd7b98a0e7f00834c0942b426fd95f050c2e7",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"83062-1796396920;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-koneksi-internet-melambat/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "a994dc2310122c44b056a9861185dcc10d8d2909d5e35e9b6057553252d7419e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:57:22 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "48d07a299978435ca1642ba6e88e44e51d8a11929c3f8da1833a7e2a57200f58",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"14e06-661d017ddf26f\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:57:21 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "315e07ef8a325836b7c39c559d90dac4dce2079dfd96321df4ce2fd64438ddb9",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"83063-1796396923;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "618ec00c1d5490411c300d6374b43efe0dec1a78e48c43543186d74ab62e9ace",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 13:24:02 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "23a45c9a09af6076b8edac8dad8aaa5a4e6bb776310aba57d25a562b2abbd4d4",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"15298-661d04026570d\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 15:08:37 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "d2f36938957780c9147c1ec39bf590318060f351d0fff51f8e427d7f8803ce76",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"83064-1796396926;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "d9f83da0edc127dcacfd3be19818650fe087594751d0c83b2bb2455b06e878b3",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:51:35 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "057593afdd13b785c5ce5ec4b28f351b2e46c04f02e87962af0edb6c60affcea",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"15b9f-661d009835328\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:20 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "553cb27a9730b94b0e18fd583b21fc8836438388d095994de669ab29f728fa77",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"83087-1796397046;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1384964/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-23-november-2026-tengah-malam-mati-lampu": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "336e4caea4e4ee98cfb7971b0f29aa31e12019eb74a66e367df499c08c2f54dd",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1384857/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-minggu-22-november-2026-mulai-jam-5-sore": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "b0846eb112eaa17cc02c9503f149f6ee71321819d6f3ce1ebd6ff5fedb3310e7",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1367738/hotel-di-banjarbaru-kena-imbas-pemadaman-listrik-bergilir-biaya-operasional-meningkat": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "ba31b7d22ed4f3747c9f96479272e6df496e5978d8e8da78e28710538852ae94",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "95c9c082e92ce83e9d3029f9402c7ef58b2e3b2d540c36db2ea891218bf3e0b7",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 12:19:07 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "cbe7d1c2d4ae5ac7775bc99f7643ee060234bfdb3c85f49e13414049fd52586c",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"15549-661d0409ee291\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 15:08:45 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "bb3e1771804cfae2574d40d80a89c3ea9d9cc71fca34a328f3615065d6a6a866",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:56:48 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "e671a68705c696dd07cae02eae3c30250bf7dd610618d322e0a9c92c2f2f190b",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 15:08:48 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
