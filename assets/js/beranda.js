@@ -2,10 +2,14 @@
 import {D, $, esc, fmt, tgl, jm, store, unduh, nama, namaKalimat, tagULP, urut, sekarang, ULPS, awalBersama, hitung, render, pada} from './inti.js';
 import {hitungNaik, waktuWita, sisa, kurangiGerak} from './gerak.js';
 
-export function filterUI() {
+export function opsiULP() {
   const u = $('#f-ulp'), p = $('#f-periode');
   u.innerHTML = `<option value="semua">Semua ULP</option>` + ULPS().map(x => `<option value="${esc(x)}">ULP ${esc(x)}</option>`).join('');
   u.value = ULPS().includes(D.F.ulp) ? D.F.ulp : 'semua'; D.F.ulp = u.value; p.value = D.F.periode;
+}
+export function filterUI() {
+  opsiULP();
+  const u = $('#f-ulp'), p = $('#f-periode');
   const ubah = () => { D.F.ulp = u.value; D.F.periode = p.value; store.set('ulp', D.F.ulp); store.set('periode', D.F.periode); hitung(); render(); };
   u.addEventListener('change', ubah); p.addEventListener('change', ubah);
 }
@@ -66,9 +70,10 @@ function garisWaktu(evs, isoHariIni) {
 }
 export function wilayahSaya() {
   const el = $('#wilayah-saya'), kd = store.get('kel'), g = D.KALL.find(x => x.kode === kd);
+  if (g && !D.K.includes(g)) { el.textContent = 'Wilayah tersimpan berada di luar filter ULP.'; return; }
   if (!g) { el.classList.add('kosong'); el.innerHTML = `<p>Cari wilayah Anda lalu tekan <b>Jadikan wilayah saya</b>, agar status padamnya selalu tampil di sini.</p>`; return; }
   el.classList.remove('kosong');
-  const n = sekarang(), evs = D.JALL.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => waktuWita(e.tanggal, e.a) <= Date.now() && Date.now() < waktuWita(e.tanggal, e.b));
+  const n = sekarang(), evs = D.J.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => waktuWita(e.tanggal, e.a) <= Date.now() && Date.now() < waktuWita(e.tanggal, e.b));
   const next = evs.find(e => e.tanggal > n.iso || (e.tanggal === n.iso && e.a > n.jam)), last = evs.filter(e => waktuWita(e.tanggal, e.b) <= Date.now()).pop();
   const now = Date.now(), A = waktuWita(next?.tanggal || n.iso, next?.a || 0), B = aktif ? waktuWita(aktif.tanggal, aktif.b) : 0;
   const status = aktif ? `<b class="live">Terjadwal padam</b> sampai ${esc(jm(aktif.selesai))}<span class="hitung besar" data-awal="${waktuWita(aktif.tanggal, aktif.a)}">perkiraan selesai dalam <b data-sampai="${B}">${sisa(B - now)}</b><span class="prog" aria-hidden="true"><i></i></span></span>`
@@ -122,3 +127,4 @@ export function mulai() {
   pada('render', () => { catatanPeriode(); hero(); });
   pada('kel', wilayahSaya);
 }
+

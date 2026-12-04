@@ -3,7 +3,7 @@ import hashlib
 import rekonsiliasi
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from sumber_berita import LOKAL, TOPIK, unduh, halaman, kanon, lengkap, penerbit
 from gabung_jadwal import gabung, tinjau
 import html
@@ -193,17 +193,45 @@ def temukan():
         return [kanon(sys.argv[-1])]
     berita = DATA / 'berita.json'
     items = json.loads(berita.read_text(encoding='utf-8'))['berita'] if berita.exists() else []
+    tambahan = DATA / 'sumber_tambahan.json'
+    manual = json.loads(tambahan.read_text(encoding='utf8')) if tambahan.exists() else []
     feeds = [kanon(b['url']) for b in items if penerbit(b['url']) and TOPIK.search(b['judul'])]
     with ThreadPoolExecutor(max_workers=3) as pool:
         lokal = [f'https://{h}/{q}' for h in LOKAL for q in ('', '?s=pemadaman+listrik')]
         daftar = list(pool.map(indeks, INDEKS + lokal))
     # Bergiliran antarindeks agar satu media tidak memenuhi seluruh kuota.
-    return list(dict.fromkeys(u for baris in zip_longest(feeds, *daftar) for u in baris if u))
+    kandidat = [kanon(u) for u in manual if penerbit(u)]
+    kandidat.extend(u for baris in zip_longest(feeds, *daftar) for u in baris if u)
+    return list(dict.fromkeys(kandidat))
+
+
+def isi_artikel(h):
+    bagian = re.search(r'<article\b[^>]*>(.*?)</article>', h, re.I | re.S)
+    return bagian.group(1) if bagian else h
 
 
 def artikel(url, syarat):
     try:
-        return unduh(lengkap(url), {**UA, **syarat})
+        h, headers = unduh(lengkap(url), {**UA, **syarat})
+        if h == '' and lengkap(url) != url:
+            h, headers = unduh(url, UA)
+        if not h or url.startswith(_T + '/'):
+            return h, headers
+        # Ikuti hanya halaman bernomor yang tertaut pada artikel yang sama.
+        dasar = url.split('?')[0].rstrip('/') + '/'
+        bagian = [isi_artikel(h)]
+        for nomor in range(2, 9):
+            links = {urljoin(dasar, html.unescape(x)).split('#')[0].rstrip('/')
+                     for x in re.findall(r"""href\s*=\s*["']([^"']+)""", h, re.I)}
+            lanjut = next((u for u in [dasar+str(nomor), dasar+'?page='+str(nomor)]
+                           if u in links), None)
+            if not lanjut:
+                break
+            h = halaman(lanjut + ('/' if '?' not in lanjut else ''), UA)
+            if not h:
+                raise ValueError('Halaman lanjutan kosong')
+            bagian.append(isi_artikel(h))
+        return '<article>' + '<br>'.join(bagian) + '</article>', headers if len(bagian)==1 else {}
     except Exception as exc:
         print('Artikel gagal:', url, type(exc).__name__)
         return None
@@ -256,7 +284,8 @@ def main():
         return sum(len(e.get('bukti_berita', {})) for e in jadwal['jadwal'])
     awal_bukti = jumlah_bukti()
     berubah, semua_tinjau, sukses = False, [], 0
-    versi = hashlib.sha256(Path(__file__).read_bytes() + json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
+    aturan = b''.join((AKAR/'alat'/n).read_bytes() for n in ('jadwal_dari_berita.py','gabung_jadwal.py','sumber_berita.py'))
+    versi = hashlib.sha256(aturan + json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
     with ThreadPoolExecutor(max_workers=3) as pool:
         def syarat(url):
             cat = diproses.get(url)
@@ -299,8 +328,7 @@ def main():
                     entri = alternatif
                     naratif = True
             print('Hasil', url, fakta(entri))
-            if '--wajib-sumber' in sys.argv and 'wartabanjar.com/2026/12/01/' in url:
-                print('Blok 1 Des:', [(x['mulai'],x['teks_tak_dikenal'][:170]) for x in tinjauan])
+
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)
             hilang = {tuple(x) for x in cat.get('fakta', [])} - set(kini)

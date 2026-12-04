@@ -8,18 +8,18 @@ const LEAFLET = 'assets/vendor/leaflet/';   // Leaflet 1.9.4 (BSD-2), disimpan s
 const SKALA = ['#f6e7e9','#f0b8c1','#e97a8c','#e4002b','#8f001b'];
 function warna(v, max) { if (!v) return '#3a3a38'; const i = Math.min(SKALA.length - 1, Math.floor(v / max * SKALA.length)); return SKALA[i]; }
 let TGL_PETA = '', SOROT = null, JAM_PETA = null, PUTAR = 0, aturJam = () => {}, pilihMetrik = () => {}, LABEL, TEMU;
-// Mode "Per tanggal" memakai semua jadwal ULP terpilih (tidak dibatasi periode pembanding), agar tiap hari bisa dilihat.
+// Semua metrik memakai cakupan yang sama.
 // hasil per kelompok disimpan selama satu kali gambar (puluhan kelurahan dan ratusan ruas memakai kelompok yang sama)
 let MEMO = new Map();
 const memo = (k, f) => { if (!MEMO.has(k)) MEMO.set(k, f()); return MEMO.get(k); };
-const evHari = kd => memo('e' + kd + TGL_PETA + D.F.ulp, () => D.JALL.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)));
+const evHari = kd => memo('e' + kd + TGL_PETA + D.F.ulp, () => D.J.filter(e => e.tanggal === TGL_PETA && e.kelompok.includes(kd) && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)));
 const padamJam = (kd, h) => evHari(kd).some(e => h >= e.a && h < e.b);
 const nilai = kd => memo('n' + kd, () => nilai0(kd));
 const nilai0 = kd => metrik === 'hari' ? (JAM_PETA !== null ? (padamJam(kd, JAM_PETA) ? 1 : 0) : evHari(kd).reduce((s, e) => s + e.dur, 0)) : metrik === 'malam' ? D.ST[kd]?.mal || 0 : metrik === 'total' ? D.ST[kd]?.tot || 0 : D.ST[kd]?.n || 0;
 const satuan = () => metrik === 'n' ? 'kali' : 'jam';
 const padamKini = kd => { if (JAM_PETA !== null) return padamJam(kd, JAM_PETA); const n = sekarang(); return TGL_PETA === n.iso && padamJam(kd, n.jam); };
 const jamTeks = h => `${String(Math.floor(h)).padStart(2, '0')}.${h % 1 ? '30' : '00'}`;
-const tglPeta = () => [...new Set(D.JALL.filter(e => D.F.ulp === 'semua' || e.ulp === D.F.ulp).map(e => e.tanggal))].sort();
+const tglPeta = () => [...new Set(D.J.filter(e => D.F.ulp === 'semua' || e.ulp === D.F.ulp).map(e => e.tanggal))].sort();
 
 function tombol(html, judul, aksi) {
   const C = L.Control.extend({onAdd() { const b = L.DomUtil.create('button', 'peta-tbl'); b.type = 'button'; b.innerHTML = html; b.title = judul; b.setAttribute('aria-label', judul);
@@ -225,7 +225,8 @@ export async function mulai() {
   $('#map').innerHTML = '';
   peta();
   if (!map) throw new Error('peta belum termuat');   // tab Peta akan mencoba lagi saat dibuka berikutnya
-  pada('render', gayaPeta); pada('kel', gayaPeta);
+  pada('render', () => { map?.closePopup(); gayaPeta(); }); pada('kel', gayaPeta);
   pada('tab', t => { if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
   document.addEventListener('click', ev => { if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); } });
 }
+

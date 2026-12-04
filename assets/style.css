@@ -377,3 +377,12 @@ svg circle[data-tip]{cursor:pointer}svg.ada-sorot circle[data-tip]:not(.disorot)
   .hero-grid .hero-kiri{display:flex;flex-direction:column}
   .hero-kiri .cari-cepat{order:-1;margin:0 0 22px}
 }
+
+.band.panel-sinkron,#cakupan{padding-block:9px;font-size:.92rem}
+#cakupan{margin-block:0;max-width:1240px}
+.panel-sinkron summary{cursor:pointer;font-weight:650;line-height:1.55}
+.panel-sinkron[open]{background:var(--soft)}
+.panel-sinkron h3{font-size:1.05rem;margin:1em 0 .4em}
+.panel-sinkron ul{padding-left:1.25rem;overflow-wrap:anywhere}
+.grid-status{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.status-artikel{display:block;font-size:.85rem;color:var(--mut);margin-top:.35rem}

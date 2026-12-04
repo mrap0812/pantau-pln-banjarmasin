@@ -29,9 +29,9 @@ function pola(ev) {
 }
 
 export function kartu(kd, kel) {
-  const ev = D.JALL.filter(e => e.kelompok.includes(kd)), g = D.K.find(x => x.kode === kd);
+  const ev = D.J.filter(e => e.kelompok.includes(kd)), g = D.K.find(x => x.kode === kd);
   const s = {n: ev.length, tot: ev.reduce((a, e) => a + e.dur, 0), mal: ev.reduce((a, e) => a + e.mal, 0), ev};
-  return `<article class="kartu"><h2 class="h3">${esc(kd)} · ${esc(g.nama)}</h2><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}${ev.length ? ` · seluruh jadwal tercatat sejak ${esc(tgl(ev[0].tanggal))}` : ''}</p>
+  return `<article class="kartu"><h2 class="h3">${esc(kd)} · ${esc(g.nama)}</h2><p class="teks">ULP ${esc(g.ulp || 'Lambung Mangkurat')}${ev.length ? ` · dalam filter sejak ${esc(tgl(ev[0].tanggal))}` : ''}</p>
   <div class="angka"><span><b>${s.n}×</b> padam</span><span><b>${fmt(s.tot)}</b> jam</span><span><b style="color:var(--red)">${s.tot ? Math.round(s.mal / s.tot * 100) : 0}%</b> di malam hari</span></div>
   ${pola(s.ev)}
   <p class="teks">${esc(g.teks)}${kel.length ? `<br>Kelurahan (perkiraan): ${esc(kel.join(', '))}` : ''}</p>
@@ -103,14 +103,14 @@ function lokasiSaya() {
       info.textContent += kk.length ? ` Kemungkinan dilayani kelompok ${kk.join(', ')} (terdekat lebih dulu). Pastikan dengan nama jalan/komplek di kartu.` : ` Kelompok terdekat: ${dekat.map(x => `${x.g.kode} (${x.d.toFixed(1)} km)`).join(', ')}.`;
       const cand = kk.length ? kk : dekat.map(x => x.g.kode);
       $('#jumlah-hasil').textContent = '';
-      $('#hasil-cari').innerHTML = cand.filter(kd => D.KALL.find(g => g.kode === kd)).map(kd => kartu(kd, [])).join('');
+      $('#hasil-cari').innerHTML = cand.filter(kd => D.K.find(g => g.kode === kd)).map(kd => kartu(kd, [])).join('');
     }, err => { info.textContent = err.code === 1 ? 'Izin lokasi ditolak. Ketik nama jalan Anda saja.' : 'Lokasi tidak didapat. Ketik nama jalan Anda saja.'; }, {enableHighAccuracy: true, timeout: 15000, maximumAge: 300000});
   });
 }
 
 // ===== Gambar rapor wilayah 1080x1350 untuk dibagikan ke WA/IG =====
 async function raporGambar(kd, tombol) {
-  const ev = D.JALL.filter(e => e.kelompok.includes(kd)); if (!ev.length) return;
+  const ev = D.J.filter(e => e.kelompok.includes(kd)); if (!ev.length) return;
   const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
   try { await document.fonts.ready; } catch {}
   const FN = (w, px) => `${w} ${px}px Archivo, system-ui, sans-serif`;
@@ -157,3 +157,4 @@ export function mulai() {
   if (q.value.trim().length >= 3) kel();
   else ['focus', 'keydown'].forEach(ev => [q, $('#q-cepat')].forEach(i => i?.addEventListener(ev, kel, {once: true})));
 }
+

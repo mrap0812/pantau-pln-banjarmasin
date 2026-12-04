@@ -1,90 +1,139 @@
-// Titik masuk: muat jadwal, siapkan beranda dan pencarian; modul lain dimuat saat tabnya dibuka.
-import {D, $, getJSON, jam, hitung, render} from './inti.js';
+import {D, $, getJSON, jam, hitung, render, siarkan, esc, amanUrl, tgl, ULPS} from './inti.js';
 import * as beranda from './beranda.js';
 import * as cari from './cari.js';
 import {mulaiNavigasi, siapNavigasi} from './navigasi.js';
 
-let adaIsian = false;
-document.addEventListener('input', e => { if (e.isTrusted) adaIsian = true; }, true);
 mulaiNavigasi();
-$('#muat-ulang').onclick = () => location.reload();
-let salinan = false;
-async function dataUtama(url) {
-  const r = await fetch(url, {cache:'no-cache'});
-  if (!r.ok) throw new Error(url);
-  if (r.headers.has('X-Pantau-Salinan')) salinan = true;
-  return r.json();
+let aktif = false, sibuk = false, gagal = false, salinan = false, paket;
+const jamLokal = iso => iso && Number.isFinite(Date.parse(iso))
+  ? new Date(iso).toLocaleString('id-ID', {dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Makassar'}) + ' WITA'
+  : 'belum tersedia';
+
+async function baca(nama, hash, keadaan) {
+  const r = await fetch('data/' + nama + '.json', {cache:'no-cache'});
+  if (!r.ok) throw Error(nama);
+  if (r.headers.has('X-Pantau-Salinan')) keadaan.salinan = true;
+  const bytes = await r.arrayBuffer();
+  if (hash && crypto.subtle) {
+    const digest = await crypto.subtle.digest('SHA-256', bytes);
+    const aktual = Array.from(new Uint8Array(digest), b => b.toString(16).padStart(2,'0')).join('');
+    if (aktual !== hash) throw Error('Versi berbeda: ' + nama);
+  }
+  return JSON.parse(new TextDecoder().decode(bytes));
 }
 
-Promise.all([getJSON('config.json').catch(() => ({})), dataUtama('data/jadwal.json'), dataUtama('data/kelompok.json')])
-.then(([c, j, k]) => {
-  D.GANGGUAN = j.gangguan || [];
-  D.CFG = c; D.KALL = k;
-  D.JALL = j.jadwal.filter(e => e.status === 'terverifikasi').map(e => {
-    const a = jam(e.mulai); let b = jam(e.selesai); if (b <= a) b += 24;
-    return {...e, ulp: e.ulp || 'Lambung Mangkurat', a, b, dur: b - a, mal: Math.max(0, Math.min(b, 24) - Math.max(a, 18))};
-  }).sort((x, y) => (x.tanggal + x.mulai).localeCompare(y.tanggal + y.mulai));
-  D.JALL.forEach(e => e.kelompok.forEach(kd => { if (!D.KALL.find(g => g.kode === kd)) D.KALL.push({kode: kd, ulp: e.ulp, nama: 'Kelompok ' + kd, teks: '(belum dipetakan)', jalan: [], jalan_bersama: []}); }));
-  const waktu = new Date(j.diperbarui);
-  const cap = Number.isFinite(+waktu) ? waktu.toLocaleString('id-ID', {
-    dateStyle:'medium', timeStyle:'short', timeZone:'Asia/Makassar'
-  }) + ' WITA' : 'tidak diketahui';
-  let tersedia = false, memeriksa = false, terakhir = Date.now();
-  async function periksa() {
-    if (document.hidden || !navigator.onLine || tersedia || memeriksa || Date.now() - terakhir < 60000) return;
-    memeriksa = true;
-    terakhir = Date.now();
-    try {
-      const r = await fetch('data/jadwal.json', {cache:'no-cache'});
-      if (!r.ok || r.headers.has('X-Pantau-Salinan')) return;
-      const data = await r.json();
-      if (Array.isArray(data.jadwal) && Date.parse(data.diperbarui) > +waktu) {
-        const berandaDiam = ['', '#beranda'].includes(location.hash) && !document.hidden &&
-          !adaIsian && document.activeElement === document.body && !document.querySelector('dialog[open]');
-        if (berandaDiam) {
-          location.reload();
-          return;
-        }
-        tersedia = true;
-        kondisi();
-      }
-    } catch { /* Pertahankan tampilan saat koneksi terganggu. */ }
-    finally { memeriksa = false; }
-  }
-  setInterval(periksa, 120000);
-  document.addEventListener('visibilitychange', periksa);
-  addEventListener('online', periksa);
-  function kondisi() {
-    if (tersedia) {
-      $('#sumber-data').textContent = 'Jadwal baru tersedia';
-      $('#usia-data').textContent = 'Muat ulang untuk melihat perubahan. Simpan dulu isian laporan Anda.';
-      $('#muat-ulang').textContent = 'Muat jadwal';
-      return;
-    }
-    const lama = !Number.isFinite(+waktu) || Date.now() - waktu > 48 * 36e5;
-    const offline = !navigator.onLine;
-    $('.kondisi').classList.toggle('waspada', lama || offline || salinan);
-    $('#sumber-data').textContent = salinan ? 'Menggunakan salinan tersimpan' :
-      offline ? 'Koneksi terputus' : 'Jadwal Banjarmasin · WITA';
-    $('#usia-data').textContent = 'Pembaruan data ' + cap +
-      (lama ? '. Belum ada data terkini' : '') +
-      (offline || salinan ? '. Tekan Perbarui saat terhubung.' : '. Jadwal dapat berasal dari ekstraksi berita. Waktu padam dan menyala adalah perkiraan.');
-  }
-  $('#diperbarui').textContent = 'Data diperbarui: ' + cap + ' · ' + j.unit;
-  kondisi();
-  for (const event of ['online','offline','pageshow']) addEventListener(event, kondisi);
-  setInterval(kondisi, 60000);
-  beranda.mulai();          // filter ULP/periode lebih dulu
-  cari.mulai();             // bisa mengubah filter bila dibuka dari tautan ?kel=
-  hitung(); render();
-  siapNavigasi();
-}).catch(err => {
-  $('#judul-temuan').textContent = 'Data belum bisa dimuat. Periksa koneksi internet lalu muat ulang halaman. (Pengelola: jalankan lewat server web, lihat README.)';
-  $('.kondisi').classList.add('waspada');
-  $('#sumber-data').textContent = 'Jadwal belum bisa ditampilkan';
-  $('#usia-data').textContent = 'Periksa koneksi lalu coba lagi.';
-  $('#muat-ulang').textContent = 'Coba lagi';
-  console.error(err);
-});
+function kondisi() {
+  const s = D.sinkron, offline = !navigator.onLine || salinan;
+  const lambat = !s?.diperiksa || Date.now() - Date.parse(s.diperiksa) > 2 * 36e5;
+  const lama = !paket?.jadwal.diperbarui || Date.now() - Date.parse(paket.jadwal.diperbarui) > 48 * 36e5;
+  const masalah = gagal || offline || lambat || lama || s?.gagal?.length || s?.selisih?.length ||
+    Object.values(s?.akses || {}).some(x => x.gagal);
+  $('.kondisi').classList.toggle('waspada', !!masalah);
+  $('#sumber-data').textContent = !aktif ? 'Data belum tersedia' : offline ? 'Salinan tersimpan atau koneksi terputus' :
+    gagal ? 'Pembaruan tertunda' : lambat ? 'Pemeriksaan sumber belum mutakhir' :
+    lama ? 'Jadwal belum diperbarui selama 48 jam' : 'Jadwal Banjarmasin · WITA';
+  $('#usia-data').textContent = aktif ? 'Jadwal diperbarui ' + jamLokal(paket.jadwal.diperbarui) +
+    '. Waktu padam dan menyala adalah perkiraan.' : 'Periksa koneksi lalu coba lagi.';
+  $('#muat-ulang').textContent = sibuk ? 'Memeriksa…' : gagal ? 'Coba lagi' : 'Perbarui';
+  $('#muat-ulang').disabled = sibuk;
+}
 
-if ('serviceWorker' in navigator && location.protocol.startsWith('http')) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+function panel(s) {
+  const isi = $('#rincian-sinkron');
+  if (!s) {
+    $('#ringkas-sinkron').textContent = 'Status sumber belum tersedia';
+    isi.textContent = 'Jadwal yang tersimpan masih dapat dibaca.';
+    return;
+  }
+  const akses = Object.entries(s.akses || {});
+  const beda = s.selisih || [], kosong = s.celah || [], rss = s.gagal || [];
+  const gagal = rss.length + akses.filter(([,x]) => x.gagal).length;
+  $('#ringkas-sinkron').textContent = 'Pantauan sumber · ' + jamLokal(s.diperiksa) +
+    ' · ' + beda.length + ' rincian belum cocok' + (gagal ? ' · ada kendala akses' : '');
+  const daftar = (xs, fn, kosong) => xs.length ? '<ul>'+xs.map(x=>'<li>'+fn(x)+'</li>').join('')+'</ul>' : '<p>'+kosong+'</p>';
+  isi.innerHTML = '<p>Waktu pemeriksaan dicatat setidaknya sekali per jam selama proses berjalan. Berita terakhir berubah ' +
+    esc(jamLokal(s.berita)) + '. Ada <b>' + esc(s.antre) + '</b> blok dalam antrean pemeriksaan.</p>' +
+    '<div class="grid-status"><div><h3>Akses penerbit</h3>' +
+    daftar(akses, ([host,x])=>esc(host)+' · '+esc(x.dibaca)+' terbaca, '+esc(x.gagal)+' gagal', 'Belum ada hasil pembacaan artikel.') +
+    daftar(rss, x=>'RSS gagal · '+esc(x), 'Tidak ada kegagalan RSS yang tercatat.') +
+    '</div><div><h3>Cakupan 10 hari terakhir</h3><p>Tanggal berikut belum memiliki sesi untuk ULP yang disebut. Ini bisa berarti tidak ada jadwal atau datanya belum terkumpul.</p>' +
+    daftar(kosong, x=>esc(tgl(x.tanggal))+' · '+esc(x.ulp.join(', ')), 'Semua tanggal memiliki entri untuk setiap ULP.') +
+    '</div></div><h3>Rincian artikel yang belum cocok</h3>' +
+    daftar(beda.slice(0,30), x=>esc([x.tanggal,x.jam,x.ulp,x.kelompok].join(' · '))+
+      ' · <a target="_blank" rel="noopener noreferrer" href="'+esc(amanUrl(x.url))+'">Sumber</a>', 'Tidak ada selisih pada fakta yang berhasil dibaca.') +
+    '<p><a href="#berita">Periksa status tiap berita</a> · <a href="data/sinkron.json">Semua hasil pencocokan</a> · <a href="data/perlu_tinjau.json">Antrean pemeriksaan</a> · <a href="https://github.com/mrap0812/pantau-pln-banjarmasin/actions/workflows/berita.yml">Riwayat publikasi</a></p>';
+}
+
+function terapkan(next) {
+  const j = next.jadwal;
+  if (!Array.isArray(j.jadwal) || !Array.isArray(next.kelompok)) throw Error('Format jadwal');
+  const jadwalBerubah = !aktif || paket.jadwal !== j || paket.kelompok !== next.kelompok;
+  const semua = j.jadwal.filter(e => e.status === 'terverifikasi').map(e => {
+    const a = jam(e.mulai); let b = jam(e.selesai); if (b <= a) b += 24;
+    return {...e, ulp:e.ulp || 'Lambung Mangkurat', a, b, dur:b-a, mal:Math.max(0,Math.min(b,24)-Math.max(a,18))};
+  }).sort((x,y)=>(x.tanggal+x.mulai).localeCompare(y.tanggal+y.mulai));
+  const grup = new Map(next.kelompok.map(g=>[g.kode,g]));
+  for (const e of semua) for (const kode of e.kelompok) {
+    if (!grup.has(kode)) grup.set(kode,{kode,ulp:e.ulp,nama:'Kelompok '+kode,teks:'(belum dipetakan)',jalan:[],jalan_bersama:[]});
+  }
+  paket = next;
+  D.sinkron = next.sinkron;
+  D.berita = next.berita;
+  panel(D.sinkron);
+  if (jadwalBerubah) {
+    D.JALL = semua;
+    D.KALL = [...grup.values()];
+    D.GANGGUAN = j.gangguan || [];
+    $('#diperbarui').textContent = 'Data diperbarui ' + jamLokal(j.diperbarui) + ' · ' + j.unit;
+    if (!aktif) {
+      beranda.mulai();
+      hitung();
+      cari.mulai();
+    } else beranda.opsiULP();
+    hitung();
+    render();
+  }
+  if (!aktif) siapNavigasi();
+  aktif = true;
+  siarkan('sumber');
+}
+
+async function periksa(paksa = false) {
+  if (sibuk || (!paksa && document.hidden)) return;
+  sibuk = true;
+  $('#muat-ulang').disabled = true;
+  try {
+    const keadaan = {salinan:false};
+    const s = await baca('sinkron', null, keadaan).catch(err => {
+      if (aktif && paket.sinkron) throw err;
+      return null;
+    });
+    const berikut = {sinkron:s};
+    await Promise.all(['jadwal','kelompok','berita'].map(async n=>{
+      const hash = s?.hash?.[n];
+      berikut[n] = !paksa && !salinan && hash && paket?.sinkron?.hash[n] === hash
+        ? paket[n] : await baca(n,hash,keadaan).catch(err=>{
+          if (n === 'berita' && !aktif) return null;
+          throw err;
+        });
+    }));
+    if (berikut.berita === null && s) berikut.sinkron = null;
+    if (!aktif || !s || !berikut.sinkron || JSON.stringify(s)!==JSON.stringify(paket.sinkron)) terapkan(berikut);
+    salinan = keadaan.salinan;
+    gagal = !berikut.berita;
+  } catch (err) {
+    gagal = true;
+    console.warn('Pembaruan tertunda',err);
+    if (!aktif) $('#judul-temuan').textContent = 'Jadwal belum dapat dimuat. Silakan coba lagi.';
+  } finally {
+    sibuk = false;
+    kondisi();
+  }
+}
+$('#muat-ulang').onclick = () => periksa(true);
+getJSON('config.json').catch(()=>({})).then(c=>{D.CFG=c; periksa(true);});
+setInterval(()=>{ kondisi(); periksa(); },120000);
+document.addEventListener('visibilitychange',()=>periksa());
+addEventListener('online',()=>periksa(true));
+addEventListener('offline',kondisi);
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));

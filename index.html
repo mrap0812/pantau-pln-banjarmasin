@@ -52,6 +52,11 @@
   <div role="status"><strong id="sumber-data">Memeriksa jadwal…</strong><div id="usia-data"></div></div>
   <button class="ghost" id="muat-ulang" type="button">Perbarui</button>
 </div>
+<details class="band panel-sinkron">
+  <summary id="ringkas-sinkron">Pantauan sumber dan kelengkapan jadwal</summary>
+  <div id="rincian-sinkron"></div>
+</details>
+<p id="cakupan" class="band muted" aria-live="polite"></p>
 <section class="band hero" id="beranda" data-tab="beranda">
   <p class="kicker">Pantauan warga · bukan situs resmi PLN</p>
   <div class="filter">
@@ -214,7 +219,7 @@
 
 <section class="band dark" id="lapor" data-tab="lapor" hidden>
   <h1 class="sub">Template laporan SP4N-LAPOR</h1>
-  <p class="muted">Isi data Anda. Judul, fakta, dan permohonan menyesuaikan wilayah Anda (misalnya wilayah yang sering padam malam vs yang jarang padam), dan tetap memuat fakta bagi pelanggan di wilayah lain. Periksa ulang sebelum mengirim. Data yang Anda ketik hanya tersimpan di perangkat ini (tidak dikirim ke server mana pun) dan bisa dihapus dengan tombol "Hapus data saya".</p>
+  <p class="muted">Isi data Anda. Judul, fakta, dan permohonan menyesuaikan wilayah Anda (misalnya wilayah yang sering padam malam vs yang jarang padam), dan tetap memuat fakta bagi pelanggan di wilayah lain. Periksa ulang sebelum mengirim. Perhitungan mengikuti filter aktif dan dapat berubah saat jadwal diperbarui. Data yang Anda ketik hanya tersimpan di perangkat ini (tidak dikirim ke server mana pun) dan bisa dihapus dengan tombol "Hapus data saya".</p>
   <ol class="langkah"><li>Isi formulir dan pilih wilayah.</li><li>Tekan <b>Salin judul</b> lalu <b>Salin isi</b>, karena formulir lapor.go.id memisahkan keduanya.</li><li>Buka lapor.go.id, masuk/daftar, tempel di kolom masing-masing, lampirkan grafik atau poster dari situs ini.</li><li>Simpan nomor tiket laporan untuk memantau tanggapan.</li></ol>
   <form id="form-lapor" class="form">
     <label class="lebar">Jenis surat
@@ -281,7 +286,7 @@
     <li><b>Arsip bukti</b>: setiap artikel sumber jadwal otomatis disimpan ke Wayback Machine (archive.org), sehingga tetap bisa dibuktikan beserta tanggal pengambilannya walau artikel aslinya diubah atau dihapus. Tautannya ada di bagian Arsip pengumuman dan di <a href="data/arsip.json">arsip.json</a>.</li>
     <li><b>Jam</b> adalah estimasi waktu dalam pengumuman, bukan durasi padam aktual. Pengumuman yang terbit ganda dicatat sekali.</li>
     <li><b>Kelompok wilayah</b> = blok daftar wilayah yang selalu muncul bersama di pengumuman (kemungkinan satu penyulang). Nama kelompok dibuat pengelola situs.</li>
-    <li><b>Perbandingan antar-ULP</b> memakai periode yang sama (data ULP Ahmad Yani yang terkumpul baru mulai 17 Nov 2026). Kode kelompok A-M = ULP Lambung Mangkurat, Y1-Y9 = ULP Ahmad Yani.</li>
+    <li><b>Perbandingan antar-ULP</b> memakai periode yang sama (dimulai saat semua ULP sudah memiliki catatan). Kode kelompok A-M = ULP Lambung Mangkurat, Y1-Y9 = ULP Ahmad Yani.</li>
     <li><b>Peta</b>: batas kelurahan/desa BIG 2026 (Kota Banjarmasin dan kecamatan sekitar di Kab. Banjar); ruas jalan OpenStreetMap yang namanya cocok dengan pengumuman. Pemetaan jalan → kelurahan adalah perkiraan, bukan peta jaringan PLN. Banyak gang/komplek belum ada di OpenStreetMap.</li>
     <li><b>Cakupan</b>: hanya ULP yang pengumumannya sudah dikumpulkan. Wilayah yang dilayani ULP lain tidak tercakup, jadi absen di sini ≠ tidak pernah padam.</li>
     <li><b>Gim</b> bernada satir dan merupakan simulasi berdasarkan jadwal asli, bukan klaim tentang kejadian di rumah tertentu. Bagian lain situs ini disajikan apa adanya.</li>

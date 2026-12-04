@@ -3,7 +3,7 @@ import {D, $, esc, tgl, jm, norm, amanUrl, kecil, nama, unduh, getJSON, SINGKAT,
 
 function poster() {
   const ig = D.CFG.instagram_pln, wa = D.CFG.saluran_wa_pln;
-  $('#sumber-link').innerHTML = 'Disalin dari kanal resmi PLN (UP3 Banjarmasin) dan diverifikasi sebelum tayang.'
+  $('#sumber-link').innerHTML = 'Arsip mengikuti filter. Jadwal dari berita diekstraksi otomatis dan dapat memerlukan koreksi.'
     + (ig ? ` <a href="${esc(amanUrl(ig))}" rel="noopener noreferrer">Instagram PLN</a>` : '') + (wa ? ` · <a href="${esc(amanUrl(wa))}" rel="noopener noreferrer">Saluran WhatsApp PLN</a>` : '');
   const lb = $('#lightbox');
   $('#poster').addEventListener('click', ev => { if (ev.target.id === 'semua-poster') { poster.semua = true; posterRender(); return; } const b = ev.target.closest('[data-img]'); if (!b) return; lb.querySelector('img').src = b.dataset.img; lb.hidden = false; });
@@ -36,6 +36,7 @@ function gangguanRender() {
     <p>Penyebab menurut PLN: ${esc(g.penyebab)}. Wilayah: ${esc(g.wilayah)}.</p><p class="muted">${esc(g.catatan)} Sumber: ${esc(g.sumber)}${g.poster ? ` · <a href="${esc(amanUrl(g.poster))}">tangkapan layar</a>` : ''}</p></article>`).join('');
 }
 
+let batas = innerWidth < 700 ? 10 : 25;
 function berita(br) {
   gangguanRender();
   const info = $('#berita-info'), ol = $('#daftar-berita'), q = $('#qb'), lagi = $('#berita-lagi');
@@ -43,18 +44,20 @@ function berita(br) {
   const rel = iso => { if (!iso) return ''; const m = (Date.now() - new Date(iso)) / 6e4;
     return m < 60 ? `${Math.max(1, Math.round(m))} menit lalu` : m < 1440 ? `${Math.round(m / 60)} jam lalu` : new Date(iso).toLocaleDateString('id-ID', {day: 'numeric', month: 'short', year: 'numeric'}); };
   info.textContent = `${br.berita.length} berita dari Google News, ANTARA, RRI, dan media lokal · diperbarui otomatis ${rel(br.diperbarui)}. Judul dan isi milik media masing-masing.`;
-  let n = innerWidth < 700 ? 10 : 25;
+
   const tampil = () => { const t = norm(q.value), list = br.berita.filter(b => !t || norm(b.judul + ' ' + b.sumber).includes(t));
-    ol.innerHTML = list.slice(0, n).map(b => `<li><time datetime="${esc(b.terbit || '')}">${esc(rel(b.terbit))}</time><div>${/jadwal pemadaman|jadwal padam|pemadaman bergilir/i.test(b.judul) ? '<span class="tag">jadwal</span>' : ''}<a href="${esc(amanUrl(b.url))}" rel="noopener noreferrer" target="_blank">${esc(b.judul)}</a><small>${esc(b.sumber)}</small></div></li>`).join('') || '<li><span></span><span class="muted">Tidak ada yang cocok.</span></li>';
-    lagi.hidden = list.length <= n; };
-  q.addEventListener('input', () => { n = 25; tampil(); }); lagi.addEventListener('click', () => { n += 25; tampil(); }); tampil();
+    ol.innerHTML = list.slice(0, batas).map(b => `<li><time datetime="${esc(b.terbit || '')}">${esc(rel(b.terbit))}</time><div>${/jadwal pemadaman|jadwal padam|pemadaman bergilir/i.test(b.judul) ? '<span class="tag">jadwal</span>' : ''}<a href="${esc(amanUrl(b.url))}" rel="noopener noreferrer" target="_blank">${esc(b.judul)}</a><small>${esc(b.sumber)}</small>${D.sinkron?.artikel?.[b.url] ? '<strong class="status-artikel">'+esc(D.sinkron.artikel[b.url])+'</strong>' : ''}</div></li>`).join('') || '<li><span></span><span class="muted">Tidak ada yang cocok.</span></li>';
+    lagi.hidden = list.length <= batas; };
+  q.oninput = () => { batas = 25; tampil(); }; lagi.onclick = () => { batas += 25; tampil(); }; tampil();
 }
 
 export async function mulai() {
   poster(); posterRender(); pada('render', posterRender);
   getJSON('data/arsip.json').then(a => { ARSIP = a.arsip || {}; posterRender(); }).catch(() => {});
   $('#csv').addEventListener('click', () => unduh('jadwal-pemadaman-up3-banjarmasin.csv',
-    'ulp,tanggal,mulai,selesai,durasi_jam,jam_malam,kelompok,nama_kelompok,alasan\n' + D.JALL.flatMap(e => e.kelompok.map(kd =>
+    'ulp,tanggal,mulai,selesai,durasi_jam,jam_malam,kelompok,nama_kelompok,alasan\n' + D.J.flatMap(e => e.kelompok.map(kd =>
       [`"${e.ulp}"`, e.tanggal, e.mulai, e.selesai, e.dur, e.mal, kd, `"${nama(kd)}"`, `"${e.alasan}"`].join(','))).join('\n'), 'text/csv'));
-  berita(await getJSON('data/berita.json').catch(() => null));
+  berita(D.berita);
+  pada('sumber', () => berita(D.berita));
 }
+

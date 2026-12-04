@@ -13,7 +13,7 @@ DATA = Path(__file__).resolve().parents[1] / 'data'
 WITA = timezone(timedelta(hours=8))
 BULAN = 'januari februari maret april mei juni juli agustus september oktober november desember'.split()
 FILES = ['jadwal', 'kelompok', 'berita']
-LABEL = re.compile(r'jadwal.*(?:padam|listrik|pemeliharaan)|pemadaman.*(?:jadwal|hari ini|besok)', re.I)
+LABEL = re.compile(r'jadwal.*(?:pemadaman|padam|listrik|pemeliharaan)|pemadaman.*(?:jadwal|hari ini|besok)', re.I)
 
 
 def baca(n, default=None):
