@@ -17,7 +17,11 @@
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 3,
+   "dibaca": 2,
+   "gagal": 0
+  },
+  "wartaniaga.com": {
+   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -129,7 +133,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T01:21:13+08:00",
+ "diperiksa": "2026-12-05T01:50:19+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",

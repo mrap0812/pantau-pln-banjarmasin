@@ -46,16 +46,6 @@
   },
   "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
  },
- "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "ef537dfed098520f86350f37c755aa1d79c17db084257fcda2bd10f0f93effd9",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:42:43 GMT"
-  },
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386386/pemadaman-listrik-di-kalsel-teng-digugat-ke-ptun-banjarmasin-putus-perkara-17-desember": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "3152ad8624043f835953f5c1509ee629f11a453fd3737871b0bb1d899d1a584e",
@@ -178,16 +168,6 @@
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "3bf47d7cae4c9e807209b6bb91ec4d8123acc83c41c30e8e4a5202ad52851076",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:06 GMT"
-  },
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1385255/informasi-pemadaman-listrik-di-martapura-dan-banjarbaru-25-november-2026-giliran-siang": {
@@ -734,6 +714,26 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Fri, 04 Dec 2026 17:20:30 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "2125560903bcf330a894dfd7b261051d12ecdcb0191a2e178c8ab8eb3426fbc4",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 17:50:18 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 17:32:28 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
