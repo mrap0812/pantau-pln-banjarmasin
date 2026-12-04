@@ -2,14 +2,14 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 3
+   "gagal": 1
   },
   "kalimantanpost.com": {
-   "dibaca": 2,
+   "dibaca": 1,
    "gagal": 0
   },
   "poroskalimantan.com": {
-   "dibaca": 8,
+   "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
@@ -17,12 +17,12 @@
    "gagal": 0
   }
  },
- "antre": 21,
+ "antre": 41,
  "artikel": {
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWQwdDI2UTY4ekV5d3dxbWQ3X0NpdFFmVFZwVjg3c0c1Y3BHRjk1c1huZmdaX1lRZTNHZjJubi1Wdjd2S0E0V0hhSnhUN2lSOFdNOW5fSGtqNVJjaXZzQmR1djczSXNyM004VlV3VnFnWXpYaHcyWUk3dlYtd0FiTU5CUHVIb29NQWRESE5wdzRTT2RsemZVejdob0x6VHpad1lob0hOVFJjMnBtNmdfWGVra3Q4Z3lHSU1rNWRDS3lQT3hBU3J3MlRJemtLWkk4MWtv": "Tanggal ada, rincian belum dicocokkan",
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazFjUWJyNURmMnJ2M2dwRXhlMGVTdWp5SS1RV2VuN1dXa3RYVFI5ejZkdEhBdnNyMEV4MnFZdExBbl9ESy0xOTYtWUhtSGhZNjNNQ1p6cjY0dDduU1VLSEFENXhsLTdxdkt1M0I3dHpKaU9WN3NLU2VWWDRHdzdNS0Z3dHcyU1d5N2pGd29wQ0ZLRnFYaVBkQkhQa0xzTmxCeWlUcVBiS0xTOHotVW5Ka1RUNVlTTE44ZmhyV3g4eEVLWUY4TWROUi1OSmJnNUZnajNR": "Tanggal belum ada di jadwal",
+  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazFjUWJyNURmMnJ2M2dwRXhlMGVTdWp5SS1RV2VuN1dXa3RYVFI5ejZkdEhBdnNyMEV4MnFZdExBbl9ESy0xOTYtWUhtSGhZNjNNQ1p6cjY0dDduU1VLSEFENXhsLTdxdkt1M0I3dHpKaU9WN3NLU2VWWDRHdzdNS0Z3dHcyU1d5N2pGd29wQ0ZLRnFYaVBkQkhQa0xzTmxCeWlUcVBiS0xTOHotVW5Ka1RUNVlTTE44ZmhyV3g4eEVLWUY4TWROUi1OSmJnNUZnajNR": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdTFmQ21tNHU2UDlNNFpFNWplX25aNWZBeVl6VVpjaXdOd2F1dWU2aGZ1MHR0V1Y4ZVJUcVVhSTBUYlM0eFNoSkIyTTJZRE43UFZLYzl5U3VVM3JJcFNYdnRjUHhRLXpjM2VJZy1VQUtYMHNDWmEzZTYySDVqYUZPazRYcWpvLTdiVmF4NWotYTZsbDlFTW5ueFNnWGRVRmlrV2FvTVhOX2RJYzNrQkpzMWpXWFZCb1c5TUNNVDE1b05TSkVhU1NvSW16LTU5bTJqZmctOE96Yw": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNDRKUmpjSGlCVGVjM1NIbGRCMjZGYzRCeWxJWUwzVGVMX3FFQm91azEtV2ViODNPbWJSYUMxVzhKaUdsM1J6b1liQkRUS2JfM0JBdzhPdWc4TFR6a0xMN2xLVGg2Yy1FbzZaVC1yS3B4SU44ODdSaHMxLTY2NG9yeWd2UEYxbWQzb0VVSkRZX3FJamJTaXJCTDFzU1QzQUI5NWI1SnFCbG5VVThfZ3VsYXlPUHg1MjVqdF93OVRjcWZaM3cwUTkxa3EtZmJsNFVyRXJiNG9GY24": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw": "Tanggal ada, rincian belum dicocokkan",
@@ -108,7 +108,6 @@
   {
    "tanggal": "2026-12-01",
    "ulp": [
-    "Ahmad Yani",
     "Lambung Mangkurat"
    ]
   },
@@ -126,16 +125,39 @@
    ]
   }
  ],
- "diperiksa": "2026-12-04T22:34:04+08:00",
+ "diperiksa": "2026-12-04T22:38:57+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
   "berita": "702f346b0025c59e61f11309ea0e3583b8750de3e8d4456d7caab2c4a2b0ad13",
-  "jadwal": "3f55c99a95aa6f0acae41afd5edeb7bf2ecd074ad8675ea17f16bbc64791328e",
+  "jadwal": "ac5a71ae040f8f234454c9a4169cac0caad37c2d1554bad2979ded38187dc7ae",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
- "jadwal": "2026-12-04T22:33:57+08:00",
+ "jadwal": "2026-12-04T22:38:46+08:00",
+ "sebagian": [
+  {
+   "jam": "20:00–23:00",
+   "kelompok": "Y3",
+   "rincian": "Sebagian Y3 (3/13 nama). Periksa cakupan: basirih, mantuil, tembus mantuil",
+   "tanggal": "2026-12-04",
+   "url": "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam/"
+  },
+  {
+   "jam": "16:00–19:30",
+   "kelompok": "Y3",
+   "rincian": "Sebagian Y3 (3/13 nama). Periksa cakupan: basirih, mantuil, tembus mantuil",
+   "tanggal": "2026-12-01",
+   "url": "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember"
+  },
+  {
+   "jam": "21:00–23:30",
+   "kelompok": "Y8",
+   "rincian": "Sebagian Y8 (8/14 nama). Periksa cakupan: antasari, bumi mas, kampung limau, kelayan a, prona, rahayu, sasana santi, sungai lulut",
+   "tanggal": "2026-12-01",
+   "url": "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember"
+  }
+ ],
  "selisih": []
 }

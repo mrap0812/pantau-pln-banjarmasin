@@ -26,94 +26,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1386135/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-2-desember-2026-perhatikan-durasi-waktu": "2026-12-02T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": "2026-12-03T10:59+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": "2026-12-03T14:42+08:00",
- "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "76f4210fa4ce96fc2689506cb871eb6ff461e30f1bc3527919183d8e6b7a68f5",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-04",
-    "17:00",
-    "20:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-04",
-    "20:00",
-    "23:00",
-    "Y6"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://wartabanjar.com/2026/11/30/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjarbaru-dan-batola-termasuk-uniska": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "a1b57c52b473dd573c45128544a941c4dec08a3a1eafccaee793a37a88d1d5b1",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-11-30",
-    "10:00",
-    "13:30",
-    "Y1"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-11-30",
-    "10:00",
-    "13:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-11-30",
-    "10:00",
-    "13:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-11-30",
-    "13:00",
-    "16:30",
-    "Y3"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "0823cec6a05f32c0b0e99dc50db45bce193faf29672cbe481d3042bb365f5b2e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:34:03 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "49e287f9c74f2a2e9039baeb50362e8c0dcb7a07eea2771be1a8f588e5719a57",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:05 GMT"
-  },
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
- "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "013c5a7a3b49ec08a06ba9724a466abf620d9c58d28174249e3d0a822c17f2a5",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
- },
  "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "a35f5493f5fbbacc1bc7cc1b94c856ae097cf40b811cab3258084afc398e8710",
@@ -193,5 +105,115 @@
    "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
   },
   "versi": "64ee7c11792a0fe1aac09298f0f249f083d9010d9f8f81380960425038ecfc21"
+ },
+ "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "dd9e18e894a5b272891456aa8991c77cd9b10bb9b57c12cd223c6fb16312b52b",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-01",
+    "16:00",
+    "19:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-01",
+    "16:00",
+    "19:30",
+    "Y6"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-01",
+    "21:00",
+    "23:30",
+    "Y4"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
+ },
+ "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "df4c1d2bd6abcd0e330f868d699dc93f13117a73faed66f0954b228c4d2929e8",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-04",
+    "17:00",
+    "20:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-04",
+    "20:00",
+    "23:00",
+    "Y6"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
+ },
+ "https://wartabanjar.com/2026/11/30/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjarbaru-dan-batola-termasuk-uniska": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "84a0dad0ade844a2531597d26c0d78d26cf754e4961387e2047aff9408977017",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-11-30",
+    "10:00",
+    "13:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-11-30",
+    "10:00",
+    "13:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-11-30",
+    "10:00",
+    "13:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-11-30",
+    "13:00",
+    "16:30",
+    "Y3"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
+ },
+ "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "530a7cf1dc44b9282be1f8138b2cec2a89c1a3b139654ff03e7cc8b29433bbfc",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:38:56 GMT"
+  },
+  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
+ },
+ "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "3bf47d7cae4c9e807209b6bb91ec4d8123acc83c41c30e8e4a5202ad52851076",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:05 GMT"
+  },
+  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  }
 }
