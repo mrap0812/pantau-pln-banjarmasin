@@ -312,10 +312,7 @@
   "sha": "e9cf075ebbe5ad6ee398c9b6ded345967002a443fa1d1f3e49a01448a3b8a500",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"1756e-661d00a5c4675\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:35 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/gugatan-pemadaman-pln-final-48-halaman-masyarakat-tuntut-kompensasi-otomatis-dan-ganti-kerugian/": {
@@ -361,9 +358,7 @@
   "sha": "8dfef8b20ca747131b95020ab4261b276c3af5541711eaef6d76f34ecd503c7f",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/dprd-kapuas-minta-pln-beri-kompensasi-pelanggan-terdampak-pemadaman/": {
@@ -371,9 +366,7 @@
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:33:08 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
@@ -382,8 +375,8 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-None-Match": "\"17254-661d00ab259b6\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:40 GMT"
+   "If-None-Match": "\"17254-661d661572430\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 22:27:24 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
