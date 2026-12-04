@@ -703,9 +703,7 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 17:32:28 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
@@ -713,9 +711,7 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 17:06:04 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
@@ -734,14 +730,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "c5770fe65883613537412fe7463646a05b9e9820106e4fb8a0d73df94fb39a65",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "222ac34a357813cda5608081a27af3781343b64e0de6f7a3afa09cd9617d2a4c",
@@ -753,6 +741,14 @@
  "https://poroskalimantan.com/dprd-kapuas-soroti-pemadaman-listrik-bergilir-pln-diminta-terbuka-kepada-masyarakat/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "6e3dfa0c78f87959ebe9d46a536ee5d2a6240305a0eaacf98fa7144d0fefe98c",
   "fakta": [],
   "tahan": false,
   "http": {},
