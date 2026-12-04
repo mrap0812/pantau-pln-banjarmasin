@@ -1,6 +1,6 @@
 /* Service worker: situs tetap bisa dibuka saat sinyal/listrik padam.
    Data (JSON) diambil dari jaringan dulu, jatuh ke cache bila offline. */
-const VERSI = 'pantau-pln-v31';
+const VERSI = 'pantau-pln-v32';
 // Yang dibutuhkan beranda dan cek wilayah saat offline. Peta, berita, dan gim ikut tersimpan setelah pernah dibuka.
 const JS = ['main', 'inti', 'navigasi', 'beranda', 'cari', 'warga', 'peta', 'statistik', 'lapor', 'lainnya', 'gim-modul', 'gerak'].map(n => `assets/js/${n}.js`);
 const INTI = ['./', 'index.html', 'assets/style.css', 'assets/gim.js', 'assets/ikon.svg', 'assets/vendor/font/archivo.css', 'assets/vendor/font/archivo-latin.woff2', 'config.json', 'data/jadwal.json', 'data/kelompok.json', ...JS];
@@ -35,7 +35,7 @@ async function ambil(request) {
   } catch {
     const hit = await tersimpan();
     if (!hit) return r && !r.ok ? r : Response.error();
-    if (!utama) return hit;
+    if (!utama && !url.pathname.endsWith('/sinkron.json') && !url.pathname.endsWith('/berita.json')) return hit;
     return new Response(hit.body, {headers: {'Content-Type':'application/json','X-Pantau-Salinan':'1'}});
   }
   if (cache && r.status === 200) await cache.put(key, r.clone()).catch(() => {});

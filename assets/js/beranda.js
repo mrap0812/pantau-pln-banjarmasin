@@ -2,10 +2,14 @@
 import {D, $, esc, fmt, tgl, jm, store, unduh, nama, namaKalimat, tagULP, urut, sekarang, ULPS, awalBersama, hitung, render, pada} from './inti.js';
 import {hitungNaik, waktuWita, sisa, kurangiGerak} from './gerak.js';
 
-export function filterUI() {
+export function opsiULP() {
   const u = $('#f-ulp'), p = $('#f-periode');
   u.innerHTML = `<option value="semua">Semua ULP</option>` + ULPS().map(x => `<option value="${esc(x)}">ULP ${esc(x)}</option>`).join('');
   u.value = ULPS().includes(D.F.ulp) ? D.F.ulp : 'semua'; D.F.ulp = u.value; p.value = D.F.periode;
+}
+export function filterUI() {
+  opsiULP();
+  const u = $('#f-ulp'), p = $('#f-periode');
   const ubah = () => { D.F.ulp = u.value; D.F.periode = p.value; store.set('ulp', D.F.ulp); store.set('periode', D.F.periode); hitung(); render(); };
   u.addEventListener('change', ubah); p.addEventListener('change', ubah);
 }
@@ -43,7 +47,7 @@ function statusHariIni() {
     : n.jam < e.a ? `<em class="nanti">akan datang</em><span class="hitung">mulai dalam <b data-sampai="${A(e)}">${sisa(A(e) - now)}</b></span>` : '<em class="lewat">selesai</em>';
   const slot = e => `<div class="slot" id="slot-${esc(e.id)}"><time>${esc(jm(e.mulai))}-${esc(jm(e.selesai))}</time><span>${st(e)}${e.jenis === 'darurat' ? '<em class="live">darurat</em>' : ''}${e.kelompok.map(kd => `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}`).join(' · ')}</span></div>`;
   const bsk = new Date(n.iso + 'T00:00:00'); bsk.setDate(bsk.getDate() + 1); const isoB = bsk.toLocaleDateString('sv-SE');
-  const besok = label === 'Jadwal hari ini' ? D.JALL.filter(e => e.tanggal === isoB && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)) : [];
+  const besok = label === 'Jadwal hari ini' ? D.J.filter(e => e.tanggal === isoB && (D.F.ulp === 'semua' || e.ulp === D.F.ulp)) : [];
   // slot yang sudah selesai hari ini dilipat, agar yang sedang dan akan padam langsung terlihat
   const isHariIni = label === 'Jadwal hari ini', lewat = isHariIni ? hariIni.filter(e => n.jam >= e.b) : [], aktif = isHariIni ? hariIni.filter(e => n.jam < e.b) : hariIni;
   const lanjutan = sambungan.length ? '<p>Lanjutan dari kemarin · WITA</p>' + sambungan.map(slot).join('') : '';
@@ -66,9 +70,10 @@ function garisWaktu(evs, isoHariIni) {
 }
 export function wilayahSaya() {
   const el = $('#wilayah-saya'), kd = store.get('kel'), g = D.KALL.find(x => x.kode === kd);
+  if (g && !D.K.includes(g)) { el.textContent = 'Wilayah tersimpan berada di luar filter ULP.'; return; }
   if (!g) { el.classList.add('kosong'); el.innerHTML = `<p>Cari wilayah Anda lalu tekan <b>Jadikan wilayah saya</b>, agar status padamnya selalu tampil di sini.</p>`; return; }
   el.classList.remove('kosong');
-  const n = sekarang(), evs = D.JALL.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => waktuWita(e.tanggal, e.a) <= Date.now() && Date.now() < waktuWita(e.tanggal, e.b));
+  const n = sekarang(), evs = D.J.filter(e => e.kelompok.includes(kd)), aktif = evs.find(e => waktuWita(e.tanggal, e.a) <= Date.now() && Date.now() < waktuWita(e.tanggal, e.b));
   const next = evs.find(e => e.tanggal > n.iso || (e.tanggal === n.iso && e.a > n.jam)), last = evs.filter(e => waktuWita(e.tanggal, e.b) <= Date.now()).pop();
   const now = Date.now(), A = waktuWita(next?.tanggal || n.iso, next?.a || 0), B = aktif ? waktuWita(aktif.tanggal, aktif.b) : 0;
   const status = aktif ? `<b class="live">Terjadwal padam</b> sampai ${esc(jm(aktif.selesai))}<span class="hitung besar" data-awal="${waktuWita(aktif.tanggal, aktif.a)}">perkiraan selesai dalam <b data-sampai="${B}">${sisa(B - now)}</b><span class="prog" aria-hidden="true"><i></i></span></span>`
@@ -77,11 +82,11 @@ export function wilayahSaya() {
     <p>${status}${last ? `<br><span class="muted">Terakhir: ${esc(tgl(last.tanggal))}, ${esc(jm(last.mulai))}-${esc(jm(last.selesai))} · total ${evs.length} kali tercatat</span>` : ''}</p>
     <div class="aksi"><button type="button" id="ingatkan" class="ghost">Ingatkan saya</button><button type="button" id="ics" class="ghost">Tambah ke kalender</button><a class="btn ghost" href="#cek">Ganti wilayah</a></div><p class="muted" id="ingat-info" role="status"></p>`;
   $('#ics').onclick = () => {
-    const nanti = evs.filter(e => e.tanggal >= n.iso);
+    const nanti = evs.filter(e => waktuWita(e.tanggal,e.b) > Date.now());
     if (!nanti.length) { $('#ingat-info').textContent = 'Belum ada jadwal mendatang untuk wilayah ini.'; return; }
-    const t = (d, h) => d.replace(/-/g, '') + 'T' + h.replace(':', '') + '00';
-    const isi = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Pantau PLN Banjarmasin//ID', ...nanti.flatMap(e => ['BEGIN:VEVENT', `UID:${e.id}@pantau-pln`, `DTSTART;TZID=Asia/Makassar:${t(e.tanggal, e.mulai)}`,
-      `DTEND;TZID=Asia/Makassar:${t(e.tanggal, e.selesai === '24:00' ? '23:59' : e.selesai)}`, `SUMMARY:Padam listrik (${kd})`, `DESCRIPTION:${(g.teks || '').replace(/[,;\n\\]/g, ' ')}`,
+    const t = (d,h) => new Date(waktuWita(d,h)+8*36e5).toISOString().slice(0,19).replace(/[-:]/g,'');
+    const isi = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Pantau PLN Banjarmasin//ID', ...nanti.flatMap(e => ['BEGIN:VEVENT', `UID:${e.id}@pantau-pln`, `DTSTART;TZID=Asia/Makassar:${t(e.tanggal, e.a)}`,
+      `DTEND;TZID=Asia/Makassar:${t(e.tanggal, e.b)}`, `SUMMARY:Padam listrik (${kd})`, `DESCRIPTION:${(g.teks || '').replace(/[,;\n\\]/g, ' ')}`,
       'BEGIN:VALARM', 'TRIGGER:-PT30M', 'ACTION:DISPLAY', 'DESCRIPTION:Listrik padam 30 menit lagi', 'END:VALARM', 'END:VEVENT']), 'END:VCALENDAR'].join('\r\n');
     unduh(`padam-${kd}.ics`, isi, 'text/calendar');
     $('#ingat-info').textContent = `${nanti.length} jadwal diunduh. Buka berkasnya untuk menambah ke kalender HP/laptop (pengingat 30 menit sebelumnya).`;
@@ -103,10 +108,9 @@ setInterval(() => {
 }, 60000);
 
 export function catatanPeriode() {
-  $('#f-periode').disabled = D.F.ulp !== 'semua';
   if (!D.J.length) { $('#catatan-periode').textContent = ''; return; }
-  $('#catatan-periode').textContent = D.F.ulp === 'semua' && D.F.periode === 'bersama'
-    ? `Dibandingkan pada periode yang sama untuk semua ULP: ${tgl(awalBersama())} s.d. ${tgl(D.J[D.J.length - 1].tanggal)}. Data ULP Lambung Mangkurat sebelum tanggal itu tidak dihitung agar perbandingan adil.`
+  $('#catatan-periode').textContent = D.F.periode === 'bersama'
+    ? `Dibandingkan pada periode yang sama untuk semua ULP: ${tgl(awalBersama())} s.d. ${tgl(D.J[D.J.length - 1].tanggal)}. Pilih Seluruh data untuk menyertakan catatan yang lebih lama.`
     : `Periode data: ${tgl(D.J[0].tanggal)} s.d. ${tgl(D.J[D.J.length - 1].tanggal)}.`;
 }
 export function mulai() {
@@ -122,3 +126,4 @@ export function mulai() {
   pada('render', () => { catatanPeriode(); hero(); });
   pada('kel', wilayahSaya);
 }
+

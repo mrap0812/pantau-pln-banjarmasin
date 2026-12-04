@@ -1,8 +1,9 @@
 """Ekstraksi multisumber. Gunakan --kering untuk simulasi tanpa menulis data."""
 import hashlib
+import rekonsiliasi
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit
 from sumber_berita import LOKAL, TOPIK, unduh, halaman, kanon, lengkap, penerbit
 from gabung_jadwal import gabung, tinjau
 import html
@@ -149,12 +150,13 @@ def wilayah_tanpa_label(teks, kelompok, url):
         return [], []
     waktu = re.compile(r'\bpukul\s+(\d{1,2})[.:](\d\d)\s*(?:WITA)?\s*(?:sampai|hingga|s\.?d\.?|[-–—])\s*(\d{1,2})[.:](\d\d)', re.I)
     sesi = list(waktu.finditer(teks))
-    hasil = []
+    hasil, cek = [], []
     kamus = {k['kode']: set(butir(k['teks'])) for k in kelompok}
     for i, m in enumerate(sesi):
         akhir = sesi[i+1].start() if i+1 < len(sesi) else len(teks)
         blok = re.split(r'Baca juga|Berita terkait|Rekomendasi untuk Anda|Artikel terkait', teks[m.end():akhir], flags=re.I)[0]
         isi = ' ' + norm(blok) + ' '
+        awal = len(hasil)
         for k in kelompok:
             kata = kamus[k['kode']]
             cocok = {x for x in kata if ' '+x+' ' in isi}
@@ -167,7 +169,11 @@ def wilayah_tanpa_label(teks, kelompok, url):
                      mulai=f'{int(m[1]):02d}:{m[2]}', selesai=f'{int(m[3]):02d}:{m[4]}',
                      kelompok=[k['kode']], sumber_url=url)
             hasil.append(e)
-    return hasil, []
+        if len(hasil) == awal:
+            cek.append(tinjau(dict(tanggal=next(iter(tanggal)), mulai=f'{int(m[1]):02d}:{m[2]}',
+                                   selesai=f'{int(m[3]):02d}:{m[4]}', sumber_url=url),
+                              'Kelompok belum cocok atau di luar cakupan. ' + blok.strip()[:180]))
+    return hasil, cek
 
 
 def indeks(url):
@@ -192,17 +198,45 @@ def temukan():
         return [kanon(sys.argv[-1])]
     berita = DATA / 'berita.json'
     items = json.loads(berita.read_text(encoding='utf-8'))['berita'] if berita.exists() else []
+    tambahan = DATA / 'sumber_tambahan.json'
+    manual = json.loads(tambahan.read_text(encoding='utf8')) if tambahan.exists() else []
     feeds = [kanon(b['url']) for b in items if penerbit(b['url']) and TOPIK.search(b['judul'])]
     with ThreadPoolExecutor(max_workers=3) as pool:
         lokal = [f'https://{h}/{q}' for h in LOKAL for q in ('', '?s=pemadaman+listrik')]
         daftar = list(pool.map(indeks, INDEKS + lokal))
     # Bergiliran antarindeks agar satu media tidak memenuhi seluruh kuota.
-    return list(dict.fromkeys(u for baris in zip_longest(feeds, *daftar) for u in baris if u))
+    kandidat = [kanon(u) for u in manual if penerbit(u)]
+    kandidat.extend(u for baris in zip_longest(feeds, *daftar) for u in baris if u)
+    return list(dict.fromkeys(kandidat))
+
+
+def isi_artikel(h):
+    bagian = re.search(r'<article\b[^>]*>(.*?)</article>', h, re.I | re.S)
+    return bagian.group(1) if bagian else h
 
 
 def artikel(url, syarat):
     try:
-        return unduh(lengkap(url), {**UA, **syarat})
+        h, headers = unduh(lengkap(url), {**UA, **syarat})
+        if h == '' and lengkap(url) != url:
+            h, headers = unduh(url, UA)
+        if not h or url.startswith(_T + '/'):
+            return h, headers
+        # Ikuti hanya halaman bernomor yang tertaut pada artikel yang sama.
+        dasar = url.split('?')[0].rstrip('/') + '/'
+        bagian = [isi_artikel(h)]
+        for nomor in range(2, 9):
+            links = {urljoin(dasar, html.unescape(x)).split('#')[0].rstrip('/')
+                     for x in re.findall(r"""href\s*=\s*["']([^"']+)""", h, re.I)}
+            lanjut = next((u for u in [dasar+str(nomor), dasar+'?page='+str(nomor)]
+                           if u in links), None)
+            if not lanjut:
+                break
+            h = halaman(lanjut + ('/' if '?' not in lanjut else ''), UA)
+            if not h:
+                raise ValueError('Halaman lanjutan kosong')
+            bagian.append(isi_artikel(h))
+        return '<article>' + '<br>'.join(bagian) + '</article>', headers if len(bagian)==1 else {}
     except Exception as exc:
         print('Artikel gagal:', url, type(exc).__name__)
         return None
@@ -249,12 +283,14 @@ def main():
     if '--wajib-sumber' in sys.argv:
         ulang = [u for u in urls if u in diproses][:6]
     target = urls[:25] if KERING or sys.argv[-1].startswith('http') else (baru[:13] + ulang + baru[13:])[:25]
+    akses = {}
     awal_sesi = len(jadwal['jadwal'])
     def jumlah_bukti():
         return sum(len(e.get('bukti_berita', {})) for e in jadwal['jadwal'])
     awal_bukti = jumlah_bukti()
     berubah, semua_tinjau, sukses = False, [], 0
-    versi = hashlib.sha256(Path(__file__).read_bytes() + json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
+    aturan = b''.join((AKAR/'alat'/n).read_bytes() for n in ('jadwal_dari_berita.py','gabung_jadwal.py','sumber_berita.py'))
+    versi = hashlib.sha256(aturan + json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
     with ThreadPoolExecutor(max_workers=3) as pool:
         def syarat(url):
             cat = diproses.get(url)
@@ -264,9 +300,13 @@ def main():
                     if k in ('If-None-Match', 'If-Modified-Since')}
 
         for url, hasil in zip(target, pool.map(artikel, target, map(syarat, target))):
+            host = url.split('/')[2]
+            catatan = akses.setdefault(host, {'dibaca':0, 'gagal':0})
             if hasil is None:
+                catatan['gagal'] += 1
                 continue
             teks, http = hasil
+            catatan['gagal' if teks == '' else 'dibaca'] += 1
             if teks is None:
                 sukses += 1
                 print('Tidak berubah (304):', url.split('/')[2])
@@ -288,11 +328,13 @@ def main():
             entri, tinjauan = urai(teks, kelompok, url)
             naratif = False
             if not url.startswith(_T + '/') and not re.search(r'(?i)\btanggal\s*:', teks):
-                alternatif, _ = wilayah_tanpa_label(teks, kelompok, url)
+                alternatif, cek = wilayah_tanpa_label(teks, kelompok, url)
+                tinjauan.extend(cek)
                 if alternatif:
                     entri = alternatif
                     naratif = True
-            print('Hasil', url.split('/')[2], 'kandidat kelompok/sesi', len(fakta(entri)))
+            print('Hasil', url, fakta(entri))
+
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)
             hilang = {tuple(x) for x in cat.get('fakta', [])} - set(kini)
@@ -330,6 +372,8 @@ def main():
     if KERING:
         print(semua_tinjau)
         return
+    if DATA == rekonsiliasi.DATA:
+        (DATA.parent / 'akses-siklus.json').write_text(json.dumps(akses), encoding='utf8')
     if berubah:
         jadwal["jadwal"].sort(key=lambda e: (e["tanggal"], e["mulai"], e.get("ulp", "")))
         jadwal["diperbarui"] = sekarang.isoformat(timespec="seconds")

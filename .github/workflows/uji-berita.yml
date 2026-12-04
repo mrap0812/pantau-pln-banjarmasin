@@ -3,7 +3,10 @@ on:
   pull_request:
     paths:
       - 'alat/*.py'
-      - 'tests/test_*.py'
+      - 'tests/**'
+      - 'assets/js/**'
+      - 'index.html'
+      - 'sw.js'
       - '.github/workflows/*berita.yml'
   workflow_dispatch:
 permissions:
@@ -23,3 +26,8 @@ jobs:
       - run: python alat/ambil_berita.py
       - run: python alat/jadwal_dari_berita.py --wajib-sumber
       - run: python alat/validasi.py
+      - run: python alat/rekonsiliasi.py --siklus
+      - run: bash tests/uji-publikasi.sh
+      - run: node --test tests/*.mjs
+      - run: python -m pip install playwright==1.55.0
+      - run: python tests/antarmuka.py

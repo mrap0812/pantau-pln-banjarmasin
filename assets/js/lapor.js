@@ -4,7 +4,7 @@ import {D, $, fmt, esc, tgl, HARI, store, unduh, nama, ulpDari, sekarang, ULPS, 
 function tulisLaporan() {
   const v = id => ($(id)?.value || '').trim(), kd = v('#f-kel'); if (!kd) return;
   const ulp = ulpDari(kd), U = statULP(ulp), s = U.S[kd]; if (!s || !s.n) return;
-  store.set('kel', kd); ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain', '#f-tipe', '#f-tiket', '#f-tgl-awal'].forEach(id => store.set(id, v(id)));
+  ['#f-nama', '#f-id', '#f-alamat', '#f-kontak', '#f-jenis', '#f-dampak-lain', '#f-tipe', '#f-tiket', '#f-tgl-awal'].forEach(id => store.set(id, v(id)));
   const dampak = [...document.querySelectorAll('[name="dampak"]:checked')].map(x => x.value); store.set('dampak', dampak.join('|'));
   const g = D.KALL.find(x => x.kode === kd), ks = U.ks, n = ks.length;
   const urutTot = ks.slice().sort((a, b) => U.S[b].tot - U.S[a].tot), urutMal = ks.slice().sort((a, b) => U.S[b].mal - U.S[a].mal);
@@ -24,8 +24,8 @@ function tulisLaporan() {
     ? `Wilayah Saya Padam ${s.n} Kali${pct === 100 ? ' dan Semuanya di Malam Hari' : `, ${pct}% di Malam Hari`}, Sementara ${pendek(ringan).replace(' / ', ' dan ')} Hanya ${fmt(U.S[ringan].tot)} Jam. Giliran Pemadaman PLN ULP ${ulp} Timpang dan Pengaduan Diabaikan`
     : `Pemadaman Bergilir PLN ULP ${ulp} Timpang, Terpusat pada Jam Malam, dan Pengaduan Pelanggan Tak Ditanggapi`;
   const P = [];  // paragraf isi
-  P.push(`Saya merekap seluruh pengumuman resmi PLN ULP ${ulp} di saluran WhatsApp-nya, dilengkapi pemberitaan media lokal yang menyalin pengumuman tersebut, untuk periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026. Berikut hasil rekapitulasinya.`);
-  P.push(`Wilayah saya mengalami pemadaman ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00-24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00-24.00` : 'tidak satu pun pada pukul 18.00-24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}-${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
+  P.push(`Saya menggunakan jadwal ULP ${ulp} yang terkumpul dari pengumuman PLN dan pemberitaan media untuk periode ${tl(U.awal)} ${U.awal.slice(0,4)} sampai ${tl(U.akhir)} ${U.akhir.slice(0,4)}. Durasi berikut merupakan estimasi berdasarkan jadwal yang tersedia.`);
+  P.push(`Wilayah saya tercatat dalam jadwal pemadaman sebanyak ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'dan semuanya pada pukul 18.00-24.00' : s.mal ? `${fmt(s.mal)} jam di antaranya (${pct}%) pada pukul 18.00-24.00` : 'tidak satu pun pada pukul 18.00-24.00'}. Wilayah ini mencakup ${g.teks}. ${s.n > 1 ? 'Rinciannya adalah' : 'Pemadaman itu terjadi pada'} ${daftar(s.ev.map(e => `${tl(e.tanggal)} pukul ${jm(e.mulai)}-${jm(e.selesai)}${e.jenis === 'darurat' ? ' (padam darurat)' : ''}`))}.`);
   const tambahan = [];
   if (terlama && s.n > 1) tambahan.push(`pemadaman terlama selama ${fmt(terlama.dur)} jam (${tl(terlama.tanggal)})`);
   if (beruntun.length) tambahan.push(`pemadaman lebih dari sekali dalam sehari pada ${beruntun.join(', ')}`);
@@ -38,10 +38,11 @@ function tulisLaporan() {
   P.push(`Rekap ini mencakup ${U.JU.length} jadwal untuk ${n} kelompok wilayah. Pembagian gilirannya tidak merata, dan kriterianya tidak pernah diumumkan. ${tanpaMalam.length ? `Ada ${tanpaMalam.length} kelompok yang tidak pernah dipadamkan setelah pukul 18.00, yaitu ${tanpaMalam.map(nw).join(', serta ')}.` : 'Hampir semua kelompok pernah dipadamkan malam hari, tetapi beban jam malamnya sangat berbeda antarwilayah.'}`);
   P.push(`PLN meminta warga berhemat pukul 18.00-21.00, tetapi permukiman${s.mal ? ' seperti wilayah saya' : ''} justru dipadamkan pada jam-jam itu. Jam tersebut adalah waktu istirahat, ibadah, bersih-bersih, dan berkumpul dengan keluarga sepulang kerja, yaitu saat listrik paling dibutuhkan. Pengumuman PLN juga menyebut pemeliharaan pembangkit sebagai salah satu alasan pemadaman, padahal pemeliharaan adalah kegiatan terencana, tetapi tetap dijadwalkan di tengah defisit daya.`);
   // ketimpangan antar-ULP pada periode yang sama
-  const dari = awalBersama(), GX = ULPS().map(u => { const X = statULP(u), T = {}; X.JU.filter(e => e.tanggal >= dari && e.jenis !== 'darurat').forEach(e => e.kelompok.forEach(k => T[k] = (T[k] || 0) + e.dur));
+  const unitAktif = [...new Set(D.J.map(e=>e.ulp))];
+  const dari = awalBersama(), GX = unitAktif.map(u => { const X = statULP(u), T = {}; X.JU.filter(e => e.tanggal >= dari && e.jenis !== 'darurat').forEach(e => e.kelompok.forEach(k => T[k] = (T[k] || 0) + e.dur));
     const ks2 = X.ks.filter(k => k in T || X.S[k]); return {u, gi: gini(ks2.map(k => T[k] || 0)), X}; }).sort((a, b) => b.gi - a.gi);
-  if (GX.length > 1) P.push(`Ketimpangan pembagian jam padam juga terukur dengan indeks Gini (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah). Nilainya ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}, dihitung pada periode yang sama (${tl(dari)} sampai ${tl(D.JALL[D.JALL.length - 1].tanggal)}). Padahal semuanya berada di bawah UP3 Banjarmasin dan menghadapi defisit pasokan yang sama.`);
-  ULPS().filter(u => u !== ulp).forEach(u => { const X = statULP(u), top = X.ks.slice().sort((a, b) => X.S[b].tot - X.S[a].tot).slice(0, 2);
+  if (GX.length > 1) P.push(`Ketimpangan pembagian jam padam juga terukur dengan indeks Gini (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah). Nilainya ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}, dihitung pada periode yang sama (${tl(dari)} sampai ${tl(D.J[D.J.length - 1].tanggal)}). Padahal semuanya berada di bawah UP3 Banjarmasin dan menghadapi defisit pasokan yang sama.`);
+  unitAktif.filter(u => u !== ulp).forEach(u => { const X = statULP(u), top = X.ks.slice().sort((a, b) => X.S[b].tot - X.S[a].tot).slice(0, 2);
     if (top.length) P.push(`Pelanggan di ULP ${u} juga terdampak, dengan ${X.JU.length} jadwal padam sejak ${tl(X.awal)}. Wilayah terberatnya adalah ${top.map(k => `${daftar(nama(k).split(' / '))} (${X.S[k].n} kali, ${fmt(X.S[k].tot)} jam)`).join(', serta ')}.`); });
   if (D.GANGGUAN.length) P.push(`Di luar jadwal, PLN juga mengumumkan ${D.GANGGUAN.length} gangguan tidak terencana tanpa estimasi waktu (${D.GANGGUAN.map(x => `${tl(x.tanggal)} di ULP ${x.ulp} karena ${x.penyebab.replace(/;/g, ',')}`).join(', ')}).`);
   const DP = dampak.concat(v('#f-dampak-lain') ? [v('#f-dampak-lain')] : []);
@@ -67,7 +68,7 @@ function tulisLaporan() {
   const NAMA = v('#f-nama') || '[nama]', tipe = v('#f-tipe') || 'awal', tiket = v('#f-tiket') || '[nomor tiket]';
   const tglAwal = v('#f-tgl-awal') ? tl(v('#f-tgl-awal')) + ' ' + v('#f-tgl-awal').slice(0, 4) : '[tanggal laporan awal]';
   const identitas = `Saya ${NAMA}, pelanggan ${v('#f-jenis')} PLN${v('#f-id') ? ` dengan ID pelanggan ${v('#f-id')}` : ''}, beralamat di ${v('#f-alamat') || '[alamat]'}, Banjarmasin.`;
-  const fakta = `Berdasarkan pengumuman resmi PLN ULP ${ulp} periode ${tl(U.awal)} sampai ${tl(U.akhir)} 2026, wilayah saya dipadamkan ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'seluruhnya' : pct + '%'}${s.mal ? '' : ' tidak satu pun'} pada pukul 18.00-24.00${ringan && ringan !== kd ? `, sementara ${nw(ringan)} hanya padam ${U.S[ringan].n} kali selama ${fmt(U.S[ringan].tot)} jam` : ''}.${tanpaMalam.length ? ` Sebanyak ${tanpaMalam.length} dari ${n} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00.` : ''}${GX.length > 1 ? ` Indeks Gini jam padam (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah) tercatat ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}.` : ''} Kriteria pembagian ini tidak pernah diumumkan.`;
+  const fakta = `Berdasarkan jadwal ULP ${ulp} yang terkumpul untuk periode ${tl(U.awal)} ${U.awal.slice(0,4)} sampai ${tl(U.akhir)} ${U.akhir.slice(0,4)}, wilayah saya dijadwalkan padam ${s.n} kali dengan total ${fmt(s.tot)} jam, ${pct === 100 ? 'seluruhnya' : pct + '%'}${s.mal ? '' : ' tidak satu pun'} pada pukul 18.00-24.00${ringan && ringan !== kd ? `, sementara ${nw(ringan)} hanya padam ${U.S[ringan].n} kali selama ${fmt(U.S[ringan].tot)} jam` : ''}.${tanpaMalam.length ? ` Sebanyak ${tanpaMalam.length} dari ${n} kelompok wilayah tidak pernah dipadamkan setelah pukul 18.00.` : ''}${GX.length > 1 ? ` Indeks Gini jam padam (0 berarti merata, 1 berarti seluruh beban jatuh pada satu wilayah) tercatat ${daftar(GX.map(x => `${x.gi.toFixed(2).replace('.', ',')} untuk ULP ${x.u}`))}.` : ''} Kriteria pembagian ini tidak pernah diumumkan.`;
   const lampiran = `${situs}?kel=${encodeURIComponent(kd)}`;
   const tutup = `Hormat saya,\n${NAMA}${v('#f-kontak') ? '\n' + v('#f-kontak') : ''}`;
   const TEKS = {
@@ -179,14 +180,18 @@ function lapor() {
   $('#unduh').addEventListener('click', () => unduh('laporan-sp4n-lapor.txt', $('#teks-lapor').textContent, 'text/plain'));
 }
 function isiPilihanLapor() {
-  const sel = $('#f-kel'), k = store.get('kel');
-  const ks = D.KALL.map(g => g.kode).filter(kd => D.JALL.some(e => e.kelompok.includes(kd)));
+  const sel = $('#f-kel'), k = sel.value || store.get('kel');
+  const ks = D.K.map(g => g.kode).filter(kd => D.J.some(e => e.kelompok.includes(kd)));
   sel.innerHTML = ks.map(kd => `<option value="${esc(kd)}">${esc(kd)} · [${esc(SINGKAT[ulpDari(kd)] || '')}] ${esc(nama(kd))}</option>`).join('');
+  if (!ks.length) { $('#teks-lapor').textContent = ''; $('#hitung-lapor').textContent = 'Tidak ada sesi dalam filter.'; return; }
   if (k && ks.includes(k)) sel.value = k;
+  else if (k) $('#status-salin').textContent = 'Wilayah sebelumnya di luar filter. Periksa kembali pilihan wilayah sebelum menyalin.';
   tulisLaporan();
 }
 
 export function mulai() {
   lapor(); isiPilihanLapor();
-  pada('kel', kd => { if (kd && $('#f-kel').value !== kd) { $('#f-kel').value = kd; tulisLaporan(); } });
+  pada('render', isiPilihanLapor);
+  pada('kel', kd => { if (kd && D.K.some(g=>g.kode===kd) && $('#f-kel').value !== kd) { $('#f-kel').value = kd; tulisLaporan(); } });
 }
+
