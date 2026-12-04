@@ -60,7 +60,10 @@ function panel(s) {
     daftar(rss, x=>'RSS gagal · '+esc(x), 'Tidak ada kegagalan RSS yang tercatat.') +
     '</div><div><h3>Cakupan 10 hari terakhir</h3><p>Tanggal berikut belum memiliki sesi untuk ULP yang disebut. Ini bisa berarti tidak ada jadwal atau datanya belum terkumpul.</p>' +
     daftar(kosong, x=>esc(tgl(x.tanggal))+' · '+esc(x.ulp.join(', ')), 'Semua tanggal memiliki entri untuk setiap ULP.') +
-    '</div></div><h3>Rincian artikel yang belum cocok</h3>' +
+    '</div></div><h3>Wilayah yang hanya cocok sebagian</h3><p>Nama jalan berikut terdeteksi di berita. Periksa sumber sebelum menyimpulkan seluruh kelompok terdampak.</p>' +
+    daftar((s.sebagian || []).slice(0,20), x=>esc([x.tanggal,x.jam,x.rincian].join(' · '))+
+      ' · <a target="_blank" rel="noopener noreferrer" href="'+esc(amanUrl(x.url))+'">Baca berita</a>', 'Belum ada kecocokan parsial dalam antrean.') +
+    '<h3>Rincian artikel yang belum cocok</h3>' +
     daftar(beda.slice(0,30), x=>esc([x.tanggal,x.jam,x.ulp,x.kelompok].join(' · '))+
       ' · <a target="_blank" rel="noopener noreferrer" href="'+esc(amanUrl(x.url))+'">Sumber</a>', 'Tidak ada selisih pada rincian yang berhasil dibaca. Artikel yang belum terbaca tetap perlu diperiksa.') +
     '<p><a href="#berita">Periksa status tiap berita</a> · <a href="data/sinkron.json">Semua hasil pencocokan</a> · <a href="data/perlu_tinjau.json">Antrean pemeriksaan</a> · <a href="https://github.com/mrap0812/pantau-pln-banjarmasin/actions/workflows/berita.yml">Riwayat publikasi</a></p>';
@@ -69,7 +72,8 @@ function panel(s) {
 function terapkan(next) {
   const j = next.jadwal;
   if (!Array.isArray(j.jadwal) || !Array.isArray(next.kelompok)) throw Error('Format jadwal');
-  const jadwalBerubah = !aktif || paket.jadwal !== j || paket.kelompok !== next.kelompok;
+  const jadwalBerubah = !aktif || paket.jadwal !== j || paket.kelompok !== next.kelompok ||
+    JSON.stringify(paket.sinkron?.sebagian) !== JSON.stringify(next.sinkron?.sebagian);
   const semua = j.jadwal.filter(e => e.status === 'terverifikasi').map(e => {
     const a = jam(e.mulai); let b = jam(e.selesai); if (b <= a) b += 24;
     return {...e, ulp:e.ulp || 'Lambung Mangkurat', a, b, dur:b-a, mal:Math.max(0,Math.min(b,24)-Math.max(a,18))};
