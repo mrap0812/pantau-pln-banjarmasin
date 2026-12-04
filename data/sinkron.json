@@ -1,23 +1,23 @@
 {
  "akses": {
-  "pojokbanua.com": {
+  "banjarmasin.tribunnews.com": {
+   "dibaca": 3,
+   "gagal": 0
+  },
+  "jejakrekam.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "poroskalimantan.com": {
-   "dibaca": 2,
+   "dibaca": 1,
    "gagal": 0
   },
   "prudensi.com": {
-   "dibaca": 2,
+   "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
    "dibaca": 2,
-   "gagal": 0
-  },
-  "wartaniaga.com": {
-   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -127,17 +127,17 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T06:06:00+08:00",
+ "diperiksa": "2026-12-05T06:20:03+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
   "berita": "0236805833356b40111f2edf920056134905ea729ea65d89c309cc6b167fab81",
-  "jadwal": "320785ca930956c339b7e3e396aadf841e2df9d2af084cba23bb26015877221c",
+  "jadwal": "862b5eeb2af5c0570ef477e49d8a8d6d0c8b0071e2324101570b2326a2763895",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
- "jadwal": "2026-12-04T22:51:00+08:00",
+ "jadwal": "2026-12-05T06:19:47+08:00",
  "portal": {
   "banjarmasin.tribunnews.com": "Banjarmasin Post",
   "jejakrekam.com": "Jejak Rekam",

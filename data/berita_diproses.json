@@ -23,7 +23,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1366116/jadwal-potensi-pemadaman-listrik-di-kalsel-hari-ini-selasa-23-juni-2026-cek-di-wilayah-banjarmasin": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385830/jadwal-pemadaman-listrik-di-banjarmasin-30-november-2026-simak-pula-martapura-dan-banjarbaru": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385951/10-tahun-padam-gubernur-kalsel-dan-bupati-tabalong-pimpin-penyalaan-kembali-api-tugu-obor-mabuun": "2026-12-01T12:24+08:00",
- "https://banjarmasin.tribunnews.com/kalsel/1386135/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-2-desember-2026-perhatikan-durasi-waktu": "2026-12-02T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": "2026-12-03T10:59+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": "2026-12-03T14:42+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386386/pemadaman-listrik-di-kalsel-teng-digugat-ke-ptun-banjarmasin-putus-perkara-17-desember": {
@@ -121,22 +120,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1370115/belum-ada-laporan-kematian-ayam-broiler-akibat-pemadaman-listrik-dan-cuaca-panas-di-hss": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "c63005ba980e36b6c171fd468471448b9e21e1144b7c44b838051b08fd602639",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "eb7843d71a92ec742fb6b3a9dccc8abe3e8ff23648e1cdeb182d4795ae08fa83",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1367741/info-pemadaman-listrik-bergilir-di-barabai-hst-selasa-7-juli-2026-mati-lampu-siang-hingga-malam": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "a1eba905b3d5d26bdd9ff58e4ea5941c351c6998d2b7254934bd9d0e39e67fa2",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -484,10 +467,7 @@
   "sha": "48d07a299978435ca1642ba6e88e44e51d8a11929c3f8da1833a7e2a57200f58",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"14e05-661d50514a7b5\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 20:50:01 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
@@ -699,7 +679,9 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Fri, 04 Dec 2026 21:19:58 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
@@ -744,17 +726,105 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "bda0b8e2fd24b91f4c192d4385ef19b34eea8dab8ef2476c8cb68d792c320a2c",
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "24efafca660ed16cc4e81aa5a9b30b2febc5b96fb7c4f8d0aa543073647f1c72",
   "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
-  "awal": "2026-12-05T03:49+08:00",
-  "sha": "24efafca660ed16cc4e81aa5a9b30b2febc5b96fb7c4f8d0aa543073647f1c72",
+ "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "9a23973d5f4ed9a265e963efee029f37ae438ec5b957b8a1aa4c915ba77156d0",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386135/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-2-desember-2026-perhatikan-durasi-waktu": {
+  "awal": "2026-12-02T13:58+08:00",
+  "sha": "860b8b296cba87db08c15e6e3e1f441948f284f9e59464e84fe2dfe01d639345",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-02",
+    "13:00",
+    "16:30",
+    "Y3"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "10:00",
+    "13:30",
+    "H"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "10:00",
+    "13:30",
+    "J"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "16:00",
+    "19:30",
+    "D"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "16:00",
+    "19:30",
+    "I"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "16:00",
+    "19:30",
+    "M"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "19:00",
+    "21:30",
+    "A"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "19:00",
+    "21:30",
+    "B"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-02",
+    "19:00",
+    "21:30",
+    "C"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1367741/info-pemadaman-listrik-bergilir-di-barabai-hst-selasa-7-juli-2026-mati-lampu-siang-hingga-malam": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "caff743aeb240cfd98d659fc3a5cb8adb3b1e5ad9a98cbeedac960f5a6d396d3",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "70e7517c9a5adab09d3f835da15bd8d44c495a2e0b7a075e930a37b1ad77af93",
   "fakta": [],
   "tahan": false,
   "http": {},
