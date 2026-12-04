@@ -48,6 +48,10 @@
 </header>
 
 <main id="konten" tabindex="-1">
+<div class="band kondisi">
+  <div role="status"><strong id="sumber-data">Memeriksa jadwal…</strong><div id="usia-data"></div></div>
+  <button class="ghost" id="muat-ulang" type="button">Perbarui</button>
+</div>
 <section class="band hero" id="beranda" data-tab="beranda">
   <p class="kicker">Pantauan warga · bukan situs resmi PLN</p>
   <div class="filter">
@@ -60,7 +64,7 @@
       <p class="lede" id="lede"></p>
       <form class="cari-cepat" id="cari-cepat" role="search">
         <label for="q-cepat">Kapan wilayah Anda padam?</label>
-        <div><input id="q-cepat" type="search" placeholder="Ketik nama jalan atau komplek, mis. Pondok Metro" aria-keyshortcuts="/" autocomplete="off"><button type="submit">Cek</button></div>
+        <div><input id="q-cepat" required enterkeyhint="search" type="search" placeholder="Ketik nama jalan atau komplek, mis. Pondok Metro" aria-keyshortcuts="/" autocomplete="off"><button type="submit">Cek</button></div>
       </form>
     </div>
     <div class="hero-kanan">
@@ -94,6 +98,7 @@
     <input id="q" type="search" placeholder="contoh: Pondok Metro, Sultan Adam, Alalak" autocomplete="off" enterkeyhint="search">
   </div>
   <div class="lokasi"><button type="button" id="pakai-lokasi" class="ghost">Pakai lokasi saya</button><span class="muted" id="lokasi-info" role="status">Lokasi hanya dipakai di perangkat Anda untuk mencari kelurahan, tidak dikirim ke mana pun.</span></div>
+  <div id="jumlah-hasil" class="muted" role="status"></div>
   <div id="hasil-cari" class="hasil"></div>
   <div id="warga" class="warga" hidden>
     <h2 class="h3">Listrik di rumah Anda padam sekarang?</h2>

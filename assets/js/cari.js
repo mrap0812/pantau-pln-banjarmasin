@@ -2,10 +2,15 @@
 import {D, $, esc, fmt, tgl, jm, norm, amanUrl, store, nama, ulpDari, sekarang, diDalam, daftarKata, muatKel, pada, siarkan} from './inti.js';
 import {buka} from './navigasi.js';
 
+let indeks;
 function indeksCari() {
+  if (indeks && indeks.grup === D.K && indeks.geo === D.KEL) return indeks.baris;
   const kelPer = {};
   (D.KEL?.features || []).forEach(f => f.properties.kelompok.forEach(kd => (kelPer[kd] ||= []).push(f.properties.nama)));
-  return D.K.map(g => ({g, kel: kelPer[g.kode] || [], hay: norm([g.nama, g.teks, ...(g.jalan || []), ...(g.jalan_bersama || []), ...(kelPer[g.kode] || [])].join(' '))}));
+  const baris = D.K.map(g => ({g, kel: kelPer[g.kode] || [], hay: norm([g.nama, g.teks, ...(g.jalan || []), ...(g.jalan_bersama || []), ...(kelPer[g.kode] || [])].join(' '))}));
+  for (const x of baris) x.kata = [...new Set(x.hay.split(' '))];
+  indeks = {grup:D.K, geo:D.KEL, baris};
+  return baris;
 }
 
 // Pola dari jadwal yang tercatat: sesi tersering, jarak rata-rata, terakhir padam. Deskripsi, bukan ramalan.
@@ -48,18 +53,26 @@ function jarakEdit(a, b) {
 function cari() {
   const q = $('#q'), out = $('#hasil-cari');
   const run = () => {
-    const idx = indeksCari(), kodeQ = /^kode:(\w+)$/i.exec(q.value.trim()), t = kodeQ ? 'xxx' : norm(q.value);
-    if (t.length < 3) { out.innerHTML = ''; return; }
+    store.set('q', q.value);
+    const info = $('#jumlah-hasil');
+    info.textContent = '';
+    const kodeQ = /^kode:(\w+)$/i.exec(q.value.trim()), t = kodeQ ? 'xxx' : norm(q.value);
+    if (t.length < 3) {
+      out.innerHTML = '';
+      if (t) info.textContent = 'Ketik minimal 3 karakter untuk mencari wilayah.';
+      return;
+    }
+    const idx = indeksCari();
     const kata = t.split(' ');
     let hit = kodeQ ? idx.filter(x => x.g.kode.toLowerCase() === kodeQ[1].toLowerCase()) : idx.filter(x => kata.every(w => x.hay.includes(w))), kira = false;
-    if (!hit.length && !kodeQ) {
+    if (!hit.length && !kodeQ && kata.some(w => w.length >= 3)) {
       // salah ketik ringan: tiap kata boleh berbeda 1 huruf (kata ≥ 5 huruf boleh 2) dari kata di daftar wilayah
-      const dekat = (w, h) => h.split(' ').some(x => x.startsWith(w) || (Math.abs(x.length - w.length) <= 2 && jarakEdit(w, x) <= (w.length >= 5 ? 2 : 1)));
-      hit = idx.filter(x => kata.every(w => w.length < 3 || dekat(w, x.hay))); kira = hit.length > 0;
+      const dekat = (w, h) => h.some(x => x.startsWith(w) || (Math.abs(x.length - w.length) <= 2 && jarakEdit(w, x) <= (w.length >= 5 ? 2 : 1)));
+      hit = idx.filter(x => kata.every(w => w.length < 3 || dekat(w, x.kata))); kira = hit.length > 0;
     }
     out.innerHTML = hit.length ? (kira ? '<p class="muted">Tidak ada yang persis sama; ini hasil yang ejaannya mirip.</p>' : '') + hit.map(x => kartu(x.g.kode, x.kel)).join('')
       : `<p class="muted">Tidak ditemukan pada pengumuman yang tercatat untuk pilihan ULP ini. Coba pilih "Semua ULP"; bila tetap kosong, wilayah Anda mungkin dilayani ULP lain atau belum pernah masuk jadwal.</p>`;
-    store.set('q', q.value);
+    info.textContent = hit.length + ' kelompok wilayah ditemukan' + (kira ? ' berdasarkan kemiripan ejaan.' : '.');
   };
   q.addEventListener('input', run);
   q.value = store.get('q') || ''; run();
@@ -89,6 +102,7 @@ function lokasiSaya() {
       info.textContent = f ? `Anda di ${f.properties.jenis || 'Kel.'} ${f.properties.nama}, Kec. ${f.properties.kecamatan}.` : 'Kelurahan tidak terdeteksi.';
       info.textContent += kk.length ? ` Kemungkinan dilayani kelompok ${kk.join(', ')} (terdekat lebih dulu). Pastikan dengan nama jalan/komplek di kartu.` : ` Kelompok terdekat: ${dekat.map(x => `${x.g.kode} (${x.d.toFixed(1)} km)`).join(', ')}.`;
       const cand = kk.length ? kk : dekat.map(x => x.g.kode);
+      $('#jumlah-hasil').textContent = '';
       $('#hasil-cari').innerHTML = cand.filter(kd => D.KALL.find(g => g.kode === kd)).map(kd => kartu(kd, [])).join('');
     }, err => { info.textContent = err.code === 1 ? 'Izin lokasi ditolak. Ketik nama jalan Anda saja.' : 'Lokasi tidak didapat. Ketik nama jalan Anda saja.'; }, {enableHighAccuracy: true, timeout: 15000, maximumAge: 300000});
   });

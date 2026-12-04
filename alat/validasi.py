@@ -2,6 +2,7 @@
 
 Jalankan: python alat/validasi.py   (otomatis di GitHub Actions setiap push)
 """
+from datetime import date
 import json
 import re
 import sys
@@ -13,7 +14,7 @@ galat, peringatan = [], []
 jadwal = json.loads((AKAR / "data/jadwal.json").read_text(encoding="utf-8"))
 kelompok = json.loads((AKAR / "data/kelompok.json").read_text(encoding="utf-8"))
 kode = {k["kode"] for k in kelompok}
-JAM = re.compile(r"^([01]\d|2[0-4]):[0-5]\d$")
+JAM = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
 TGL = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 if len(kode) != len(kelompok):
@@ -24,12 +25,21 @@ for e in jadwal["jadwal"]:
     if i in ids:
         galat.append(f"{i}: id ganda")
     ids.add(i)
-    if not TGL.match(e.get("tanggal", "")):
+    if not isinstance(i, str) or not i.strip() or i == "?":
+        galat.append("id jadwal wajib diisi")
+    try:
+        tanggal = e.get("tanggal", "")
+        if not TGL.fullmatch(tanggal):
+            raise ValueError
+        date.fromisoformat(tanggal)
+    except (TypeError, ValueError):
         galat.append(f"{i}: tanggal tidak valid")
-    if not (JAM.match(e.get("mulai", "")) and JAM.match(e.get("selesai", ""))):
+    if not (JAM.match(e.get("mulai", "")) and (e.get("selesai") == "24:00" or JAM.match(e.get("selesai", "")))):
         galat.append(f"{i}: format jam harus HH:MM")
     elif e["selesai"] <= e["mulai"] and e["selesai"] != "24:00":
         peringatan.append(f"{i}: selesai <= mulai (dianggap lewat tengah malam)")
+    if len(set(e.get("kelompok", []))) != len(e.get("kelompok", [])):
+        galat.append(f"{i}: kelompok ganda")
     for k in e.get("kelompok", []):
         if k not in kode:
             galat.append(f"{i}: kelompok '{k}' tidak ada di kelompok.json")
@@ -44,7 +54,7 @@ for e in jadwal["jadwal"]:
 # tabrakan: kelompok sama, waktu tumpang-tindih, hari sama
 per = {}
 for e in jadwal["jadwal"]:
-    for k in e["kelompok"]:
+    for k in e.get("kelompok", []):
         per.setdefault((k, e["tanggal"]), []).append(e)
 for (k, t), es in per.items():
     es.sort(key=lambda x: x["mulai"])
