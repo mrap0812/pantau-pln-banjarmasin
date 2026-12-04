@@ -489,7 +489,10 @@
   "sha": "48d07a299978435ca1642ba6e88e44e51d8a11929c3f8da1833a7e2a57200f58",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"14e05-661d50514a7b5\"",
+   "If-Modified-Since": "Fri, 04 Dec 2026 20:50:01 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
@@ -698,9 +701,7 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 19:20:10 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
@@ -757,7 +758,7 @@
  },
  "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
-  "sha": "1eadb464c0e8de8822fcecafee36ddf6be4f57345a73d2b98507eb7ce3dc3ded",
+  "sha": "bda0b8e2fd24b91f4c192d4385ef19b34eea8dab8ef2476c8cb68d792c320a2c",
   "fakta": [],
   "tahan": false,
   "http": {},

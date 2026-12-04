@@ -1,8 +1,7 @@
 {
- "diperbarui": "2026-12-04T20:49:44.587853+00:00",
+ "diperbarui": "2026-12-04T21:19:40.212266+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -889,6 +888,20 @@
    "ringkas": ""
   },
   {
+   "judul": "Ahli ULM Bongkar Dampak Pemadaman Listrik Kalselteng di PTUN, LBH BN : Kerugian Masyarakat harus Dipertanggungjawabkan",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWFQMFBwQUc2dmE2WnJORDBEV2RVUUhUNEI2d3ZUbFB6eXBhXzkyOTZhdERYaWdOQ0pZXzBqVzZyUFlkZzdCRTRTcWtMaVBSMkxnYWtqMU15Zk00OWp5R1Vqb21paEdOZ1NmM3JuTm1RSzB1eTV1Tml5X3JKV29CbnFRLUdQNDFFczFHUGZEUkxielJEcUVmdElzNzU2Z0s0ckE1X25LakRab2t3Z2RGSEZDdzdjRFVWTWw2cFZGdzdCYXBJQjlMZktVNUkxcjZ5bzNtbFln",
+   "sumber": "Wartaniaga.com",
+   "terbit": "2026-11-06T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "AHLI ULM Beberkan Dampak Teknis Pemadaman Listrik Kalselteng di PTUN Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWThaSWhfTndHQVN2NXZzOTZ3TUg5b2xFaUpicXduQmYyamtTck9ZY1VORUFsX0ZGYVRnTkZDRExaa1lZODgybjFnVjZaLWJDbXB6bXdkck1YVllPc0hYSUE3ZWFYY2RxUFEzbzZJazBZOUFiMnhmNlppeEhUeUV5NUwxRjBmUFI0UXNzcWNTUHk1ZlBQbXl4V3RpWFhIUjVmcWNnQk9mYVREVUk",
+   "sumber": "Suar Indonesia",
+   "terbit": "2026-11-05T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 5 November 2026, Banjarmasin-Banjarbaru Mati Lampu 3,5 Jam",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSS1SeEYyVXplX09Ral9jeDRYNktWMTBwUXh2cHBFNDZibXpzVUgtemNJRHRzeFF2c2s5TzlvTFpKeTJ0N3h1eXFBb0s4bEhNbWk3TXdrY0h5SkF1bnEzYnZYMVV1M25qX29fRmpoQXkydXJBaTFfdkd0RlNsZ1JlVXFHak82WGpUWDlHNFNlYUNZeWVIS3lfZ2FFOTdtVDh4aHY4cDgwSzFSdm12cFhUa0cxYVJWVkJZX3hkMXVMV28yMFdrQ3pfU1R6dXlfZjBFb2Rhejd3b3dTTHVKeEUwaw",
    "sumber": "Tribunnews.com",
@@ -1008,6 +1021,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Soroti Pemadaman Listrik Berkepanjangan, FORKOT Bawa 12 Bukti di PTUN Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUldpRkprS2VMTHFsdUJ0TWZJbnZzaUMyelAweF9HQ0FBS2ZacW1fRlM5di1zM0J6eU5ZLXpmWUlFZkhENFhsQnNWYVZtNnEwNTlPQXB5aG5iZzR5RFBSRVdVMy1fUC1YdGdnZ3cwX1BGaHphSDhvZ3RTbjRBNUVSbXFZUl9VNjl6Y0UzWFZNZlRwS2xQbWRYZ20wdjRxRWp4Nl9ZQWdocHJ6Z0pxMWk2Tw",
+   "sumber": "ShalokalIndonesia.com",
+   "terbit": "2026-10-22T07:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Cek Wilayah Banjarmasin hingga Gambut Terdampak Pemadaman Listrik Kamis 22 Oktober 2026, Sesi Malam",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN0lObVdVMG94RFh6VXRUbTZmWWZmbTBfWmxvcGR1R2FnalB5OW9USGFlU0lSMG5Vd2lVZ18xbUl2enhSRXZEcC1rVEp1el9lZ3BDN2xRWHZUZFpmV19zQ01zdmdHNnVtWU1lQzVPMzZ0V2pHb1ZNbnpkZHJwMGltTHcySGdjNkVOMDUwOENVbXlYbVBIa2tMbzB0WV9DSjk4MGR0Y2I1OW84S1BzLUp4QkdtbDZjaW82eWVmZGhpRXFjU3V1S2JydUtob3owYVZxZFV4YUdFT1R2S1Z2M3lrcnhR",
    "sumber": "Tribunnews.com",
@@ -1033,27 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeTVCMTdabkgzdFFZbTZSbzN5MTAtZWxvZUhJMXQ2a3hra0xQUFdXcXNjdGE4Qjg3VUxndEJkODRWWm1TYTlsNUdRa1pVWHNucDNhZ2M0Y1BCcU1pdWowZmpSRjljbE5WelNxZTNsNTVxR000enN3RV9kSFppaS1xNHhoMVR4eEZFSjFmNHlSUnhfbU1OaGV0cF9YbmxfUGkwSHdGcGRrQzE4Q1pvN1lmY0FfNnd3TlZkTnR1TWxBY2E4Sm5JZkdVY1psaEs",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-20T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 19 Oktober 2026, Kayutangi Terdampak Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ1pTQkZkVXIxQjA2Zlk1YkJOUk5sTmhncEJCLWtUWkJ4M0ZKTXM0NlB3NVVLYV9NV1dHSk5EeFkwbUQybzRuTEdGZ3ZNZ1h0YmFua1IwZEJ2VUtmZDVacEpoaVJwZEt4alYxdWUxUldlTDNRSjNwbENHWWJWdXljVUd3dFNuMlgyS0dfdmRidEV5STctSWsxUUFUV3dZQzdYd0F5eGJrR1FFQmJadk9ZRTJRV1Utclp3dEZTNE9zRkdWZnBNUXdUX29Jb1pIMWpGckE",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-19T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Sabtu 17 Oktober 2026, Area Kayu Tangi Banjarmasin Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWJERW5xUEFXVnJTc0RCYy1UU3VrZ0tFZWZ0YVdZQ0tVWExra2tWd0VZbnpYRjJ2N3hkMnRtcVMwSTRsZkxsa1B5LUZIT1NxQXpzSVIxazhXLWpuRnFBNE9JYTJmQm41c3drS2FXcHZBSmhIbVFoVU1OOXFNU3l5Z2ZxdlZLaV9uUnpQb1Y4RDE5TG9pTVFuV0NYMkVwalhhNGk0SEhoQzVfbFdfZ3ZkNG1YaF9udEhHYTN1czlTcGRqaG1hWThUSGh6QmlPNEYyek02X3NUQ2tzYVpH",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-17T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "BEM UI Turun ke Kalsel, Soroti Empat Bulan Kabut Asap Karhutla Hingga Pemadaman Listrik Bergilir",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYnI2TkpnVXJucGxFNVRIcENnTWQwT0dyazVHaWl0Qm8wUlpqaTR5Vk5ITWFLc2NZLUlaMjVjbjFESVhJaHlDTHFVUlB3cXVtRVVwanlFRXlkdGU0VzlYMGhsVFFJZE1tRHFaWFhFZ2lkdEN4MDJXLWxLdV9tU2FyX3FsdUFqbWMzNk1sM2JWRUl2R01vM0RfZkg2enFES3BENEpyWUpUOE1wX3cwTm9PNF9od2xzVzdFdmE4",
-   "sumber": "Klikkalsel.com",
-   "terbit": "2026-10-16T07:00:00+00:00",
    "ringkas": ""
   }
  ]
