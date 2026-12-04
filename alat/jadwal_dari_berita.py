@@ -149,7 +149,7 @@ def wilayah_tanpa_label(teks, kelompok, url):
         return [], []
     waktu = re.compile(r'\bpukul\s+(\d{1,2})[.:](\d\d)\s*(?:WITA)?\s*(?:sampai|hingga|s\.?d\.?|[-–—])\s*(\d{1,2})[.:](\d\d)', re.I)
     sesi = list(waktu.finditer(teks))
-    hasil, cek = [], []
+    hasil = []
     kamus = {k['kode']: set(butir(k['teks'])) for k in kelompok}
     for i, m in enumerate(sesi):
         akhir = sesi[i+1].start() if i+1 < len(sesi) else len(teks)
@@ -167,7 +167,7 @@ def wilayah_tanpa_label(teks, kelompok, url):
                      mulai=f'{int(m[1]):02d}:{m[2]}', selesai=f'{int(m[3]):02d}:{m[4]}',
                      kelompok=[k['kode']], sumber_url=url)
             hasil.append(e)
-    return hasil, cek
+    return hasil, []
 
 
 def indeks(url):
@@ -229,6 +229,12 @@ def main():
 
     if not sys.argv[-1].startswith('http'):
         urls = list(dict.fromkeys(urls + [u for u in diproses if penerbit(u) and 0 <= umur(u) <= 72]))
+    # Hindari unduhan arsip lama dari halaman pencarian bulanan penerbit.
+    def mutakhir(u):
+        m = re.search(r'/(20\d\d)/(0[1-9]|1[0-2])/', u)
+        return not m or '-'.join(m.groups()) >= (sekarang - timedelta(days=10)).strftime('%Y-%m')
+
+    urls = [u for u in urls if mutakhir(u) or sys.argv[-1].startswith('http')]
     # Cek ulang artikel baru selama 72 jam. Sisakan ruang bagi artikel yang belum dibaca.
     baru = [u for u in urls if u not in diproses]
     # Artikel lama yang gagal terus tidak boleh menghalangi kandidat berikutnya.
@@ -243,6 +249,10 @@ def main():
     if '--wajib-sumber' in sys.argv:
         ulang = [u for u in urls if u in diproses][:6]
     target = urls[:25] if KERING or sys.argv[-1].startswith('http') else (baru[:13] + ulang + baru[13:])[:25]
+    awal_sesi = len(jadwal['jadwal'])
+    def jumlah_bukti():
+        return sum(len(e.get('bukti_berita', {})) for e in jadwal['jadwal'])
+    awal_bukti = jumlah_bukti()
     berubah, semua_tinjau, sukses = False, [], 0
     versi = hashlib.sha256(Path(__file__).read_bytes() + json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
     with ThreadPoolExecutor(max_workers=3) as pool:
@@ -262,6 +272,7 @@ def main():
                 print('Tidak berubah (304):', url.split('/')[2])
                 continue
             if not teks:
+                print('Respons kosong:', url.split('/')[2])
                 continue
             sukses += 1
             cat = diproses.get(url, {})
@@ -281,11 +292,7 @@ def main():
                 if alternatif:
                     entri = alternatif
                     naratif = True
-            if '--wajib-sumber' in sys.argv:
-                print('Sumber', url, 'sesi', len(entri), 'blok', len(tinjauan))
-                for baris in teks.splitlines():
-                    if re.search(r'\bULP\b|\b(?:senin|selasa|rabu|kamis|jumat|sabtu|minggu|pukul|jam|tanggal)\b|\d[.:]\d\d\s*(?:WITA|[-–])', baris, re.I):
-                        print('  Format', baris.strip()[:90])
+            print('Hasil', url.split('/')[2], 'kandidat kelompok/sesi', len(fakta(entri)))
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)
             hilang = {tuple(x) for x in cat.get('fakta', [])} - set(kini)
@@ -295,7 +302,7 @@ def main():
                 semua_tinjau.append(tinjau({'sumber_url':url}, 'Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: ' + str(sorted(hilang))))
             # Pada media tambahan, tanggal publikasi saja tidak cukup sebagai tanggal padam.
             eksplisit = naratif or url.startswith(_T + '/') or re.search(r'(?i)\btanggal\s*:', teks)
-            if not entri and not tinjauan:
+            if not entri and not tinjauan and ('jadwal' in url or re.search(r'(?i)\bpukul\s+\d{1,2}[.:]\d{2}', teks)):
                 semua_tinjau.append(tinjau({'sumber_url':url}, 'Format atau wilayah belum dikenali'))
             for e in entri:
                 if KERING:
@@ -318,6 +325,7 @@ def main():
         print('::warning::Tidak ada kandidat artikel dari seluruh indeks')
     if target and not sukses:
         print('::warning::Semua pengambilan artikel gagal')
+    print('Sesi baru:', len(jadwal['jadwal']) - awal_sesi, 'tautan bukti per sesi bertambah:', jumlah_bukti() - awal_bukti)
     print(f'Kandidat {len(urls)}, berhasil dibaca {sukses}/{len(target)}, perlu tinjau {len(semua_tinjau)}')
     if KERING:
         print(semua_tinjau)

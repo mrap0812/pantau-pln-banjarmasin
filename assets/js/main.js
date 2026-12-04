@@ -67,8 +67,8 @@ Promise.all([getJSON('config.json').catch(() => ({})), dataUtama('data/jadwal.js
     $('#sumber-data').textContent = salinan ? 'Menggunakan salinan tersimpan' :
       offline ? 'Koneksi terputus' : 'Jadwal Banjarmasin · WITA';
     $('#usia-data').textContent = 'Pembaruan data ' + cap +
-      (lama ? '. Belum ada data terkini.' : '') +
-      (offline || salinan ? ' Tekan Perbarui saat terhubung.' : ' Waktu padam dan menyala adalah perkiraan.');
+      (lama ? '. Belum ada data terkini' : '') +
+      (offline || salinan ? '. Tekan Perbarui saat terhubung.' : '. Jadwal dapat berasal dari ekstraksi berita. Waktu padam dan menyala adalah perkiraan.');
   }
   $('#diperbarui').textContent = 'Data diperbarui: ' + cap + ' · ' + j.unit;
   kondisi();
