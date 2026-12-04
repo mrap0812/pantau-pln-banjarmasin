@@ -67,13 +67,18 @@ class Berita(unittest.TestCase):
             p.write_text('{"jadwal":[]}')
             t = jb.datetime.now(jb.WITA)
             tanggal = f"{t.day} {list(jb.BULAN)[t.month-1]} {t.year}"
-            artikel.return_value = f'<article>ULP LAMBUNG MANGKURAT Hari/Tanggal: {tanggal} Pukul 10.00–12.00 Wilayah: Meranti, Simpang Gusti, Perdagangan</article>'
+            artikel.return_value = f'<article>ULP LAMBUNG MANGKURAT Hari/Tanggal: {tanggal} Pukul 10.00–12.00 Wilayah: Meranti, Simpang Gusti, Perdagangan</article>', {'If-None-Match':'v1'}
             jb.main()
             awal = p.read_bytes()
             self.assertEqual(len(json.loads(awal)['jadwal']), 1)
             jb.main()
             self.assertEqual(p.read_bytes(), awal)
-            artikel.return_value = artikel.return_value.replace('10.00–12.00','13.00–15.00')
+            self.assertEqual(artikel.call_args.args[1], {'If-None-Match':'v1'})
+            awal_teks = artikel.return_value[0]
+            artikel.return_value = None, {}
+            jb.main()
+            self.assertEqual(p.read_bytes(), awal)
+            artikel.return_value = awal_teks.replace('10.00–12.00','13.00–15.00'), {}
             jb.main()
             self.assertEqual(p.read_bytes(), awal)
             self.assertIn('revisi', (d/'perlu_tinjau.json').read_text())
@@ -89,7 +94,7 @@ class Berita(unittest.TestCase):
             p = d/'jadwal.json'
             p.write_text('{"jadwal":[]}')
             tanggal = jb.datetime.now(jb.WITA).strftime('%d/%m/%Y')
-            artikel.return_value = f'Dibatalkan. ULP Lambung Mangkurat Tanggal: {tanggal} Pukul 10.00-12.00 Meranti, Perdagangan'
+            artikel.return_value = f'Dibatalkan. ULP Lambung Mangkurat Tanggal: {tanggal} Pukul 10.00-12.00 Meranti, Perdagangan', {}
             jb.main()
             self.assertFalse(json.loads(p.read_text())['jadwal'])
             self.assertIn('pembatalan', (d/'perlu_tinjau.json').read_text())

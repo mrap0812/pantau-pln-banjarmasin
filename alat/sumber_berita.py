@@ -1,6 +1,7 @@
 """Daftar penerbit dan identitas URL yang dipakai pengumpul serta pengurai."""
 import re
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, build_opener, Request
 
 TRIBUN = 'banjarmasin.tribunnews.com'
@@ -38,10 +39,24 @@ class Alih(HTTPRedirectHandler):
 
 
 def halaman(url, headers):
+    return unduh(url, headers)[0]
+
+
+def unduh(url, headers):
     if not penerbit(url):
         raise ValueError('Penerbit tidak terdaftar')
-    with build_opener(Alih()).open(Request(url, headers=headers), timeout=12) as r:
-        return r.read(3_000_000).decode('utf-8', 'replace')
+    try:
+        with build_opener(Alih()).open(Request(url, headers=headers), timeout=12) as r:
+            syarat = {}
+            for asal, tujuan in [('ETag','If-None-Match'), ('Last-Modified','If-Modified-Since')]:
+                nilai = r.headers.get(asal, '')
+                if nilai and len(nilai) <= 512 and nilai.isascii() and nilai.isprintable():
+                    syarat[tujuan] = nilai
+            return r.read(3_000_000).decode('utf-8', 'replace'), syarat
+    except HTTPError as exc:
+        if exc.code == 304 and ('If-None-Match' in headers or 'If-Modified-Since' in headers):
+            return None, {}
+        raise
 
 
 def lengkap(url):

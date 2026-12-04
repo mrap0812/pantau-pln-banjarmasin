@@ -3,7 +3,7 @@ import hashlib
 from concurrent.futures import ThreadPoolExecutor
 from itertools import zip_longest
 from urllib.parse import urljoin
-from sumber_berita import LOKAL, TOPIK, halaman, kanon, lengkap, penerbit
+from sumber_berita import LOKAL, TOPIK, unduh, halaman, kanon, lengkap, penerbit
 from gabung_jadwal import gabung, tinjau
 import html
 import json
@@ -166,9 +166,9 @@ def temukan():
     return list(dict.fromkeys(u for baris in zip_longest(feeds, *daftar) for u in baris if u))
 
 
-def artikel(url):
+def artikel(url, syarat):
     try:
-        return ambil(lengkap(url))
+        return unduh(lengkap(url), {**UA, **syarat})
     except Exception as exc:
         print('Artikel gagal:', url, type(exc).__name__)
         return None
@@ -212,7 +212,21 @@ def main():
     berubah, semua_tinjau, sukses = False, [], 0
     versi = hashlib.sha256(json.dumps(kelompok, sort_keys=True).encode()).hexdigest()
     with ThreadPoolExecutor(max_workers=3) as pool:
-        for url, teks in zip(target, pool.map(artikel, target)):
+        def syarat(url):
+            cat = diproses.get(url)
+            if KERING or not isinstance(cat, dict) or cat.get('versi') != versi:
+                return {}
+            return {k:v for k,v in cat.get('http', {}).items()
+                    if k in ('If-None-Match', 'If-Modified-Since')}
+
+        for url, hasil in zip(target, pool.map(artikel, target, map(syarat, target))):
+            if hasil is None:
+                continue
+            teks, http = hasil
+            if teks is None:
+                sukses += 1
+                print('Tidak berubah (304):', url.split('/')[2])
+                continue
             if not teks:
                 continue
             sukses += 1
@@ -224,8 +238,14 @@ def main():
             teks = teks_polos(isi.group(1) if isi and not url.startswith(_T + '/') else teks)
             sidik = hashlib.sha256((versi + teks).encode()).hexdigest()
             if not KERING and cat.get('sha') == sidik:
+                cat.update(http=http, versi=versi)
                 continue
             entri, tinjauan = urai(teks, kelompok, url)
+            if '--wajib-sumber' in sys.argv:
+                print('Sumber', url, 'sesi', len(entri), 'blok', len(tinjauan))
+                for baris in teks.splitlines():
+                    if re.search(r'\bULP\b|\b(?:pukul|jam|tanggal)\b|\d[.:]\d\d\s*(?:WITA|[-–])', baris, re.I):
+                        print('  Format', baris.strip()[:90])
             semua_tinjau.extend(tinjauan)
             kini = fakta(entri)
             hilang = {tuple(x) for x in cat.get('fakta', [])} - set(kini)
@@ -251,7 +271,7 @@ def main():
                 berubah |= gabung(jadwal['jadwal'], e, semua_tinjau)
             diproses.pop(url, None)
             diproses[url] = dict(awal=cat.get('awal', sekarang.isoformat(timespec='minutes')),
-                                  sha=sidik, fakta=kini, tahan=revisi)
+                                  sha=sidik, fakta=kini, tahan=revisi, http=http, versi=versi)
     if '--wajib-sumber' in sys.argv and not sukses:
         raise SystemExit('Tidak ada artikel yang berhasil dibaca pada simulasi ini')
     if target and not sukses:
