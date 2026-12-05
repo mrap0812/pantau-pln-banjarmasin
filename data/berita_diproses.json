@@ -194,14 +194,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "06a858c26a8d94c01d3f429beca7c3a41f45ccfda9295e46e16d48d7d7f4d29d",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "f1a84944b08b0239e668db521992caec7c9642c815d98a4c6aece012879f76c9",
@@ -737,14 +729,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "967f6be26e285b43793e42e220d1ce42c185f5aa92022b7197d07ebc4af298d6",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "67983eef08d687e34b74e8465b5ae3890abd5d259d7026533de896b381239889",
@@ -989,6 +973,22 @@
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": {
   "awal": "2026-12-03T10:59+08:00",
   "sha": "2d2fb659d847ab2a6bb5f0e27e2173c30fd26f7961337e297ca6e1373d516e0f",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "38ea075ca019930832b4fb170c0d50531b7d997066e1a29c2ad90c3c4e1b9c64",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "ebd522264cdaf4d996f7294479b7fa18a4f67878a2bb4d21eff5ff5d35fc006e",
   "fakta": [],
   "tahan": false,
   "http": {},
