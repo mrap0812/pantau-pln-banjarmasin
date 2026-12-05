@@ -633,26 +633,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "062e76dc471e0c65b8d5658dc9ff02e73d87e25ca21289da0484a76f3c3cf104",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 06:59:56 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "e580bd7756832d9321e0ae4bac63feb4a1789ad570d019268f6c78d8cc3f4848",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 06:36:01 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam": {
   "awal": "2026-12-05T18:50+08:00",
   "sha": "7d27d049b02f7cfb753475f57ed062052e4bbc8976332ac2e01da46ebc64d4b1",
@@ -985,6 +965,26 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "cb6339183f7617cbd20b55607afea5b70c093e6df4beb7ed00db778e825869b7",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 14:32:09 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "bed3a2702b35e92d3a3e7faf4ff99d2c1e7409e103da0eeeb5163e863a7a9542",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 16:12:24 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
