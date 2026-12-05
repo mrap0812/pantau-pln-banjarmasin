@@ -229,16 +229,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "1302c4a587ca20949c31b0e084ef522cd07f4b837252d132f86e50edd70b1a3d",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 13:32:42 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/ekti-imanuel-soroti-pemadaman-listrik-dalam-pembahasan-rapbd-2027/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "f604e6ac503023ee4024a3790a139b9d772c0eab31d418db6db7099010e618b7",
@@ -293,27 +283,6 @@
   "tahan": false,
   "http": {
    "If-None-Match": "\"82943-1796396023;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "a4ed2d87e6c3b2853a8317f4b11801a37a7ecc84c625f196a634231623a2e4a7",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 11:45:15 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "96f945110be2d59fc77a84be7e95c6d02ff08292d31515fe8418e83ccea22203",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"156bb-661d6e303bc7e\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 23:03:39 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -400,14 +369,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1367738/hotel-di-banjarbaru-kena-imbas-pemadaman-listrik-bergilir-biaya-operasional-meningkat": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "ba31b7d22ed4f3747c9f96479272e6df496e5978d8e8da78e28710538852ae94",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "cbe7d1c2d4ae5ac7775bc99f7643ee060234bfdb3c85f49e13414049fd52586c",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -991,6 +952,42 @@
   "http": {
    "If-Modified-Since": "Sat, 05 Dec 2026 11:57:33 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "d82975368e651b1236cf9663660dffb902cbfe8404350f4f7f8c9d8b21b89276",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 14:19:51 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "091ffc26527e0b9bbc25cad89fc471cede665616f7308dbf1e551f589da4b498",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "93cd5dc328d2648d03bfb2b365e4aa6726f9ee1f37b6ed407f839c29bb9c736d",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 14:19:52 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "e353b38a3d443eb575ccb077855fcb49c1735be259b5a61d4bb06c4d33427853",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
