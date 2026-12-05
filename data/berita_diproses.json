@@ -645,14 +645,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "01c961a35c27e7fe625689ee486b8bd79da8083533ffc819659c15b43d7e782c",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "7ee88c1b749533e9f8ac40ad349b37caa0a4de6d1d3f5168c2195196c6828c1d",
@@ -985,6 +977,14 @@
  "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "ad2cff242c0767ce112391e69ab83a6b08d2b1c07da255230f36911744b80775",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "967f6be26e285b43793e42e220d1ce42c185f5aa92022b7197d07ebc4af298d6",
   "fakta": [],
   "tahan": false,
   "http": {},
