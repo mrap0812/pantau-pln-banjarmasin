@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-05T13:20+08:00",
+ "diperbarui": "2026-12-05T15:19+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1128,6 +1128,30 @@
    "selesai": "14:30",
    "teks_tak_dikenal": "a yani sungai baung, astambul kota, astambul seberang, sungai tuan, kelampaian, kaliukan, limamar, lok gabang, sungai alat, tambak danau, pematang danau, baru, bawahan pasar, bawahan seberang, gunung ulin, mangkalawat, mataraman, pasiraman, sungai jati, surian, takuti tanah abang, desa6, tanah intan, lubang baru, alimukim, sumber baru, sumber harapan, kahelaan, hakim, lok cantung, cintapuri, waktu padam dapat berubah diluar jadwal sesuai dengan kondisi di lapangan, imbauan keselamatan ketenagalistrikan k2, ijinkan petugas pln melakukan perabasan ranting pohon yang dekat dengan jaringan listrik",
    "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386484/jadwal-pemadaman-listrik-di-kalsel-5-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam",
+   "teks_tak_dikenal": "Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: []"
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-03",
+   "mulai": "16:00",
+   "selesai": "19:30",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam",
+   "teks_tak_dikenal": "Periksa tanggal/revisi ['Y1', 'Y2', 'Y4', 'Y5', 'Y8']"
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-03",
+   "mulai": "21:00",
+   "selesai": "23:30",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam",
+   "teks_tak_dikenal": "Periksa tanggal/revisi ['Y7']"
   }
  ]
 }
