@@ -1,10 +1,14 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 1
+   "dibaca": 1,
+   "gagal": 0
   },
   "jejakrekam.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "kalimantanpost.com": {
    "dibaca": 1,
    "gagal": 0
   },
@@ -12,8 +16,12 @@
    "dibaca": 1,
    "gagal": 0
   },
+  "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
   },
   "wartaniaga.com": {
@@ -21,7 +29,7 @@
    "gagal": 0
   }
  },
- "antre": 136,
+ "antre": 141,
  "artikel": {
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c": "Tanggal ada, rincian belum dicocokkan",
@@ -93,14 +101,8 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-05T04:49:37.103720+00:00",
+ "berita": "2026-12-05T05:20:12.223645+00:00",
  "celah": [
-  {
-   "tanggal": "2026-12-05",
-   "ulp": [
-    "Lambung Mangkurat"
-   ]
-  },
   {
    "tanggal": "2026-12-03",
    "ulp": [
@@ -127,17 +129,24 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T12:49:50+08:00",
+ "diperiksa": "2026-12-05T13:20:34+08:00",
  "gagal": [
+  "Google News: HTTPError",
+  "Google News: HTTPError",
+  "Google News: HTTPError",
+  "Google News: HTTPError",
+  "Google News: HTTPError",
+  "Google News: HTTPError",
   "RRI Banjarmasin: HTTPError",
+  "Pojok Banua: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "feea4dbad492989cbcbfed459331dabbccd782c1bcb093526d3a8901c08cad7e",
-  "jadwal": "180a88e04505186d0ee1696ff4ce21566d0d9a8e082bb341f5d6af0f14c8a0d2",
+  "berita": "dd84fda98ac21d1c053f74f3f6b812436c4510fa0198b455530e6c542807fa31",
+  "jadwal": "0c0b4bbb04555465c722e6be7a1f69f1a9d518c173b1cf028a3f7666f806846b",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
- "jadwal": "2026-12-05T11:38:08+08:00",
+ "jadwal": "2026-12-05T13:20:12+08:00",
  "portal": {
   "banjarmasin.tribunnews.com": "Banjarmasin Post",
   "jejakrekam.com": "Jejak Rekam",
