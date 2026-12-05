@@ -124,14 +124,6 @@
   "http": {},
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "6a2ede5711915161d7d26b1cbfe94f02b6de525e6650fc9673fcb9dd3f34f493",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1366939/jadwal-listrik-padam-di-banjarbaru-dan-martapura-selasa-30-juni-2026-mati-lampu-sampai-tengah-malam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "214cd6096067c40467443b7a684f39bc89fedab7618b4878c5749bdeb658ee21",
@@ -708,16 +700,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "1e7e90ed02e2912f0815cc6692964f99bc968a3548ad8207630034be1413120b",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 12:39:22 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "d82975368e651b1236cf9663660dffb902cbfe8404350f4f7f8c9d8b21b89276",
@@ -985,6 +967,24 @@
   "http": {
    "If-Modified-Since": "Sat, 05 Dec 2026 16:12:24 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 21:05:34 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "c7634197a81b64e29eac7ada1499c42f4cedf5a85483418bc36e2fd620d17a0c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
