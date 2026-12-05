@@ -236,8 +236,8 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-None-Match": "\"14ad9-661d00a15bfb1\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:53:30 GMT"
+   "If-None-Match": "\"14aa2-661d90bc9dee2\"",
+   "If-Modified-Since": "Sat, 05 Dec 2026 01:38:13 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -677,14 +677,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "89a509be709a63227ff3b1d80b5691a31df4264e9d6b9f4b931ba37e5d1e8589",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "341191ce5da376f3f3405ecfd44caac9c8de8925fa78d8a25e44789b7c1b9bcf",
@@ -818,6 +810,14 @@
  "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "70e7517c9a5adab09d3f835da15bd8d44c495a2e0b7a075e930a37b1ad77af93",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "4771fccc9fdc89142c74846d54e74be39bc48d26be618328f8ae8d0e32b7ca62",
   "fakta": [],
   "tahan": false,
   "http": {},
