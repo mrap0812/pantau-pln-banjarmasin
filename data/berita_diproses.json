@@ -455,14 +455,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "23a45c9a09af6076b8edac8dad8aaa5a4e6bb776310aba57d25a562b2abbd4d4",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "d2f36938957780c9147c1ec39bf590318060f351d0fff51f8e427d7f8803ce76",
@@ -640,15 +632,9 @@
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
   "fakta": [],
   "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
-  "awal": "2026-12-05T03:49+08:00",
-  "sha": "24efafca660ed16cc4e81aa5a9b30b2febc5b96fb7c4f8d0aa543073647f1c72",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 02:40:32 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
@@ -817,6 +803,59 @@
   "http": {
    "If-Modified-Since": "Sat, 05 Dec 2026 03:19:54 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/05/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjarbaru-dan-batola-termasuk-uvaya": {
+  "awal": "2026-12-05T11:38+08:00",
+  "sha": "b3ba114e9e7c9b745d2f599b8962719e88b09b9b1dde96c09696bb7cabcbd75a",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-05",
+    "11:00",
+    "14:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-05",
+    "11:00",
+    "14:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-05",
+    "11:00",
+    "14:30",
+    "Y4"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-05",
+    "11:00",
+    "14:30",
+    "Y7"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "b6b1df9d5e89d9db400bbe559db61cae42db9a4fc6a0cac2b31fbf88f23077f7",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "4144840a3ca19f1d1fa39e2d909254bd08c20e623855d21733d8db3f8c235159",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

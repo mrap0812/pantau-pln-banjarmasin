@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-05T03:19:37.171114+00:00",
+ "diperbarui": "2026-12-05T03:38:07.950080+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik PT PLN di Banjarmasin Banjarbaru dan Batola, Termasuk Uvaya",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakcwamxGYkZxdE1zYmM0VktMQ080b0xPeXp6OHpmM2Y5UDlycnRKN2dEcV96NEg3YnFoV3Nqb2dxZ0YxLUZBaElrWWl6WmtZZC1vVFhFQWVybVRsZ05JWERMNmpMcXY2Q3pKcXhKSnoxR2JrYVROOUdqTW9TRWxIQkpPWG80VFp0am8wYnlheXNZU2J2cnVkMk9NejY5NzBJQ1dtbW9fZ0VNWDN3aFRERFdEa19VbzIzUXc",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-05T03:19:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN akselerasi tambahan kapasitas pembangkit di Kalimantan",
    "url": "https://kalsel.antaranews.com/berita/548579/pln-akselerasi-tambahan-kapasitas-pembangkit-di-kalimantan",
@@ -344,7 +351,7 @@
   {
    "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
-   "sumber": "ANTARA News",
+   "sumber": "ANTARA News Kalsel",
    "terbit": "2026-11-28T14:50:58+00:00",
    "ringkas": ""
   },
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNek5BZUJBb1Y4MnlyS3NzRE1lX09HeGVlMXF3OG9kdzh4cGxTMnFTTEhueHZBZkpVUUtJWndIRUFDX0FEMm9Hcm81U2lzUkVjYmZiNFVleWNWcFNjZXg0MmtKeGJrWW0xazJ1WXg1XzQ2TTh2RHAtNUN6NW9sTFQ0ZjFKOWRySFlaa0hvZVpFaGZ5NGQ2LUxrdVhDWklBM2VZUFlZaExQVmNZcGpoUmJEQ2d5WmkwR0tRTFhyVF9qblBHTlNwdm9TRVNzZWtQSzJ3ZGRzOUlLNA",
    "sumber": "tribrata tv",
    "terbit": "2026-10-22T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 21 Oktober 2026, Sultan Adam Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOR2Y3NW1VR1JvcEpCdHlwdW03ZmpIZlFCUGVKOFhCMmQ3dHRxc3Y3RXJNX05qVXBlUUtpRVBDWjFwLWI4bDJMVGx6UUhPZHVSRXB4RkFhM2ZwbVkxN1NWMUhqeElvZEl2SXdvSWdTODZtTVp3bXNKV21rX2pobTlBbHpnanJsZnZidkxUSDkxd3VWY1VSWk91SkVoaGpHV011RXNxUDF3T2FzdUtTdkQ5NTc1Mkx5NTZpdm9SYlBBRUtfN1NrSjJn",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-21T07:00:00+00:00",
    "ringkas": ""
   }
  ]
