@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-05T03:49:40.144037+00:00",
+ "diperbarui": "2026-12-05T04:19:37.852857+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel 5 Desember 2026, Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeGZGZHcwR3h3M3dJb09zZDh3Y1MtbjhxandnTkVmd3VmbFNVOGVaeVEtd19RNUp6OFN3VlBfZVpNWlVSZVY5d2wzWGhPMG91Unp4WVRwTlZtcFdGbTFJM1JrWGFFUmlwMy0zb0hWcjAtMk9hckFCN2hjX1BnUGFiNnVOb083dGQ3dHZDWjl3ZTFzOVNybmhOb0hzalhJdHg2Y01mcjh3ejFvdnFXTENZQ0g4NXUtVDB5eEZzd01KSU43SlVlaTZ1M3ZjcXludnE2d2xsQzJKVU5BUlQ5UlBLa01B",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-05T03:56:16+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Tambahan Kapasitas Pembangkit di Kalimantan",
    "url": "https://kalimantanpost.com/2026/12/tambahan-kapasitas-pembangkit-di-kalimantan/",
@@ -365,7 +372,7 @@
   {
    "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
-   "sumber": "ANTARA News Kalsel",
+   "sumber": "ANTARA News",
    "terbit": "2026-11-28T14:50:58+00:00",
    "ringkas": ""
   },
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNazk4cXFpekdLVnZLNXdsX1ZmdERaTThlelc5X2s0SFpnczk3elIzWlpRNFk5Um4wWjZIN2NUUHpoaGg4dFZxUlF0dFpVU3l4U3lTQjhibHY4OWktZlF6THZ5NVNiT3RuMHVkTERiZWhFV2dXNVg5cDR6UDRMZ3RzQklTYnRpQWFKcW16RU50bm5LT1F2SEFwZ1Z4cERlQmhlRkRxUnZzNXAxQVlhejBtSEtFcEs",
    "sumber": "Kalteng Ekspres",
    "terbit": "2026-10-26T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Soroti Pemadaman Listrik Berkepanjangan, FORKOT Bawa 12 Bukti di PTUN Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUldpRkprS2VMTHFsdUJ0TWZJbnZzaUMyelAweF9HQ0FBS2ZacW1fRlM5di1zM0J6eU5ZLXpmWUlFZkhENFhsQnNWYVZtNnEwNTlPQXB5aG5iZzR5RFBSRVdVMy1fUC1YdGdnZ3cwX1BGaHphSDhvZ3RTbjRBNUVSbXFZUl9VNjl6Y0UzWFZNZlRwS2xQbWRYZ20wdjRxRWp4Nl9ZQWdocHJ6Z0pxMWk2Tw",
-   "sumber": "ShalokalIndonesia.com",
-   "terbit": "2026-10-22T07:00:00+00:00",
    "ringkas": ""
   }
  ]
