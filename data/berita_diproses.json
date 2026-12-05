@@ -462,17 +462,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "057593afdd13b785c5ce5ec4b28f351b2e46c04f02e87962af0edb6c60affcea",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"15ba0-661d5db2b93f9\"",
-   "If-Modified-Since": "Fri, 04 Dec 2026 21:49:53 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "553cb27a9730b94b0e18fd583b21fc8836438388d095994de669ab29f728fa77",
@@ -896,17 +885,20 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "023e69599669d180b25b57967ac6397a6d2f9da77b9070a75c75ff0ea34f5b96",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "82925825eb530f602d94ed834dc3e46763f5d6dcfa3bdb249d0c248fac698fe6",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"15680-661dc8fb3d809\"",
+   "If-Modified-Since": "Sat, 05 Dec 2026 05:49:51 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "3c5e4de893dc89101be03d8f928670189f28b9efc3fd8eec90bd69966f4c675d",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -914,10 +906,21 @@
  },
  "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
   "awal": "2026-12-05T03:49+08:00",
-  "sha": "4a642b426891359f154c008b95738683500a0a6534d90c473c6322bf42702939",
+  "sha": "2f36faee0f8a1110896aa7bb006f3f09b8f3702626ea14c02f082dbf07ad7e66",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "2ebbf43395ec336fe16a42b4c40f1ce73056d638765a6e56d0f5afa6e5d04db8",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"15f89-661dcea7d08c4\"",
+   "If-Modified-Since": "Sat, 05 Dec 2026 06:15:15 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
