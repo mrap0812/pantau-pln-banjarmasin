@@ -1,10 +1,24 @@
 {
- "diperbarui": "2026-12-05T03:38:07.950080+00:00",
+ "diperbarui": "2026-12-05T03:49:40.144037+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Tambahan Kapasitas Pembangkit di Kalimantan",
+   "url": "https://kalimantanpost.com/2026/12/tambahan-kapasitas-pembangkit-di-kalimantan/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-05T03:46:02+00:00",
+   "ringkas": "Banjarbaru, KP – PLN menyiapkan tambahan kapasitas pembangkit baru sebesar 158 megawatt (MW) untuk meningkatkan ketersediaan daya dan memenuhi kebutuhan..."
+  },
+  {
+   "judul": "Penyampaian Kesimpulan ke MA, Menanti Putusan Gugatan Krisis Listrik di PTUN",
+   "url": "https://kalimantanpost.com/2026/12/penyampaian-kesimpulan-ke-ma-menanti-putusan-gugatan-krisis-listrik-di-ptun/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-05T03:41:32+00:00",
+   "ringkas": "Banjarmasin, KP – Menanti putusan gugatan krisis listrik di Pengadilan Tata Usaha Negara (PTUN) Banjarmasin. Proses persidangan gugatan Perbuatan Melanggar..."
+  },
   {
    "judul": "Jadwal Pemadaman Listrik PT PLN di Banjarmasin Banjarbaru dan Batola, Termasuk Uvaya",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakcwamxGYkZxdE1zYmM0VktMQ080b0xPeXp6OHpmM2Y5UDlycnRKN2dEcV96NEg3YnFoV3Nqb2dxZ0YxLUZBaElrWWl6WmtZZC1vVFhFQWVybVRsZ05JWERMNmpMcXY2Q3pKcXhKSnoxR2JrYVROOUdqTW9TRWxIQkpPWG80VFp0am8wYnlheXNZU2J2cnVkMk9NejY5NzBJQ1dtbW9fZ0VNWDN3aFRERFdEa19VbzIzUXc",
@@ -1038,20 +1052,6 @@
    "judul": "Soroti Pemadaman Listrik Berkepanjangan, FORKOT Bawa 12 Bukti di PTUN Banjarmasin",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUldpRkprS2VMTHFsdUJ0TWZJbnZzaUMyelAweF9HQ0FBS2ZacW1fRlM5di1zM0J6eU5ZLXpmWUlFZkhENFhsQnNWYVZtNnEwNTlPQXB5aG5iZzR5RFBSRVdVMy1fUC1YdGdnZ3cwX1BGaHphSDhvZ3RTbjRBNUVSbXFZUl9VNjl6Y0UzWFZNZlRwS2xQbWRYZ20wdjRxRWp4Nl9ZQWdocHJ6Z0pxMWk2Tw",
    "sumber": "ShalokalIndonesia.com",
-   "terbit": "2026-10-22T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Cek Wilayah Banjarmasin hingga Gambut Terdampak Pemadaman Listrik Kamis 22 Oktober 2026, Sesi Malam",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNN0lObVdVMG94RFh6VXRUbTZmWWZmbTBfWmxvcGR1R2FnalB5OW9USGFlU0lSMG5Vd2lVZ18xbUl2enhSRXZEcC1rVEp1el9lZ3BDN2xRWHZUZFpmV19zQ01zdmdHNnVtWU1lQzVPMzZ0V2pHb1ZNbnpkZHJwMGltTHcySGdjNkVOMDUwOENVbXlYbVBIa2tMbzB0WV9DSjk4MGR0Y2I1OW84S1BzLUp4QkdtbDZjaW82eWVmZGhpRXFjU3V1S2JydUtob3owYVZxZFV4YUdFT1R2S1Z2M3lrcnhR",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-22T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Mahasiswa Geruduk Gedung DPRD Kalsel, Sorot Karhutla, Kelangkaan BBM, Air Pam dan Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNek5BZUJBb1Y4MnlyS3NzRE1lX09HeGVlMXF3OG9kdzh4cGxTMnFTTEhueHZBZkpVUUtJWndIRUFDX0FEMm9Hcm81U2lzUkVjYmZiNFVleWNWcFNjZXg0MmtKeGJrWW0xazJ1WXg1XzQ2TTh2RHAtNUN6NW9sTFQ0ZjFKOWRySFlaa0hvZVpFaGZ5NGQ2LUxrdVhDWklBM2VZUFlZaExQVmNZcGpoUmJEQ2d5WmkwR0tRTFhyVF9qblBHTlNwdm9TRVNzZWtQSzJ3ZGRzOUlLNA",
-   "sumber": "tribrata tv",
    "terbit": "2026-10-22T07:00:00+00:00",
    "ringkas": ""
   }
