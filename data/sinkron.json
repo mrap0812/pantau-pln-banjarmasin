@@ -1,7 +1,11 @@
 {
  "akses": {
-  "pojokbanua.com": {
+  "banjarmasin.tribunnews.com": {
    "dibaca": 2,
+   "gagal": 0
+  },
+  "pojokbanua.com": {
+   "dibaca": 1,
    "gagal": 0
   },
   "poroskalimantan.com": {
@@ -9,7 +13,7 @@
    "gagal": 0
   },
   "prudensi.com": {
-   "dibaca": 2,
+   "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
@@ -120,7 +124,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T21:49:52+08:00",
+ "diperiksa": "2026-12-05T22:50:01+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"

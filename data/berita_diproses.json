@@ -898,27 +898,9 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "7fe80693dd259fe875f9c02a9c63148b2e324ef1a058099888ac57927252344e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 11:34:28 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/balikpapan-hingga-samarinda-terdampak-pemadaman-listrik-12-november-2026/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "3fd3f6e04f6f8828ff1fd9a7b5db8ed5434d61496df7fcf6f3b572400290d855",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "f2c5fd155ca3c49bf7827c4a79fa96c48b2746c8267145d854b070d3f46006fc",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -985,6 +967,24 @@
  "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "e353b38a3d443eb575ccb077855fcb49c1735be259b5a61d4bb06c4d33427853",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "221e9001560f6944b7a32dd0ca30fedecada5ff2b7ab7754c7a111ad3ce8b22e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 14:50:01 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "ad2cff242c0767ce112391e69ab83a6b08d2b1c07da255230f36911744b80775",
   "fakta": [],
   "tahan": false,
   "http": {},
