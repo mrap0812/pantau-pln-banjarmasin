@@ -2,11 +2,7 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 4
-  },
-  "pojokbanua.com": {
-   "dibaca": 2,
-   "gagal": 0
+   "gagal": 6
   },
   "wartabanjar.com": {
    "dibaca": 2,
@@ -85,7 +81,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-05T08:49:37.635961+00:00",
+ "berita": "2026-12-05T09:19:37.998451+00:00",
  "celah": [
   {
    "tanggal": "2026-12-03",
@@ -113,13 +109,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T16:49:53+08:00",
+ "diperiksa": "2026-12-05T17:19:52+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "9db3eb0c86f11d3cbae145472980bead7660d3dec99ab0e267481dbd02d416ef",
+  "berita": "ded0f34c58a7e49b7478acdc9124eefb9497415700cf1f16f2c10e3354fe4228",
   "jadwal": "0c0b4bbb04555465c722e6be7a1f69f1a9d518c173b1cf028a3f7666f806846b",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
