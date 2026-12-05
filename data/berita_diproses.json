@@ -100,14 +100,6 @@
   "http": {},
   "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386393/jadwal-pemadaman-listrik-di-tanahbumbu-simak-wilayah-terdampak": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "a06ea27cf69af2bbd49db432bd008afe69dfd11e825789adfd2b1050b8d42660",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1370115/belum-ada-laporan-kematian-ayam-broiler-akibat-pemadaman-listrik-dan-cuaca-panas-di-hss": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "c63005ba980e36b6c171fd468471448b9e21e1144b7c44b838051b08fd602639",
@@ -234,7 +226,10 @@
   "sha": "f604e6ac503023ee4024a3790a139b9d772c0eab31d418db6db7099010e618b7",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"150b1-661e69eb579ea\"",
+   "If-Modified-Since": "Sat, 05 Dec 2026 17:49:53 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
@@ -972,9 +967,9 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
+ "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
   "awal": "2026-12-04T22:33+08:00",
-  "sha": "6feddebf9e0efde05318d7a526a3a408f5290b2b2fc0c8c800a34f10ba83e1d7",
+  "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
   "fakta": [],
   "tahan": false,
   "http": {
@@ -982,11 +977,21 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
+ "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
   "awal": "2026-12-04T22:33+08:00",
-  "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
+  "sha": "5ace3b2218cb0bd5e2818404eab7d1dfedf6aab3bea84a1f5de0cea09cc303cf",
   "fakta": [],
   "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 18:20:09 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386393/jadwal-pemadaman-listrik-di-tanahbumbu-simak-wilayah-terdampak": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "77797a70a5b09e1af9c21efbb960a7f7ca424cf26117069f2f45d374677c2443",
+  "fakta": [],
+  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
