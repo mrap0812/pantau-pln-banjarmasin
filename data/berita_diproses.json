@@ -239,16 +239,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/dampak-pemadaman-listrik-internet-lemot-ganggu-konten-kreator-hingga-umkm/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "0a88222a230f781e75289e3d8cb8f1e5d758c6fce154a038d921b1c03da1d087",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 11:46:45 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/ekti-imanuel-soroti-pemadaman-listrik-dalam-pembahasan-rapbd-2027/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "f604e6ac503023ee4024a3790a139b9d772c0eab31d418db6db7099010e618b7",
@@ -606,14 +596,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "3e00451b8d4b1ded2e4651f1cfdce9bb29ade43e7387e4c6fe03c0bdbf7c4907",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "6feef1ee816cffc81534094fe6cfc566867b714bf84d9404946d701d8b65adb6",
@@ -770,16 +752,6 @@
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "a37bf2c8d2b43966aceafbae682b37e485635b7c1ae2af5579e21f2ce91a9f83",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 05:20:33 GMT"
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
@@ -987,6 +959,34 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "654e16f0aa4b986976a5a69205c600e6a950a14e8b6a56ee80412dab36762913",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 11:19:51 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "82912659a2178ec3f02a63f132ca387f81014b5e4eba927a6e2a4c40ea41b8e1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/dampak-pemadaman-listrik-internet-lemot-ganggu-konten-kreator-hingga-umkm/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "c63a49a2945fadcc6ba6236a4e6d738c72e8e8ad2c4d0f331dcb3f456c94c1e4",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 11:19:54 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

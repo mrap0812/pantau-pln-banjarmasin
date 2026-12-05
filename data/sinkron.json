@@ -1,15 +1,27 @@
 {
  "akses": {
-  "banjarmasin.tribunnews.com": {
-   "dibaca": 2,
+  "jejakrekam.com": {
+   "dibaca": 1,
    "gagal": 0
   },
-  "jejakrekam.com": {
-   "dibaca": 2,
+  "kalimantanpost.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "pojokbanua.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "poroskalimantan.com": {
+   "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
    "dibaca": 3,
+   "gagal": 0
+  },
+  "wartaniaga.com": {
+   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -77,7 +89,6 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2loUzhkekxweWJPQ3BweVE1WldmT2pRU1AtajVtQ0NhVklEbWY4V2xYSnl0cVQ0UDl0VVh6MFB0X25HdWZyb2lhYlUteXROZjMtdzhtcENYaTVBUU1fUFhKTWFzV2EtdmE1VGtzLUhEN0dOWUc2amxvQ2JkcHZDUTk0akRUcks3eXp4TVNOd21Ca0lpeFJFWU5uem04Mkl6aVl5Z3A2bG5VUkZ1TEp6ZUlZVVJDempvR2VZTFlfSWFja19yVnBUNkNn": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTRtTkI4cjRyQzBwMzRRYVhIYjBSOUR2NmlxRzdxVkRBbF81TEJFYURQbkl4ZWlJY2YxbUctMU1jY1V2V3pNMXp5cTc2OVFQUnZtUm1WSEJyRUx6TzlHcnl3TEJNTTFOYkduSUV5dVdaV0FtVW56dXFmWWVQRkVabnA2RmNscnBVdjdMRUw5TGVjY3lVMzFhT2oyR2NyZ0RzUm14MjhsNk1iSWtBbjJuZFUzVEo5aW5fbExPdFBoVzhFaGxnRmVweXpB": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNENiRTFEdkgtRlFJM0NVekZ3MEtYZjZ5Q2lVdDRjQXhVQnBpanNpN2s0ZkhwYTJRLWlhdTdkUGlmRk5YMGIwWk54M2xxY05yR3QxNjdKc01ERU10YmRlUVROYmJ4QS01X2J6TllFSEh4UDVpckV1bGVyV2ZKOE0tbEtnZHJyajQ1MTEyVHBSQ0xpWVliSTBnUnpjQlZLQS1nTWFTR00tN1ZXRFVrcHdORTJkZ1dTc2diOWhNejZWUEpTcHluejBZQThB": "Tanggal ada, rincian belum dicocokkan",
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1VpVkVCWXpJVzJreGYwT2d0VEpwd3lSbXhvV0FsX3NaOHdfTmJHNklEOGpVLU9pSnNDWGd6cWgyT2duQTZIalRzRzlubGFqU2FkOFlpR0NWQl9MN2JNeTdBaW8xMF8zeFNQR0p4ekRpUzFvTmZpS1FvSW5JMXlfNUZFbEw0QlVYdXV0SXJvOWJaSXZiXy1rRTRwMFRLTU5PUkVySXNoalFvNmZOcnpvRm9nZ3o1cmk5SVgzVWdJWF8yeUdiYkk2cFJ0bw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkJ0TlcydVJucFBOcDRwY09hOU50d1VSRjJVOG55enZlRjBGTkNaWGVkX0haU04tWkVlZ3EyUklvZlBfc1F5SHlIbzYwSzNHbFoyb0xmclZWS3Y0U2Z1NUVjUVRzQU1IbUQ2aWhvQTRfU19IZlVscC1xdDdxMUJDT2NIRzRwZ1pYdlZZa1gzOGQybXZ1NjA1WGt1TzZ3QzlMTmg1clZpZXR3dUJjd3RTcnljaFNFUVMxQ09Ccnd6WldKbUV2dnE1S0Y5QW4": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
@@ -85,7 +96,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-05T10:50:00.258003+00:00",
+ "berita": "2026-12-05T11:19:36.748122+00:00",
  "celah": [
   {
    "tanggal": "2026-12-03",
@@ -113,14 +124,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-05T18:50:30+08:00",
+ "diperiksa": "2026-12-05T19:19:54+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "f99b249c718a14ace2f88b97853109f0fbe51cf37852d0537659d59768ac0fea",
+  "berita": "808a86c7570d46d997ff2f06a669559dd08a5098d1e6e3f52d138dc6b589f676",
   "jadwal": "47710acb52ecd9698772f483d37be8eeab691a998ad3a7627ef8c2467177191c",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },

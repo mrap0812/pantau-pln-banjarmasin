@@ -1,11 +1,17 @@
 {
- "diperbarui": "2026-12-05T10:50:00.258003+00:00",
+ "diperbarui": "2026-12-05T11:19:36.748122+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Krisis Kegelapan di Lumbung Energi Nasional, Menuntut Restrukturisasi Total Manajemen Kelistrikan Negara demi Keadilan Konstitusional Rakyat Kalimantan Selatan",
+   "url": "https://jejakrekam.com/krisis-kegelapan-di-lumbung-energi-nasional-menuntut-restrukturisasi-total-manajemen-kelistrikan-negara-demi-keadilan-konstitusional-rakyat-kalimantan-selatan/",
+   "sumber": "Jejak Rekam",
+   "terbit": "2026-12-05T11:00:20+00:00",
+   "ringkas": "Oleh : Ahmad Zaki FENOMENA pemadaman listrik bergilir yang melanda pulau Kalimantan, khususnya Provinsi Kalimantan Selatan sejak penghujung Juni 2026 hingga memasuki bulan Desember 2026, bukan sekadar anomali teknis dalam distribusi jaringa"
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Kalsel 5 Desember 2026, Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeGZGZHcwR3h3M3dJb09zZDh3Y1MtbjhxandnTkVmd3VmbFNVOGVaeVEtd19RNUp6OFN3VlBfZVpNWlVSZVY5d2wzWGhPMG91Unp4WVRwTlZtcFdGbTFJM1JrWGFFUmlwMy0zb0hWcjAtMk9hckFCN2hjX1BnUGFiNnVOb083dGQ3dHZDWjl3ZTFzOVNybmhOb0hzalhJdHg2Y01mcjh3ejFvdnFXTENZQ0g4NXUtVDB5eEZzd01KSU43SlVlaTZ1M3ZjcXludnE2d2xsQzJKVU5BUlQ5UlBLa01B",
@@ -1047,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDR4ekFfdWI4S29YOHJqYnlkUGFXaHJMYVUwQ1pOZTRaTko2N3A5MTQ0M3I0ZG02V21rTlN3b1RMaGFyUmpabjdsNnJ0Q1R6aGstYU14RHNFM1dia2ZHaDh4a21VTmNDenNfNlpDSjc5Qm1Mc1VRQzR3UGhqNXd0cERPTURNWmZsRXBWaHpadnR3RmRYWVpiX0tCS0pEQ1huYjJuSm1PRWxfR01MNmw0WkMzQUo",
    "sumber": "Project Multatuli",
    "terbit": "2026-10-28T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 26 Oktober 2026, Berikut Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1VpVkVCWXpJVzJreGYwT2d0VEpwd3lSbXhvV0FsX3NaOHdfTmJHNklEOGpVLU9pSnNDWGd6cWgyT2duQTZIalRzRzlubGFqU2FkOFlpR0NWQl9MN2JNeTdBaW8xMF8zeFNQR0p4ekRpUzFvTmZpS1FvSW5JMXlfNUZFbEw0QlVYdXV0SXJvOWJaSXZiXy1rRTRwMFRLTU5PUkVySXNoalFvNmZOcnpvRm9nZ3o1cmk5SVgzVWdJWF8yeUdiYkk2cFJ0bw",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-10-26T07:00:00+00:00",
    "ringkas": ""
   }
  ]
