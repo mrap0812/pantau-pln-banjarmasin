@@ -513,7 +513,9 @@
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 12:39:15 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386135/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-2-desember-2026-perhatikan-durasi-waktu": {
@@ -729,7 +731,10 @@
   "sha": "82925825eb530f602d94ed834dc3e46763f5d6dcfa3bdb249d0c248fac698fe6",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"15815-661e247c8f436\"",
+   "If-Modified-Since": "Sat, 05 Dec 2026 12:39:15 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
@@ -737,20 +742,7 @@
   "sha": "2ebbf43395ec336fe16a42b4c40f1ce73056d638765a6e56d0f5afa6e5d04db8",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"1611b-661dea00d7be7\"",
-   "If-Modified-Since": "Sat, 05 Dec 2026 08:17:36 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "c5472027a8c8400ac6965fdb28dd7ba7f7cf8b780e32c2feb574ad8587baf73a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 04:36:17 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
@@ -983,10 +975,20 @@
  },
  "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
   "awal": "2026-12-05T03:49+08:00",
-  "sha": "de2aaa7f82b51c4dd49ee6533447478f138453240ff24f3b0ae9072c15359360",
+  "sha": "44b3c8e6d945dde3009526c2c5283fdba3b05b3c8ce390f82dbd6ae8df342e13",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "660e7c1561a0a4b039c7424478d51656a5b1c85fdac045de43c410178aee3617",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 12:49:53 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
