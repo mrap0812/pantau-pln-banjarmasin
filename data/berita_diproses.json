@@ -457,26 +457,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "bb3e1771804cfae2574d40d80a89c3ea9d9cc71fca34a328f3615065d6a6a866",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:56:48 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "e671a68705c696dd07cae02eae3c30250bf7dd610618d322e0a9c92c2f2f190b",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 15:08:48 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "eb2cef021f0fe3860bb24ef6c1e370b2da5eaf5ff52d17d839bf0c05e4ed76ce",
@@ -964,6 +944,26 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "062e76dc471e0c65b8d5658dc9ff02e73d87e25ca21289da0484a76f3c3cf104",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 06:59:56 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "e580bd7756832d9321e0ae4bac63feb4a1789ad570d019268f6c78d8cc3f4848",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 06:36:01 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
