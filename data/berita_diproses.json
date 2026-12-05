@@ -739,27 +739,9 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "b41f7b7b7492e1e35e05744671bfd71b1c0e3302365a709b644ec128ece0eaa1",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 17:19:58 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "02af28ad9cd2fb0cf1dcb9eb157254d8f2305a3b6effa888e88584e24e2caea0",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -989,6 +971,24 @@
  "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "ebd522264cdaf4d996f7294479b7fa18a4f67878a2bb4d21eff5ff5d35fc006e",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "1dd3b27d74d8e5b237df2579d29f31901e57dbf753305c09cc43fb93794d66a2",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 23:49:56 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "b456ce4a15404fa03151772f0c28ceb74ba0191cde76214af5b5d68e13205efa",
   "fakta": [],
   "tahan": false,
   "http": {},
