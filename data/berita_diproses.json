@@ -445,24 +445,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-koneksi-internet-melambat/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "a994dc2310122c44b056a9861185dcc10d8d2909d5e35e9b6057553252d7419e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 14:57:22 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "48d07a299978435ca1642ba6e88e44e51d8a11929c3f8da1833a7e2a57200f58",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "315e07ef8a325836b7c39c559d90dac4dce2079dfd96321df4ce2fd64438ddb9",
@@ -470,16 +452,6 @@
   "tahan": false,
   "http": {
    "If-None-Match": "\"83063-1796396923;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "618ec00c1d5490411c300d6374b43efe0dec1a78e48c43543186d74ab62e9ace",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 13:24:02 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -660,9 +632,7 @@
   "sha": "5b4f26566ed8c27787c329807cf63607c424fd854d6ccaf3332eb0bd041ec8c6",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 04 Dec 2026 21:19:58 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/dprd-kapuas-soroti-pemadaman-listrik-bergilir-pln-diminta-terbuka-kepada-masyarakat/": {
@@ -769,14 +739,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "70e7517c9a5adab09d3f835da15bd8d44c495a2e0b7a075e930a37b1ad77af93",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "4771fccc9fdc89142c74846d54e74be39bc48d26be618328f8ae8d0e32b7ca62",
@@ -819,6 +781,42 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-koneksi-internet-melambat/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "76f2ed1596ac0b6093c01d25edcac35e244ba9af889fd4d822fa265ea878fda1",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 03:19:50 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "876579aee7fa012008cd7b05415339ef67225924d2aafcd727956dca52ed2540",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "eddd75e04862791dbe2de4d1a2fa36fbf08038acdaaac3edae5096ffa91b399f",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "12058fdac40c42c4faf4d7a29f3ba12dfc37260ad802e87fb34e2492aa768c5a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 05 Dec 2026 03:19:54 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
