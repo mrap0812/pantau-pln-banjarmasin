@@ -636,65 +636,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "e6401c3d2c9a106bf71c3f8813800dd75e7fbe25f9adc2101d60969d76ee0dcd",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": {
-  "awal": "2026-12-03T14:42+08:00",
-  "sha": "d6af70997dbcd64ffee7fc0bb80be9ea9da99561ac3790fa99f0b355310cfc23",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-03",
-    "16:00",
-    "19:30",
-    "Y1"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-03",
-    "16:00",
-    "19:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-03",
-    "16:00",
-    "19:30",
-    "Y4"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-03",
-    "16:00",
-    "19:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-03",
-    "16:00",
-    "19:30",
-    "Y8"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-03",
-    "21:00",
-    "23:30",
-    "Y7"
-   ]
-  ],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "1ce45c4226adc8429e4a153aab82a10dc69cdb2fb6b3803b0db10635f7abccbe",
@@ -770,14 +711,6 @@
   "http": {
    "If-Modified-Since": "Sat, 05 Dec 2026 11:34:48 GMT"
   },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "6a3b5d5ca04b93f26ee99935e1bc399496f18f9866002ccceee8a5d35be23485",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
@@ -988,6 +921,73 @@
   "http": {
    "If-Modified-Since": "Sat, 05 Dec 2026 19:20:02 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "9a23973d5f4ed9a265e963efee029f37ae438ec5b957b8a1aa4c915ba77156d0",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": {
+  "awal": "2026-12-03T14:42+08:00",
+  "sha": "f6aabbae1d5f51495cd847ab431d6c42e88dd7afab725ecc1b10041fe4bb016b",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-03",
+    "16:00",
+    "19:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-03",
+    "16:00",
+    "19:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-03",
+    "16:00",
+    "19:30",
+    "Y4"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-03",
+    "16:00",
+    "19:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-03",
+    "16:00",
+    "19:30",
+    "Y8"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-03",
+    "21:00",
+    "23:30",
+    "Y7"
+   ]
+  ],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "344aa6bdf9caaa87cd78f3b08366e492294c2accbe8ce8c2e2773cb2f6d177d0",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
