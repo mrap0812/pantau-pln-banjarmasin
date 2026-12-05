@@ -23,7 +23,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1366116/jadwal-potensi-pemadaman-listrik-di-kalsel-hari-ini-selasa-23-juni-2026-cek-di-wilayah-banjarmasin": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385830/jadwal-pemadaman-listrik-di-banjarmasin-30-november-2026-simak-pula-martapura-dan-banjarbaru": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385951/10-tahun-padam-gubernur-kalsel-dan-bupati-tabalong-pimpin-penyalaan-kembali-api-tugu-obor-mabuun": "2026-12-01T12:24+08:00",
- "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": "2026-12-03T10:59+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1386405/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-4-desember-2026-durasi-35-jam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "05f237de306b84de72633cb33afcfbcfb41c0db5f91ae0b2645439bc8f499725",
@@ -345,14 +344,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1367738/hotel-di-banjarbaru-kena-imbas-pemadaman-listrik-bergilir-biaya-operasional-meningkat": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "ba31b7d22ed4f3747c9f96479272e6df496e5978d8e8da78e28710538852ae94",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "eb2cef021f0fe3860bb24ef6c1e370b2da5eaf5ff52d17d839bf0c05e4ed76ce",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -728,14 +719,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "e353b38a3d443eb575ccb077855fcb49c1735be259b5a61d4bb06c4d33427853",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "221e9001560f6944b7a32dd0ca30fedecada5ff2b7ab7754c7a111ad3ce8b22e",
@@ -982,6 +965,30 @@
  "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "c7634197a81b64e29eac7ada1499c42f4cedf5a85483418bc36e2fd620d17a0c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "c30428d66aa9c552cd9ba73aca1ced3a46fd1ea851870f364246c61d9aa99477",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "203736b216308519b573891168baecbd53f03b3e48e2a272d381697a05628b47",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": {
+  "awal": "2026-12-03T10:59+08:00",
+  "sha": "2d2fb659d847ab2a6bb5f0e27e2173c30fd26f7961337e297ca6e1373d516e0f",
   "fakta": [],
   "tahan": false,
   "http": {},
