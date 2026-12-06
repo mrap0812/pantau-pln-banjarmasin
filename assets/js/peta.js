@@ -1,6 +1,7 @@
 // Peta beban pemadaman (Leaflet dimuat hanya saat tab Peta dibuka).
 import {D, $, esc, fmt, tgl, jm, norm, store, nama, tagULP, urut, sekarang, diDalam, muatKel, muatJalan, muatSkrip, muatGaya, pada, halus} from './inti.js';
 import {pasangLingkungan,ringkasDekat} from './peta-lingkungan.js';
+import {waktuWilayah} from './linimasa.js';
 import {buka} from './navigasi.js';
 import {lingkungan} from './lingkungan.js';
 
@@ -218,6 +219,7 @@ function gayaPeta() {
     else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · dalam jadwal sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
   }
   if (!SOROT && !TEMU) $('#peta-sorot').textContent = '';
+  waktuWilayah(hari?TGL_PETA:'',hari?JAM_PETA:null);
   $('#mode-kel').value=metrik;
   $('#ubah-hari').hidden=!hari;
   $('#periode-kel').textContent=!t.length?'Tidak ada jadwal dalam filter':hari?

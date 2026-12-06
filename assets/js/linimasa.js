@@ -4,6 +4,24 @@ import {lingkungan,jam,detik,jenis} from './lingkungan.js';
 const ikon={pln:'⚡',fire:'K',haze:'A',hotspot:'◆',flood:'B'};
 const asal={laporan:'PetaBencana',api:'Suomi NPP',noaa20:'NOAA-20',noaa21:'NOAA-21',modis:'MODIS'};
 let map,layer,pins=new Map(),items=[],pilihan='',timer,tertunda=new URL(location.href).searchParams.get('kejadian');
+let tanggal='', jamPeta=null, sebelumnya='24';
+export function waktuWilayah(hari,jam){
+  const pilih=$('#rentang-live');
+  if(hari===tanggal && jam===jamPeta)return;
+  berhenti();
+  if(!tanggal)sebelumnya=pilih.value;
+  tanggal=hari;jamPeta=jam;
+  pilih.querySelector('[value="peta"]').hidden=!hari;
+  pilih.value=hari?'peta':sebelumnya;
+  $('#waktu-live').value=100;
+  gambar();
+}
+function lepasTanggal(){
+  if(!tanggal)return;
+  const pilihan=$('#rentang-live').value;
+  $('#peta [data-m="total"]').click();
+  if(pilihan!=='peta')$('#rentang-live').value=pilihan;
+}
 const rentang=()=>$('#rentang-live').value;
 const taut=(url,label)=>`<a href="${esc(amanUrl(url))}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 function koleksi(){
@@ -44,12 +62,12 @@ function daftar(){
 function berhenti(){clearInterval(timer);timer=null;$('#putar-live').textContent='▶ Putar';}
 function gambar(){
   if(!map)return;
-  const now=detik(),depan=rentang()==='depan',awal=now-Number(rentang())*3600;
-  const batas=depan?Infinity:awal+(now-awal)*Number($('#waktu-live').value)/100;
-  $('#waktu-live').disabled=$('#putar-live').disabled=depan;
-  $('#baca-live').textContent=depan?'Jadwal berikutnya':'Hingga '+jam(batas)+' WITA';
+  const now=detik(),depan=rentang()==='depan',awal=tanggal?Date.parse(tanggal+'T00:00:00+08:00')/1000:now-Number(rentang())*3600;
+  const batas=tanggal?awal+(jamPeta===null?86399:jamPeta*3600):depan?Infinity:awal+(now-awal)*Number($('#waktu-live').value)/100;
+  $('#waktu-live').disabled=$('#putar-live').disabled=depan||!!tanggal;
+  $('#baca-live').textContent=tanggal?'Mengikuti peta · '+jam(batas)+' WITA':depan?'Jadwal berikutnya':'Hingga '+jam(batas)+' WITA';
   const q=$('#cari-live').value.trim().toLowerCase(),j=$('#jenis-live').value;
-  items=koleksi().filter(x=>(depan?x.jenis==='pln'&&x.t>now:x.t<=batas&&(x.akhir||x.t)>awal)&&(!j||x.jenis===j)&&
+  items=koleksi().filter(x=>(depan?x.jenis==='pln'&&x.t>now:x.t<=batas&&(x.akhir?x.akhir>(tanggal&&jamPeta!==null?batas:awal):x.t>=awal))&&(!j||x.jenis===j)&&
     (x.jenis==='pln'||$('#jenis-lapis [data-jenis="'+x.jenis+'"]')?.getAttribute('aria-pressed')==='true')&&
     (x.judul+' '+x.asal).toLowerCase().includes(q)).sort((a,b)=>depan?a.t-b.t:b.t-a.t);
   const terbuka=pins.get(pilihan)?.isPopupOpen();
@@ -81,7 +99,7 @@ function fokus(id){
 }
 export function bukaKabar(id){
   const x=koleksi().find(x=>x.id===id);if(!x)return false;
-  tertunda=null;berhenti();$('#rentang-live').value=x.t>detik()?'depan':'168';
+  tertunda=null;lepasTanggal();berhenti();$('#rentang-live').value=x.t>detik()?'depan':'168';
   $('#jenis-live').value=$('#cari-live').value='';$('#waktu-live').value=100;$('#area-live').checked=false;
   $('#jenis-lapis [data-jenis="'+x.jenis+'"]')?.setAttribute('aria-pressed','true');
   gambar();fokus(id);return pins.has(id);
@@ -96,7 +114,7 @@ export function pasangArus(m){
   $('#area-live').onchange=daftar;
   document.addEventListener('visibilitychange',()=>{if(document.hidden)berhenti();});
   $('#jenis-lapis').addEventListener('click',gambar);
-  for(const id of ['rentang-live','jenis-live','cari-live','waktu-live'])$('#'+id).oninput=()=>{berhenti();gambar();};
+  for(const id of ['rentang-live','jenis-live','cari-live','waktu-live'])$('#'+id).oninput=()=>{if(id==='rentang-live')lepasTanggal();berhenti();gambar();};
   $('#semua-pin').onclick=()=>{map.fitBounds(items.map(x=>x.pos),{padding:[44,44],maxZoom:14});$('#map').scrollIntoView({block:'center'});};
   $('#putar-live').onclick=()=>{
     if(timer)return berhenti();
