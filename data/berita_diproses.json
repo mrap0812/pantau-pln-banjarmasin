@@ -650,16 +650,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "3546a0123d2ca580ea16428d7b0dea0f3df2e6dcbfe3aeef581d354a6f7e8911",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 02:49:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "50de7f5e7061a435500d92e9fcec686a6d60c392df9e80208b8b45ea0512f93b",
@@ -732,16 +722,6 @@
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "e35e12cced32646a8850da0de172eddde9f21a7afa70bf5d8fa39e8f92a4ad37",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 06:50:02 GMT"
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
@@ -957,9 +937,7 @@
   "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 10:30:23 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartaniaga.com/gugatan-pemadaman-pln-final-48-halaman-masyarakat-tuntut-kompensasi-otomatis-dan-ganti-kerugian/": {
@@ -1005,6 +983,26 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:21:27 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "baba74bdc3823aa72d9ad4c3c5f4b18ff2d67738e3cba368984f3a0685e55756",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 14:19:52 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "0dec5fa02928e6280865f2547116d97c45d4386bfef6ef0a1691bdde3f003326",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 13:43:46 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
