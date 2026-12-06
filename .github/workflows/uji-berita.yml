@@ -24,6 +24,7 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
       - run: python alat/lingkungan.py
+      - run: curl -Ls --max-time 15 -o /dev/null -w "GIBS %{http_code} %{content_type}" https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/2026-12-05/GoogleMapsCompatible_Level9/9/260/418.jpg || true
       - run: python alat/ambil_berita.py
       - run: python alat/jadwal_dari_berita.py --wajib-sumber
       - run: python alat/validasi.py

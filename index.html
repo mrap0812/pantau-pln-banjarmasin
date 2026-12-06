@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://server.arcgisonline.com; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https://tile.openstreetmap.org https://*.tile.openstreetmap.org https://server.arcgisonline.com https://gibs.earthdata.nasa.gov; connect-src 'self' https://script.google.com https://script.googleusercontent.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; worker-src 'self'; manifest-src 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Pantau PLN Banjarmasin</title>
 <meta property="og:title" content="Pantau PLN Banjarmasin">
@@ -82,7 +82,7 @@
   <div class="kpi" id="kpi"></div>
   <nav class="pintasan" aria-label="Yang bisa Anda lakukan di sini">
     <a href="#cek"><b>Cek jadwal wilayah Anda</b><span>Riwayat padam, pola, dan jadwal berikutnya per jalan atau komplek.</span></a>
-    <a href="#peta"><b>Buka peta terpadu</b><span>Jadwal PLN, prakiraan cuaca, kualitas udara dan kejadian sekitar dalam satu peta.</span></a>
+    <a href="#peta"><b>Peta kejadian dan linimasa</b><span>Jadwal PLN, prakiraan cuaca, kualitas udara dan kejadian sekitar dalam satu peta.</span></a>
     <a href="#statistik"><b>Siapa paling sering padam?</b><span>Perbandingan antarwilayah, jam malam, dan indeks ketimpangan.</span></a>
     <a href="#lapor"><b>Buat laporan resmi</b><span>Template SP4N-LAPOR, Ombudsman, dan surat ke Wali Kota, terisi otomatis.</span></a>
   </nav>
@@ -143,9 +143,8 @@
 </section>
 
 <section class="band dark" id="peta" data-tab="peta" hidden>
-  <h1 class="sub">Peta terpadu Banjarmasin</h1>
-  <p class="muted peta-intro">Bandingkan jadwal PLN dengan prakiraan dan laporan sekitar. Ketuk wilayah atau penanda untuk melihat sumber dan waktunya.</p>
-  <nav class="rujukan-kota" aria-label="Sumber resmi Kota Banjarmasin"><span>Konfirmasi kejadian</span><a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">e-Damkar Kota ↗</a><a href="https://sip-banar.banjarmasinkota.go.id/karhutla" target="_blank" rel="noopener noreferrer">BPBD Karhutla ↗</a></nav>
+  <div class="kepala-live"><h1 class="sub">Peta kejadian</h1><span id="cap-live">Memeriksa sumber…</span>
+  <button type="button" class="ghost" id="atur-peta" aria-controls="opsi-peta" aria-expanded="false">Lapisan &amp; pengaturan</button></div>
   <form class="peta-cari" id="peta-cari" role="search">
     <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
     <input id="peta-q" type="search" list="peta-daftar" placeholder="Cari jalan atau kelurahan" autocomplete="off" enterkeyhint="search">
@@ -153,12 +152,26 @@
     <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
   </form>
   <div class="ruang-peta">
-  <div class="kontrol-peta">
+  <aside class="arus" aria-label="Linimasa kejadian">
+    <div class="kepala-arus"><h2>Linimasa <small>WITA</small></h2>
+      <button id="semua-pin" class="ghost" type="button">Lihat semua titik</button></div>
+    <div class="saring-arus">
+      <label>Waktu<select id="rentang-live"><option value="6">6 jam terakhir</option><option value="24" selected>24 jam terakhir</option><option value="72">3 hari terakhir</option><option value="168">7 hari terakhir</option><option value="depan">Jadwal mendatang</option></select></label>
+      <label>Kategori<select id="jenis-live"><option value="">Semua</option><option value="pln">Jadwal PLN</option><option value="flood">Banjir</option><option value="fire">Kebakaran</option><option value="haze">Asap</option><option value="hotspot">Titik panas</option></select></label>
+    </div>
+    <input id="cari-live" type="search" aria-label="Cari dalam linimasa" placeholder="Wilayah, kelompok atau sumber">
+    <label class="batas-live"><input id="area-live" type="checkbox"> Hanya area yang terlihat di peta</label>
+    <div class="putar-live"><button type="button" class="ghost" id="putar-live">▶ Putar</button><label><span id="baca-live"></span><input type="range" aria-label="Batas waktu linimasa" id="waktu-live" min="0" max="100" value="100"></label></div>
+    <div id="jumlah-live" role="status"></div>
+    <div id="kabar-live" tabindex="0" aria-label="Daftar berdasarkan waktu"></div>
+    <small>Jam PLN adalah estimasi. Titik kelompok mewakili wilayah. Arsip lingkungan terkumpul sejak fitur ini aktif. Data kosong tidak menjamin aman.</small>
+  </aside>
+  <div class="kontrol-peta" id="opsi-peta" hidden>
   <details class="panel-lapis" id="atur-lapis" open><summary>Cuaca dan kejadian</summary>
-    <div class="baris-lapis"><label>Prakiraan <select id="metrik-alam">
+    <div class="baris-lapis"><label>Prakiraan <select id="metrik-alam"><option value="" selected>Tanpa prakiraan</option>
       <option value="temperature_2m">Suhu · °C</option><option value="precipitation_probability">Peluang hujan · %</option>
       <option value="relative_humidity_2m">Kelembapan · %</option><option value="uv_index">Indeks UV</option>
-      <option value="us_aqi">US AQI</option><option value="pm2_5">PM2.5 · µg/m³</option><option value="">Sembunyikan</option>
+      <option value="us_aqi">US AQI</option><option value="pm2_5">PM2.5 · µg/m³</option>
     </select></label><label>Jam prakiraan <select id="jam-lapis"></select></label>
     <button class="ghost" type="button" id="cakup-insiden">Lihat semua kejadian</button></div>
     <div class="baris-lapis" id="jenis-lapis" aria-label="Lapisan kejadian"></div>
@@ -193,9 +206,17 @@
 
   </div>
   <div class="kanvas-peta">
+  <div class="dasar-live"><label>Peta dasar <select id="dasar-live"><option value="jalan">Jalan · OpenStreetMap</option><option value="sat">Satelit · Esri</option><option value="nasa">Bumi harian · NASA MODIS</option></select></label>
+    <label id="tanggal-bumi" hidden>Tanggal UTC <input type="date" id="hari-bumi"></label>
+    <button id="ukur-live" class="ghost" type="button" aria-pressed="false">Ukur jarak</button>
+    <output id="hasil-ukur"></output></div>
+    <small id="info-bumi" role="status"></small>
+  <div class="legenda-live"><span>⚡ Jadwal</span><span>B Banjir</span><span>K Kebakaran</span><span>A Asap</span><span>◆ Panas satelit</span></div>
   <div id="map" role="region" aria-label="Peta jadwal, cuaca, udara dan kejadian"></div>
   <div class="legend" id="legend"></div>
+  <button class="ghost" type="button" id="ke-arus">Ke linimasa ↓</button>
   </div></div>
+  <nav class="rujukan-kota" aria-label="Sumber resmi Kota Banjarmasin"><span>Konfirmasi kejadian</span><a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">e-Damkar Kota ↗</a><a href="https://sip-banar.banjarmasinkota.go.id/karhutla" target="_blank" rel="noopener noreferrer">BPBD Karhutla ↗</a></nav>
   <aside class="panel-lapis" id="dekat-peta"></aside>
   <details class="panel-lapis"><summary>Daftar kejadian dan ketersediaan sumber</summary><div id="daftar-insiden"></div>
     <a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">Buka portal resmi e-Damkar Kota Banjarmasin ↗</a> · <a href="https://sip-banar.banjarmasinkota.go.id/karhutla">Karhutla BPBD</a><p>Peta publik e-Damkar menyediakan posisi fasilitas. Laporan kejadian di sini berasal dari warga dan satelit. BPBD disediakan sebagai tautan rujukan.</p></details>

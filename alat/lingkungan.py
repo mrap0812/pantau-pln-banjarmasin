@@ -93,6 +93,15 @@ def damkar():
     print('e-Damkar',len(pos),'posko,',len(hidran),'hidran')
     return dict(pos=list(pos.values()),hidran=list(hidran.values()),total=total)
 
+def riwayat(old,hasil):
+    # Simpan pengamatan, bukan status aktif. Pisahkan sumber yang berbeda.
+    unik={}
+    for k in ('laporan','api','noaa20','noaa21','modis'):
+        for x in old.get('riwayat',{}).get(k,[])+old.get(k,{}).get('isi',[])+hasil.get(k,{}).get('isi',[]):
+            if NOW-604800<x['t']<=NOW:
+                unik.setdefault(k,{})[(x['jenis'],x['t'],x['lat'],x['lon'])]=x
+    return {k:sorted(v.values(),key=lambda x:-x['t']) for k,v in unik.items()}
+
 def main():
     old=json.loads(DATA.read_text()) if DATA.exists() else {}
     jobs=[('damkar',21600,damkar),('cuaca',1800,lambda:model('api.open-meteo.com','forecast',CUACA)),
@@ -112,6 +121,7 @@ def main():
             print('::warning::',k,type(e).__name__,str(e)[:120])
             return k,dict(prev,cek=NOW)
     with ThreadPoolExecutor(4) as pool: hasil=dict(pool.map(ambil,jobs))
+    hasil["riwayat"]=riwayat(old,hasil)
     hasil["titik"]={nama:[lat,lon] for nama,lat,lon in LOKASI}
     DATA.write_text(json.dumps(hasil,allow_nan=False,separators=(',',':'))+'\n')
 

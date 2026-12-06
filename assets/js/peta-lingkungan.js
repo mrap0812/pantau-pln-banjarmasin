@@ -1,3 +1,4 @@
+import {pasangArus,bukaKabar} from './linimasa.js';
 import {$,esc,pada} from './inti.js';
 import {lingkungan,jam,angka,nilai,lama,status,detik,jenis} from './lingkungan.js';
 
@@ -52,10 +53,6 @@ function gambar(paksa=false){
   posko();
   $('#status-damkar').innerHTML='Fasilitas e-Damkar · '+status(d.damkar,43200)+(d.damkar?.sukses ? `<br>${d.damkar.pos.length} dari ${d.damkar.total} posko dan ${d.damkar.hidran.length} hidran terpetakan. Hanya koordinat yang dapat dibaca dalam radius 50 km.` : '');
   aktif=semua.filter(x=>$('#jenis-lapis [data-jenis="'+x.jenis+'"]')?.getAttribute('aria-pressed')==='true');
-  for(const x of aktif){
-    const judul=jenis[x.jenis]+' · '+x.n;
-    marker(x.id,[x.lat,x.lon],x.jenis,simbol[x.jenis],judul,`<b>${esc(judul)}</b><br>${jam(x.t)} WITA · ${angka(x.d)} km dari pusat<br>${x.jenis==='hotspot'?'Anomali panas satelit, perlu konfirmasi.':'Laporan warga, perlu konfirmasi.'}${ringkasDekat(L.latLng(x.lat,x.lon))}`);
-  }
   if(terbuka)penanda.get(terbuka)?.openPopup();
   $('#cakup-insiden').disabled=!aktif.length;
   const gagal=Object.keys(sumber).filter(k=>lama(d[k],k==='laporan'?1800:5400)).length;
@@ -71,6 +68,7 @@ function pusat(){
 }
 export function fokusAlam(id){
   if(!map)return;
+  if(bukaKabar(id))return;
   const x=baris().find(x=>x.id===id);
   if(x)$('#jenis-lapis [data-jenis="'+x.jenis+'"]').setAttribute('aria-pressed','true');
   else if(!metrik())$('#metrik-alam').value='temperature_2m';
@@ -88,7 +86,7 @@ export function pasangLingkungan(m,pln){
   $('#lapis-pln').onchange=e=>{const on=e.target.checked;for(const l of pln)on?l.addTo(map):l.remove();};
   map.on('overlayadd overlayremove',()=>{const n=pln.filter(l=>map.hasLayer(l)).length;$('#lapis-pln').checked=n>0;$('#lapis-pln').indeterminate=n>0&&n<pln.length;});
   $('#cakup-insiden').onclick=()=>{if(aktif.length)map.fitBounds(aktif.map(x=>[x.lat,x.lon]),{padding:[40,40],maxZoom:13});};
-  map.on('moveend',pusat);pada('lingkungan',()=>gambar());gambar(true);
+  map.on('moveend',pusat);pada('lingkungan',()=>gambar());gambar(true);pasangArus(map);
 }
 
 // Gabungkan penanda posko yang berdekatan pada skala kota.
@@ -122,6 +120,7 @@ function fasilitas(k){
 
 export function lihatFasilitas(){
   for(const k of ['pos','hidran'])$('#jenis-lapis [data-jenis="'+k+'"]').setAttribute('aria-pressed','true');
+  if($('#opsi-peta').hidden)$('#atur-peta').click();
   map.invalidateSize();gambar(true);
   const d=lingkungan().damkar;
   const semua=[...(d?.pos||[]),...(d?.hidran||[])];

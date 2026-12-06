@@ -39,3 +39,9 @@ class Lingkungan(unittest.TestCase):
             d=l.damkar()
         self.assertEqual((d['total'],len(d['pos']),len(d['hidran'])),(3,1,1))
         self.assertNotIn('pribadi',json.dumps(d))
+
+    def test_arsip_bergulir(self):
+        x=dict(jenis='fire',lat=-3.3,lon=114.59,t=l.NOW-600)
+        lama=dict(x,t=l.NOW-604801)
+        d=l.riwayat({'riwayat':{'laporan':[x,lama]}},{'laporan':{'isi':[x]}})
+        self.assertEqual(d['laporan'],[x])
