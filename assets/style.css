@@ -557,3 +557,47 @@ main:has(#cuaca:not([hidden])) > :is(.kondisi,.panel-sinkron,#cakupan){display:n
 #jenis-lapis button[aria-pressed=false]{text-decoration:none;opacity:.82;border-style:dashed}
 #jenis-lapis button[aria-pressed=true]::after{content:" ✓";margin-left:auto;padding-left:4px}
 #peta .panel-lapis .pos-info{font-size:.9rem;color:var(--mut)}
+
+/* Peta dan linimasa berbagi ruang layar. */
+main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none}
+#peta.band{padding:14px clamp(12px,2vw,28px) 32px;max-width:none;background:#102333}
+#peta>*{max-width:1700px}
+#peta .kepala-live,.kepala-arus,.dasar-live,.legenda-live,.putar-live{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#peta .kepala-live h1,.kepala-arus h2{font-size:1.35rem;margin:0;padding:0;border:0}
+#cap-live,.arus small,#jumlah-live,#info-bumi,.legenda-live{color:#bfd2df;font-size:.83rem}
+#atur-peta,.kepala-arus button{margin-left:auto}
+#peta .peta-cari{margin:10px auto;max-width:1700px}
+#peta .ruang-peta{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,365px);gap:14px;align-items:start}
+#peta .kanvas-peta{grid-column:1;grid-row:1;position:relative;top:auto;min-width:0}
+#peta .kanvas-peta:has(.penuh){position:static}
+#peta :is(.arus,.kontrol-peta){grid-column:2;grid-row:1;background:#162f43;border:1px solid #385469;border-radius:14px;padding:14px;max-height:calc(100dvh - 208px);overflow:auto}
+#peta [hidden]{display:none!important}
+#peta .arus:not([hidden]){display:flex;flex-direction:column;gap:10px}
+#peta .arus :is(input[type=search],select),.dasar-live :is(select,input){font:inherit;background:#0d2232;border:1px solid #628295;color:#f3faff;padding:9px;max-width:100%;min-height:42px}
+.saring-arus{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.saring-arus select,.putar-live input{width:100%}
+.saring-arus label,.putar-live label,.dasar-live label,.batas-live{font-size:.88rem}
+.putar-live label{flex:1}
+.putar-live input,.batas-live input{accent-color:#65dfc6}
+#kabar-live{position:relative;overflow:auto;min-height:150px;overscroll-behavior:contain}
+#kabar-live button{display:grid;grid-template-columns:34px 1fr;gap:10px;text-align:left;width:100%;background:transparent;color:#d6e4ef;border:1px solid transparent;border-top-color:#3b5367;padding:14px 6px;font-size:.88rem;font-weight:400;line-height:1.45}
+#kabar-live button:is(:hover,[aria-pressed=true]){background:#23465a;border-color:#77dfce}
+#kabar-live b{display:block;font-size:1rem;color:white;margin:4px 0}
+.lencana{display:grid;place-items:center;height:34px;border-radius:50%;background:#405669;color:white;font-weight:800}
+.lencana.hotspot{background:#a44708}.lencana.fire{background:#a72637}.lencana.flood{background:#155caa}.lencana.haze{background:#60528c}
+.lencana.pln,#map .pin-alam.pln{background:#694808;color:white}
+.legenda-live{margin:8px 0}
+#peta #map:not(.penuh){height:calc(100dvh - 305px);min-height:380px;border-radius:12px}
+#ke-arus{display:none}
+#ukur-live[aria-pressed=true]{background:#f6c55b;color:#172333}
+@media(max-width:959px){
+ #peta .ruang-peta{display:flex;flex-direction:column;align-items:stretch}
+ #peta :is(.arus,.kontrol-peta){max-height:none}
+ #peta #map:not(.penuh){height:44dvh;min-height:260px}
+ #ke-arus{display:inline-flex;margin-top:8px}
+ #kabar-live{max-height:60dvh}
+ #cap-live{order:3;width:100%}
+ #peta .kepala-live h1{font-size:1.1rem}
+ #atur-peta{font-size:.82rem;padding:7px}
+}
+#map .pin-alam.tujuan{background:#183f89;border-radius:50% 50% 50% 4px;font-size:22px}

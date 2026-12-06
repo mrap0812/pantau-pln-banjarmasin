@@ -2,6 +2,7 @@
 import {D, $, esc, fmt, tgl, jm, norm, store, nama, tagULP, urut, sekarang, diDalam, muatKel, muatJalan, muatSkrip, muatGaya, pada, halus} from './inti.js';
 import {pasangLingkungan,ringkasDekat} from './peta-lingkungan.js';
 import {buka} from './navigasi.js';
+import {lingkungan} from './lingkungan.js';
 
 let map, kelLayer, jalanLayer, titikLayer, metrik = 'malam';
 const LEAFLET = 'assets/vendor/leaflet/';   // Leaflet 1.9.4 (BSD-2), disimpan sendiri
@@ -38,7 +39,7 @@ function peta() {
   if (!window.L || !D.KEL) { $('#map').innerHTML = '<p class="peta-muat">Peta belum bisa dimuat. Peta butuh koneksi internet; buka lagi tab ini saat sinyal ada.</p>'; return; }
   const sentuh = L.Browser.mobile;
   // Di HP, peta tidak ikut tergeser saat jari menggulir halaman; geser diaktifkan lewat tombol ✋ atau dicubit dua jari.
-  map = L.map('map', {scrollWheelZoom: false, zoomSnap: 0.25, preferCanvas: true, dragging: !sentuh, tap: false}).setView([-3.31, 114.59], 13);
+  map = L.map('map', {fadeAnimation:false,scrollWheelZoom: false, zoomSnap: 0.25, preferCanvas: true, dragging: !sentuh, tap: false}).setView([-3.31, 114.59], 13);
   const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, className: 'tile-abu', attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
   const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: 'Citra © Esri'});
   osm.addTo(map);
@@ -50,7 +51,8 @@ function peta() {
   const jalan = jalanLayer = L.geoJSON(D.JALAN, {style: gayaJalan, onEachFeature: (f, l) => l.bindPopup(() => `<b>${esc(f.properties.nama)}</b><br>${f.properties.kelompok.map(kd => `<a href="#cek" data-kode="${esc(kd)}">Kelompok ${esc(kd)}</a>`).join(', ')}${f.properties.bersama ? '<br><i>disebut "sebagian" oleh beberapa kelompok</i>' : ''}${ringkasDekat(l.getBounds().getCenter())}`)}).addTo(map);
   const titik = titikLayer = L.layerGroup(D.KALL.filter(g => g.titik).map(g => L.marker([g.titik[1], g.titik[0]], {icon: L.divIcon({className: 'penanda', html: `<span>${esc(g.kode)}</span>`, iconSize: null})})
     .bindPopup(() => `<b>${esc(g.kode)} · ${esc(g.nama)}</b><br>${D.ST[g.kode]?.n || 0}× · ${fmt(D.ST[g.kode]?.tot || 0)} jam · ${fmt(D.ST[g.kode]?.mal || 0)} jam malam<br><a href="#cek" data-kode="${esc(g.kode)}">Lihat jadwal</a>${ringkasDekat(L.latLng(g.titik[1],g.titik[0]))} · <a href="https://www.google.com/maps/search/?api=1&query=${g.titik[1]},${g.titik[0]}" rel="noopener noreferrer" target="_blank">Google Maps</a>`))).addTo(map);
-  L.control.layers({'Peta jalan': osm, 'Citra satelit': sat}, {'Kelurahan': kelLayer, 'Ruas jalan': jalan, 'Penanda kelompok': titik}).addTo(map);
+  L.control.layers({}, {'Kelurahan': kelLayer, 'Ruas jalan': jalan, 'Penanda kelompok': titik}).addTo(map);
+  dasarPeta(osm,sat);
   L.control.scale({imperial: false}).addTo(map);
   // nama kelurahan tampil saat diperbesar
   const lbl = []; kelLayer.eachLayer(l => lbl.push(L.tooltip({permanent: true, direction: 'center', className: 'label-kel', interactive: false}).setLatLng(l.getCenter()).setContent(esc(l.feature.properties.nama))));
@@ -60,6 +62,15 @@ function peta() {
   // pencarian di peta
   const nmJalan = [...new Set(D.JALAN.features.map(f => f.properties.nama))].sort((a, b) => a.localeCompare(b));
   $('#peta-daftar').innerHTML = D.KEL.features.map(f => `<option value="${esc((f.properties.jenis || 'Kel.') + ' ' + f.properties.nama)}">`).join('') + nmJalan.map(n => `<option value="${esc(n)}">`).join('');
+  const opsiJalan=$('#peta-daftar').innerHTML;
+  let versiPos;
+  function daftarPos(){
+    const d=lingkungan().damkar;
+    if(!d||versiPos===d.sukses)return;
+    versiPos=d.sukses;
+    $('#peta-daftar').innerHTML=opsiJalan+(d.pos||[]).map(p=>`<option value="${esc(p.nama)}">Posko e-Damkar</option>`).join('');
+  }
+  daftarPos();pada('lingkungan',daftarPos);
   $('#peta-cari').addEventListener('submit', ev => { ev.preventDefault(); cariPeta($('#peta-q').value); });
   $('#peta-q').addEventListener('change', () => { if ($('#peta-q').value.trim().length >= 3) cariPeta($('#peta-q').value); });
   $('#peta-saya').addEventListener('click', () => { const kd = store.get('kel'); if (kd) sorotKelompok(kd); });
@@ -83,7 +94,7 @@ function peta() {
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   $('#luas').onclick = () => { map.closePopup(); pas(); };
   pas();
-  pilihMetrik = m => { $('#info-jam').textContent=''; metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
+  pilihMetrik = m => { if(!$('#lapis-pln').checked)$('#lapis-pln').click(); $('#info-jam').textContent=''; metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   $('#samakan-jam').onclick=()=>{
     const w=new Date(Number($('#jam-lapis').value)*1000+8*3600000);
@@ -125,7 +136,20 @@ function keKel(nm) {
   keluarPenuh(); $('#map').scrollIntoView({behavior: halus(), block: 'center'});
   map.fitBounds(lay.getBounds(), {padding: [30, 30], maxZoom: 15}); popupKel(lay.feature, lay.getCenter());
 }
+let pencarianTerakhir='',waktuCari=0;
 function cariPeta(q) {
+  if(q===pencarianTerakhir&&Date.now()-waktuCari<350)return;
+  pencarianTerakhir=q;waktuCari=Date.now();
+  $('#peta-sorot').textContent='';
+  if(koordinat(q))return;
+  const pos=(lingkungan().damkar?.pos||[]).filter(p=>normPeta(p.nama).includes(normPeta(q)));
+  const cocok=pos.find(p=>normPeta(p.nama)===normPeta(q))||(pos.length===1&&normPeta(q).length>=3?pos[0]:null);
+  if(cocok){
+    koordinat(cocok.lat+','+cocok.lon);
+    $('#peta-sorot').textContent='Posko e-Damkar · '+cocok.nama+' · Kesiapan belum dikonfirmasi.';
+    return;
+  }
+  if(!$('#lapis-pln').checked)$('#lapis-pln').click();
   const n = normPeta(q), nk = norm(q).replace(/\b(kel|kelurahan|desa)\b/g, ' ').replace(/\s+/g, ' ').trim(), info = $('#peta-sorot');
   if (nk.length < 3) return;
   if (TEMU) { TEMU.remove(); TEMU = null; }
@@ -246,9 +270,70 @@ export async function mulai() {
   peta();
   if (!map) throw new Error('peta belum termuat');   // tab Peta akan mencoba lagi saat dibuka berikutnya
   pasangLingkungan(map,[kelLayer,jalanLayer,titikLayer].filter(Boolean));
+  $('#lapis-pln').click();
+  const legenda=$('#legend');
+  const sinkron=()=>{legenda.hidden=!map.hasLayer(kelLayer);};
+  map.on('overlayadd overlayremove',sinkron);sinkron();
   pada('render', () => { map?.closePopup(); gayaPeta(); }); pada('kel', gayaPeta);
   pada('tab', t => { if (t !== 'peta') keluarPenuh(); if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
   document.addEventListener('click', ev => { if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); } });
 }
 
 export {fokusAlam,lihatFasilitas} from './peta-lingkungan.js';
+
+function dasarPeta(osm,sat){
+  const pilih=$('#dasar-live'),tgl=$('#hari-bumi'),info=$('#info-bumi');
+  tgl.max=new Date().toISOString().slice(0,10);
+  tgl.value=new Date(Date.now()-86400000).toISOString().slice(0,10);
+  let dasar=osm;
+  function ubah(){
+    const bumi=pilih.value==='nasa';
+    $('#tanggal-bumi').hidden=$('#geser-bumi').hidden=!bumi;
+    $('[data-hari-bumi="1"]').disabled=tgl.value>=tgl.max;
+    if(bumi&&(!tgl.value||!tgl.checkValidity())){info.textContent='Pilih tanggal UTC yang valid.';return;}
+    map.removeLayer(dasar);
+    info.textContent=bumi?'Citra harian Aqua, resolusi regional. Awan atau keterlambatan dapat menutupi wilayah. Tanggal citra terpisah dari linimasa.':pilih.value==='sat'?'Citra arsip Esri. Waktu pemotretan berbeda menurut lokasi.':'';
+    dasar=bumi?L.tileLayer('https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Aqua_CorrectedReflectance_TrueColor/default/'+tgl.value+'/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg',
+      {maxNativeZoom:9,maxZoom:19,attribution:'NASA EOSDIS GIBS · Aqua MODIS'}):pilih.value==='sat'?sat:osm;
+    if(bumi){
+      dasar.on('tileerror',()=>{if(pilih.value==='nasa')info.textContent='Sebagian citra NASA belum tersedia. Coba tanggal sebelumnya atau peta jalan.';});
+      if(map.getZoom()>10)map.setZoom(9);
+    }
+    dasar.addTo(map);
+  }
+  pilih.onchange=tgl.onchange=ubah;
+  $('#geser-bumi').onclick=e=>{
+    const n=Number(e.target.dataset.hariBumi);
+    if(!n)return;
+    tgl.stepUp(n);ubah();
+  };
+  $('#pin-live').onclick=()=>taruhPin(map.getCenter());
+  map.on('contextmenu',e=>taruhPin(e.latlng));
+  koordinat(new URL(location.href).searchParams.get('pin')||'');
+  const tombol=$('#ukur-live'),hasil=$('#hasil-ukur'),garis=L.polyline([],{color:'#ffb329',weight:5,interactive:false});
+  let ukur=false,titik=[];
+  tombol.onclick=()=>{
+    ukur=!ukur;titik=[];garis.setLatLngs([]);
+    tombol.setAttribute('aria-pressed',ukur);tombol.textContent=ukur?'Selesai mengukur':'Ukur jarak';
+    hasil.textContent=ukur?'Ketuk dua titik atau lebih. Jarak mengikuti garis yang Anda gambar.':'';
+    if(ukur)garis.addTo(map);else garis.remove();
+  };
+  map.on('click',e=>{
+    if(!ukur)return;
+    map.closePopup();titik.push(e.latlng);garis.setLatLngs(titik);
+    const meter=titik.reduce((s,p,i)=>s+(i?p.distanceTo(titik[i-1]):0),0);
+    hasil.textContent=titik.length===1?'Titik awal dipilih. Ketuk titik berikutnya.':Math.round(meter).toLocaleString('id-ID')+' m · '+titik.length+' titik';
+  });
+}
+let tujuan;
+function taruhPin(ll){
+  const lat=ll.lat.toFixed(5),lon=ll.lng.toFixed(5),xy=lat+','+lon;
+  tujuan?.remove();
+  tujuan=L.marker(ll,{icon:L.divIcon({className:'pin-alam tujuan',html:'＋',iconSize:[36,36]}),title:'Titik pilihan'}).addTo(map);
+  tujuan.bindPopup(`<strong>Titik pilihan</strong><br>${xy}<br><a href="?pin=${xy}#peta">Tautan lokasi</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;destination=${xy}">Rute Google Maps</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.bing.com/maps?cp=${lat}~${lon}&amp;lvl=16">Bing Maps</a>${ringkasDekat(ll)}`).openPopup();
+}
+function koordinat(q){
+  const m=/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/.exec(q);
+  if(!m||Math.abs(+m[1])>85||Math.abs(+m[2])>180)return false;
+  const ll=L.latLng(+m[1],+m[2]);map.setView(ll,15,{animate:false});taruhPin(ll);return true;
+}
