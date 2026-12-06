@@ -288,20 +288,21 @@ function dasarPeta(osm,sat){
   let dasar=osm;
   function ubah(){
     const bumi=pilih.value==='nasa';
-    $('#tanggal-bumi').hidden=$('#geser-bumi').hidden=!bumi;
+    const sensor=$('#pilih-sensor');
+    $('#sensor-bumi').hidden=$('#tanggal-bumi').hidden=$('#geser-bumi').hidden=!bumi;
     $('[data-hari-bumi="1"]').disabled=tgl.value>=tgl.max;
     if(bumi&&(!tgl.value||!tgl.checkValidity())){info.textContent='Pilih tanggal UTC yang valid.';return;}
     map.removeLayer(dasar);
-    info.textContent=bumi?'Citra harian Aqua, resolusi regional. Awan atau keterlambatan dapat menutupi wilayah. Tanggal citra terpisah dari linimasa.':pilih.value==='sat'?'Citra arsip Esri. Waktu pemotretan berbeda menurut lokasi.':'';
-    dasar=bumi?L.tileLayer('https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Aqua_CorrectedReflectance_TrueColor/default/'+tgl.value+'/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg',
-      {maxNativeZoom:9,maxZoom:19,attribution:'NASA EOSDIS GIBS · Aqua MODIS'}):pilih.value==='sat'?sat:osm;
+    info.textContent=bumi?'Citra harian regional. Area hitam bisa berarti liputan kosong. Coba satelit atau tanggal lain jika tertutup awan. Tanggal citra terpisah dari linimasa.':pilih.value==='sat'?'Citra arsip Esri. Waktu pemotretan berbeda menurut lokasi.':'';
+    dasar=bumi?L.tileLayer('https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/'+sensor.value+'_CorrectedReflectance_TrueColor/default/'+tgl.value+'/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg',
+      {maxNativeZoom:9,maxZoom:19,attribution:'NASA EOSDIS GIBS · '+sensor.selectedOptions[0].textContent}):pilih.value==='sat'?sat:osm;
     if(bumi){
       dasar.on('tileerror',()=>{if(pilih.value==='nasa')info.textContent='Sebagian citra NASA belum tersedia. Coba tanggal sebelumnya atau peta jalan.';});
       if(map.getZoom()>10)map.setZoom(9);
     }
     dasar.addTo(map);
   }
-  pilih.onchange=tgl.onchange=ubah;
+  pilih.onchange=tgl.onchange=$('#pilih-sensor').onchange=ubah;
   $('#geser-bumi').onclick=e=>{
     const n=Number(e.target.dataset.hariBumi);
     if(!n)return;

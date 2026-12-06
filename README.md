@@ -21,7 +21,7 @@ Interval aktual mengikuti antrean Actions, publikasi Pages dan ketersediaan sumb
 
 Tab Peta menampilkan linimasa dan penanda yang saling terhubung. Setiap jadwal diwakili satu catatan per kelompok. Beberapa pengamatan dapat merujuk kejadian yang sama. Pemutaran menampilkan catatan secara kumulatif sampai batas waktu pilihan. Arsip lingkungan bergulir tujuh hari sejak pengumpulan dimulai. Posko dan hidran tersedia di pengaturan lapisan.
 
-Pilih jalan OpenStreetMap, citra arsip Esri atau citra harian NASA GIBS Aqua MODIS dalam UTC. Citra beresolusi regional dan bisa tertutup awan. Waktu citra, prakiraan, dan linimasa terpisah. Pin dapat dibuat di tengah peta, lewat klik kanan atau pencarian lintang dan bujur. Pengukuran mengikuti garis antartitik. Rute jalan dibuka di Google Maps.
+Pilih jalan OpenStreetMap, citra arsip Esri atau citra harian NASA GIBS (NOAA-21, NOAA-20 atau Aqua) dalam UTC. Citra beresolusi regional dan bisa tertutup awan. Waktu citra, prakiraan, dan linimasa terpisah. Pin dapat dibuat di tengah peta, lewat klik kanan atau pencarian lintang dan bujur. Pengukuran mengikuti garis antartitik. Rute jalan dibuka di Google Maps.
 
 ## Peta terpadu
 

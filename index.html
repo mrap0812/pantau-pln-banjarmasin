@@ -206,7 +206,8 @@
 
   </div>
   <div class="kanvas-peta">
-  <div class="dasar-live"><label>Peta dasar <select id="dasar-live"><option value="jalan">Jalan · OpenStreetMap</option><option value="sat">Satelit · Esri</option><option value="nasa">Bumi harian · NASA MODIS</option></select></label>
+  <div class="dasar-live"><label>Peta dasar <select id="dasar-live"><option value="jalan">Jalan · OpenStreetMap</option><option value="sat">Satelit · Esri</option><option value="nasa">Bumi harian · NASA</option></select></label>
+    <label id="sensor-bumi" hidden>Satelit <select id="pilih-sensor"><option value="VIIRS_NOAA21">NOAA-21 · VIIRS</option><option value="VIIRS_NOAA20">NOAA-20 · VIIRS</option><option value="MODIS_Aqua">Aqua · MODIS</option></select></label>
     <label id="tanggal-bumi" hidden>Tanggal UTC <input type="date" id="hari-bumi"></label>
     <span id="geser-bumi" hidden><button type="button" class="ghost" data-hari-bumi="-1" aria-label="Citra hari sebelumnya">‹</button> <button type="button" class="ghost" data-hari-bumi="1" aria-label="Citra hari berikutnya">›</button></span>
     <button id="pin-live" type="button" class="ghost">Pin di tengah</button> <button id="ukur-live" class="ghost" type="button" aria-pressed="false">Ukur jarak</button>
