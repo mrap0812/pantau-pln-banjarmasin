@@ -703,14 +703,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "c7634197a81b64e29eac7ada1499c42f4cedf5a85483418bc36e2fd620d17a0c",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": {
   "awal": "2026-12-03T10:59+08:00",
   "sha": "2d2fb659d847ab2a6bb5f0e27e2173c30fd26f7961337e297ca6e1373d516e0f",
@@ -817,37 +809,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 02:10:44 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "b0bc939e564f743dd39971e053ab70db7ba4064ee5b82e5a1e303ab174990b37",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"17598-661ed9df5774f\"",
-   "If-Modified-Since": "Sun, 06 Dec 2026 02:10:45 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "d990cadad92c415ac899048457c02e1cb9fd05d893ca75dd148b9203324de3fc",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 01:33:36 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "2d980ac1fa8b1ce26daec8bd9d79de1b6fb0f970875c30207f9889f0f6592817",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 02:08:27 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1003,6 +964,42 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 04:14:28 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "8ee208c6c1b1a0d97f43332a26f56ad46a0c120c9275dcc5e65821504e11c04e",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "97bf4d1a03083a5d2df4849978ae25489cb72cd6e629b83b7d9ed93ed8f4cf7c",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 06:06:45 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "614bccc00205f9d979eac394cd11e7a87793126224d8c4f06d6a2879798766d6",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "e35e12cced32646a8850da0de172eddde9f21a7afa70bf5d8fa39e8f92a4ad37",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 06:50:02 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
