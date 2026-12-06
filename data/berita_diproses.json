@@ -603,7 +603,9 @@
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 08:47:00 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
@@ -704,7 +706,10 @@
   "sha": "5398c1453606f61ff7b5447b368660f97a12ee1a61c144c9d5041a76b4215c3c",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"15196-661f3273bda93\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 08:47:03 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
