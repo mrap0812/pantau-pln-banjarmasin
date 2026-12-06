@@ -565,14 +565,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "1ce45c4226adc8429e4a153aab82a10dc69cdb2fb6b3803b0db10635f7abccbe",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam": {
   "awal": "2026-12-05T18:50+08:00",
   "sha": "7d27d049b02f7cfb753475f57ed062052e4bbc8976332ac2e01da46ebc64d4b1",
@@ -694,16 +686,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "8cb792839daede53dfda6a357863675fcbd6ec08fcea31e6c9243a028efd3eb4",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 19:20:02 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "9a23973d5f4ed9a265e963efee029f37ae438ec5b957b8a1aa4c915ba77156d0",
@@ -763,16 +745,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "a1bf30d88d4302253f191052534dabc5f274778b55f7b43eead8b7b5be68bb64",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 14:54:04 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "a7453152fe2498af9be29ea13d23653006e8599252ab8c2ac0fca268c24532e9",
@@ -798,16 +770,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sat, 05 Dec 2026 16:12:24 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 21:05:34 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -993,6 +955,44 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 01:20:18 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "7b573d12652c9a940853a5ce5b640f7375b9ece2804fcae0d06c46c574a352ae",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:10:44 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "b0bc939e564f743dd39971e053ab70db7ba4064ee5b82e5a1e303ab174990b37",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "d990cadad92c415ac899048457c02e1cb9fd05d893ca75dd148b9203324de3fc",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 01:33:36 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "2d980ac1fa8b1ce26daec8bd9d79de1b6fb0f970875c30207f9889f0f6592817",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:08:27 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
