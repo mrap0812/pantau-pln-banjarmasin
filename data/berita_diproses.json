@@ -490,14 +490,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386393/jadwal-pemadaman-listrik-di-tanahbumbu-simak-wilayah-terdampak": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "77797a70a5b09e1af9c21efbb960a7f7ca424cf26117069f2f45d374677c2443",
@@ -578,7 +570,10 @@
   "sha": "5398c1453606f61ff7b5447b368660f97a12ee1a61c144c9d5041a76b4215c3c",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"152ef-661fb9337abfd\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 18:49:54 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
@@ -890,16 +885,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "a0165cdeb6be586d9b7fc1e39c5eed41d625e81fcffc7b81f0288dc47060570a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"106573-1796574018;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "36564b6a99e3522fbc3451c5786539c4f330c3570ea9bf9c6f6faae086a8f996",
@@ -1004,14 +989,32 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "75a6d29d32966fa8bb151c4887ffbb4a2d4c23ca7aec2591ab3876e35168c6f4",
+ "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "7b9ed26d2d8c03b9443e694fd5bc12932137570f914a109bd22f57ae7fedaac0",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 18:49:56 GMT"
+   "If-None-Match": "\"108001-1796583026;;;\""
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "4b81c56590dcf60e8915cc24dd9d38727d0450fee4661a573befe17241f15a49",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 18:50:26 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
