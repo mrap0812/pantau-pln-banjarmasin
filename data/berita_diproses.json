@@ -606,34 +606,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "d82975368e651b1236cf9663660dffb902cbfe8404350f4f7f8c9d8b21b89276",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 14:19:51 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "091ffc26527e0b9bbc25cad89fc471cede665616f7308dbf1e551f589da4b498",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "93cd5dc328d2648d03bfb2b365e4aa6726f9ee1f37b6ed407f839c29bb9c736d",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 14:19:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "67983eef08d687e34b74e8465b5ae3890abd5d259d7026533de896b381239889",
@@ -776,14 +748,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "c30428d66aa9c552cd9ba73aca1ced3a46fd1ea851870f364246c61d9aa99477",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "203736b216308519b573891168baecbd53f03b3e48e2a272d381697a05628b47",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -994,6 +958,45 @@
  "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "3cfd3d71f10505069d7f2080fb09c10be6dc35d86186744ce6454328510ffeca",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "3546a0123d2ca580ea16428d7b0dea0f3df2e6dcbfe3aeef581d354a6f7e8911",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:49:52 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "50de7f5e7061a435500d92e9fcec686a6d60c392df9e80208b8b45ea0512f93b",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"156e5-661ee0ab7810d\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:41:10 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "7b2531df622f243de9172e5c9f4c3c4058c39e5add0d3fbec6599d20d493b751",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:08:34 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "b74eb1a97951ba21dc470ae4e7dc2e007be7c3192a9390309a76b9e12ec7439e",
   "fakta": [],
   "tahan": false,
   "http": {},
