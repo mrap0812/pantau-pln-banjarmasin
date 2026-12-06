@@ -6,7 +6,7 @@ Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`)
 
 ## Cuaca dan lingkungan
 
-Buka `#cuaca`. Jalankan `python alat/lingkungan.py` untuk menghasilkan `data/lingkungan.json`. GitHub Actions menjalankannya bersama siklus berita. Browser memakai satu salinan bersama, tanpa mengirim alamat pengguna ke penyedia prakiraan. Waktu cek dan unduh sukses disimpan terpisah per sumber. Jika permintaan gagal, salinan lama dipertahankan dan diberi tanda.
+Buka Peta dan pilih Rincian cuaca. Tautan lama `#cuaca` membuka panel yang sama. Jalankan `python alat/lingkungan.py` untuk menghasilkan `data/lingkungan.json`. GitHub Actions menjalankannya bersama siklus berita. Browser memakai satu salinan bersama, tanpa mengirim alamat pengguna ke penyedia prakiraan. Waktu cek dan unduh sukses disimpan terpisah per sumber. Jika permintaan gagal, salinan lama dipertahankan dan diberi tanda.
 
 | Sumber | Jeda minimum antarpercobaan | Arti data |
 |---|---:|---|
@@ -33,7 +33,7 @@ Peta publik [e-Damkar Kota Banjarmasin](https://e-damkar.banjarmasinkota.go.id/)
 
 | Berkas | Fungsi |
 |---|---|
-| `index.html`, `assets/style.css` | Halaman dengan tujuh tab (Beranda, Cek wilayah, Peta, Statistik, Lapor, Cuaca, Lainnya); tab dipilih lewat hash, mis. `#peta` |
+| `index.html`, `assets/style.css` | Halaman dengan enam tab (Beranda, Cek wilayah, Peta, Statistik, Lapor, Lainnya); tab dipilih lewat hash, mis. `#peta` |
 | `assets/vendor/` | Leaflet 1.9.4 (BSD-2) dan font Archivo (OFL) disimpan sendiri, tanpa CDN |
 | `assets/js/` | Modul JS tanpa build. `main.js`, `inti.js`, `navigasi.js`, `beranda.js`, `cari.js` dimuat di awal; `peta.js` (+ Leaflet dan GeoJSON), `statistik.js`, `lapor.js`, `lainnya.js` (+ berita), `gim-modul.js` (+ `assets/gim.js`), dan `warga.js` baru dimuat saat tabnya dibuka |
 | `config.json` | Judul, tautan Instagram/saluran WA PLN, tautan lapor.go.id |

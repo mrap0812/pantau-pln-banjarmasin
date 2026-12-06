@@ -35,9 +35,16 @@ function letakkanFilter(tab) {
 }
 
 function tampil(pindah = true) {
-  const id = decodeURIComponent(location.hash.slice(1)), el = id ? document.getElementById(id) : null;
-  let tab = TAB_DARI[id] || el?.closest('[data-tab]')?.dataset.tab;
+  let id;
+  try { id=decodeURIComponent(location.hash.slice(1)); } catch { id='beranda'; }
+  const el=id?document.getElementById(id):null;
+  let tab = (Object.prototype.hasOwnProperty.call(TAB_DARI,id) && TAB_DARI[id]) || el?.closest('[data-tab]')?.dataset.tab;
   if (!tab) { if (el) return; tab = 'beranda'; }     // mis. tautan "langsung ke isi": biarkan browser yang mengurus
+  if(id!=='cuaca'&&!$('#cuaca').hidden){
+    $('#cuaca').hidden=true;
+    $('#lihat-cuaca').setAttribute('aria-expanded','false');
+    $('#lihat-cuaca').textContent='Rincian cuaca';
+  }
   const ganti = tab !== aktif;
   document.querySelectorAll('main > [data-tab]').forEach(s => { s.hidden = s.dataset.tab !== tab; if (ganti && aktif && !s.hidden) { s.classList.remove('masuk'); void s.offsetWidth; s.classList.add('masuk'); } });
   document.querySelectorAll('.tab a[data-ke]').forEach(a => a.dataset.ke === tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -46,9 +53,15 @@ function tampil(pindah = true) {
   aktif = tab;
   modulTab(tab);
   siarkan('tab', tab);
-  if (el && id !== tab) requestAnimationFrame(() => el.scrollIntoView({behavior: ganti ? 'auto' : halus()}));
+  if(id==='cuaca'){
+    $('#cuaca').hidden=false;
+    $('#lihat-cuaca').setAttribute('aria-expanded','true');
+    $('#lihat-cuaca').textContent='Tutup rincian';
+    siarkan('rincian-cuaca');
+    requestAnimationFrame(()=>{ $('#lihat-cuaca').focus({preventScroll:true}); $('.cuaca-peta').scrollIntoView(); });
+  } else if (el && id !== tab) requestAnimationFrame(() => el.scrollIntoView({behavior: ganti ? 'auto' : halus()}));
   else if (ganti) scrollTo(0, 0);
-  if (ganti && pindah) {   // pembaca layar dan pengguna papan ketik mulai dari judul tab baru
+  if (ganti && pindah && id!=='cuaca') {   // pembaca layar dan pengguna papan ketik mulai dari judul tab baru
     const h = document.getElementById(tab)?.querySelector('h1, h2');
     if (h) { h.tabIndex = -1; h.focus({preventScroll: true}); }
   }
@@ -66,6 +79,7 @@ export function mulaiNavigasi() {
     if (e.key !== '/' || e.ctrlKey || e.metaKey || /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)) return;
     e.preventDefault();
     if (aktif === 'beranda' || aktif === 'cek') { $(aktif === 'cek' ? '#q' : '#q-cepat').focus(); return; }
+    if(aktif==='peta'){ $('#peta-q').focus(); return; }
     buka('cek'); setTimeout(() => $('#q').focus(), 60);   // setelah fokus judul tab baru
   });
 }

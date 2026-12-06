@@ -482,9 +482,9 @@ h2.h3{margin-top:2rem}
 #kejadian h3{margin:0}
 #cuaca .lama{color:light-dark(#903d00,#ffbf78);font-weight:700}
 @media(max-width:1040px){.tab .panjang{display:none}}
-@media(max-width:899px){.tab{grid-template-columns:repeat(7,minmax(0,1fr))}.tab a{font-size:clamp(9px,2.65vw,12px)}}
+@media(max-width:899px){.tab{grid-template-columns:repeat(6,minmax(0,1fr))}.tab a{font-size:clamp(9px,2.65vw,12px)}}
 /* Waktu pemeriksaan berita PLN tidak berlaku untuk sumber lingkungan. */
-main:has(#cuaca:not([hidden])) > :is(.kondisi,.panel-sinkron,#cakupan){display:none}
+
 #cuaca summary{cursor:pointer;font-weight:700;padding-block:12px}
 #cuaca .alat-alam label{max-width:100%}
 @media(max-width:520px){#beranda .ringkas-alam{order:2}.ringkas-alam span{flex:1 1 100%}.ringkas-alam strong{display:none}}
@@ -681,3 +681,31 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
 #peta .jam-baca output,#peta .panel-lapis .lama{color:#974200}
 #peta .rujukan-kota{margin-inline:auto}
 @media(min-width:960px){#peta #map:not(.penuh){height:calc(100dvh - 188px)}}
+
+/* Prakiraan dan jadwal memakai kanvas yang sama, dengan waktu masing-masing. */
+.cuaca-peta{padding:12px 16px;background:white;border-bottom:1px solid var(--edge);scroll-margin-top:72px}
+.pilih-model{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.pilih-model label{display:grid;gap:5px;min-width:0;font-size:13px;font-weight:700}
+.pilih-model select,#cuaca select{background:white;color:var(--ink);border:1px solid var(--day);min-height:44px;padding:8px;font:400 15px system-ui;max-width:100%}
+#ket-model{margin:7px 0 0;font-size:13px;color:var(--mut)}
+#peta #lihat-cuaca{background:#006b62;color:white;border-color:#006b62}
+#cuaca{padding-bottom:12px;overflow-wrap:anywhere}
+#cuaca a{color:#00665c;text-underline-offset:3px}
+#cuaca .kpi{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+#peta :focus-visible{outline:3px solid #005bce;outline-offset:2px;box-shadow:0 0 0 5px white}
+#map .pin-alam.model:before{content:'';position:absolute;pointer-events:none;left:50%;top:50%;height:2px;width:var(--panjang,0);background:#00675f;box-shadow:0 0 0 1px white;transform-origin:left center;transform:rotate(var(--arah));clip-path:inset(-1px -1px -1px 17px)}
+#map .pin-alam.model{font-variant-numeric:tabular-nums}
+#peta #ket-model{margin-bottom:0}
+#peta .cuaca-peta{padding-bottom:10px}
+#map .pin-alam.model{background:#00675f;box-shadow:0 2px 6px #002a3559}
+#peta .leaflet-popup-content{overflow-wrap:anywhere}
+@media(min-width:960px){#peta #map:not(.penuh){height:calc(100vh - 290px);height:calc(100dvh - 290px)}}
+@media(max-width:959px){
+ .cuaca-peta{padding:12px}
+ .pilih-model{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px}
+ .pilih-model select{width:100%;font-size:16px;padding:5px}
+ #lihat-cuaca{grid-column:1/-1}
+ #peta #map:not(.penuh){height:48vh;height:48dvh}
+ #cuaca .hari-alam{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){#peta *,#peta *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}

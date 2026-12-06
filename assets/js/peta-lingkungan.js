@@ -8,7 +8,7 @@ const satuan={temperature_2m:'°',relative_humidity_2m:'%',precipitation_probabi
 let posLayer,map,lapis,penanda=new Map(),aktif=[],sidik='';
 const metrik=()=>$('#metrik-alam').value;
 const waktu=()=>Number($('#jam-lapis').value)||Math.floor(detik()/3600)*3600;
-const titik=()=>Object.entries(lingkungan().titik||{});
+const titik=()=>Object.entries(lingkungan().titik||{}).filter(([,p])=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)&&Math.abs(p[0])<=90&&Math.abs(p[1])<=180);
 function baca(n,k){
   const udara=['us_aqi','pm2_5'].includes(k),s=lingkungan()[udara?'udara':'cuaca'];
   return angka(nilai(s?.isi?.[n],k,waktu()+(k==='precipitation_probability'?3600:0)),satuan[k]);
@@ -21,10 +21,38 @@ export function ringkasDekat(ll){
   return t?`<hr>Prakiraan terdekat · ${angka(t[1]/1000,' km')}<br>${rincian(t[0])}`:'';
 }
 function marker(id,pos,kelas,label,judul,isi){
-  const icon=L.divIcon({className:'pin-alam '+kelas,html:esc(label),iconSize:kelas==='model'?[58,32]:[34,34]});
-  const m=L.marker(pos,{icon,title:judul,alt:judul,zIndexOffset:kelas==='model'?350:600}).bindPopup(isi).addTo(lapis);
+  const icon=L.divIcon({className:'pin-alam '+kelas,html:esc(label),iconSize:[54,34],iconAnchor:[27,48],popupAnchor:[0,-46]});
+  const m=L.marker(pos,{icon,title:judul,alt:judul,riseOnHover:true,zIndexOffset:650}).bindPopup(isi).addTo(lapis);
   m.getElement()?.setAttribute('aria-label',judul);
   penanda.set(id,m);
+}
+// Geser label saja. Garis tetap menunjuk koordinat model yang sebenarnya.
+let bingkai=0;
+function aturLabel(){
+  if(bingkai||!penanda.size)return;
+  bingkai=requestAnimationFrame(()=>{
+    bingkai=0;
+    const wadah=map.getContainer(),b=wadah.getBoundingClientRect();
+    if(!b.width)return;
+    const ruang=[...wadah.querySelectorAll('.pin-alam:not(.model),.leaflet-control')].map(e=>e.getBoundingClientRect());
+    for(const m of penanda.values()){
+      const el=m.getElement();if(!el)continue;
+      const p=map.latLngToContainerPoint(m.getLatLng());
+      let terbaik,minimum=Infinity;
+      for(const [dx,dy] of [[0,-31],[-38,-28],[38,-28],[0,31],[-42,24],[42,24],[-58,0],[58,0],[0,-62],[0,62],[38,70],[-38,70],[42,-70],[-42,-70],[74,24],[-74,24],[0,92]]){
+        const x=b.left+p.x+dx,y=b.top+p.y+dy;
+        const kotak={left:x-29,right:x+29,top:y-20,bottom:y+20};
+        const tabrak=ruang.filter(r=>r.left<kotak.right&&r.right>kotak.left&&r.top<kotak.bottom&&r.bottom>kotak.top).length;
+        const tepi=x<b.left+28||x>b.right-28||y<b.top+18||y>b.bottom-18||y<b.top+68&&x<b.left+570;
+        const skor=tabrak*300+Number(tepi)*150+Math.hypot(dx,dy);
+        if(skor<minimum){minimum=skor;terbaik={dx,dy,kotak};}
+      }
+      const {dx,dy,kotak}=terbaik;ruang.push(kotak);
+      el.style.marginLeft=(dx-27)+'px';el.style.marginTop=(dy-17)+'px';
+      el.style.setProperty('--panjang',Math.hypot(dx,dy)+'px');
+      el.style.setProperty('--arah',Math.atan2(-dy,-dx)+'rad');
+    }
+  });
 }
 function baris(){
   const now=detik();
@@ -40,12 +68,23 @@ function gambar(paksa=false){
     sel.replaceChildren(...Array.from({length:24},(_,i)=>new Option(jam(now+i*3600)+(i?'':' · kini'),now+i*3600)));
     if(!ikuti&&lama>=now)sel.value=String(lama);
   }
-  const semua=baris(),k=metrik(),hash=JSON.stringify([now,waktu(),k,semua.map(x=>x.id),Object.values(d).map(x=>x.cek),navigator.onLine]);
+  const semua=baris(),k=metrik(),hash=JSON.stringify([now,waktu(),k,semua.map(x=>x.id),Object.values(d).map(x=>x.cek),lama(d.cuaca,5400),lama(d.udara,9000),navigator.onLine]);
   if(!paksa&&hash===sidik)return;
   sidik=hash;
   const terbuka=[...penanda].find(([,m])=>m.isPopupOpen())?.[0];
   lapis.clearLayers();penanda.clear();
-  for(const [n,pos] of titik())if(k)marker(n,pos,'model',baca(n,k),n+' · '+baca(n,k),rincian(n));
+  const udara=['us_aqi','pm2_5'].includes(k), sumberModel=udara?d.udara:d.cuaca;
+  const kategori=$('#metrik-alam').selectedOptions[0].textContent;
+  let tersedia=0;
+  for(const [n,pos] of titik())if(k){
+    const v=baca(n,k);
+    if(v==='—')continue;
+    tersedia++;
+    marker(n,pos,'model',v,n+' · '+kategori+' · '+v+' · '+jam(waktu())+' WITA',rincian(n));
+  }
+  $('#ket-model').textContent=!k?'Penanda prakiraan disembunyikan.':!tersedia?'Prakiraan belum tersedia untuk jam ini.':
+    'Hijau · '+tersedia+' titik model Open-Meteo'+(lama(sumberModel,udara?9000:5400)?' · data tertunda':'')+' · Waktu prakiraan terpisah dari jadwal PLN.';
+
   for(const b of document.querySelectorAll('#jenis-lapis button')){
     const j=b.dataset.jenis;
     b.textContent=simbol[j]+' '+jenis[j]+' · '+semua.filter(x=>x.jenis===j).length;
@@ -59,7 +98,7 @@ function gambar(paksa=false){
   $('#info-lapis').textContent='WITA · Penanda hijau menunjukkan prakiraan model. Kejadian mencakup 24 jam terakhir dalam radius 50 km, terpisah dari periode PLN. '+(gagal?gagal+' sumber kejadian tertunda atau belum tersedia. ':'')+'Angka nol tidak menjamin aman.';
   $('#daftar-insiden').innerHTML='<ul>'+aktif.map(x=>`<li><a href="#peta" data-insiden="${esc(x.id)}">${esc(jenis[x.jenis])} · ${esc(x.n)} · ${jam(x.t)} · ${angka(x.d)} km</a></li>`).join('')+'</ul>'+
     Object.entries(sumber).map(([k,n])=>`<p>${n} · ${status(d[k],k==='laporan'?1800:5400)}</p>`).join('');
-  pusat();
+  pusat();aturLabel();
 }
 function pusat(){
   const d=lingkungan();
@@ -68,25 +107,25 @@ function pusat(){
 }
 export function fokusAlam(id){
   if(!map)return;
-  if(bukaKabar(id))return;
+  if(!titik().some(([n])=>n===id)&&bukaKabar(id))return;
   const x=baris().find(x=>x.id===id);
   if(x)$('#jenis-lapis [data-jenis="'+x.jenis+'"]').setAttribute('aria-pressed','true');
   else if(!metrik())$('#metrik-alam').value='temperature_2m';
   map.invalidateSize();gambar(true);
   const m=penanda.get(id);
-  if(!m)$('#info-jam').textContent='Penanda belum tersedia atau sudah di luar rentang waktu.';
+  if(!m)$('#ket-model').textContent='Penanda belum tersedia atau sudah di luar rentang waktu.';
   if(m){map.setView(m.getLatLng(),x?14:13,{animate:false});m.openPopup();}
   $('#map').scrollIntoView({block:'center'});
 }
 export function pasangLingkungan(m,pln){
-  map=m;posLayer=L.layerGroup().addTo(map);map.on('zoomend',posko);lapis=L.layerGroup().addTo(map);
+  map=m;map.on('layeradd layerremove moveend resize',aturLabel);posLayer=L.layerGroup().addTo(map);map.on('zoomend',posko);lapis=L.layerGroup().addTo(map);
   $('#jenis-lapis').innerHTML=Object.keys(simbol).map(k=>`<button type="button" class="ghost ${k}" data-jenis="${k}" aria-pressed="${!['pos','hidran'].includes(k)}">${jenis[k]}</button>`).join('');
   $('#jenis-lapis').onclick=e=>{const b=e.target.closest('button');if(b){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');gambar(true);}};
   $('#metrik-alam').onchange=$('#jam-lapis').onchange=()=>{$('#info-jam').textContent='';gambar(true);};
   $('#lapis-pln').onchange=e=>{const on=e.target.checked;for(const l of pln)on?l.addTo(map):l.remove();};
   map.on('overlayadd overlayremove',()=>{const n=pln.filter(l=>map.hasLayer(l)).length;$('#lapis-pln').checked=n>0;$('#lapis-pln').indeterminate=n>0&&n<pln.length;});
   $('#cakup-insiden').onclick=()=>{if(aktif.length)map.fitBounds(aktif.map(x=>[x.lat,x.lon]),{padding:[40,40],maxZoom:13});};
-  map.on('moveend',pusat);pada('lingkungan',()=>gambar());gambar(true);pasangArus(map);
+  map.on('moveend',pusat);pada('lingkungan',()=>{if(!$('#peta').hidden)gambar();});pada('tab',t=>{if(t==='peta'){gambar();aturLabel();}});gambar(true);pasangArus(map);
 }
 
 // Gabungkan penanda posko yang berdekatan pada skala kota.

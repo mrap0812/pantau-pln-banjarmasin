@@ -107,7 +107,8 @@ export function bukaKabar(id){
 export function pasangArus(m){
   map=m;layer=L.layerGroup().addTo(map);
   const perbarui=()=>{if(!tertunda||!bukaKabar(tertunda))gambar();};
-  pada('lingkungan',perbarui);pada('render',perbarui);
+  const saatTerlihat=()=>{if(!$('#peta').hidden)perbarui();};
+  pada('lingkungan',saatTerlihat);pada('render',saatTerlihat);
   pada('tab',t=>{if(t!=='peta')berhenti();else perbarui();});
   map.on('moveend',()=>{if($('#area-live').checked)daftar();});
   $('#kabar-live').onclick=e=>{const b=e.target.closest('[data-kabar]');if(b)fokus(b.dataset.kabar);};
