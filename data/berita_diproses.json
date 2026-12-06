@@ -634,26 +634,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "d9b7b237ae6e63b7c70af61e46a4d759a6712edce07058391d21edebfae29534",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 10:25:50 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "b73b549b28e2b2804d9f74fab8f5c883679da5931376ba840e08ad650e3da2a1",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"103612-1796554195;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/balikpapan-hingga-samarinda-terdampak-pemadaman-listrik-12-november-2026/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "4b76f23ac80b0e0e36c545c93b478dd9c1a1bff98d9d91e7a9f3031b50ea3f55",
@@ -1012,6 +992,26 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "37a2d6c88e04fb67a9cec5b8df8216d39639579a21d421850b103709d7f70d47",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"108806-1796590198;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "8eac997acb1ea85498030de43ec7d7ee19822703cb109397aafd7024f647dea1",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 14:06:50 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
