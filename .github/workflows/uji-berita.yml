@@ -22,6 +22,24 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Periksa rujukan publik GIS Pemkot
+        continue-on-error: true
+        run: |
+          python - <<'PY'
+          import urllib.request as u,re
+          from urllib.parse import urljoin,urlsplit
+          root='https://e-damkar.banjarmasinkota.go.id/'
+          def read(url):return u.urlopen(url,timeout=12).read(3000000).decode(errors='ignore')
+          h=read(root)
+          for src in re.findall(r'<script[^>]+src=["\x27]([^"\x27]+)',h):
+              url=urljoin(root,src)
+              if url.startswith(root) and not re.search('leaflet|jquery|bootstrap|chart|vendor',src):
+                  print('GIS-script',urlsplit(url).path)
+                  try:h+='\n'+read(url)
+                  except Exception:pass
+          for m in re.finditer(r'fetch\s*\(|axios\.get\(|\.geojson|\.json["\x27]|/api/',h):
+              print('GIS-ref',re.split(r'[?&]',h[m.start()-32:m.start()+95].replace('\n',' '))[0][:125])
+          PY
       - run: python -m unittest discover -s tests
       - run: python alat/lingkungan.py
       - run: python alat/ambil_berita.py
