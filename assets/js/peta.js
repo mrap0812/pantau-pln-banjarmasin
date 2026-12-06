@@ -93,8 +93,8 @@ function peta() {
   const area = L.geoJSON({type: 'FeatureCollection', features: D.KEL.features.filter(f => f.properties.kelompok.length)}).getBounds();
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   $('#luas').onclick = () => { map.closePopup(); pas(); };
-  pas();
-  pilihMetrik = m => { if(!$('#lapis-pln').checked)$('#lapis-pln').click(); $('#info-jam').textContent=''; metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
+  map.setView([-3.31,114.59],map.getSize().x<600?12.25:13);kecilkan();
+  pilihMetrik = m => { if(!map.hasLayer(kelLayer))kelLayer.addTo(map); $('#info-jam').textContent=''; metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   $('#samakan-jam').onclick=()=>{
     const w=new Date(Number($('#jam-lapis').value)*1000+8*3600000);
@@ -126,7 +126,7 @@ function peta() {
   document.addEventListener('keydown', ev => { if (ev.key === 'Escape') keluarPenuh(); });
   setInterval(() => { if (metrik === 'hari') gayaPeta(); }, 5 * 60e3);
   // ada jadwal hari ini: buka langsung tampilan hari ini
-  if (tglPeta().includes(sekarang().iso)) { TGL_PETA = sekarang().iso; pilihMetrik('hari'); } else gayaPeta();
+  if (tglPeta().includes(sekarang().iso)) { TGL_PETA = sekarang().iso; pilihMetrik('hari'); } else pilihMetrik('total');
 }
 
 // ===== pencarian, peringkat, grafik jam =====
@@ -187,7 +187,7 @@ function grafikJamPeta() {
 }
 function keluarPenuh() { const w = $('#map'); if (w?.classList.contains('penuh')) w.parentElement.querySelector('.peta-tbl')?.click(); }
 export function sorotKelompok(kd) {
-  SOROT = kd; if (!map) return; if(!$('#lapis-pln').checked)$('#lapis-pln').click(); gayaPeta();
+  SOROT = kd; if (!map) return; if(!map.hasLayer(kelLayer))kelLayer.addTo(map); gayaPeta();
   const b = L.latLngBounds([]);
   kelLayer.eachLayer(l => { if (l.feature.properties.kelompok.includes(kd)) b.extend(l.getBounds()); });
   jalanLayer.eachLayer(l => { if (l.feature.properties.kelompok.includes(kd)) b.extend(l.getBounds()); });
@@ -202,7 +202,7 @@ function gayaJalan(f) {
   if (metrik === 'hari') { const v = Math.max(0, ...kd.map(nilai)); if (!v && !sorot) return {opacity: 0, weight: 0};
     return {color: sorot || kd.some(padamKini) ? '#ffd400' : kd.some(k => evHari(k).some(e => e.mal)) ? '#e4002b' : '#111', weight: sorot ? 6 : 4, dashArray: null, opacity: .95}; }
   const malam = kd.some(k => D.ST[k].mal > 0);
-  return {color: sorot ? '#ffd400' : malam ? '#e4002b' : '#111', weight: sorot ? 6 : f.properties.bersama ? 3 : 4.5, dashArray: f.properties.bersama && !sorot ? '6 5' : null, opacity: .9};
+  return {color: sorot ? '#ffd400' : malam ? '#e4002b' : '#111', weight: sorot ? 6 : f.properties.bersama ? 1.4 : 2, dashArray: f.properties.bersama && !sorot ? '6 5' : null, opacity: .74};
 }
 function gayaPeta() {
   MEMO = new Map();
@@ -218,6 +218,14 @@ function gayaPeta() {
     else $('#peta-ringkas').textContent = kena.length ? `${kena.length} kelompok terjadwal padam${kini.length ? ` · dalam jadwal sekarang: ${kini.join(', ')}` : ''}.` : 'Tidak ada jadwal pada tanggal ini.';
   }
   if (!SOROT && !TEMU) $('#peta-sorot').textContent = '';
+  $('#mode-kel').value=metrik;
+  $('#ubah-hari').hidden=!hari;
+  $('#periode-kel').textContent=!t.length?'Tidak ada jadwal dalam filter':hari?
+    'Jadwal '+tgl(TGL_PETA)+(JAM_PETA===null?' · sehari penuh':' · '+jamTeks(JAM_PETA)+' WITA'):
+    'Rekap jadwal · '+tgl(t[0])+' – '+tgl(t[t.length-1]);
+  $('#arti-kel').innerHTML=hari&&JAM_PETA!==null?
+    'Merah menandai jadwal pada jam pilihan. Garis putus dan warna pudar menandai cakupan sebagian. Abu-abu berarti tanpa jadwal atau belum terpetakan.':
+    '<i></i> Merah tua menunjukkan nilai lebih tinggi. Batas putus-putus dengan isian pudar menandai cakupan sebagian. Abu-abu berarti nol atau belum terpetakan.';
   kelLayer.setStyle(gayaKel); jalanLayer.setStyle(gayaJalan); legenda(); peringkat(); grafikJamPeta();
   $('#peta-kini').hidden = !t.includes(n.iso); $('#peta-saya').hidden = !store.get('kel');
 }
@@ -231,8 +239,8 @@ function gayaKel(f) {
   const v = Math.max(0, ...kk.map(nilai)), vs = Math.max(0, ...ks.map(nilai)), pudar = !v && vs > 0, isi = pudar ? vs : v;
   const sorot = SOROT && semua.includes(SOROT), milik = saya && semua.includes(saya), kini = metrik === 'hari' && JAM_PETA === null && semua.some(padamKini);
   return {fillColor: metrik === 'hari' && JAM_PETA !== null ? (isi ? (JAM_PETA >= 18 ? '#e4002b' : '#8f001b') : '#3a3a38') : warna(isi, maxNilai()),
-    fillOpacity: pudar ? .3 : semua.length ? (metrik === 'hari' && !isi ? .18 : .62) : .12,
-    color: sorot || kini ? '#ffd400' : milik ? '#4da3ff' : pudar ? '#ff8a9a' : '#fff', weight: sorot || kini ? 3.5 : milik ? 3 : pudar ? 1.5 : 1,
+    fillOpacity: pudar ? .32 : isi ? .59 : .12,
+    color: sorot || kini ? '#ffd400' : milik ? '#4da3ff' : pudar ? '#9d254a' : '#52647a', weight: sorot || kini ? 3.5 : milik ? 3 : pudar ? 1.5 : 1,
     dashArray: (kini && !sorot) || pudar ? '4 4' : null};
 }
 function tipKel(f) {
@@ -252,9 +260,9 @@ function popupKel(f, ll) {
 }
 function legenda() {
   const m = maxNilai();
-  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tidak padam / tidak terpetakan</span><span><i style="background:#fff;height:4px;border:1px solid #888"></i>ruas jalan yang padam</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
+  if (metrik === 'hari' && JAM_PETA !== null) { $('#legend').innerHTML = `<span><i style="background:#e4002b"></i>padam pada jam ini (malam)</span><span><i style="background:#8f001b"></i>padam pada jam ini (siang)</span><span><i style="background:#3a3a38"></i>tanpa jadwal / belum terpetakan</span><span><i style="background:#fff;height:4px;border:1px solid #888"></i>ruas jalan yang padam</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>` + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : ''); return; }
   $('#legend').innerHTML = SKALA.map((c, i) => `<span><i style="background:${c}"></i>${fmt(m * i / SKALA.length)}-${fmt(m * (i + 1) / SKALA.length)} ${satuan()}</span>`).join('')
-    + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tidak padam / tidak terpetakan' : 'tidak terpetakan/0'}</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>`
+    + `<span><i style="background:#3a3a38"></i>${metrik === 'hari' ? 'tanpa jadwal / belum terpetakan' : 'tidak terpetakan/0'}</span><span><i style="background:rgba(228,0,43,.3);border:1.5px dashed #ff8a9a;height:8px"></i>pudar: hanya sebagian wilayah (jalan yang disebut)</span>`
     + (metrik === 'hari' ? `<span><i style="border:2px dashed #ffd400;height:8px"></i>dalam jadwal sekarang</span><span><i style="background:#e4002b;height:4px"></i>jalan, padam malam</span>`
       : `<span><i style="background:#e4002b;height:4px"></i>jalan, kelompoknya pernah padam malam</span>`)
     + (store.get('kel') ? `<span><i style="border:3px solid #4da3ff;height:8px"></i>wilayah saya</span>` : '');
@@ -270,9 +278,20 @@ export async function mulai() {
   peta();
   if (!map) throw new Error('peta belum termuat');   // tab Peta akan mencoba lagi saat dibuka berikutnya
   pasangLingkungan(map,[kelLayer,jalanLayer,titikLayer].filter(Boolean));
-  $('#lapis-pln').click();
+  // Pertahankan poligon saat linimasa dan data lingkungan mulai dimuat.
+  $('#warna-kel').onchange=e=>e.target.checked?kelLayer.addTo(map):kelLayer.remove();
+  $('#mode-kel').onchange=e=>pilihMetrik(e.target.value);
+  $('#ubah-hari').onclick=()=>{
+    if($('#opsi-peta').hidden)$('#atur-peta').click();
+    $('#peta-tgl').focus();
+    $('#peta-hari').scrollIntoView({block:'center'});
+  };
   const legenda=$('#legend');
-  const sinkron=()=>{legenda.hidden=!map.hasLayer(kelLayer);};
+  const sinkron=()=>{
+    const aktif=map.hasLayer(kelLayer);
+    $('#warna-kel').checked=aktif;
+    legenda.hidden=$('#arti-kel').hidden=$('#periode-kel').hidden=!aktif;
+  };
   map.on('overlayadd overlayremove',sinkron);sinkron();
   pada('render', () => { map?.closePopup(); gayaPeta(); }); pada('kel', gayaPeta);
   pada('tab', t => { if (t !== 'peta') keluarPenuh(); if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });

@@ -69,7 +69,7 @@ function gambar(){
   if(tertunda)$('#jumlah-live').textContent+=' · Tautan belum ditemukan dalam data dan filter aktif.';
   const kendala=Object.keys(asal).filter(k=>{const s=lingkungan()[k];return !s?.sukses||s.sukses!==s.cek||now-s.sukses>(k==='laporan'?1800:5400);});
   const cek=Object.keys(asal).map(k=>lingkungan()[k]?.cek).filter(Boolean);
-  $('#cap-live').textContent=cek.length?'Cek lingkungan terakhir · '+jam(Math.max(...cek))+' WITA'+(kendala.length?' · '+kendala.length+' sumber tertunda':''):'Data lingkungan belum tersedia';
+  $('#cap-live').textContent=cek.length?'Lingkungan · '+jam(Math.max(...cek))+' WITA'+(kendala.length?' · '+kendala.length+' sumber tertunda':''):'Data lingkungan belum tersedia';
 }
 function fokus(id){
   const m=pins.get(id);if(!m)return;
@@ -105,11 +105,12 @@ export function pasangArus(m){
     timer=setInterval(()=>{r.value=Math.min(100,+r.value+2);gambar();if(+r.value===100)berhenti();},350);
   };
   $('#ke-arus').onclick=()=>{if($('.arus').hidden)$('#atur-peta').click();$('.arus').scrollIntoView({block:'start'});};
+  $('#tutup-lapis').onclick=()=>{$('#atur-peta').click();$('#atur-peta').focus();};
   $('#atur-peta').onclick=()=>{
     const o=$('#opsi-peta');o.hidden=!o.hidden;$('#atur-peta').setAttribute('aria-expanded',!o.hidden);
     $('.arus').hidden=!o.hidden;map.invalidateSize();
-    (o.hidden?$('.arus'):o).scrollIntoView({block:'nearest'});
+    $('#atur-peta span').textContent=o.hidden?'Lapisan':'Linimasa';
+    if(!o.hidden && matchMedia('(max-width:959px)').matches)o.scrollIntoView({block:'start'});
   };
   perbarui();
-  if(items.length&&!pilihan&&!new URL(location.href).searchParams.has('pin'))map.fitBounds(items.map(x=>x.pos),{padding:[45,45],maxZoom:13});
 }
