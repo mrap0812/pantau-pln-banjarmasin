@@ -40,7 +40,14 @@ jobs:
                   print('COUNT',key,len(x))
                   if x:schema(x[0],key,depth+1)
               elif key.lower() in ['tanggal','date','time','jenis','kategori','type','status','tahun','waktu','jam','created_at','tanggal_kejadian','jenis_kejadian']:print('FIELD',key,str(x)[:40])
-          schema(json.loads(read(root+'api/map-data')))
+          rows=json.loads(read(root+'api/map-data'))
+          from collections import Counter
+          print('TYPES',Counter(r['type'] for r in rows))
+          for kind in set(r['type'] for r in rows):
+              row=next(r for r in rows if r['type']==kind)
+              schema(row)
+              for k,v in (row.get('details') or {}).items():
+                  if k.lower() in ('tanggal','tanggal kejadian','waktu','jam','jenis kejadian','jenis','kategori','status'):print('FORMAT',k,str(v)[:35])
           PY
       - run: python -m unittest discover -s tests
       - run: python alat/lingkungan.py
