@@ -23,6 +23,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests
+      - run: python alat/lingkungan.py
       - run: python alat/ambil_berita.py
       - run: python alat/jadwal_dari_berita.py --wajib-sumber
       - run: python alat/validasi.py
