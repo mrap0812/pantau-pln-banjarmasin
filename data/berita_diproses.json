@@ -23,50 +23,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1366116/jadwal-potensi-pemadaman-listrik-di-kalsel-hari-ini-selasa-23-juni-2026-cek-di-wilayah-banjarmasin": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385830/jadwal-pemadaman-listrik-di-banjarmasin-30-november-2026-simak-pula-martapura-dan-banjarbaru": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385951/10-tahun-padam-gubernur-kalsel-dan-bupati-tabalong-pimpin-penyalaan-kembali-api-tugu-obor-mabuun": "2026-12-01T12:24+08:00",
- "https://banjarmasin.tribunnews.com/kalsel/1386405/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-4-desember-2026-durasi-35-jam": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "05f237de306b84de72633cb33afcfbcfb41c0db5f91ae0b2645439bc8f499725",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-04",
-    "17:00",
-    "20:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-04",
-    "20:00",
-    "23:00",
-    "Y6"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-04",
-    "14:00",
-    "22:00",
-    "K"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-04",
-    "17:00",
-    "20:30",
-    "B"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-04",
-    "17:00",
-    "20:30",
-    "F"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1385134/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-24-november-2026-padam-hingga-tengah-malam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "324b942e60a0f8fb4559a80a1bf80ce5ae9c23d2d5e6a42d5e4f215f0f54f561",
@@ -179,14 +135,6 @@
  "https://poroskalimantan.com/dprd-kapuas-minta-pln-beri-kompensasi-pelanggan-terdampak-pemadaman/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1369984/daftar-wilayah-pemadaman-listrik-di-banjarbaru-dan-martapura-selasa-28-juli-2026-mulai-1800-wita": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "5a6252403c2487cdbebf98df03ca2acd20b503656ce73757239bb8fc66d8d4cd",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -554,10 +502,7 @@
   "sha": "5398c1453606f61ff7b5447b368660f97a12ee1a61c144c9d5041a76b4215c3c",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"152ef-661fb9337abfd\"",
-   "If-Modified-Since": "Sun, 06 Dec 2026 18:49:54 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
@@ -990,7 +935,9 @@
   "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 18:50:27 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1385117/pemadaman-listrik-di-tanahbumbu-selasa-24-november-2026-siang-sejumlah-kecamatan-terdampak": {
@@ -1012,6 +959,58 @@
  "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "c02bd61ac6164e6c5326447ba0b101e78b4ff9c396c51dafd382441f06a24ca7",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386405/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-4-desember-2026-durasi-35-jam": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "ad6157b889f166a435dc6707b602163a3a4170f14ecd9920b950812c211bbb9e",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-04",
+    "17:00",
+    "20:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-04",
+    "20:00",
+    "23:00",
+    "Y6"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-04",
+    "14:00",
+    "22:00",
+    "K"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-04",
+    "17:00",
+    "20:30",
+    "B"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-04",
+    "17:00",
+    "20:30",
+    "F"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1369984/daftar-wilayah-pemadaman-listrik-di-banjarbaru-dan-martapura-selasa-28-juli-2026-mulai-1800-wita": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "4863965acd82a52fe10c0ede17ce431e8ac2f5fc1f281f9e780325d0911cc031",
   "fakta": [],
   "tahan": false,
   "http": {},
