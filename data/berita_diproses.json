@@ -598,22 +598,14 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "67983eef08d687e34b74e8465b5ae3890abd5d259d7026533de896b381239889",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 14:06:38 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 05:22:08 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://pojokbanua.com/dampak-pemadaman-listrik-internet-lemot-ganggu-konten-kreator-hingga-umkm/": {
@@ -720,32 +712,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1386218/cerita-dramatis-petugas-bpbd-damkar-hst-kalsel-harus-pikul-mesin-2-kilometer-demi-padamkan-karhuta": {
   "awal": "2026-12-03T10:59+08:00",
   "sha": "2d2fb659d847ab2a6bb5f0e27e2173c30fd26f7961337e297ca6e1373d516e0f",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "ebd522264cdaf4d996f7294479b7fa18a4f67878a2bb4d21eff5ff5d35fc006e",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "1dd3b27d74d8e5b237df2579d29f31901e57dbf753305c09cc43fb93794d66a2",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 23:49:56 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "b456ce4a15404fa03151772f0c28ceb74ba0191cde76214af5b5d68e13205efa",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -997,6 +963,42 @@
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "aa34c0bee929c51b911733f755928b61f55a43d6ad60145eefb9486aafcb2dae",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "0f5540e2d09bee1038bd6d22fb2d2fbb47f139870e77401b53dc61a2adf5e121",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 01:10:24 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "ee9f18d23be12f07caa673d28c556cd35fe64d22ce08e1fa3bdcbecaf212d4c8",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "3db5ad8d1311e416967343ec4a5b9342e4e0a3d92135f4c350181a1ff7030d9a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 05:49:55 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "ef1f2a1a68a45b9a51f7a518692c3f114cd2f164da1a65fade18cbf1297730ec",
   "fakta": [],
   "tahan": false,
   "http": {},
