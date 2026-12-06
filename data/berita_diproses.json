@@ -613,9 +613,7 @@
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 05:58:15 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386393/jadwal-pemadaman-listrik-di-tanahbumbu-simak-wilayah-terdampak": {
@@ -710,14 +708,6 @@
    "If-None-Match": "\"15196-661f3273bda93\"",
    "If-Modified-Since": "Sun, 06 Dec 2026 08:47:03 GMT"
   },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "8d69ebbe68b2a4dbbf62fa5cdab4ddd8d8a842262d8fa68161fed2bf88c21c33",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/distribusi-air-bersih-terkendala-pemadaman-listrik-pt-air-minum-bersujud-jelaskan-proses-pemulihan-layanan/": {
@@ -899,34 +889,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "6a7c0a3f98b4f0f0224b736e9e6ac77b485f5f935186bf99492e4f0a69e5e1f2",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 06:19:50 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "773ace1770af574311edec9e11fab3cba7cd501018cb43f7d61dca2f3185a75a",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-koneksi-internet-melambat/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "55b321ed9aa8725b53379ffc58090f210754e5957cf838f2f123d1c33b9df337",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 04:14:28 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "8ee208c6c1b1a0d97f43332a26f56ad46a0c120c9275dcc5e65821504e11c04e",
@@ -1007,6 +969,42 @@
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 08:47:03 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/bongkar-dampak-teknis-pemadaman-listrik-kalselteng/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "ffa76de76d6608fa42fef3e93f7d9df29d451431dcdcc99935699aa477328ef1",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 09:19:51 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "304cc8a6a94763a9f6f88e534e1e7d2dbae13cc0476a3899e9ba43dfc5db5387",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-koneksi-internet-melambat/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "0bf02d4d3fee25dc696e7af39824233fd4e57df6ffdc8ccf2f030a8146e300c5",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 08:23:08 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "724476b1267704b0ed4f7c562d932642195e8c30f315a2cbb48df7aadb4cd671",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
