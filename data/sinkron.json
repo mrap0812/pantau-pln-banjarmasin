@@ -4,7 +4,7 @@
    "dibaca": 2,
    "gagal": 0
   },
-  "kalimantanpost.com": {
+  "pojokbanua.com": {
    "dibaca": 1,
    "gagal": 0
   },
@@ -125,7 +125,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-07T03:50:02+08:00",
+ "diperiksa": "2026-12-07T04:19:58+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
