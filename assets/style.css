@@ -483,3 +483,8 @@ h2.h3{margin-top:2rem}
 #cuaca .lama{color:light-dark(#903d00,#ffbf78);font-weight:700}
 @media(max-width:1040px){.tab .panjang{display:none}}
 @media(max-width:899px){.tab{grid-template-columns:repeat(7,minmax(0,1fr))}.tab a{font-size:clamp(9px,2.65vw,12px)}}
+/* Waktu pemeriksaan berita PLN tidak berlaku untuk sumber lingkungan. */
+main:has(#cuaca:not([hidden])) > :is(.kondisi,.panel-sinkron,#cakupan){display:none}
+#cuaca summary{cursor:pointer;font-weight:700;padding-block:12px}
+#cuaca .alat-alam label{max-width:100%}
+@media(max-width:520px){#beranda .ringkas-alam{order:2}.ringkas-alam span{flex:1 1 100%}.ringkas-alam strong{display:none}}

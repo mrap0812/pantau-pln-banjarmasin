@@ -4,11 +4,24 @@ Situs statis pantauan warga atas pemadaman bergilir PLN UP3 Banjarmasin, yaitu U
 
 Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`), peta kelurahan/desa + ruas jalan, statistik siang/malam, tren harian, indeks ketimpangan (Gini) per ULP, berita otomatis, arsip poster, dan template laporan SP4N-LAPOR. Perbandingan antar-ULP memakai periode yang sama (mulai tanggal data terakhir yang tersedia di semua ULP), bisa diubah di filter.
 
+## Cuaca dan lingkungan
+
+Buka `#cuaca`. Jalankan `python alat/lingkungan.py` untuk menghasilkan `data/lingkungan.json`. GitHub Actions menjalankannya bersama siklus berita. Browser memakai satu salinan bersama, tanpa mengirim alamat pengguna ke penyedia prakiraan. Waktu cek dan unduh sukses disimpan terpisah per sumber. Jika permintaan gagal, salinan lama dipertahankan dan diberi tanda.
+
+| Sumber | Jeda minimum antarpercobaan | Arti data |
+|---|---:|---|
+| Open-Meteo Forecast | 30 menit | Model per jam. Peluang dan volume hujan memakai akhir interval |
+| CAMS melalui Open-Meteo | 60 menit | Model polusi regional, US AQI, PM2.5, PM10 dan CO |
+| PetaBencana | 10 menit | Laporan banjir, api dan asap dalam 24 jam |
+| NASA FIRMS VIIRS dan MODIS | 30 menit | Anomali panas 24 jam, dapat terlambat atau tertutup awan |
+
+Interval aktual mengikuti antrean Actions, publikasi Pages dan ketersediaan sumber. Untuk perluasan, tambahkan titik di LOKASI, pecah permintaan per wilayah dan sesuaikan pusat serta radius kejadian yang kini tetap di Banjarmasin Tengah. Evaluasi prakiraan terhadap observasi lokal sebelum mengklaim akurasi. Gunakan Brier score dan diagram kalibrasi untuk hujan, serta galat absolut rata-rata untuk suhu dan kelembapan, dipisahkan menurut lokasi dan jarak waktu prakiraan.
+
 ## Isi folder
 
 | Berkas | Fungsi |
 |---|---|
-| `index.html`, `assets/style.css` | Halaman dengan enam tab (Beranda, Cek wilayah, Peta, Statistik, Lapor, Lainnya); tab dipilih lewat hash, mis. `#peta` |
+| `index.html`, `assets/style.css` | Halaman dengan tujuh tab (Beranda, Cek wilayah, Peta, Statistik, Lapor, Cuaca, Lainnya); tab dipilih lewat hash, mis. `#peta` |
 | `assets/vendor/` | Leaflet 1.9.4 (BSD-2) dan font Archivo (OFL) disimpan sendiri, tanpa CDN |
 | `assets/js/` | Modul JS tanpa build. `main.js`, `inti.js`, `navigasi.js`, `beranda.js`, `cari.js` dimuat di awal; `peta.js` (+ Leaflet dan GeoJSON), `statistik.js`, `lapor.js`, `lainnya.js` (+ berita), `gim-modul.js` (+ `assets/gim.js`), dan `warga.js` baru dimuat saat tabnya dibuka |
 | `config.json` | Judul, tautan Instagram/saluran WA PLN, tautan lapor.go.id |

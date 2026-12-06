@@ -30,7 +30,7 @@ with sync_playwright() as pw:
         page.wait_for_selector('#jam-alam tr')
         expect(page.locator('#jam-alam tr')).to_have_count(24)
         expect(page.locator('#hari-alam article')).to_have_count(3)
-        expect(page.locator('#kejadian section')).to_have_count(2)
+        expect(page.locator('#kejadian section')).to_have_count(5)
         if page.locator('#titik option').count()>1:
             page.select_option('#titik',label='Kayutangi')
             expect(page.locator('.langit')).to_contain_text('Kayutangi')

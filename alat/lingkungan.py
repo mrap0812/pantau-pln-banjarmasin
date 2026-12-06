@@ -53,8 +53,8 @@ def laporan():
             hasil[p.get('pkey') or (jenis,t,lat,lon)]=dict(jenis=jenis,t=t,d=d,lat=round(lat,3),lon=round(lon,3))
     return sorted(hasil.values(),key=lambda x:-x['t'])
 
-def api():
-    root='https://firms.modaps.eosdis.nasa.gov/data/active_fire/viirs-snpp/csv/SUOMI_VIIRS_C2_'
+def api(sensor='viirs-snpp/csv/SUOMI_VIIRS_C2'):
+    root='https://firms.modaps.eosdis.nasa.gov/data/active_fire/'+sensor+'_'
     rows=csv.DictReader(io.StringIO(baca(root+'SouthEast_Asia_24h.csv')))
     if not {'latitude','longitude','acq_date','acq_time','confidence'}<=set(rows.fieldnames or []): raise ValueError('Format FIRMS')
     hasil={}
@@ -65,6 +65,7 @@ def api():
         terbaru=max(terbaru,t)
         if d is not None and NOW-86400<t<=NOW:
             hasil[t,lat,lon]=dict(jenis='hotspot',t=t,d=d,lat=lat,lon=lon,keyakinan=r['confidence'])
+    print(sensor,'pengamatan regional terakhir',datetime.fromtimestamp(terbaru,timezone.utc))
     if terbaru < NOW-86400: raise ValueError('Berkas satelit kosong atau kedaluwarsa')
     return sorted(hasil.values(),key=lambda x:-x['t'])
 
@@ -72,7 +73,10 @@ def main():
     old=json.loads(DATA.read_text()) if DATA.exists() else {}
     jobs=[('cuaca',1800,lambda:model('api.open-meteo.com','forecast',CUACA)),
           ('udara',3600,lambda:model('air-quality-api.open-meteo.com','air-quality',UDARA)),
-          ('laporan',600,laporan),('api',1800,api)]
+          ('laporan',600,laporan),('api',1800,api),
+          ('noaa20',1800,lambda:api('viirs-noaa20/csv/J1_VIIRS_C2')),
+          ('noaa21',1800,lambda:api('viirs-noaa21/csv/J2_VIIRS_C2')),
+          ('modis',1800,lambda:api('modis/csv/MODIS_C6_1'))]
     def ambil(job):
         k,ttl,fn=job
         prev=old.get(k,{})

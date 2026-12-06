@@ -104,7 +104,7 @@
   <p class="muted" id="status-alam" role="status">Mengambil data…</p>
   <div id="kini"></div>
   <h2 class="h3">24 jam ke depan</h2>
-  <p class="muted">Peluang hujan berlaku untuk tiap jam di sekitar titik pilihan. Geser untuk melihat jam berikutnya. Kolom PLN mengikuti wilayah yang Anda simpan.</p>
+  <p class="muted">Peluang hujan berlaku untuk tiap jam di sekitar titik pilihan. Gulir ke bawah untuk jam berikutnya dan ke samping untuk rincian. Kolom PLN mengikuti wilayah yang Anda simpan.</p>
   <div class="gulir-alam" tabindex="0" role="region" aria-label="Prakiraan per jam"><table><thead><tr><th>WITA</th><th>Suhu</th><th>Peluang hujan</th><th>Presipitasi</th><th>UV</th><th>Lembap</th><th>US AQI</th><th>PLN</th></tr></thead><tbody id="jam-alam"></tbody></table></div>
   <h2 class="h3">Tiga hari di sekitar Anda</h2><div class="hari-alam" id="hari-alam"></div>
   <h2 class="h3">Banjir, kebakaran dan asap</h2>
@@ -112,9 +112,10 @@
   <div id="kejadian"></div>
   <p><a href="https://bpbd.banjarmasinkota.go.id/">BPBD Banjarmasin</a> · <a href="https://www.bmkg.go.id/">Peringatan BMKG</a> · <a href="https://petabencana.id/">PetaBencana</a> · <a href="https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@114.59,-3.32,10z">Peta NASA FIRMS</a></p>
   <details><summary>Sumber, ketelitian dan batas penggunaan</summary>
+  <p>Halaman memeriksa salinan situs setiap lima menit saat dibuka. Jeda minimum penarikan laporan warga 10 menit, cuaca dan satelit 30 menit, serta udara 60 menit. Antrean publikasi dan waktu penerbitan sumber dapat memperpanjang jeda. Tombol pembaruan memeriksa salinan situs.</p>
   <p>Cuaca dan udara adalah estimasi per jam dari <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Kualitas udara menggunakan Copernicus CAMS melalui Open-Meteo. Titik berdekatan bisa berbagi sel model. Belum ada pengukuran akurasi lokal. Waktu unduh berbeda dari waktu penerbitan model.</p>
   <p>US AQI memakai skala Amerika. PM2.5 dan PM10 menggambarkan partikel udara dari berbagai sumber. Kadar tinggi saja tidak membuktikan adanya asap kebakaran. Hujan juga tidak memastikan banjir atau rob.</p>
-  <p>Laporan berasal dari PetaBencana.id. NASA FIRMS mendeteksi anomali panas saat satelit melintas. Awan dan jeda lintasan bisa menyembunyikan kejadian. Beberapa titik dapat berasal dari satu kebakaran. Gunakan informasi petugas setempat untuk keputusan darurat.</p></details>
+  <p>Laporan berasal dari PetaBencana.id. NASA FIRMS (VIIRS dan MODIS) mendeteksi anomali panas saat satelit melintas. Awan dan jeda lintasan bisa menyembunyikan kejadian. Beberapa titik dapat berasal dari satu kebakaran. Gunakan informasi petugas setempat untuk keputusan darurat.</p></details>
 </section>
 <section class="band" id="cek" data-tab="cek" hidden>
   <h1 class="sub">Cek wilayah saya</h1>

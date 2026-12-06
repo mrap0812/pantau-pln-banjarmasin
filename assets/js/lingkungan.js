@@ -68,7 +68,9 @@ function tampil(){
     return `<article><b>${label}${i?'':' · sisa hari'}</b><p>${cukup?angka(Math.min(...suhu))+'–'+angka(Math.max(...suhu),' °C'):'—'}</p>Peluang hujan tertinggi per jam ${angka(Math.max(...hujan),'%')}<br>UV tertinggi ${angka(Math.max(...seri('uv_index')))}</article>`;
   }).join('');
   const buka=[...document.querySelectorAll('#kejadian section')].map(el=>el.querySelector('details')?.open);
-  $('#kejadian').innerHTML=kejadian('laporan','Laporan warga · PetaBencana',1800)+kejadian('api','Anomali panas · NASA FIRMS VIIRS',5400);
+  $('#kejadian').innerHTML=kejadian('laporan','Laporan warga · PetaBencana',1800)+
+    [['api','Suomi NPP'],['noaa20','NOAA-20'],['noaa21','NOAA-21'],['modis','MODIS']].map(([k,n])=>
+      kejadian(k,'Anomali panas · NASA FIRMS '+n,5400)).join('');
   document.querySelectorAll('#kejadian section').forEach((el,i)=>{if(buka[i]&&el.querySelector('details'))el.querySelector('details').open=true;});
 }
 async function muat(paksa=false){
