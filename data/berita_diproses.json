@@ -278,16 +278,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "d2f36938957780c9147c1ec39bf590318060f351d0fff51f8e427d7f8803ce76",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"83064-1796396926;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "553cb27a9730b94b0e18fd583b21fc8836438388d095994de669ab29f728fa77",
@@ -580,16 +570,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "660e7c1561a0a4b039c7424478d51656a5b1c85fdac045de43c410178aee3617",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 12:49:53 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
@@ -701,34 +681,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 09:49:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "25c8c8577f0d4046713afc079f906147b71a3086631be345253c8f59f683c4ec",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://poroskalimantan.com/buntut-pemadaman-bergilir-pln-uid-kalselteng-didesak-audit-manajemen-dan-penuhi-janji-normalisasi-listrik/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "d990cadad92c415ac899048457c02e1cb9fd05d893ca75dd148b9203324de3fc",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 01:20:14 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "e60a0172a9faf4bc9e6c1f21aa9fc0dbb64877851677161f58383e54c5eaa1dd",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 01:20:16 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1007,6 +959,52 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "dcedd25ef9f85df052764b1a3dd987cd0de1f3ae534ce5e4943dba4c8adcd91a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"103459-1796552754;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "84e2d78cae4c6c3c58695406b93bf0a13ab52edc90a07fa6211c4e5834ddae0b",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 08:31:29 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "972a10d77566f179143cb7634b412d59f8205128642ae0ebfd72d6e1e2f31948",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/buntut-pemadaman-bergilir-pln-uid-kalselteng-didesak-audit-manajemen-dan-penuhi-janji-normalisasi-listrik/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "d9b7b237ae6e63b7c70af61e46a4d759a6712edce07058391d21edebfae29534",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 10:25:50 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
