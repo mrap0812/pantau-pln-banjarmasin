@@ -960,7 +960,9 @@
   "sha": "d990cadad92c415ac899048457c02e1cb9fd05d893ca75dd148b9203324de3fc",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 01:20:14 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
@@ -978,7 +980,10 @@
   "sha": "3e0ae4d61d2b572b5a3e69f22a2e9c2493da6c7b141334af632955d5dd835c1c",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"169c1-661ece974d233\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 01:20:17 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
@@ -986,7 +991,9 @@
   "sha": "d990cadad92c415ac899048457c02e1cb9fd05d893ca75dd148b9203324de3fc",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 01:20:18 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
