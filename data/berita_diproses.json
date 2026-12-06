@@ -204,16 +204,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "ec1685e5964067eba8b99f8a08337c44e758bec54820a9b870cd1f0778f0f258",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"82943-1796396023;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1385117/pemadaman-listrik-di-tanahbumbu-selasa-24-november-2026-siang-sejumlah-kecamatan-terdampak": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "6476db3c97dfbbdd92b40da89173ecb5fe7266dfab17605781dc991db0d3b925",
@@ -653,35 +643,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "50de7f5e7061a435500d92e9fcec686a6d60c392df9e80208b8b45ea0512f93b",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "7b2531df622f243de9172e5c9f4c3c4058c39e5add0d3fbec6599d20d493b751",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 02:08:34 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "b74eb1a97951ba21dc470ae4e7dc2e007be7c3192a9390309a76b9e12ec7439e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"156b9-661ee29e6257d\"",
-   "If-Modified-Since": "Sun, 06 Dec 2026 02:49:53 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "1a29db1e9523effdab7ae50a9d6721216da688986bd4f7a3b54e220fce190e1d",
@@ -1009,6 +970,45 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 14:49:48 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "26cddbc24905f010f2f56d989e7ae7e621b0f360944ae02c4ce793d01ce21e64",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"106103-1796570392;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "25f44aa2f6637b8250a8a832a5eec8c8e1f210eae71d553c6c731aaaed0276b7",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"15cb3-661f8335f4ed8\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 14:48:21 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "ffe539bb9bb8c5e8ccf32b707cdd9b3bbc59d783bd56f6ba85e6224111aad809",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "efaa6915d384e13eaec5f5f0452e6506b639a9d9059e0167208103c70f94e651",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 13:51:26 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
