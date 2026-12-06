@@ -624,14 +624,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "9a23973d5f4ed9a265e963efee029f37ae438ec5b957b8a1aa4c915ba77156d0",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": {
   "awal": "2026-12-03T14:42+08:00",
   "sha": "f6aabbae1d5f51495cd847ab431d6c42e88dd7afab725ecc1b10041fe4bb016b",
@@ -707,7 +699,9 @@
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 09:49:52 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
@@ -955,14 +949,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "304cc8a6a94763a9f6f88e534e1e7d2dbae13cc0476a3899e9ba43dfc5db5387",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-koneksi-internet-melambat/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "0bf02d4d3fee25dc696e7af39824233fd4e57df6ffdc8ccf2f030a8146e300c5",
@@ -971,14 +957,6 @@
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 08:23:08 GMT"
   },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "724476b1267704b0ed4f7c562d932642195e8c30f315a2cbb48df7aadb4cd671",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
@@ -1002,6 +980,30 @@
  "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "6122d3ccebfe1d4f5fb964572c8c63c54f3715c990a0877695fa23c93addf01f",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "10fd40a72b663ee02b9f1b587b074686a8b1536e1da31de1db92011057ad9271",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "ce2081b6e019962a85f93df8c0884ccb19f04355d61eb00e7d580112e0a33033",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1385505/jadwal-pemadaman-listrik-di-banjarbaru-dan-martapura-jumat-27-november-2026-sampai-jam-2330-wita": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "e6401c3d2c9a106bf71c3f8813800dd75e7fbe25f9adc2101d60969d76ee0dcd",
   "fakta": [],
   "tahan": false,
   "http": {},
