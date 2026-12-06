@@ -15,7 +15,7 @@ class Lingkungan(unittest.TestCase):
             self.assertEqual(len(l.laporan()),1)
 
     def test_sumber_gagal(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(l,'DATA',Path(tmp)/'data.json'),patch.object(l,'baca',side_effect=TimeoutError):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(l,'DATA',Path(tmp)/'data.json'),patch.object(l,'baca',side_effect=TimeoutError),patch.object(l,'urlopen',side_effect=TimeoutError):
             l.DATA.write_text(json.dumps(dict(api=dict(sukses=1,isi=[]))))
             l.main()
             hasil=json.loads(l.DATA.read_text())
@@ -28,3 +28,14 @@ class Lingkungan(unittest.TestCase):
         row=f'-3.31,114.59,{t:%Y-%m-%d},{t:%H%M},n\n'
         with patch.object(l,'baca',return_value='latitude,longitude,acq_date,acq_time,confidence\n'+row*2):
             self.assertEqual(len(l.api()),1)
+
+    def test_damkar_hanya_fasilitas_publik(self):
+        import io
+        rows=[dict(type='unit',name='Pos A',lat=-3.31,lng=114.59,details={'Telepon':'pribadi'}),
+              dict(type='unit',name='Tanpa titik',lat=None,lng=None),
+              dict(type='unit',name='Jauh',lat=-4.5,lng=114.59),
+              dict(type='hydrant',lat=-3.31,lng=114.58)]
+        with patch.object(l,'urlopen',return_value=io.BytesIO(json.dumps(rows).encode())):
+            d=l.damkar()
+        self.assertEqual((d['total'],len(d['pos']),len(d['hidran'])),(3,1,1))
+        self.assertNotIn('pribadi',json.dumps(d))

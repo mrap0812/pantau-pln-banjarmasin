@@ -83,7 +83,7 @@ function peta() {
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   $('#luas').onclick = () => { map.closePopup(); pas(); };
   pas();
-  pilihMetrik = m => { metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
+  pilihMetrik = m => { $('#info-jam').textContent=''; metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   $('#samakan-jam').onclick=()=>{
     const w=new Date(Number($('#jam-lapis').value)*1000+8*3600000);
@@ -100,7 +100,7 @@ function peta() {
   const sel = $('#peta-tgl');
   sel.addEventListener('change', () => { TGL_PETA = sel.value; gayaPeta(); });
   const rj = $('#peta-jam'), tj = $('#peta-jam-teks'), bp = $('#peta-putar');
-  const setJam = aturJam = h => { JAM_PETA = h < 0 ? null : h; rj.value = h; tj.textContent = h < 0 ? 'sepanjang hari' : 'pukul ' + jamTeks(h); gayaPeta(); };
+  const setJam = aturJam = h => { $('#info-jam').textContent=''; JAM_PETA = h < 0 ? null : h; rj.value = h; tj.textContent = h < 0 ? 'sepanjang hari' : 'pukul ' + jamTeks(h); gayaPeta(); };
   rj.addEventListener('input', () => { berhenti(); setJam(Number(rj.value)); });
   const berhenti = () => { clearInterval(PUTAR); PUTAR = 0; bp.textContent = '▶ Putar'; bp.setAttribute('aria-pressed', 'false'); };
   bp.addEventListener('click', () => {
@@ -251,4 +251,4 @@ export async function mulai() {
   document.addEventListener('click', ev => { if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); } });
 }
 
-export {fokusAlam} from './peta-lingkungan.js';
+export {fokusAlam,lihatFasilitas} from './peta-lingkungan.js';

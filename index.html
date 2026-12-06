@@ -109,13 +109,14 @@
   <h2 class="h3">Tiga hari di sekitar Anda</h2><div class="hari-alam" id="hari-alam"></div>
   <h2 class="h3">Banjir, kebakaran dan asap</h2>
   <p>Radius 50 km dari Banjarmasin Tengah · 24 jam terakhir. Cakupan ini tetap saat titik prakiraan diganti. Laporan bisa terlambat atau belum terverifikasi. Data kosong tidak menjamin kondisi aman.</p>
+  <a class="btn ghost" id="fasilitas-kota" href="#peta" data-fasilitas>Fasilitas e-Damkar</a>
   <div id="kejadian"></div>
   <p><a href="https://e-damkar.banjarmasinkota.go.id/">e-Damkar Kota Banjarmasin</a> · <a href="https://bpbd.banjarmasinkota.go.id/">BPBD Banjarmasin</a> · <a href="https://www.bmkg.go.id/">Peringatan BMKG</a> · <a href="https://petabencana.id/">PetaBencana</a> · <a href="https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@114.59,-3.32,10z">Peta NASA FIRMS</a></p>
   <details><summary>Sumber, ketelitian dan batas penggunaan</summary>
   <p>Halaman memeriksa salinan situs setiap lima menit saat dibuka. Jeda minimum penarikan laporan warga 10 menit, cuaca dan satelit 30 menit, serta udara 60 menit. Antrean publikasi dan waktu penerbitan sumber dapat memperpanjang jeda. Tombol pembaruan memeriksa salinan situs.</p>
   <p>Cuaca dan udara adalah estimasi per jam dari <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Kualitas udara menggunakan Copernicus CAMS melalui Open-Meteo. Titik berdekatan bisa berbagi sel model. Belum ada pengukuran akurasi lokal. Waktu unduh berbeda dari waktu penerbitan model.</p>
   <p>US AQI memakai skala Amerika. PM2.5 dan PM10 menggambarkan partikel udara dari berbagai sumber. Kadar tinggi saja tidak membuktikan adanya asap kebakaran. Hujan juga tidak memastikan banjir atau rob.</p>
-  <p>Laporan berasal dari PetaBencana.id. NASA FIRMS (VIIRS dan MODIS) mendeteksi anomali panas saat satelit melintas. Awan dan jeda lintasan bisa menyembunyikan kejadian. Beberapa titik dapat berasal dari satu kebakaran. Gunakan informasi petugas setempat untuk keputusan darurat.</p></details>
+  <p>Laporan warga berasal dari PetaBencana.id. Lokasi posko dan hidran e-Damkar diperiksa setiap enam jam jika proses berjalan sesuai jadwal. Waktu pengambilan tidak menunjukkan kapan Pemkot memperbarui laporannya. NASA FIRMS (VIIRS dan MODIS) mendeteksi anomali panas saat satelit melintas. Awan dan jeda lintasan bisa menyembunyikan kejadian. Beberapa titik dapat berasal dari satu kebakaran. Gunakan informasi petugas setempat untuk keputusan darurat.</p></details>
 </section>
 <section class="band" id="cek" data-tab="cek" hidden>
   <h1 class="sub">Cek wilayah saya</h1>
@@ -162,6 +163,7 @@
     <button class="ghost" type="button" id="cakup-insiden">Lihat semua kejadian</button></div>
     <div class="baris-lapis" id="jenis-lapis" aria-label="Lapisan kejadian"></div>
     <small id="info-lapis"></small>
+    <p id="status-damkar"></p><p class="pos-info">P = posko dan H = hidran. Ketuk penanda bernomor untuk memperbesar. Lokasi terdaftar tidak menjamin fasilitas siap digunakan.</p>
   </details>
   <div class="baris-lapis"><label><input type="checkbox" id="lapis-pln" checked> Tampilkan wilayah, jalan dan kelompok PLN</label></div>
   <div class="peta-alat" role="toolbar" aria-label="Tampilan peta">
@@ -196,7 +198,7 @@
   </div></div>
   <aside class="panel-lapis" id="dekat-peta"></aside>
   <details class="panel-lapis"><summary>Daftar kejadian dan ketersediaan sumber</summary><div id="daftar-insiden"></div>
-    <a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">Buka portal resmi e-Damkar Kota Banjarmasin ↗</a> · <a href="https://sip-banar.banjarmasinkota.go.id/karhutla">Karhutla BPBD</a><p>Data kedua portal resmi ini belum ditarik otomatis.</p></details>
+    <a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">Buka portal resmi e-Damkar Kota Banjarmasin ↗</a> · <a href="https://sip-banar.banjarmasinkota.go.id/karhutla">Karhutla BPBD</a><p>Peta publik e-Damkar menyediakan posisi fasilitas. Laporan kejadian di sini berasal dari warga dan satelit. BPBD disediakan sebagai tautan rujukan.</p></details>
   <p class="muted peta-tips">Di HP, cubit dua jari untuk memperbesar, atau tekan ✋ untuk menggeser dengan satu jari. Warna kelurahan = beban tertinggi di antara kelompok yang melayaninya; pudar = hanya sebagian wilayah.</p>
   <div class="peta-top">
     <h2 class="h3" id="peta-top-judul">Kelurahan paling terdampak</h2>

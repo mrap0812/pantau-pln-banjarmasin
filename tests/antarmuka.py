@@ -54,6 +54,12 @@ with sync_playwright() as pw:
                 page.select_option('#jam-lapis',index=1)
                 page.click('[data-jenis="flood"]')
                 expect(page.locator('[data-jenis="flood"]')).to_have_attribute('aria-pressed','false')
+                page.click('[data-jenis="pos"]')
+                if page.inner_text('[data-jenis="pos"]').split()[-1] not in ('0','—'):
+                    page.wait_for_selector('.pin-alam.pos')
+                page.click('[data-jenis="pos"]')
+                page.click('#samakan-jam')
+                expect(page.locator('#info-jam')).not_to_be_empty()
                 page.uncheck('#lapis-pln')
                 page.check('#lapis-pln')
                 page.goto(base+'#cuaca')

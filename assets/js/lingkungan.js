@@ -12,7 +12,7 @@ const nilai=(h,k,t)=>h?.[k]?.[h.time.indexOf(t)];
 const uv=v=>!Number.isFinite(v)?'':v<3?'Rendah':v<6?'Sedang':v<8?'Tinggi':v<11?'Sangat tinggi':'Ekstrem';
 const aqi=v=>!Number.isFinite(v)?'':v<=50?'Baik':v<=100?'Sedang':v<=150?'Tidak sehat bagi kelompok sensitif':v<=200?'Tidak sehat':v<=300?'Sangat tidak sehat':'Berbahaya';
 const langit=v=>!Number.isFinite(v)?'Kondisi belum tersedia':v===0?'Cerah':v<3?'Cerah berawan':v===3?'Berawan':v<50?'Berkabut':v<60?'Gerimis':v>=95?'Badai petir':'Hujan';
-const jenis={flood:'Banjir',fire:'Kebakaran',haze:'Asap',hotspot:'Titik panas'};
+const jenis={hidran:'Hidran',pos:'Posko',flood:'Banjir',fire:'Kebakaran',haze:'Asap',hotspot:'Titik panas'};
 let data={},salinan=false,sibuk=false,terakhir=0;
 const detik=()=>Math.floor(Date.now()/1000);
 const lama=(s,batas)=>!s?.sukses||s.cek!==s.sukses||detik()-s.sukses>batas||salinan;
@@ -69,6 +69,7 @@ function tampil(){
     const cukup=times.length&&suhu.length===times.length;
     return `<article><b>${label}${i?'':' · sisa hari'}</b><p>${cukup?angka(Math.min(...suhu))+'–'+angka(Math.max(...suhu),' °C'):'—'}</p>Peluang hujan tertinggi per jam ${angka(Math.max(...hujan),'%')}<br>UV tertinggi ${angka(Math.max(...seri('uv_index')))}</article>`;
   }).join('');
+  $('#fasilitas-kota').textContent=data.damkar?.sukses ? data.damkar.pos.length+' posko dan '+data.damkar.hidran.length+' hidran terpetakan · buka peta' : 'Lihat fasilitas e-Damkar di peta';
   const buka=[...document.querySelectorAll('#kejadian section')].map(el=>el.querySelector('details')?.open);
   $('#kejadian').innerHTML=kejadian('laporan','Laporan warga · PetaBencana',1800)+
     [['api','Suomi NPP'],['noaa20','NOAA-20'],['noaa21','NOAA-21'],['modis','MODIS']].map(([k,n])=>
@@ -109,7 +110,7 @@ export function pilihTitik(nama){
   pilih.value=nama;pilih.onchange();
 }
 document.addEventListener('click',async ev=>{
-  const el=ev.target.closest('[data-peta-cuaca],[data-insiden],[data-prakiraan],[data-cuaca-kel]');
+  const el=ev.target.closest('[data-peta-cuaca],[data-insiden],[data-prakiraan],[data-cuaca-kel],[data-fasilitas]');
   if(!el)return;
   ev.preventDefault();
   if(el.dataset.cuacaKel){
@@ -123,5 +124,6 @@ document.addEventListener('click',async ev=>{
   }
   if(el.dataset.prakiraan){pilihTitik(el.dataset.prakiraan);await buka('cuaca');return;}
   const mod=await buka('peta');
+  if(el.hasAttribute('data-fasilitas')){mod?.lihatFasilitas();return;}
   mod?.fokusAlam(el.dataset.insiden||el.dataset.petaCuaca||pilih.value);
 },true);

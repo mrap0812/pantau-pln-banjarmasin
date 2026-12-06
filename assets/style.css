@@ -541,3 +541,19 @@ main:has(#cuaca:not([hidden])) > :is(.kondisi,.panel-sinkron,#cakupan){display:n
 }
 .rujukan-kota{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:10px 0;color:var(--mut);font-size:.92rem}
 .rujukan-kota a{color:var(--sea);padding-block:7px;text-underline-offset:4px}
+.kanvas-peta:has(#map.penuh){position:static}
+#peta .leaflet-popup-content hr{border:0;border-top:1px solid #ccdbe4;margin:10px 0}
+#peta .leaflet-popup-content a{display:inline-block;padding-block:5px}
+#peta #info-jam{font-size:.92rem;color:var(--mut)}
+#peta #info-lapis{display:block}
+#peta #map .pin-alam{line-height:1}
+#peta #map .pin-alam.model{font-size:14px}
+#peta .panel-lapis .lama{color:#ffd391}
+#peta .panel-lapis li{padding-block:6px}
+#map .pin-alam.pos{--pin:#244880;border-radius:8px}
+#map .pin-alam.hidran{--pin:#00607c;border-radius:8px}
+#jenis-lapis .hidran{--pin:#55cce0}
+#jenis-lapis .pos{--pin:#649fee}
+#jenis-lapis button[aria-pressed=false]{text-decoration:none;opacity:.82;border-style:dashed}
+#jenis-lapis button[aria-pressed=true]::after{content:" ✓";margin-left:auto;padding-left:4px}
+#peta .panel-lapis .pos-info{font-size:.9rem;color:var(--mut)}
