@@ -176,26 +176,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "79dce547e27321d764cf1f6292e32f23112dde1b1f564bc50bd4f16e1940f490",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"82938-1796396011;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "f1a84944b08b0239e668db521992caec7c9642c815d98a4c6aece012879f76c9",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"82939-1796396013;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/dprd-kapuas-minta-pln-beri-kompensasi-pelanggan-terdampak-pemadaman/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "47f8a38f9af7de6001b2a8913ace45564b815227a04be3115d0a238e992ad8fe",
@@ -1009,6 +989,34 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:54:19 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
+  "awal": "2026-12-07T00:19+08:00",
+  "sha": "5e57f3cf6fdaf0d16745d9b9ec8571a7ab6cc6529da68dc05eea9e110241040e",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "fc4ab79cad9d2f0f80b532b86c6bb2ad9f4972efe89e933b5f2ee0cb37a1326b",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"106572-1796574018;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "a0165cdeb6be586d9b7fc1e39c5eed41d625e81fcffc7b81f0288dc47060570a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"106573-1796574018;;;\""
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
