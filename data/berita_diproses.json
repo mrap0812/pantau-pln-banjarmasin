@@ -745,14 +745,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "a7453152fe2498af9be29ea13d23653006e8599252ab8c2ac0fca268c24532e9",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "cb6339183f7617cbd20b55607afea5b70c093e6df4beb7ed00db778e825869b7",
@@ -973,7 +965,10 @@
   "sha": "b0bc939e564f743dd39971e053ab70db7ba4064ee5b82e5a1e303ab174990b37",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"17598-661ed9df5774f\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:10:45 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
@@ -994,6 +989,14 @@
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 02:08:27 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "3cfd3d71f10505069d7f2080fb09c10be6dc35d86186744ce6454328510ffeca",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
