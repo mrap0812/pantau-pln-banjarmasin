@@ -43,6 +43,7 @@
     <a href="#peta" data-ke="peta"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg><span>Peta</span></a>
     <a href="#statistik" data-ke="statistik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V4M19 20v-6M2 20h20"/></svg><span>Statistik</span></a>
     <a href="#lapor" data-ke="lapor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 12h7M9 16h7M9 8h3"/></svg><span>Lapor</span></a>
+    <a href="#cuaca" data-ke="cuaca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19h10a4 4 0 0 0 0-8A6 6 0 0 0 5 10a4.6 4.6 0 0 0 2 9Z"/><path d="M16 2v2m5 1-1 1M11 4l1 1"/></svg><span>Cuaca</span></a>
     <a href="#lainnya" data-ke="lainnya"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/><circle cx="19" cy="12" r="1.6" fill="currentColor"/></svg><span>Lainnya</span></a>
   </nav>
 </header>
@@ -77,6 +78,7 @@
       <aside class="today" id="hari-ini" aria-live="polite"></aside>
     </div>
   </div>
+  <a class="ringkas-alam" href="#cuaca"><b>Cuaca &amp; udara</b><span id="sekilas">Prakiraan, banjir dan titik panas</span><strong aria-hidden="true">→</strong></a>
   <div class="kpi" id="kpi"></div>
   <nav class="pintasan" aria-label="Yang bisa Anda lakukan di sini">
     <a href="#cek"><b>Cek jadwal wilayah Anda</b><span>Riwayat padam, pola, dan jadwal berikutnya per jalan atau komplek.</span></a>
@@ -95,6 +97,26 @@
     </ul></details>
 </section>
 
+<section class="band" id="cuaca" data-tab="cuaca" hidden>
+  <p class="kicker">Banjarmasin dan sekitar · WITA</p>
+  <h1 class="sub">Cuaca &amp; lingkungan</h1>
+  <div class="alat-alam"><label>Titik prakiraan <select id="titik"></select></label><button type="button" class="ghost" id="segar">Cek pembaruan</button></div>
+  <p class="muted" id="status-alam" role="status">Mengambil data…</p>
+  <div id="kini"></div>
+  <h2 class="h3">24 jam ke depan</h2>
+  <p class="muted">Peluang hujan berlaku untuk tiap jam di sekitar titik pilihan. Gulir ke bawah untuk jam berikutnya dan ke samping untuk rincian. Kolom PLN mengikuti wilayah yang Anda simpan.</p>
+  <div class="gulir-alam" tabindex="0" role="region" aria-label="Prakiraan per jam"><table><thead><tr><th>WITA</th><th>Suhu</th><th>Peluang hujan</th><th>Presipitasi</th><th>UV</th><th>Lembap</th><th>US AQI</th><th>PLN</th></tr></thead><tbody id="jam-alam"></tbody></table></div>
+  <h2 class="h3">Tiga hari di sekitar Anda</h2><div class="hari-alam" id="hari-alam"></div>
+  <h2 class="h3">Banjir, kebakaran dan asap</h2>
+  <p>Radius 50 km dari Banjarmasin Tengah · 24 jam terakhir. Cakupan ini tetap saat titik prakiraan diganti. Laporan bisa terlambat atau belum terverifikasi. Data kosong tidak menjamin kondisi aman.</p>
+  <div id="kejadian"></div>
+  <p><a href="https://bpbd.banjarmasinkota.go.id/">BPBD Banjarmasin</a> · <a href="https://www.bmkg.go.id/">Peringatan BMKG</a> · <a href="https://petabencana.id/">PetaBencana</a> · <a href="https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@114.59,-3.32,10z">Peta NASA FIRMS</a></p>
+  <details><summary>Sumber, ketelitian dan batas penggunaan</summary>
+  <p>Halaman memeriksa salinan situs setiap lima menit saat dibuka. Jeda minimum penarikan laporan warga 10 menit, cuaca dan satelit 30 menit, serta udara 60 menit. Antrean publikasi dan waktu penerbitan sumber dapat memperpanjang jeda. Tombol pembaruan memeriksa salinan situs.</p>
+  <p>Cuaca dan udara adalah estimasi per jam dari <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Kualitas udara menggunakan Copernicus CAMS melalui Open-Meteo. Titik berdekatan bisa berbagi sel model. Belum ada pengukuran akurasi lokal. Waktu unduh berbeda dari waktu penerbitan model.</p>
+  <p>US AQI memakai skala Amerika. PM2.5 dan PM10 menggambarkan partikel udara dari berbagai sumber. Kadar tinggi saja tidak membuktikan adanya asap kebakaran. Hujan juga tidak memastikan banjir atau rob.</p>
+  <p>Laporan berasal dari PetaBencana.id. NASA FIRMS (VIIRS dan MODIS) mendeteksi anomali panas saat satelit melintas. Awan dan jeda lintasan bisa menyembunyikan kejadian. Beberapa titik dapat berasal dari satu kebakaran. Gunakan informasi petugas setempat untuk keputusan darurat.</p></details>
+</section>
 <section class="band" id="cek" data-tab="cek" hidden>
   <h1 class="sub">Cek wilayah saya</h1>
   <p class="muted">Ketik nama jalan, komplek, atau kelurahan seperti tertulis di pengumuman PLN.</p>

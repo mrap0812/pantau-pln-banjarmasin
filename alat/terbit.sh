@@ -15,6 +15,7 @@ for n in 1 2 3 4; do
     python alat/arsipkan.py
     git add data/arsip.json data/bukti
   else
+    if [[ -f alat/lingkungan.py ]] && python alat/lingkungan.py; then git add data/lingkungan.json; fi
     python alat/ambil_berita.py
     python alat/jadwal_dari_berita.py
     python alat/rekonsiliasi.py --siklus
