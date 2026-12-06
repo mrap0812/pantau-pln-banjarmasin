@@ -838,16 +838,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "a43c8fc7bf314199de43f8e28f3bba4a371ba0e4fea42312549221fc9a18121e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"103613-1796554201;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "2d32189b68a42f8e7f125fe8641f1f9bbb033714d0404df83e80e1ec6cbe89de",
@@ -862,24 +852,6 @@
  "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/gugatan-pemadaman-pln-final-48-halaman-masyarakat-tuntut-kompensasi-otomatis-dan-ganti-kerugian/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "2a97e9a480bf8849c9f8454ba4386069fb19906ab37301a3d10c99d17025545a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"103829-1796556001;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -940,16 +912,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 14:49:48 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "26cddbc24905f010f2f56d989e7ae7e621b0f360944ae02c4ce793d01ce21e64",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"106103-1796570392;;;\""
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1017,6 +979,46 @@
   "tahan": false,
   "http": {
    "If-None-Match": "\"106573-1796574018;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "36564b6a99e3522fbc3451c5786539c4f330c3570ea9bf9c6f6faae086a8f996",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"107068-1796577597;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/gugatan-pemadaman-pln-final-48-halaman-masyarakat-tuntut-kompensasi-otomatis-dan-ganti-kerugian/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "9971d9d363ddf714ae9b7571eeb9336b0ae38900f83b77ab7055d4749038b72f",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"107069-1796577599;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "62bd1e4bb9c125c4b0725f3ee1bffb86b6226baffdfc9f61febea89b81c6cf4d",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"107070-1796577599;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "99acc4c6241fa6279cff7f71efa74ae97f0e592446e8d7e20c41ed3be75f89a0",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"107071-1796577604;;;\""
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
