@@ -549,14 +549,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "82925825eb530f602d94ed834dc3e46763f5d6dcfa3bdb249d0c248fac698fe6",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam": {
   "awal": "2026-12-05T18:50+08:00",
   "sha": "7d27d049b02f7cfb753475f57ed062052e4bbc8976332ac2e01da46ebc64d4b1",
@@ -716,24 +708,6 @@
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "9861a28f14098224048e10d7bc0c43a48e49c23d252f55c9d69084fe7815020d",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "3380fbf1d29841f1bebad9983f58bf7f4cf648cda9400389370648ebbd192851",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 00:49:58 GMT"
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
@@ -1002,6 +976,32 @@
  "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "724476b1267704b0ed4f7c562d932642195e8c30f315a2cbb48df7aadb4cd671",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "76989a26abe7935c56e68add0ed85b437a3b85475da3b81dafe49b85978b257f",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "55b36d9ea7e51572851a3bfe10f24c7e041d0aa0a53f0121d4c9509f7dbf545e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 07:31:40 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "6122d3ccebfe1d4f5fb964572c8c63c54f3715c990a0877695fa23c93addf01f",
   "fakta": [],
   "tahan": false,
   "http": {},
