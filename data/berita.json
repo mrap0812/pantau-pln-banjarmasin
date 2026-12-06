@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-05T23:49:38.411997+00:00",
+ "diperbarui": "2026-12-06T00:49:37.983623+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Indonesia Didorong Mandiri, Industri Otomotif Nasional Harus Berdaya Saing Global",
+   "url": "https://pojokbanua.com/indonesia-didorong-mandiri-industri-otomotif-nasional-harus-berdaya-saing-global/",
+   "sumber": "Pojok Banua",
+   "terbit": "2026-12-06T00:48:48+00:00",
+   "ringkas": "POJOKBANUA, BANJARMASIN – Indonesia didorong untuk mulai memperkuat kemandirian industri otomotif nasional, termasuk pengembangan mobil dan sepeda motor listrik buatan dalam negeri. Langkah tersebut dinilai penting untuk mengurangi ketergan"
+  },
   {
    "judul": "Krisis Kegelapan di Lumbung Energi Nasional, Menuntut Restrukturisasi Total Manajemen Kelistrikan Negara demi Keadilan Konstitusional Rakyat Kalimantan Selatan",
    "url": "https://jejakrekam.com/krisis-kegelapan-di-lumbung-energi-nasional-menuntut-restrukturisasi-total-manajemen-kelistrikan-negara-demi-keadilan-konstitusional-rakyat-kalimantan-selatan/",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPakFzSjd5cWF5VHNFNElfQTN5TXh2TklLTmU5ZlJGWEMzek1IVU56NUhRZU9xeWdnZ3BPajdNOTdkT0p2c1BmNlF4WlppbWV2YnEyb0NyV1ZfV1RTQ3phWTQwaXVUek0xU2I0RnBVeWlnWGJjS2NmWGZJNzFINzlPNnNMYk1TRVREenF5NDJwSHcyY3hmNHJvU0Y5UjFOOU9KUlBxTG0yMk5hRWUtZW1maUJqb25QWWxSWFpNOTdpMDhRWkJvMGNYYnVtQ2FlNEhfdXR0WWJDWHgzQ01rZ2c",
    "sumber": "Tribunnews.com",
    "terbit": "2026-10-29T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Sudah Karhutla, Listrik Mati Berkala: Warga Kalselteng Sengsara di Tanah Sumber Energi",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaDR4ekFfdWI4S29YOHJqYnlkUGFXaHJMYVUwQ1pOZTRaTko2N3A5MTQ0M3I0ZG02V21rTlN3b1RMaGFyUmpabjdsNnJ0Q1R6aGstYU14RHNFM1dia2ZHaDh4a21VTmNDenNfNlpDSjc5Qm1Mc1VRQzR3UGhqNXd0cERPTURNWmZsRXBWaHpadnR3RmRYWVpiX0tCS0pEQ1huYjJuSm1PRWxfR01MNmw0WkMzQUo",
-   "sumber": "Project Multatuli",
-   "terbit": "2026-10-28T07:00:00+00:00",
    "ringkas": ""
   }
  ]
