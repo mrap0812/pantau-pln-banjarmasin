@@ -717,26 +717,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "cb6339183f7617cbd20b55607afea5b70c093e6df4beb7ed00db778e825869b7",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 14:32:09 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "bed3a2702b35e92d3a3e7faf4ff99d2c1e7409e103da0eeeb5163e863a7a9542",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 05 Dec 2026 16:12:24 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "c7634197a81b64e29eac7ada1499c42f4cedf5a85483418bc36e2fd620d17a0c",
@@ -999,7 +979,30 @@
   "sha": "b74eb1a97951ba21dc470ae4e7dc2e007be7c3192a9390309a76b9e12ec7439e",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"156b9-661ee29e6257d\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 02:49:53 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "1a29db1e9523effdab7ae50a9d6721216da688986bd4f7a3b54e220fce190e1d",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 03:19:57 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "0dbcbba7afedae461d218822df21b46ee1bc6b630d530e248c4568ea1e40ed6b",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 03:02:31 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
