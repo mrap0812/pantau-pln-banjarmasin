@@ -895,22 +895,15 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "0f5540e2d09bee1038bd6d22fb2d2fbb47f139870e77401b53dc61a2adf5e121",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 01:10:24 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "ee9f18d23be12f07caa673d28c556cd35fe64d22ce08e1fa3bdcbecaf212d4c8",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"14ef8-661f29e4d8f15\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 08:08:46 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
@@ -997,10 +990,20 @@
  },
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
-  "sha": "81e5640b86b4458f0ace67a30364abec59547f2909dcda5ddf339c25081b4a73",
+  "sha": "4889a4e738b1c09942c008e347e19e3a29e21c55646527c3c06b4c1f2beb15aa",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "dc97eadddbb6b95648f80ca888840c06c0c2889eab01c4968324e968a5aeb3b1",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 07:11:11 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
