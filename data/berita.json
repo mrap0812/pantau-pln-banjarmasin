@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-06T10:49:37.267171+00:00",
+ "diperbarui": "2026-12-06T11:19:37.347815+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Barabai hingga Tanjung 6 Desember 2026, Durasi 3,5 Jam",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGNXRmdpeWx1U1A0d19OQ1dTdlFKOUZtWHUtTl9WcS0wOTlSTlNCOVhpNzZvWEdTSXdmd2l0bWZhc2c1ZHg2Q04ybmhPUUYxTUQ0YnFuek5YQnVhQ3RKVWl0SmNRRjR4N2l0QWJrM0dOaEZQUkZuU3JCSlM3U3BYMHpKLUo4cWRLcldRaU9maEgwSVdueUlORDZmS3Raekk5YXYwcDZrR0p5SldUMjRZY0J2d3Vwd0QyS3RjUWlORWYxaVBBUTNOYUJn",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-06T11:04:55+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Indonesia Didorong Mandiri, Industri Otomotif Nasional Harus Berdaya Saing Global",
    "url": "https://pojokbanua.com/indonesia-didorong-mandiri-industri-otomotif-nasional-harus-berdaya-saing-global/",
@@ -1045,13 +1052,6 @@
    "judul": "Empat Bulan Listrik Padam Bergilir, HMI Samarinda Tuntut Kompensasi ke PLN",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTGJmLXc3WEQ4angtRzZOLV9xcjFsNU04X3ZScmQtWU9wWWJzdG13MkxtX3BFckxSZlp0V2huODh1RGVOTFBxMWZoc1Y2RkVPNDlPV2N2Q1ctSktDRkdHRC1SR1F5SzlQeTVTM3Q4M3dCZk1zR3RZbWJEc0V6WWFaV0NvNWlSalRjT1VnNUJxMmswMzdBdEVPUDJrUGVaSzI3bkZPUmNLUWJIenc0RlRURWxJQi1ZUdIBvgFBVV95cUxOUUxYUWNNUXp1ZjBBcTBQSjFaVW9xZU1lZThMRnlsRGFjZUtEeFU4cEdMUkllSm9kdmFSQklDT1pyMXZPTy1FX2J4YmdpNGtKT2Zpd1Rha3o4YlpCOE1MRWMyQVUzaG15UURGcnVrcThTU1h1dGZhdFplSHRBSXhGR1JUOEZCeXd6bjNhY0k2RUNkZENIU09ZcDZJeGJJdnRjSVI5SkNnYlNFUEtmM0hrbWY0dHh3VnZYSmV0cVZB",
    "sumber": "kitamudamedia",
-   "terbit": "2026-10-30T07:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 30 Oktober 2026, Banjarmasin Mati Lampu Hingga Jam 23.00",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeXYyRFI0N1UtdGQ1YUdIOVAyMXptdERGSVhldjdXTlI2XzhjakFsVFc4T2drbkdSTndFWUZzdlhUa2pvcEFnaUZ5UHQxN1o3S1FvbTF5LTljYkF0NzhTeFBIM2hYRm1NWXZsaUFFeWxsQ1RRTlk0YkdYWjVFTE1sRzYycVVuUmY1NnpERkthd2laOTdZdm5KckREWDhyNHVvMDdVYW9VWkdiMGpWNDZEcllqeTRzMGVIZGVfRG5tcW5iU2MtT29wMkduMFc4a0ZoZ3NVbUlDLU5jWmVlV0E",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-10-30T07:00:00+00:00",
    "ringkas": ""
   }
