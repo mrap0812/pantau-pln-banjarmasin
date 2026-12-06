@@ -82,7 +82,7 @@ export function pasangLingkungan(m,pln){
   $('#jenis-lapis').innerHTML=Object.keys(simbol).map(k=>`<button type="button" class="ghost ${k}" data-jenis="${k}" aria-pressed="true">${jenis[k]}</button>`).join('');
   $('#jenis-lapis').onclick=e=>{const b=e.target.closest('button');if(b){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');gambar(true);}};
   $('#metrik-alam').onchange=$('#jam-lapis').onchange=()=>gambar(true);
-  $('#lapis-pln').onchange=e=>{for(const l of pln)e.target.checked?l.addTo(map):l.remove();};
+  $('#lapis-pln').onchange=e=>{const on=e.target.checked;for(const l of pln)on?l.addTo(map):l.remove();};
   map.on('overlayadd overlayremove',()=>{const n=pln.filter(l=>map.hasLayer(l)).length;$('#lapis-pln').checked=n>0;$('#lapis-pln').indeterminate=n>0&&n<pln.length;});
   $('#cakup-insiden').onclick=()=>{if(aktif.length)map.fitBounds(aktif.map(x=>[x.lat,x.lon]),{padding:[40,40],maxZoom:13});};
   map.on('moveend',pusat);pada('lingkungan',()=>gambar());gambar(true);

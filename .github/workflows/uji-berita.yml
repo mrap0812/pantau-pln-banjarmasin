@@ -30,15 +30,17 @@ jobs:
           from urllib.parse import urljoin,urlsplit
           root='https://e-damkar.banjarmasinkota.go.id/'
           def read(url):return u.urlopen(u.Request(url,headers={'User-Agent':'PantauBanjarmasin/1.0 (+https://mrap0812.github.io/pantau-pln-banjarmasin/)','Accept':'text/html,application/json,*/*'}),timeout=12).read(3000000).decode(errors='ignore')
-          h=read(root)
-          for src in re.findall(r'<script[^>]+src=["\x27]([^"\x27]+)',h):
-              url=urljoin(root,src)
-              if url.startswith(root) and not re.search('leaflet|jquery|bootstrap|chart|vendor',src):
-                  print('GIS-script',urlsplit(url).path)
-                  try:h+='\n'+read(url)
-                  except Exception:pass
-          for m in re.finditer(r'fetch\s*\(|axios\.get\(|\.geojson|\.json["\x27]|/api/',h):
-              print('GIS-ref',re.split(r'[?&]',h[m.start()-32:m.start()+95].replace('\n',' '))[0][:125])
+          import json
+          def schema(x,key='',depth=0):
+              if depth>4:return
+              if isinstance(x,dict):
+                  print('SCHEMA',key,list(x)[:50])
+                  for k,v in list(x.items())[:50]:schema(v,k,depth+1)
+              elif isinstance(x,list):
+                  print('COUNT',key,len(x))
+                  if x:schema(x[0],key,depth+1)
+              elif key.lower() in ['tanggal','date','time','jenis','kategori','type','status','tahun','waktu','jam','created_at','tanggal_kejadian','jenis_kejadian']:print('FIELD',key,str(x)[:40])
+          schema(json.loads(read(root+'api/map-data')))
           PY
       - run: python -m unittest discover -s tests
       - run: python alat/lingkungan.py

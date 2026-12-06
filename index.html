@@ -144,13 +144,16 @@
 <section class="band dark" id="peta" data-tab="peta" hidden>
   <h1 class="sub">Peta terpadu Banjarmasin</h1>
   <p class="muted peta-intro">Bandingkan jadwal PLN dengan prakiraan dan laporan sekitar. Ketuk wilayah atau penanda untuk melihat sumber dan waktunya.</p>
+  <nav class="rujukan-kota" aria-label="Sumber resmi Kota Banjarmasin"><span>Konfirmasi kejadian</span><a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">e-Damkar Kota ↗</a><a href="https://sip-banar.banjarmasinkota.go.id/karhutla" target="_blank" rel="noopener noreferrer">BPBD Karhutla ↗</a></nav>
   <form class="peta-cari" id="peta-cari" role="search">
     <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
     <input id="peta-q" type="search" list="peta-daftar" placeholder="Cari jalan atau kelurahan" autocomplete="off" enterkeyhint="search">
     <datalist id="peta-daftar"></datalist>
     <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
   </form>
-  <div class="panel-lapis">
+  <div class="ruang-peta">
+  <div class="kontrol-peta">
+  <details class="panel-lapis" id="atur-lapis" open><summary>Cuaca dan kejadian</summary>
     <div class="baris-lapis"><label>Prakiraan <select id="metrik-alam">
       <option value="temperature_2m">Suhu · °C</option><option value="precipitation_probability">Peluang hujan · %</option>
       <option value="relative_humidity_2m">Kelembapan · %</option><option value="uv_index">Indeks UV</option>
@@ -159,7 +162,7 @@
     <button class="ghost" type="button" id="cakup-insiden">Lihat semua kejadian</button></div>
     <div class="baris-lapis" id="jenis-lapis" aria-label="Lapisan kejadian"></div>
     <small id="info-lapis"></small>
-  </div>
+  </details>
   <div class="baris-lapis"><label><input type="checkbox" id="lapis-pln" checked> Tampilkan wilayah, jalan dan kelompok PLN</label></div>
   <div class="peta-alat" role="toolbar" aria-label="Tampilan peta">
     <div class="seg" role="group" aria-label="Yang diwarnai">
@@ -170,10 +173,8 @@
     <button type="button" id="peta-saya" class="chip" hidden>Wilayah saya</button>
   </div>
   <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
-  <div id="map" role="region" aria-label="Peta jadwal, cuaca, udara dan kejadian"></div>
-  <aside class="panel-lapis" id="dekat-peta"></aside>
-  <details class="panel-lapis"><summary>Daftar kejadian dan ketersediaan sumber</summary><div id="daftar-insiden"></div>
-    <a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">Buka portal resmi e-Damkar Kota Banjarmasin ↗</a> · <a href="https://sip-banar.banjarmasinkota.go.id/karhutla">Karhutla BPBD</a><p>Data kedua portal resmi ini belum ditarik otomatis.</p></details>
+  <button class="ghost" type="button" id="samakan-jam">Lihat jadwal PLN pada jam prakiraan</button>
+  <p role="status" id="info-jam"></p>
   <div id="peta-hari" class="peta-hari" hidden>
     <div class="peta-tgl-baris">
       <button type="button" data-geser="-1" aria-label="Tanggal sebelumnya">‹</button>
@@ -187,7 +188,15 @@
       <p class="jam-baca"><output id="peta-jam-teks">sepanjang hari</output> · <span id="peta-ringkas" aria-live="polite"></span></p>
     </div>
   </div>
+
+  </div>
+  <div class="kanvas-peta">
+  <div id="map" role="region" aria-label="Peta jadwal, cuaca, udara dan kejadian"></div>
   <div class="legend" id="legend"></div>
+  </div></div>
+  <aside class="panel-lapis" id="dekat-peta"></aside>
+  <details class="panel-lapis"><summary>Daftar kejadian dan ketersediaan sumber</summary><div id="daftar-insiden"></div>
+    <a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">Buka portal resmi e-Damkar Kota Banjarmasin ↗</a> · <a href="https://sip-banar.banjarmasinkota.go.id/karhutla">Karhutla BPBD</a><p>Data kedua portal resmi ini belum ditarik otomatis.</p></details>
   <p class="muted peta-tips">Di HP, cubit dua jari untuk memperbesar, atau tekan ✋ untuk menggeser dengan satu jari. Warna kelurahan = beban tertinggi di antara kelompok yang melayaninya; pudar = hanya sebagian wilayah.</p>
   <div class="peta-top">
     <h2 class="h3" id="peta-top-judul">Kelurahan paling terdampak</h2>

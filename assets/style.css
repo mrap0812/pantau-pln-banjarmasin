@@ -519,3 +519,25 @@ main:has(#cuaca:not([hidden])) > :is(.kondisi,.panel-sinkron,#cakupan){display:n
   .panel-lapis{padding:12px}
   #cakup-insiden{width:100%;justify-content:center}
 }
+.kontrol-peta .panel-lapis{margin-top:0}
+.kontrol-peta summary{min-height:32px}
+.kontrol-peta .baris-lapis label{flex:1 1 128px}
+.kontrol-peta .seg{flex-wrap:wrap;border:1px solid var(--edge)}
+.kontrol-peta .seg button{flex:1 1 42%}
+.kontrol-peta #jenis-lapis{display:grid;grid-template-columns:1fr 1fr}
+.kontrol-peta #jenis-lapis button{font-size:.88rem;padding:8px}
+.kontrol-peta #samakan-jam{margin-top:10px}
+.kontrol-peta #info-jam:empty{display:none}
+.kanvas-peta .legend{line-height:1.45}
+@media(min-width:960px){
+ .ruang-peta{display:grid;grid-template-columns:minmax(300px,350px) minmax(0,1fr);gap:20px;align-items:start}
+ .kanvas-peta{position:sticky;top:78px}
+ .kanvas-peta #map:not(.penuh){margin:0;height:clamp(380px,63vh,720px)}
+}
+@media(max-width:959px){
+ .ruang-peta{display:flex;flex-direction:column}
+ .kanvas-peta{order:-1}
+ .kanvas-peta #map:not(.penuh){height:46vh;min-height:280px}
+}
+.rujukan-kota{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:10px 0;color:var(--mut);font-size:.92rem}
+.rujukan-kota a{color:var(--sea);padding-block:7px;text-underline-offset:4px}

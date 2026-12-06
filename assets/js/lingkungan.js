@@ -109,10 +109,19 @@ export function pilihTitik(nama){
   pilih.value=nama;pilih.onchange();
 }
 document.addEventListener('click',async ev=>{
-  const el=ev.target.closest('[data-peta-cuaca],[data-insiden],[data-prakiraan]');
+  const el=ev.target.closest('[data-peta-cuaca],[data-insiden],[data-prakiraan],[data-cuaca-kel]');
   if(!el)return;
   ev.preventDefault();
+  if(el.dataset.cuacaKel){
+    const pos=D.KALL.find(g=>g.kode===el.dataset.cuacaKel)?.titik;
+    if(pos){
+      const jarak=([lat,lon])=>Math.hypot(lat-pos[1],lon-pos[0]);
+      const n=Object.entries(data.titik||{}).sort((a,b)=>jarak(a[1])-jarak(b[1]))[0]?.[0];
+      if(n)pilihTitik(n);
+    }
+    await buka('cuaca');return;
+  }
   if(el.dataset.prakiraan){pilihTitik(el.dataset.prakiraan);await buka('cuaca');return;}
   const mod=await buka('peta');
   mod?.fokusAlam(el.dataset.insiden||el.dataset.petaCuaca||pilih.value);
-});
+},true);

@@ -85,6 +85,18 @@ function peta() {
   pas();
   pilihMetrik = m => { metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
+  $('#samakan-jam').onclick=()=>{
+    const w=new Date(Number($('#jam-lapis').value)*1000+8*3600000);
+    const d=w.toISOString().slice(0,10),h=w.getUTCHours();
+    berhenti();
+    if(!tglPeta().includes(d)){
+      $('#info-jam').textContent='Belum ada tanggal '+d+' pada filter PLN. Tampilan PLN tidak diubah.';
+      return;
+    }
+    if(!$('#lapis-pln').checked)$('#lapis-pln').click();
+    TGL_PETA=d;pilihMetrik('hari');aturJam(h);
+    $('#info-jam').textContent='PLN ditampilkan untuk '+d+' pukul '+jamTeks(h)+' WITA. Perubahan berikutnya dapat diatur terpisah.';
+  };
   const sel = $('#peta-tgl');
   sel.addEventListener('change', () => { TGL_PETA = sel.value; gayaPeta(); });
   const rj = $('#peta-jam'), tj = $('#peta-jam-teks'), bp = $('#peta-putar');
@@ -151,7 +163,7 @@ function grafikJamPeta() {
 }
 function keluarPenuh() { const w = $('#map'); if (w?.classList.contains('penuh')) w.parentElement.querySelector('.peta-tbl')?.click(); }
 export function sorotKelompok(kd) {
-  SOROT = kd; if (!map) return; gayaPeta();
+  SOROT = kd; if (!map) return; if(!$('#lapis-pln').checked)$('#lapis-pln').click(); gayaPeta();
   const b = L.latLngBounds([]);
   kelLayer.eachLayer(l => { if (l.feature.properties.kelompok.includes(kd)) b.extend(l.getBounds()); });
   jalanLayer.eachLayer(l => { if (l.feature.properties.kelompok.includes(kd)) b.extend(l.getBounds()); });
@@ -235,7 +247,7 @@ export async function mulai() {
   if (!map) throw new Error('peta belum termuat');   // tab Peta akan mencoba lagi saat dibuka berikutnya
   pasangLingkungan(map,[kelLayer,jalanLayer,titikLayer].filter(Boolean));
   pada('render', () => { map?.closePopup(); gayaPeta(); }); pada('kel', gayaPeta);
-  pada('tab', t => { if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
+  pada('tab', t => { if (t !== 'peta') keluarPenuh(); if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
   document.addEventListener('click', ev => { if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); } });
 }
 
