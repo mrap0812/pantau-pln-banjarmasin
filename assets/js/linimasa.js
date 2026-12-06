@@ -66,6 +66,7 @@ function gambar(){
   daftar();
   if(terbuka)pins.get(pilihan)?.openPopup();
   $('#semua-pin').disabled=!items.length;
+  if(tertunda)$('#jumlah-live').textContent+=' · Tautan belum ditemukan dalam data dan filter aktif.';
   const cek=Object.keys(asal).map(k=>lingkungan()[k]?.cek).filter(Boolean);
   $('#cap-live').textContent=cek.length?'Cek lingkungan terakhir · '+jam(Math.max(...cek))+' WITA':'Data lingkungan belum tersedia';
 }
@@ -107,4 +108,5 @@ export function pasangArus(m){
     (o.hidden?$('.arus'):o).scrollIntoView({block:'nearest'});
   };
   perbarui();
+  if(items.length&&!pilihan&&!new URL(location.href).searchParams.has('pin'))map.fitBounds(items.map(x=>x.pos),{padding:[45,45],maxZoom:13});
 }

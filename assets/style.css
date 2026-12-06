@@ -600,3 +600,4 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
  #peta .kepala-live h1{font-size:1.1rem}
  #atur-peta{font-size:.82rem;padding:7px}
 }
+#map .pin-alam.tujuan{background:#183f89;border-radius:50% 50% 50% 4px;font-size:22px}

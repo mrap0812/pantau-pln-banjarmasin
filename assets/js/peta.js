@@ -127,6 +127,8 @@ function keKel(nm) {
   map.fitBounds(lay.getBounds(), {padding: [30, 30], maxZoom: 15}); popupKel(lay.feature, lay.getCenter());
 }
 function cariPeta(q) {
+  if(koordinat(q))return;
+  if(!$('#lapis-pln').checked)$('#lapis-pln').click();
   const n = normPeta(q), nk = norm(q).replace(/\b(kel|kelurahan|desa)\b/g, ' ').replace(/\s+/g, ' ').trim(), info = $('#peta-sorot');
   if (nk.length < 3) return;
   if (TEMU) { TEMU.remove(); TEMU = null; }
@@ -268,9 +270,9 @@ function dasarPeta(osm,sat){
     $('#tanggal-bumi').hidden=!bumi;
     if(bumi&&(!tgl.value||!tgl.checkValidity())){info.textContent='Pilih tanggal UTC yang valid.';return;}
     map.removeLayer(dasar);
-    info.textContent=bumi?'Citra harian Terra, resolusi regional. Awan atau keterlambatan dapat menutupi wilayah. Tanggal citra terpisah dari linimasa.':pilih.value==='sat'?'Citra arsip Esri. Waktu pemotretan berbeda menurut lokasi.':'';
-    dasar=bumi?L.tileLayer('https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Terra_CorrectedReflectance_TrueColor/default/'+tgl.value+'/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg',
-      {maxNativeZoom:9,maxZoom:19,attribution:'NASA EOSDIS GIBS · Terra MODIS'}):pilih.value==='sat'?sat:osm;
+    info.textContent=bumi?'Citra harian Aqua, resolusi regional. Awan atau keterlambatan dapat menutupi wilayah. Tanggal citra terpisah dari linimasa.':pilih.value==='sat'?'Citra arsip Esri. Waktu pemotretan berbeda menurut lokasi.':'';
+    dasar=bumi?L.tileLayer('https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/MODIS_Aqua_CorrectedReflectance_TrueColor/default/'+tgl.value+'/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg',
+      {maxNativeZoom:9,maxZoom:19,attribution:'NASA EOSDIS GIBS · Aqua MODIS'}):pilih.value==='sat'?sat:osm;
     if(bumi){
       dasar.on('tileerror',()=>{if(pilih.value==='nasa')info.textContent='Sebagian citra NASA belum tersedia. Coba tanggal sebelumnya atau peta jalan.';});
       if(map.getZoom()>10)map.setZoom(9);
@@ -278,6 +280,9 @@ function dasarPeta(osm,sat){
     dasar.addTo(map);
   }
   pilih.onchange=tgl.onchange=ubah;
+  $('#pin-live').onclick=()=>taruhPin(map.getCenter());
+  map.on('contextmenu',e=>taruhPin(e.latlng));
+  koordinat(new URL(location.href).searchParams.get('pin')||'');
   const tombol=$('#ukur-live'),hasil=$('#hasil-ukur'),garis=L.polyline([],{color:'#ffb329',weight:5,interactive:false});
   let ukur=false,titik=[];
   tombol.onclick=()=>{
@@ -292,4 +297,16 @@ function dasarPeta(osm,sat){
     const meter=titik.reduce((s,p,i)=>s+(i?p.distanceTo(titik[i-1]):0),0);
     hasil.textContent=titik.length===1?'Titik awal dipilih. Ketuk titik berikutnya.':Math.round(meter).toLocaleString('id-ID')+' m · '+titik.length+' titik';
   });
+}
+let tujuan;
+function taruhPin(ll){
+  const lat=ll.lat.toFixed(5),lon=ll.lng.toFixed(5),xy=lat+','+lon;
+  tujuan?.remove();
+  tujuan=L.marker(ll,{icon:L.divIcon({className:'pin-alam tujuan',html:'＋',iconSize:[36,36]}),title:'Titik pilihan'}).addTo(map);
+  tujuan.bindPopup(`<strong>Titik pilihan</strong><br>${xy}<br><a href="?pin=${xy}#peta">Tautan lokasi</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&amp;destination=${xy}">Rute Google Maps</a> · <a target="_blank" rel="noopener noreferrer" href="https://www.bing.com/maps?cp=${lat}~${lon}&amp;lvl=16">Bing Maps</a>${ringkasDekat(ll)}`).openPopup();
+}
+function koordinat(q){
+  const m=/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*$/.exec(q);
+  if(!m||Math.abs(+m[1])>85||Math.abs(+m[2])>180)return false;
+  const ll=L.latLng(+m[1],+m[2]);map.setView(ll,15,{animate:false});taruhPin(ll);return true;
 }

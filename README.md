@@ -17,6 +17,12 @@ Buka `#cuaca`. Jalankan `python alat/lingkungan.py` untuk menghasilkan `data/lin
 
 Interval aktual mengikuti antrean Actions, publikasi Pages dan ketersediaan sumber. Untuk perluasan, tambahkan titik di LOKASI, pecah permintaan per wilayah dan sesuaikan pusat serta radius kejadian yang kini tetap di Banjarmasin Tengah. Evaluasi prakiraan terhadap observasi lokal sebelum mengklaim akurasi. Gunakan Brier score dan diagram kalibrasi untuk hujan, serta galat absolut rata-rata untuk suhu dan kelembapan, dipisahkan menurut lokasi dan jarak waktu prakiraan.
 
+## Peta kejadian
+
+Tab Peta menampilkan linimasa dan penanda yang saling terhubung. Setiap jadwal diwakili satu catatan per kelompok. Beberapa pengamatan dapat merujuk kejadian yang sama. Pemutaran menampilkan catatan secara kumulatif sampai batas waktu pilihan. Arsip lingkungan bergulir tujuh hari sejak pengumpulan dimulai. Posko dan hidran tersedia di pengaturan lapisan.
+
+Pilih jalan OpenStreetMap, citra arsip Esri atau citra harian NASA GIBS Aqua MODIS dalam UTC. Citra beresolusi regional dan bisa tertutup awan. Waktu citra, prakiraan, dan linimasa terpisah. Pin dapat dibuat di tengah peta, lewat klik kanan atau pencarian lintang dan bujur. Pengukuran mengikuti garis antartitik. Rute jalan dibuka di Google Maps.
+
 ## Peta terpadu
 
 Tab Peta memakai data yang sama dengan Cuaca. Lapisan prakiraan menampilkan nilai di titik acuan tanpa interpolasi antarjalan. Jam prakiraan dapat dipakai untuk memilih waktu PLN bila tanggal tersedia. Catatan warga dan satelit tetap memakai jendela 24 jam.

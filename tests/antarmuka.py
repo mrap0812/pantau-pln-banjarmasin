@@ -24,6 +24,10 @@ with sync_playwright() as pw:
         page.on('pageerror',lambda e:(print('Browser:',e),errors.append(str(e))))
         page.on('console',lambda m: errors.append(m.text) if m.type=='error' and 'Failed to load resource' not in m.text else None)
         page.route('https://**/*',lambda r:r.abort())
+        import time
+        env=json.loads(Path('data/lingkungan.json').read_text())
+        env.setdefault('riwayat',{})['laporan']=[dict(jenis='flood',t=int(time.time())-600,lat=-3.31,lon=114.59,d=1)]
+        page.route('**/data/lingkungan.json',lambda r:r.fulfill(json=env))
         page.goto(base)
         expect(page.locator('#cakupan')).to_contain_text('sesi')
         page.goto(base+'#cuaca')
@@ -49,6 +53,12 @@ with sync_playwright() as pw:
             page.wait_for_selector(sel)
             if tab == 'peta':
                 page.wait_for_selector('#jenis-lapis button',state='attached')
+                page.select_option('#jenis-live','flood')
+                page.locator('[data-kabar]').first.click()
+                expect(page.locator('.leaflet-popup-content')).to_contain_text('PetaBencana')
+                page.fill('#peta-q','-3.31,114.59')
+                page.press('#peta-q','Enter')
+                expect(page.locator('.leaflet-popup-content')).to_contain_text('Tautan lokasi')
                 page.select_option('#rentang-live','168')
                 page.select_option('#jenis-live','pln')
                 page.click('#putar-live')
