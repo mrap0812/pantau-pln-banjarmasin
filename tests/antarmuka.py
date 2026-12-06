@@ -66,6 +66,8 @@ with sync_playwright() as pw:
                 page.click('#putar-live')
                 page.select_option('#dasar-live','nasa')
                 expect(page.locator('#hari-bumi')).to_be_visible()
+                expect(page.locator('#pilih-sensor')).to_have_value('VIIRS_NOAA21')
+                page.select_option('#pilih-sensor','VIIRS_NOAA20')
                 hari=page.input_value('#hari-bumi')
                 page.click('[data-hari-bumi="-1"]')
                 assert page.input_value('#hari-bumi') < hari
