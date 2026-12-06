@@ -488,3 +488,72 @@ main:has(#cuaca:not([hidden])) > :is(.kondisi,.panel-sinkron,#cakupan){display:n
 #cuaca summary{cursor:pointer;font-weight:700;padding-block:12px}
 #cuaca .alat-alam label{max-width:100%}
 @media(max-width:520px){#beranda .ringkas-alam{order:2}.ringkas-alam span{flex:1 1 100%}.ringkas-alam strong{display:none}}
+
+/* Peta terpadu menggunakan warna bentuk dan label yang berbeda dari arsiran PLN. */
+.panel-lapis{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:16px;margin:12px auto}
+.baris-lapis{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+.baris-lapis label{font-weight:650}
+.baris-lapis select{display:block;width:100%;font:inherit;background:var(--soft);color:var(--ink);border:1px solid var(--day);padding:10px;margin-top:4px}
+#jenis-lapis{margin:14px 0}
+#jenis-lapis button{min-height:44px;border-left:5px solid var(--pin)}
+#jenis-lapis button[aria-pressed=true]{background:var(--wash);border-block-color:var(--sea)}
+#jenis-lapis button[aria-pressed=false]{text-decoration:line-through;color:var(--mut)}
+#info-lapis,.panel-lapis p{color:var(--mut);line-height:1.6}
+.panel-lapis summary{cursor:pointer;font-weight:700}
+.panel-lapis a{color:var(--sea);text-underline-offset:3px}
+.panel-lapis hr{border:0;border-top:1px solid var(--edge)}
+#cakup-insiden:disabled{opacity:.58;cursor:default}
+:is(.pin-alam,#jenis-lapis button).flood{--pin:#155caa}
+:is(.pin-alam,#jenis-lapis button).fire{--pin:#a72637}
+:is(.pin-alam,#jenis-lapis button).haze{--pin:#60528c}
+:is(.pin-alam,#jenis-lapis button).hotspot{--pin:#a44708}
+#map .pin-alam{background:var(--pin,#00675f);border:2px solid white;color:white;box-shadow:0 2px 7px #0009;border-radius:50%;font:700 15px/1 system-ui;display:grid;place-items:center;box-sizing:border-box}
+#map .pin-alam.model{border-radius:9px}
+#map .pin-alam:focus-visible{outline:4px solid #ffcf43}
+#map .leaflet-popup-content{line-height:1.55;color:#152e43}
+#map .leaflet-popup-content a{color:#00635f;text-underline-offset:3px}
+@media(max-width:620px){
+  .baris-lapis label{flex:1 1 130px}
+  #jenis-lapis{display:grid;grid-template-columns:1fr 1fr}
+  #jenis-lapis button{font-size:.88rem;padding:8px}
+  .panel-lapis{padding:12px}
+  #cakup-insiden{width:100%;justify-content:center}
+}
+.kontrol-peta .panel-lapis{margin-top:0}
+.kontrol-peta summary{min-height:32px}
+.kontrol-peta .baris-lapis label{flex:1 1 128px}
+.kontrol-peta .seg{flex-wrap:wrap;border:1px solid var(--edge)}
+.kontrol-peta .seg button{flex:1 1 42%}
+.kontrol-peta #jenis-lapis{display:grid;grid-template-columns:1fr 1fr}
+.kontrol-peta #jenis-lapis button{font-size:.88rem;padding:8px}
+.kontrol-peta #samakan-jam{margin-top:10px}
+.kontrol-peta #info-jam:empty{display:none}
+.kanvas-peta .legend{line-height:1.45}
+@media(min-width:960px){
+ .ruang-peta{display:grid;grid-template-columns:minmax(300px,350px) minmax(0,1fr);gap:20px;align-items:start}
+ .kanvas-peta{position:sticky;top:78px}
+ .kanvas-peta #map:not(.penuh){margin:0;height:clamp(380px,63vh,720px)}
+}
+@media(max-width:959px){
+ .ruang-peta{display:flex;flex-direction:column}
+ .kanvas-peta{order:-1}
+ .kanvas-peta #map:not(.penuh){height:46vh;min-height:280px}
+}
+.rujukan-kota{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:10px 0;color:var(--mut);font-size:.92rem}
+.rujukan-kota a{color:var(--sea);padding-block:7px;text-underline-offset:4px}
+.kanvas-peta:has(#map.penuh){position:static}
+#peta .leaflet-popup-content hr{border:0;border-top:1px solid #ccdbe4;margin:10px 0}
+#peta .leaflet-popup-content a{display:inline-block;padding-block:5px}
+#peta #info-jam{font-size:.92rem;color:var(--mut)}
+#peta #info-lapis{display:block}
+#peta #map .pin-alam{line-height:1}
+#peta #map .pin-alam.model{font-size:14px}
+#peta .panel-lapis .lama{color:#ffd391}
+#peta .panel-lapis li{padding-block:6px}
+#map .pin-alam.pos{--pin:#244880;border-radius:8px}
+#map .pin-alam.hidran{--pin:#00607c;border-radius:8px}
+#jenis-lapis .hidran{--pin:#55cce0}
+#jenis-lapis .pos{--pin:#649fee}
+#jenis-lapis button[aria-pressed=false]{text-decoration:none;opacity:.82;border-style:dashed}
+#jenis-lapis button[aria-pressed=true]::after{content:" ✓";margin-left:auto;padding-left:4px}
+#peta .panel-lapis .pos-info{font-size:.9rem;color:var(--mut)}

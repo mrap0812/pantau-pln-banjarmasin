@@ -69,9 +69,33 @@ def api(sensor='viirs-snpp/csv/SUOMI_VIIRS_C2'):
     if terbaru < NOW-86400: raise ValueError('Berkas satelit kosong atau kedaluwarsa')
     return sorted(hasil.values(),key=lambda x:-x['t'])
 
+def damkar():
+    url='https://e-damkar.banjarmasinkota.go.id/api/map-data'
+    headers={'User-Agent':'PantauBanjarmasin/1.0 (+https://mrap0812.github.io/pantau-pln-banjarmasin/)',
+             'Accept':'text/html,application/json,*/*'}
+    with urlopen(Request(url,headers=headers),timeout=18) as r:
+        rows=json.loads(r.read(5000000))
+    if not isinstance(rows,list) or not rows: raise ValueError('Data e-Damkar tidak tersedia')
+    pos,hidran={},{}
+    total=sum(r.get("type")=="unit" for r in rows)
+    for row in rows:
+        try: lat,lon=float(row['lat']),float(row['lng'])
+        except (TypeError,KeyError,ValueError): continue
+        d=dekat(lat,lon)
+        if d is None: continue
+        if row['type']=='unit':
+            nama=str(row.get('name') or 'Posko terdaftar')[:90]
+            pos[nama.casefold(),lat,lon]=dict(nama=nama,lat=lat,lon=lon)
+            continue
+        if row['type']=='hydrant':
+            hidran[lat,lon]=dict(nama='Hidran',lat=lat,lon=lon)
+    if not pos: raise ValueError('Format posko berubah')
+    print('e-Damkar',len(pos),'posko,',len(hidran),'hidran')
+    return dict(pos=list(pos.values()),hidran=list(hidran.values()),total=total)
+
 def main():
     old=json.loads(DATA.read_text()) if DATA.exists() else {}
-    jobs=[('cuaca',1800,lambda:model('api.open-meteo.com','forecast',CUACA)),
+    jobs=[('damkar',21600,damkar),('cuaca',1800,lambda:model('api.open-meteo.com','forecast',CUACA)),
           ('udara',3600,lambda:model('air-quality-api.open-meteo.com','air-quality',UDARA)),
           ('laporan',600,laporan),('api',1800,api),
           ('noaa20',1800,lambda:api('viirs-noaa20/csv/J1_VIIRS_C2')),
@@ -80,14 +104,15 @@ def main():
     def ambil(job):
         k,ttl,fn=job
         prev=old.get(k,{})
-        if NOW-prev.get('cek',0)<ttl: return k,prev
+        if NOW-prev.get('cek',0)<(min(ttl,900) if prev.get('cek')!=prev.get('sukses') else ttl): return k,prev
         try:
             isi=fn(); print(k,'OK',len(isi))
-            return k,dict(cek=NOW,sukses=NOW,isi=isi)
+            return k,dict(cek=NOW,sukses=NOW,**(isi if k=='damkar' else {'isi':isi}))
         except Exception as e:
             print('::warning::',k,type(e).__name__,str(e)[:120])
             return k,dict(prev,cek=NOW)
     with ThreadPoolExecutor(4) as pool: hasil=dict(pool.map(ambil,jobs))
+    hasil["titik"]={nama:[lat,lon] for nama,lat,lon in LOKASI}
     DATA.write_text(json.dumps(hasil,allow_nan=False,separators=(',',':'))+'\n')
 
 if __name__=='__main__': main()

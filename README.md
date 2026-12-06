@@ -17,6 +17,12 @@ Buka `#cuaca`. Jalankan `python alat/lingkungan.py` untuk menghasilkan `data/lin
 
 Interval aktual mengikuti antrean Actions, publikasi Pages dan ketersediaan sumber. Untuk perluasan, tambahkan titik di LOKASI, pecah permintaan per wilayah dan sesuaikan pusat serta radius kejadian yang kini tetap di Banjarmasin Tengah. Evaluasi prakiraan terhadap observasi lokal sebelum mengklaim akurasi. Gunakan Brier score dan diagram kalibrasi untuk hujan, serta galat absolut rata-rata untuk suhu dan kelembapan, dipisahkan menurut lokasi dan jarak waktu prakiraan.
 
+## Peta terpadu
+
+Tab Peta memakai data yang sama dengan Cuaca. Lapisan prakiraan menampilkan nilai di titik acuan tanpa interpolasi antarjalan. Jam prakiraan dapat dipakai untuk memilih waktu PLN bila tanggal tersedia. Catatan warga dan satelit tetap memakai jendela 24 jam.
+
+Peta publik [e-Damkar Kota Banjarmasin](https://e-damkar.banjarmasinkota.go.id/) memasok lokasi posko dan hidran. Hanya nama posko dan koordinat dalam radius yang diterbitkan. Nomor kontak tidak disalin. Lapisan fasilitas bersifat opsional dan dikelompokkan saat peta diperkecil. Pembacaan ulang ditargetkan setiap enam jam, atau minimal 15 menit setelah kegagalan. Ketersediaan petugas, kondisi hidran dan insiden aktif tidak dapat disimpulkan dari lokasi fasilitas.
+
 ## Isi folder
 
 | Berkas | Fungsi |
