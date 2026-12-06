@@ -58,12 +58,14 @@ def api():
     rows=csv.DictReader(io.StringIO(baca(root+'SouthEast_Asia_24h.csv')))
     if not {'latitude','longitude','acq_date','acq_time','confidence'}<=set(rows.fieldnames or []): raise ValueError('Format FIRMS')
     hasil={}
+    terbaru=0
     for r in rows:
         lat,lon=float(r['latitude']),float(r['longitude']); d=dekat(lat,lon)
-        if d is None: continue
         t=int(datetime.strptime(r['acq_date']+r['acq_time'].zfill(4),'%Y-%m-%d%H%M').replace(tzinfo=timezone.utc).timestamp())
-        if NOW-86400<t<=NOW:
+        terbaru=max(terbaru,t)
+        if d is not None and NOW-86400<t<=NOW:
             hasil[t,lat,lon]=dict(jenis='hotspot',t=t,d=d,lat=lat,lon=lon,keyakinan=r['confidence'])
+    if terbaru < NOW-86400: raise ValueError('Berkas satelit kosong atau kedaluwarsa')
     return sorted(hasil.values(),key=lambda x:-x['t'])
 
 def main():

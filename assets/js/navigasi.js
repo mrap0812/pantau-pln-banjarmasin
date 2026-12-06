@@ -4,7 +4,7 @@ import {$, halus, siarkan} from './inti.js';
 const TAB_DARI = {beranda: 'beranda', cek: 'cek', peta: 'peta', statistik: 'statistik', lapor: 'lapor',
   lainnya: 'lainnya', berita: 'lainnya', publikasi: 'lainnya', gim: 'lainnya', metode: 'lainnya'};
 const MODUL = {cek: ['./warga.js'], peta: ['./peta.js'], statistik: ['./statistik.js'], lapor: ['./lapor.js'], lainnya: ['./lainnya.js', './gim-modul.js']};
-const JUDUL = {cek: 'Cek wilayah', peta: 'Peta', statistik: 'Statistik', lapor: 'Lapor', lainnya: 'Berita, gim, dan data'};
+const JUDUL = {cuaca:'Cuaca dan lingkungan',cek: 'Cek wilayah', peta: 'Peta', statistik: 'Statistik', lapor: 'Lapor', lainnya: 'Berita, gim, dan data'};
 const BERFILTER = ['beranda', 'cek', 'peta', 'statistik', 'lapor', 'lainnya'];   // filter ULP/periode hanya berlaku di tab ini
 const JUDUL_DASAR = document.title;
 
