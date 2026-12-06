@@ -238,26 +238,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "9136efb9729f53c1bb899ea12adfd7b98a0e7f00834c0942b426fd95f050c2e7",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"83062-1796396920;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "315e07ef8a325836b7c39c559d90dac4dce2079dfd96321df4ce2fd64438ddb9",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"83063-1796396923;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1384964/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-23-november-2026-tengah-malam-mati-lampu": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "336e4caea4e4ee98cfb7971b0f29aa31e12019eb74a66e367df499c08c2f54dd",
@@ -1000,6 +980,22 @@
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 08:23:29 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
