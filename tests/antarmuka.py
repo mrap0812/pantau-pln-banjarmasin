@@ -58,6 +58,7 @@ with sync_playwright() as pw:
                 expect(page.locator('.leaflet-popup-content')).to_contain_text('PetaBencana')
                 page.fill('#peta-q','-3.31,114.59')
                 page.press('#peta-q','Enter')
+                expect(page.locator('.leaflet-popup-content')).to_have_count(1)
                 expect(page.locator('.leaflet-popup-content')).to_contain_text('Tautan lokasi')
                 page.select_option('#rentang-live','168')
                 page.select_option('#jenis-live','pln')
@@ -65,6 +66,9 @@ with sync_playwright() as pw:
                 page.click('#putar-live')
                 page.select_option('#dasar-live','nasa')
                 expect(page.locator('#hari-bumi')).to_be_visible()
+                hari=page.input_value('#hari-bumi')
+                page.click('[data-hari-bumi="-1"]')
+                assert page.input_value('#hari-bumi') < hari
                 page.select_option('#dasar-live','jalan')
                 page.click('#ukur-live')
                 expect(page.locator('#hasil-ukur')).to_contain_text('Ketuk')

@@ -147,10 +147,11 @@
   <button type="button" class="ghost" id="atur-peta" aria-controls="opsi-peta" aria-expanded="false">Lapisan &amp; pengaturan</button></div>
   <form class="peta-cari" id="peta-cari" role="search">
     <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
-    <input id="peta-q" type="search" list="peta-daftar" placeholder="Jalan, kelurahan atau koordinat (lintang, bujur)" autocomplete="off" enterkeyhint="search">
+    <input id="peta-q" type="search" list="peta-daftar" placeholder="Jalan, kelurahan, posko atau koordinat" autocomplete="off" enterkeyhint="search">
     <datalist id="peta-daftar"></datalist>
     <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
   </form>
+  <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
   <div class="ruang-peta">
   <aside class="arus" aria-label="Linimasa kejadian">
     <div class="kepala-arus"><h2>Linimasa <small>WITA</small></h2>
@@ -187,7 +188,6 @@
     <button type="button" class="chip" id="luas">Lihat seluruh peta</button>
     <button type="button" id="peta-saya" class="chip" hidden>Wilayah saya</button>
   </div>
-  <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
   <button class="ghost" type="button" id="samakan-jam">Lihat jadwal PLN pada jam prakiraan</button>
   <p role="status" id="info-jam"></p>
   <div id="peta-hari" class="peta-hari" hidden>
@@ -208,6 +208,7 @@
   <div class="kanvas-peta">
   <div class="dasar-live"><label>Peta dasar <select id="dasar-live"><option value="jalan">Jalan · OpenStreetMap</option><option value="sat">Satelit · Esri</option><option value="nasa">Bumi harian · NASA MODIS</option></select></label>
     <label id="tanggal-bumi" hidden>Tanggal UTC <input type="date" id="hari-bumi"></label>
+    <span id="geser-bumi" hidden><button type="button" class="ghost" data-hari-bumi="-1" aria-label="Citra hari sebelumnya">‹</button> <button type="button" class="ghost" data-hari-bumi="1" aria-label="Citra hari berikutnya">›</button></span>
     <button id="pin-live" type="button" class="ghost">Pin di tengah</button> <button id="ukur-live" class="ghost" type="button" aria-pressed="false">Ukur jarak</button>
     <output id="hasil-ukur"></output></div>
     <small id="info-bumi" role="status"></small>

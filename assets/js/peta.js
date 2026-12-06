@@ -2,6 +2,7 @@
 import {D, $, esc, fmt, tgl, jm, norm, store, nama, tagULP, urut, sekarang, diDalam, muatKel, muatJalan, muatSkrip, muatGaya, pada, halus} from './inti.js';
 import {pasangLingkungan,ringkasDekat} from './peta-lingkungan.js';
 import {buka} from './navigasi.js';
+import {lingkungan} from './lingkungan.js';
 
 let map, kelLayer, jalanLayer, titikLayer, metrik = 'malam';
 const LEAFLET = 'assets/vendor/leaflet/';   // Leaflet 1.9.4 (BSD-2), disimpan sendiri
@@ -38,7 +39,7 @@ function peta() {
   if (!window.L || !D.KEL) { $('#map').innerHTML = '<p class="peta-muat">Peta belum bisa dimuat. Peta butuh koneksi internet; buka lagi tab ini saat sinyal ada.</p>'; return; }
   const sentuh = L.Browser.mobile;
   // Di HP, peta tidak ikut tergeser saat jari menggulir halaman; geser diaktifkan lewat tombol ✋ atau dicubit dua jari.
-  map = L.map('map', {scrollWheelZoom: false, zoomSnap: 0.25, preferCanvas: true, dragging: !sentuh, tap: false}).setView([-3.31, 114.59], 13);
+  map = L.map('map', {fadeAnimation:false,scrollWheelZoom: false, zoomSnap: 0.25, preferCanvas: true, dragging: !sentuh, tap: false}).setView([-3.31, 114.59], 13);
   const osm = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, className: 'tile-abu', attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'});
   const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {maxZoom: 19, attribution: 'Citra © Esri'});
   osm.addTo(map);
@@ -61,6 +62,15 @@ function peta() {
   // pencarian di peta
   const nmJalan = [...new Set(D.JALAN.features.map(f => f.properties.nama))].sort((a, b) => a.localeCompare(b));
   $('#peta-daftar').innerHTML = D.KEL.features.map(f => `<option value="${esc((f.properties.jenis || 'Kel.') + ' ' + f.properties.nama)}">`).join('') + nmJalan.map(n => `<option value="${esc(n)}">`).join('');
+  const opsiJalan=$('#peta-daftar').innerHTML;
+  let versiPos;
+  function daftarPos(){
+    const d=lingkungan().damkar;
+    if(!d||versiPos===d.sukses)return;
+    versiPos=d.sukses;
+    $('#peta-daftar').innerHTML=opsiJalan+(d.pos||[]).map(p=>`<option value="${esc(p.nama)}">Posko e-Damkar</option>`).join('');
+  }
+  daftarPos();pada('lingkungan',daftarPos);
   $('#peta-cari').addEventListener('submit', ev => { ev.preventDefault(); cariPeta($('#peta-q').value); });
   $('#peta-q').addEventListener('change', () => { if ($('#peta-q').value.trim().length >= 3) cariPeta($('#peta-q').value); });
   $('#peta-saya').addEventListener('click', () => { const kd = store.get('kel'); if (kd) sorotKelompok(kd); });
@@ -126,8 +136,19 @@ function keKel(nm) {
   keluarPenuh(); $('#map').scrollIntoView({behavior: halus(), block: 'center'});
   map.fitBounds(lay.getBounds(), {padding: [30, 30], maxZoom: 15}); popupKel(lay.feature, lay.getCenter());
 }
+let pencarianTerakhir='',waktuCari=0;
 function cariPeta(q) {
+  if(q===pencarianTerakhir&&Date.now()-waktuCari<350)return;
+  pencarianTerakhir=q;waktuCari=Date.now();
+  $('#peta-sorot').textContent='';
   if(koordinat(q))return;
+  const pos=(lingkungan().damkar?.pos||[]).filter(p=>normPeta(p.nama).includes(normPeta(q)));
+  const cocok=pos.find(p=>normPeta(p.nama)===normPeta(q))||(pos.length===1&&normPeta(q).length>=3?pos[0]:null);
+  if(cocok){
+    koordinat(cocok.lat+','+cocok.lon);
+    $('#peta-sorot').textContent='Posko e-Damkar · '+cocok.nama+' · Kesiapan belum dikonfirmasi.';
+    return;
+  }
   if(!$('#lapis-pln').checked)$('#lapis-pln').click();
   const n = normPeta(q), nk = norm(q).replace(/\b(kel|kelurahan|desa)\b/g, ' ').replace(/\s+/g, ' ').trim(), info = $('#peta-sorot');
   if (nk.length < 3) return;
@@ -267,7 +288,8 @@ function dasarPeta(osm,sat){
   let dasar=osm;
   function ubah(){
     const bumi=pilih.value==='nasa';
-    $('#tanggal-bumi').hidden=!bumi;
+    $('#tanggal-bumi').hidden=$('#geser-bumi').hidden=!bumi;
+    $('[data-hari-bumi="1"]').disabled=tgl.value>=tgl.max;
     if(bumi&&(!tgl.value||!tgl.checkValidity())){info.textContent='Pilih tanggal UTC yang valid.';return;}
     map.removeLayer(dasar);
     info.textContent=bumi?'Citra harian Aqua, resolusi regional. Awan atau keterlambatan dapat menutupi wilayah. Tanggal citra terpisah dari linimasa.':pilih.value==='sat'?'Citra arsip Esri. Waktu pemotretan berbeda menurut lokasi.':'';
@@ -280,6 +302,11 @@ function dasarPeta(osm,sat){
     dasar.addTo(map);
   }
   pilih.onchange=tgl.onchange=ubah;
+  $('#geser-bumi').onclick=e=>{
+    const n=Number(e.target.dataset.hariBumi);
+    if(!n)return;
+    tgl.stepUp(n);ubah();
+  };
   $('#pin-live').onclick=()=>taruhPin(map.getCenter());
   map.on('contextmenu',e=>taruhPin(e.latlng));
   koordinat(new URL(location.href).searchParams.get('pin')||'');

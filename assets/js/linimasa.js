@@ -67,11 +67,13 @@ function gambar(){
   if(terbuka)pins.get(pilihan)?.openPopup();
   $('#semua-pin').disabled=!items.length;
   if(tertunda)$('#jumlah-live').textContent+=' · Tautan belum ditemukan dalam data dan filter aktif.';
+  const kendala=Object.keys(asal).filter(k=>{const s=lingkungan()[k];return !s?.sukses||s.sukses!==s.cek||now-s.sukses>(k==='laporan'?1800:5400);});
   const cek=Object.keys(asal).map(k=>lingkungan()[k]?.cek).filter(Boolean);
-  $('#cap-live').textContent=cek.length?'Cek lingkungan terakhir · '+jam(Math.max(...cek))+' WITA':'Data lingkungan belum tersedia';
+  $('#cap-live').textContent=cek.length?'Cek lingkungan terakhir · '+jam(Math.max(...cek))+' WITA'+(kendala.length?' · '+kendala.length+' sumber tertunda':''):'Data lingkungan belum tersedia';
 }
 function fokus(id){
   const m=pins.get(id);if(!m)return;
+  if($('.arus').hidden)$('#atur-peta').click();
   tandai(id,false);map.invalidateSize();map.setView(m.getLatLng(),14,{animate:false});
   const g=items.filter(x=>pins.get(x.id)===m).sort((a,b)=>Number(b.id===id)-Number(a.id===id));
   m.setPopupContent(g.map(detail).join('<hr>')).openPopup();
@@ -92,6 +94,7 @@ export function pasangArus(m){
   map.on('moveend',()=>{if($('#area-live').checked)daftar();});
   $('#kabar-live').onclick=e=>{const b=e.target.closest('[data-kabar]');if(b)fokus(b.dataset.kabar);};
   $('#area-live').onchange=daftar;
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)berhenti();});
   $('#jenis-lapis').addEventListener('click',gambar);
   for(const id of ['rentang-live','jenis-live','cari-live','waktu-live'])$('#'+id).oninput=()=>{berhenti();gambar();};
   $('#semua-pin').onclick=()=>{map.fitBounds(items.map(x=>x.pos),{padding:[44,44],maxZoom:14});$('#map').scrollIntoView({block:'center'});};
