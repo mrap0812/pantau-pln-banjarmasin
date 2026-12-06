@@ -490,16 +490,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 08:47:00 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "06cc3906a15af2a04ddf667df959814006caa82a8648965ada680d215093f590",
@@ -644,10 +634,7 @@
   "sha": "ee9f18d23be12f07caa673d28c556cd35fe64d22ce08e1fa3bdcbecaf212d4c8",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"14ef8-661f29e4d8f15\"",
-   "If-Modified-Since": "Sun, 06 Dec 2026 08:08:46 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1384734/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-sabtu-21-november-2026-sampai-jam-2330-wita": {
@@ -656,34 +643,6 @@
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "dc97eadddbb6b95648f80ca888840c06c0c2889eab01c4968324e968a5aeb3b1",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 07:11:11 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "0089809ee2232be643dcfdcb8dc1265b6fba18b255f0fa05a181b3e4daabd6e9",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "48e38679e70f22fdab6046573d996057dd1fc4a5c8b6c4bfff2e727995b8bce9",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 08:19:52 GMT"
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
@@ -962,16 +921,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "fc4ab79cad9d2f0f80b532b86c6bb2ad9f4972efe89e933b5f2ee0cb37a1326b",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"106572-1796574018;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "a0165cdeb6be586d9b7fc1e39c5eed41d625e81fcffc7b81f0288dc47060570a",
@@ -1020,6 +969,52 @@
   "http": {
    "If-None-Match": "\"107071-1796577604;;;\""
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "d85ed9db418aa72c50519336948174e5bc8aad3279c1042aa937bd108453bc33",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "1d379642994220417b5f2c21d2e3f41b789a798da907032b96c3ffe7781f13aa",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"107777-1796581197;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "e3720db58586696bcb70405c1accea05a1d406e1937d72c34834f24c5825efb0",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 13:44:06 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "8b5875c2dd37a159d67c16ca68fbc377b9016aa07e257a3bb2719ad193175439",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 18:19:53 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
