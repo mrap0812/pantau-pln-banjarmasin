@@ -26,6 +26,10 @@ with sync_playwright() as pw:
         page.route('https://**/*',lambda r:r.abort())
         import time
         env=json.loads(Path('data/lingkungan.json').read_text())
+        # Waktu model tetap tersedia meski salinan sumber sudah kedaluwarsa.
+        jam=int(time.time())//3600*3600
+        for sumber,k in [('cuaca','temperature_2m'),('udara','us_aqi')]:
+            env[sumber]['isi']={n:dict(time=[jam+i*3600 for i in range(26)],**{k:list(range(26))}) for n in env['titik']}
         env.setdefault('riwayat',{})['laporan']=[dict(jenis='flood',t=int(time.time())-600,lat=-3.31,lon=114.59,d=1)]
         page.route('**/data/lingkungan.json',lambda r:r.fulfill(json=env))
         def foto(tab):
@@ -40,7 +44,17 @@ with sync_playwright() as pw:
         expect(page.locator('#jam-alam tr')).to_have_count(24)
         expect(page.locator('#hari-alam article')).to_have_count(3)
         expect(page.locator('#kejadian section')).to_have_count(5)
-        foto('cuaca')
+        expect(page.locator('[data-ke="cuaca"]')).to_have_count(0)
+        expect(page.locator('[data-ke="peta"]')).to_have_attribute('aria-current','page')
+        expect(page.locator('#peta #cuaca')).to_be_visible()
+        page.select_option('#jam-lapis',index=1)
+        expect(page.locator('.langit strong')).to_have_text('1 °C')
+        page.select_option('#jam-lapis',index=0)
+        page.locator('.cuaca-peta').evaluate('e=>e.scrollIntoView()')
+        page.screenshot(path=f'pratinjau/cuaca-{width}.png',animations='disabled')
+        page.click('#tutup-cuaca')
+        expect(page.locator('#cuaca')).to_be_hidden()
+        page.click('#lihat-cuaca')
         if page.locator('#titik option').count()>1:
             page.select_option('#titik',label='Kayutangi')
             expect(page.locator('.langit')).to_contain_text('Kayutangi')
@@ -62,6 +76,10 @@ with sync_playwright() as pw:
             if tab == 'peta':
                 assert page.locator('#map').bounding_box()['y'] < 130
                 page.wait_for_selector('#jenis-lapis button',state='attached')
+                expect(page.locator('#map .model')).to_have_count(5)
+                page.select_option('#metrik-alam','')
+                expect(page.locator('#map .model')).to_have_count(0)
+                page.select_option('#metrik-alam','temperature_2m')
                 wilayah=page.locator('#warna-kel')
                 expect(wilayah).to_be_checked()
                 expect(page.locator('#legend')).to_be_visible()
@@ -159,7 +177,7 @@ with sync_playwright() as pw:
         expect(page.locator('#sumber-data')).to_contain_text('tertunda')
         assert f'{jumlah+1} sesi' in page.inner_text('#cakupan')
         assert not errors, errors
-        print('Tujuh tab, filter, pembaruan dan penolakan versi campur lulus',width)
+        print('Enam tab dan panel cuaca, filter, pembaruan dan penolakan versi campur lulus',width)
         page.close()
     browser.close()
 server.shutdown()

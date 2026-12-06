@@ -32,12 +32,15 @@ const tglPeta = () => [...new Set(D.J.flatMap(e => e.b > 24 ? [e.tanggal,esok(e.
 
 function tombol(html, judul, aksi) {
   const C = L.Control.extend({onAdd() { const b = L.DomUtil.create('button', 'peta-tbl'); b.type = 'button'; b.innerHTML = html; b.title = judul; b.setAttribute('aria-label', judul);
-    L.DomEvent.disableClickPropagation(b); L.DomEvent.on(b, 'click', () => aksi(b)); return b; }});
+    L.DomEvent.disableClickPropagation(b); L.DomEvent.on(b, 'click', () => {aksi(b);b.setAttribute('aria-label',b.title);}); return b; }});
   return new C({position: 'topleft'});
 }
 
 function peta() {
   if (!window.L || !D.KEL) { $('#map').innerHTML = '<p class="peta-muat">Peta belum bisa dimuat. Peta butuh koneksi internet; buka lagi tab ini saat sinyal ada.</p>'; return; }
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'&&$('#map').classList.contains('penuh')&&!$('#map .leaflet-popup'))keluarPenuh();
+  });
   const sentuh = L.Browser.mobile;
   // Di HP, peta tidak ikut tergeser saat jari menggulir halaman; geser diaktifkan lewat tombol ✋ atau dicubit dua jari.
   map = L.map('map', {fadeAnimation:false,scrollWheelZoom: false, zoomSnap: 0.25, preferCanvas: true, dragging: !sentuh, tap: false}).setView([-3.31, 114.59], 13);
@@ -94,7 +97,7 @@ function peta() {
   const area = L.geoJSON({type: 'FeatureCollection', features: D.KEL.features.filter(f => f.properties.kelompok.length)}).getBounds();
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   $('#luas').onclick = () => { map.closePopup(); pas(); };
-  map.setView([-3.31,114.59],map.getSize().x<600?12.25:13);kecilkan();
+  map.setView([-3.31,114.59],map.getSize().x<360?12:map.getSize().x<600?12.25:13);kecilkan();
   pilihMetrik = m => { if(!map.hasLayer(kelLayer))kelLayer.addTo(map); $('#info-jam').textContent=''; metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   $('#samakan-jam').onclick=()=>{
@@ -296,7 +299,7 @@ export async function mulai() {
   };
   map.on('overlayadd overlayremove',sinkron);sinkron();
   pada('render', () => { map?.closePopup(); gayaPeta(); }); pada('kel', gayaPeta);
-  pada('tab', t => { if (t !== 'peta') keluarPenuh(); if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
+  pada('tab', t => { if (t !== 'peta'||location.hash==='#cuaca') keluarPenuh(); if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
   document.addEventListener('click', ev => { if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); } });
 }
 
