@@ -5,6 +5,7 @@ on:
       - 'alat/*.py'
       - 'tests/**'
       - 'assets/js/**'
+      - 'assets/style.css'
       - 'index.html'
       - 'sw.js'
       - '.github/workflows/*berita.yml'
@@ -32,3 +33,9 @@ jobs:
       - run: node --test tests/*.mjs
       - run: python -m pip install playwright==1.55.0
       - run: python tests/antarmuka.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pratinjau-antarmuka-data-uji-tanpa-peta-eksternal
+          path: pratinjau/*.png
+          retention-days: 14

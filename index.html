@@ -143,21 +143,14 @@
 </section>
 
 <section class="band dark" id="peta" data-tab="peta" hidden>
-  <div class="kepala-live"><h1 class="sub">Peta kejadian</h1><span id="cap-live">Memeriksa sumber…</span>
-  <button type="button" class="ghost" id="atur-peta" aria-controls="opsi-peta" aria-expanded="false">Lapisan &amp; pengaturan</button></div>
-  <form class="peta-cari" id="peta-cari" role="search">
-    <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
-    <input id="peta-q" type="search" list="peta-daftar" placeholder="Jalan, kelurahan, posko atau koordinat" autocomplete="off" enterkeyhint="search">
-    <datalist id="peta-daftar"></datalist>
-    <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
-  </form>
-  <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
+  <h1 class="sr">Peta kejadian Banjarmasin</h1>
   <div class="ruang-peta">
   <aside class="arus" aria-label="Linimasa kejadian">
-    <div class="kepala-arus"><h2>Linimasa <small>WITA</small></h2>
-      <button id="semua-pin" class="ghost" type="button">Lihat semua titik</button></div>
+    <div class="kepala-arus"><h2>Linimasa</h2>
+      <button id="semua-pin" class="ghost" type="button">Semua titik</button></div>
+    <span id="cap-live">Memeriksa sumber…</span>
     <div class="saring-arus">
-      <label>Waktu<select id="rentang-live"><option value="6">6 jam terakhir</option><option value="24" selected>24 jam terakhir</option><option value="72">3 hari terakhir</option><option value="168">7 hari terakhir</option><option value="depan">Jadwal mendatang</option></select></label>
+      <label>Waktu<select id="rentang-live"><option value="peta" hidden>Tanggal peta</option><option value="6">6 jam terakhir</option><option value="24" selected>24 jam terakhir</option><option value="72">3 hari terakhir</option><option value="168">7 hari terakhir</option><option value="depan">Jadwal mendatang</option></select></label>
       <label>Kategori<select id="jenis-live"><option value="">Semua</option><option value="pln">Jadwal PLN</option><option value="flood">Banjir</option><option value="fire">Kebakaran</option><option value="haze">Asap</option><option value="hotspot">Titik panas</option></select></label>
     </div>
     <input id="cari-live" type="search" aria-label="Cari dalam linimasa" placeholder="Wilayah, kelompok atau sumber">
@@ -168,6 +161,7 @@
     <small>Jam PLN adalah estimasi. Titik kelompok mewakili wilayah. Arsip lingkungan terkumpul sejak fitur ini aktif. Data kosong tidak menjamin aman.</small>
   </aside>
   <div class="kontrol-peta" id="opsi-peta" hidden>
+  <button type="button" class="ghost" id="tutup-lapis">← Kembali ke linimasa</button>
   <details class="panel-lapis" id="atur-lapis" open><summary>Cuaca dan kejadian</summary>
     <div class="baris-lapis"><label>Prakiraan <select id="metrik-alam"><option value="" selected>Tanpa prakiraan</option>
       <option value="temperature_2m">Suhu · °C</option><option value="precipitation_probability">Peluang hujan · %</option>
@@ -206,7 +200,24 @@
 
   </div>
   <div class="kanvas-peta">
-  <div class="dasar-live"><label>Peta dasar <select id="dasar-live"><option value="jalan">Jalan · OpenStreetMap</option><option value="sat">Satelit · Esri</option><option value="nasa">Bumi harian · NASA</option></select></label>
+  <div class="peta-atas">  <form class="peta-cari" id="peta-cari" role="search">
+    <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
+    <input id="peta-q" type="search" list="peta-daftar" placeholder="Cari jalan, wilayah, posko…" autocomplete="off" enterkeyhint="search">
+    <datalist id="peta-daftar"></datalist>
+    <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
+  </form>
+  <button type="button" class="ghost" id="atur-peta" aria-controls="opsi-peta" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span>Lapisan</span></button>
+  <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
+</div>
+  <div id="map" role="region" aria-label="Peta jadwal, cuaca, udara dan kejadian"></div>
+  <div class="arsiran">
+    <label><input type="checkbox" id="warna-kel" checked> Wilayah PLN</label>
+    <select id="mode-kel" aria-label="Warna pemadaman per kelurahan"><option value="hari">Per tanggal</option><option value="total">Total jam</option><option value="malam">Jam malam</option><option value="n">Frekuensi</option></select>
+    <button class="ghost" id="ubah-hari" type="button" hidden>Atur tanggal dan jam</button>
+    <span id="periode-kel"></span>
+    <small id="arti-kel"></small>
+  </div>
+  <div class="dasar-live"><label>Peta dasar <select id="dasar-live"><option value="jalan">Jalan</option><option value="sat">Satelit Esri</option><option value="nasa">NASA harian</option></select></label>
     <label id="sensor-bumi" hidden>Satelit <select id="pilih-sensor"><option value="VIIRS_NOAA21">NOAA-21 · VIIRS</option><option value="VIIRS_NOAA20">NOAA-20 · VIIRS</option><option value="MODIS_Aqua">Aqua · MODIS</option></select></label>
     <label id="tanggal-bumi" hidden>Tanggal UTC <input type="date" id="hari-bumi"></label>
     <span id="geser-bumi" hidden><button type="button" class="ghost" data-hari-bumi="-1" aria-label="Citra hari sebelumnya">‹</button> <button type="button" class="ghost" data-hari-bumi="1" aria-label="Citra hari berikutnya">›</button></span>
@@ -214,9 +225,8 @@
     <output id="hasil-ukur"></output></div>
     <small id="info-bumi" role="status"></small>
   <div class="legenda-live"><span>⚡ Jadwal</span><span>B Banjir</span><span>K Kebakaran</span><span>A Asap</span><span>◆ Panas satelit</span></div>
-  <div id="map" role="region" aria-label="Peta jadwal, cuaca, udara dan kejadian"></div>
   <div class="legend" id="legend"></div>
-  <button class="ghost" type="button" id="ke-arus">Ke linimasa ↓</button>
+  <button class="ghost" type="button" id="ke-arus">Linimasa dan lapisan ↓</button>
   </div></div>
   <nav class="rujukan-kota" aria-label="Sumber resmi Kota Banjarmasin"><span>Konfirmasi kejadian</span><a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">e-Damkar Kota ↗</a><a href="https://sip-banar.banjarmasinkota.go.id/karhutla" target="_blank" rel="noopener noreferrer">BPBD Karhutla ↗</a></nav>
   <aside class="panel-lapis" id="dekat-peta"></aside>

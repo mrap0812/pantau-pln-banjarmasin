@@ -583,9 +583,9 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
 #kabar-live button{display:grid;grid-template-columns:34px 1fr;gap:10px;text-align:left;width:100%;background:transparent;color:#d6e4ef;border:1px solid transparent;border-top-color:#3b5367;padding:14px 6px;font-size:.88rem;font-weight:400;line-height:1.45}
 #kabar-live button:is(:hover,[aria-pressed=true]){background:#23465a;border-color:#77dfce}
 #kabar-live b{display:block;font-size:1rem;color:white;margin:4px 0}
-.lencana{display:grid;place-items:center;height:34px;border-radius:50%;background:#405669;color:white;font-weight:800}
-.lencana.hotspot{background:#a44708}.lencana.fire{background:#a72637}.lencana.flood{background:#155caa}.lencana.haze{background:#60528c}
-.lencana.pln,#map .pin-alam.pln{background:#694808;color:white}
+#kabar-live .lencana{display:grid;place-items:center;height:34px;border-radius:50%;background:#405669;color:white;font-weight:800}
+#kabar-live .lencana.hotspot{background:#a44708}#kabar-live .lencana.fire{background:#a72637}#kabar-live .lencana.flood{background:#155caa}#kabar-live .lencana.haze{background:#60528c}
+#kabar-live .lencana.pln,#map .pin-alam.pln{background:#694808;color:white}
 .legenda-live{margin:8px 0}
 #peta #map:not(.penuh){height:calc(100dvh - 305px);min-height:380px;border-radius:12px}
 #ke-arus{display:none}
@@ -601,3 +601,83 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
  #atur-peta{font-size:.82rem;padding:7px}
 }
 #map .pin-alam.tujuan{background:#183f89;border-radius:50% 50% 50% 4px;font-size:22px}
+
+/* Peta kota. Pencarian tetap di atas kanvas dan panel berbagi satu kolom. */
+#peta.band{--panel:white;--ink:#142d40;--edge:#d6e0e6;--day:#aebfc9;--mut:#506776;--sea:#006e65;--wash:#def5ee;--soft:#eef4f6;--line:#ccd9df;--red:#ac3040;color-scheme:light;color:var(--ink);background:#f3f7f8;padding:0 0 36px}
+#peta>*:not(.ruang-peta){max-width:min(1150px,94%)}
+#peta .ruang-peta{gap:0;max-width:none;grid-template-columns:minmax(0,1fr) clamp(350px,29vw,445px)}
+#peta :is(.arus,.kontrol-peta){background:white;padding:24px;border:0;border-left:1px solid var(--edge);border-radius:0;height:calc(100dvh - 65px);max-height:none;scroll-margin-top:66px}
+#peta #map:not(.penuh){height:calc(100dvh - 155px);min-height:390px;margin:0;border:0;border-radius:0}
+#peta .tile-abu{filter:saturate(.7)}
+.peta-atas{position:absolute;inset:16px 16px auto;display:flex;gap:10px;flex-wrap:wrap;z-index:1001;pointer-events:none}
+.peta-atas>*{pointer-events:auto;box-shadow:0 3px 15px #13324630}
+#peta .peta-cari{margin:0;flex:1;max-width:420px;background:white;border-radius:14px;padding:4px;min-width:0}
+#peta .peta-cari input{border:none;background:white;color:var(--ink);min-height:40px}
+#peta .peta-cari input::placeholder{color:#536577}
+#peta .peta-cari button{min-height:40px;min-width:44px;background:#00776d;color:white;border:0}
+#peta .ghost,#peta .chip{font-size:14px;background:white;color:#12534f;border:1px solid #bdcfd3;padding:8px 13px}
+#peta .ghost:hover,#peta .chip:hover,#peta #ukur-live[aria-pressed=true]{background:var(--wash)}
+#peta #atur-peta{margin:0;display:flex;align-items:center;gap:8px;border:none;border-radius:13px}
+#peta-sorot:not(:empty){flex-basis:100%;max-width:430px;margin:0;padding:10px;background:white;border-radius:10px;max-height:105px;overflow:auto}
+#peta-sorot b,.peta-sorot a{color:#006e65}
+#map:not(.penuh) .leaflet-top{top:76px}
+#map .leaflet-bar,#map .leaflet-control-layers{border:0;box-shadow:0 2px 10px #1234;border-radius:10px;overflow:hidden}
+#map .leaflet-bar a{width:38px;height:38px;line-height:38px;color:#163749}
+#peta :is(.dasar-live,.legenda-live,.legend){padding:0 16px;color:var(--mut)}
+#peta .dasar-live{padding-top:10px}
+#peta :is(.arus,.dasar-live) :is(select,input:not([type=checkbox],[type=range])){color:var(--ink);background:#fff;border:1px solid #becdd5;border-radius:9px;padding:9px;min-width:0}
+#peta :is(#cap-live,.arus small,#jumlah-live,#info-bumi,.legenda-live,.muted){color:var(--mut)}
+#peta .arus:not([hidden]){gap:12px}
+#peta .kepala-arus h2{font-size:1.55rem;letter-spacing:-.04em}
+#peta #semua-pin{min-height:38px}
+#peta .saring-arus label{font-weight:650;min-width:0}
+.saring-arus select{display:block;margin-top:5px;font-weight:400}
+#peta .arus input{accent-color:#00776d}
+.batas-live{display:flex;align-items:center;gap:7px}
+.batas-live input{width:17px;height:17px}
+.putar-live{padding:12px;border-radius:12px;background:#edf5f5}
+.putar-live input{display:block;margin:6px 0 0}
+#kabar-live{flex:1}
+#kabar-live button{color:#486073;border-top-color:#dce6ea;padding:17px 5px;gap:14px;border-radius:0}
+#kabar-live button:is(:hover,[aria-pressed=true]){background:#eaf7f4;border-color:#96cfc5}
+#kabar-live b{color:#122f41;line-height:1.35;margin:5px 0}
+#kabar-live .lencana{font-size:17px;background:#146b74;color:white}
+#kabar-live .pln,#map .pin-alam.pln{background:#174350}
+#kabar-live .hotspot{background:#ad4809}
+#kabar-live .fire{background:#a72637}
+#kabar-live .flood{background:#155caa}
+#kabar-live .haze{background:#60528c}
+#tutup-lapis{margin-bottom:14px}
+#peta #ke-arus{margin:8px 16px}
+@media(max-width:959px){
+ #peta :is(.arus,.kontrol-peta){height:auto;padding:18px 16px;border:0}
+ #peta #map:not(.penuh){height:52dvh;min-height:325px}
+ .peta-atas{inset:10px 10px auto;gap:6px}
+ #peta #atur-peta{padding:8px}
+ #peta #atur-peta svg{display:none}
+ #peta .peta-cari input{padding:6px}
+ #map:not(.penuh) .leaflet-top{top:63px}
+ #peta .dasar-live{gap:6px;padding:10px}
+ #peta .dasar-live>label:first-child{font-size:0;flex:1;min-width:80px}
+ #peta #dasar-live{width:100%;font-size:14px}
+ #peta .dasar-live .ghost{padding:7px}
+ #peta #ke-arus{display:none}
+ #kabar-live{flex:none;max-height:none}
+}
+#kabar-live .lencana{grid-template-columns:1fr;margin:0}
+#peta #map{background:#e3ecef}
+#peta .peta-atas{z-index:900}
+#peta .kanvas-peta:not(:has(.penuh)){isolation:isolate}
+#peta #map:not(.penuh){z-index:0}
+#peta .kanvas-peta:has(.penuh) .peta-atas{display:none}
+.arsiran{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;padding:12px 16px;background:white;border-bottom:1px solid var(--edge);font-size:14px}
+.arsiran label{display:flex;align-items:center;gap:7px;font-weight:750}
+.arsiran input{width:19px;height:19px;margin:0;accent-color:var(--sea)}
+.arsiran select{color:var(--ink);background:white;border:1px solid var(--day);padding:8px}
+.arsiran small{width:100%;color:var(--mut);font-size:13px}
+.arsiran i{display:inline-block;width:78px;height:10px;border-radius:3px;background:linear-gradient(90deg,#f6e7e9,#e97a8c,#e4002b,#8f001b)}
+#peta .seg button{color:var(--ink);background:white}
+#peta .seg button.on{background:var(--sea);color:white}
+#peta .jam-baca output,#peta .panel-lapis .lama{color:#974200}
+#peta .rujukan-kota{margin-inline:auto}
+@media(min-width:960px){#peta #map:not(.penuh){height:calc(100dvh - 188px)}}
