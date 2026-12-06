@@ -725,14 +725,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "38ea075ca019930832b4fb170c0d50531b7d997066e1a29c2ad90c3c4e1b9c64",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/belum-gelar-rdp-dprd-kaltim-pantau-penanganan-pemadaman-listrik/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "ebd522264cdaf4d996f7294479b7fa18a4f67878a2bb4d21eff5ff5d35fc006e",
@@ -997,6 +989,14 @@
  "https://banjarmasin.tribunnews.com/kalsel/1384578/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-jumat-20-november-2026-sampai-tengah-malam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "eb2cef021f0fe3860bb24ef6c1e370b2da5eaf5ff52d17d839bf0c05e4ed76ce",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "aa34c0bee929c51b911733f755928b61f55a43d6ad60145eefb9486aafcb2dae",
   "fakta": [],
   "tahan": false,
   "http": {},
