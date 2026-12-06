@@ -29,7 +29,7 @@ jobs:
           import urllib.request as u,re
           from urllib.parse import urljoin,urlsplit
           root='https://e-damkar.banjarmasinkota.go.id/'
-          def read(url):return u.urlopen(url,timeout=12).read(3000000).decode(errors='ignore')
+          def read(url):return u.urlopen(u.Request(url,headers={'User-Agent':'PantauBanjarmasin/1.0 (+https://mrap0812.github.io/pantau-pln-banjarmasin/)','Accept':'text/html,application/json,*/*'}),timeout=12).read(3000000).decode(errors='ignore')
           h=read(root)
           for src in re.findall(r'<script[^>]+src=["\x27]([^"\x27]+)',h):
               url=urljoin(root,src)

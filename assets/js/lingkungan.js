@@ -1,5 +1,6 @@
-import {D,$,esc,store,pada} from './inti.js';
+import {D,$,esc,store,pada,siarkan} from './inti.js';
 
+import {buka} from './navigasi.js';
 const pilih=$('#titik'), tombol=$('#segar');
 const waktu=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Makassar',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
 const tanggal=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Makassar',weekday:'short',day:'numeric',month:'short'});
@@ -23,7 +24,7 @@ function kejadian(k,judul,batas){
   const s=data[k], now=detik(), daftar=(s?.isi||[]).filter(x=>x.t>now-86400&&x.t<=now);
   const isi=daftar.map(x=>{
     const key={l:'rendah',n:'nominal',h:'tinggi'}[x.keyakinan];
-    return `<li><b>${esc(jenis[x.jenis])}</b> · ${jam(x.t)} · ${angka(x.d,' km')}${key?' · keyakinan '+key:''} · <a href="https://www.openstreetmap.org/?mlat=${Number(x.lat)}&amp;mlon=${Number(x.lon)}#map=13/${Number(x.lat)}/${Number(x.lon)}">Lihat lokasi perkiraan</a></li>`;
+    return `<li><b>${esc(jenis[x.jenis])}</b> · ${jam(x.t)} · ${angka(x.d,' km')}${key?' · keyakinan '+key:''} · <a href="https://www.openstreetmap.org/?mlat=${Number(x.lat)}&amp;mlon=${Number(x.lon)}#map=13/${Number(x.lat)}/${Number(x.lon)}">Peta luar</a> · <a href="#peta" data-insiden="${esc(k)}|${x.t}|${x.lat}|${x.lon}">Tampilkan di peta terpadu</a></li>`;
   });
   return `<section><h3>${judul}</h3><p>${status(s,batas)}</p>`+
     (isi.length?`<p>${isi.length} catatan dalam jendela 24 jam</p><ul>${isi.slice(0,5).join('')}</ul>`+
@@ -31,6 +32,7 @@ function kejadian(k,judul,batas){
       s?.sukses?'<p>Tidak ada entri dalam rentang ini pada salinan terakhir.</p>':'')+'</section>';
 }
 function tampil(){
+  siarkan('lingkungan');
   const lokasi=pilih.value,c=data.cuaca?.isi?.[lokasi],a=data.udara?.isi?.[lokasi];
   const t=Math.floor(detik()/3600)*3600;
   const C=(k,x=t)=>nilai(c,k,x), A=(k,x=t)=>nilai(a,k,x);
@@ -93,8 +95,24 @@ async function muat(paksa=false){
 pilih.onchange=()=>{store.set('titik-cuaca',pilih.value);tampil();};
 tombol.onclick=()=>muat(true);
 pada('kel',tampil);pada('render',tampil);
-pada('tab',tab=>{if(['cuaca','beranda'].includes(tab))muat();});
+pada('tab',tab=>{if(['cuaca','beranda','peta'].includes(tab))muat();});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){tampil();muat();}});
 addEventListener('online',()=>muat(true));
-setInterval(()=>{if(!document.hidden&&(!$('#cuaca').hidden||!$('#beranda').hidden)){tampil();muat();}},60000);
+setInterval(()=>{if(!document.hidden&&(!$('#cuaca').hidden||!$('#beranda').hidden||!$('#peta').hidden)){tampil();muat();}},60000);
 muat();
+
+// Satu salinan dan pilihan lokasi untuk beranda, peta, dan rincian cuaca.
+export const lingkungan=()=>data;
+export {jam,angka,nilai,lama,status,detik,jenis};
+export function pilihTitik(nama){
+  if(![...pilih.options].some(o=>o.value===nama))return;
+  pilih.value=nama;pilih.onchange();
+}
+document.addEventListener('click',async ev=>{
+  const el=ev.target.closest('[data-peta-cuaca],[data-insiden],[data-prakiraan]');
+  if(!el)return;
+  ev.preventDefault();
+  if(el.dataset.prakiraan){pilihTitik(el.dataset.prakiraan);await buka('cuaca');return;}
+  const mod=await buka('peta');
+  mod?.fokusAlam(el.dataset.insiden||el.dataset.petaCuaca||pilih.value);
+});

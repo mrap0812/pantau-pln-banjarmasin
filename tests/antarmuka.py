@@ -49,6 +49,18 @@ with sync_playwright() as pw:
             page.wait_for_selector(sel)
             if tab == 'peta':
                 page.click('#luas')
+                expect(page.locator('#map .pin-alam.model')).to_have_count(5)
+                page.select_option('#metrik-alam','us_aqi')
+                page.select_option('#jam-lapis',index=1)
+                page.click('[data-jenis="flood"]')
+                expect(page.locator('[data-jenis="flood"]')).to_have_attribute('aria-pressed','false')
+                page.uncheck('#lapis-pln')
+                page.check('#lapis-pln')
+                page.goto(base+'#cuaca')
+                page.click('[data-peta-cuaca]')
+                expect(page.locator('.leaflet-popup-content')).to_contain_text('Kayutangi')
+                page.click('.leaflet-popup-content [data-prakiraan]')
+                expect(page.locator('#titik')).to_have_value('Kayutangi')
             if tab == 'statistik':
                 for mode in ['n','mal','pct','tot']:
                     page.click('#urut-bar [data-u="'+mode+'"]')

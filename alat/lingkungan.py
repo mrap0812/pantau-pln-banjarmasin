@@ -88,6 +88,7 @@ def main():
             print('::warning::',k,type(e).__name__,str(e)[:120])
             return k,dict(prev,cek=NOW)
     with ThreadPoolExecutor(4) as pool: hasil=dict(pool.map(ambil,jobs))
+    hasil["titik"]={nama:[lat,lon] for nama,lat,lon in LOKASI}
     DATA.write_text(json.dumps(hasil,allow_nan=False,separators=(',',':'))+'\n')
 
 if __name__=='__main__': main()

@@ -82,7 +82,7 @@
   <div class="kpi" id="kpi"></div>
   <nav class="pintasan" aria-label="Yang bisa Anda lakukan di sini">
     <a href="#cek"><b>Cek jadwal wilayah Anda</b><span>Riwayat padam, pola, dan jadwal berikutnya per jalan atau komplek.</span></a>
-    <a href="#peta"><b>Lihat peta padam</b><span>Kelurahan mana yang paling sering dan paling lama padam, termasuk per jam.</span></a>
+    <a href="#peta"><b>Buka peta terpadu</b><span>Jadwal PLN, prakiraan cuaca, kualitas udara dan kejadian sekitar dalam satu peta.</span></a>
     <a href="#statistik"><b>Siapa paling sering padam?</b><span>Perbandingan antarwilayah, jam malam, dan indeks ketimpangan.</span></a>
     <a href="#lapor"><b>Buat laporan resmi</b><span>Template SP4N-LAPOR, Ombudsman, dan surat ke Wali Kota, terisi otomatis.</span></a>
   </nav>
@@ -100,7 +100,7 @@
 <section class="band" id="cuaca" data-tab="cuaca" hidden>
   <p class="kicker">Banjarmasin dan sekitar · WITA</p>
   <h1 class="sub">Cuaca &amp; lingkungan</h1>
-  <div class="alat-alam"><label>Titik prakiraan <select id="titik"></select></label><button type="button" class="ghost" id="segar">Cek pembaruan</button></div>
+  <div class="alat-alam"><label>Titik prakiraan <select id="titik"></select></label><button type="button" class="ghost" id="segar">Cek pembaruan</button><a href="#peta" class="btn ghost" data-peta-cuaca>Lihat titik ini di peta</a></div>
   <p class="muted" id="status-alam" role="status">Mengambil data…</p>
   <div id="kini"></div>
   <h2 class="h3">24 jam ke depan</h2>
@@ -110,7 +110,7 @@
   <h2 class="h3">Banjir, kebakaran dan asap</h2>
   <p>Radius 50 km dari Banjarmasin Tengah · 24 jam terakhir. Cakupan ini tetap saat titik prakiraan diganti. Laporan bisa terlambat atau belum terverifikasi. Data kosong tidak menjamin kondisi aman.</p>
   <div id="kejadian"></div>
-  <p><a href="https://bpbd.banjarmasinkota.go.id/">BPBD Banjarmasin</a> · <a href="https://www.bmkg.go.id/">Peringatan BMKG</a> · <a href="https://petabencana.id/">PetaBencana</a> · <a href="https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@114.59,-3.32,10z">Peta NASA FIRMS</a></p>
+  <p><a href="https://e-damkar.banjarmasinkota.go.id/">e-Damkar Kota Banjarmasin</a> · <a href="https://bpbd.banjarmasinkota.go.id/">BPBD Banjarmasin</a> · <a href="https://www.bmkg.go.id/">Peringatan BMKG</a> · <a href="https://petabencana.id/">PetaBencana</a> · <a href="https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@114.59,-3.32,10z">Peta NASA FIRMS</a></p>
   <details><summary>Sumber, ketelitian dan batas penggunaan</summary>
   <p>Halaman memeriksa salinan situs setiap lima menit saat dibuka. Jeda minimum penarikan laporan warga 10 menit, cuaca dan satelit 30 menit, serta udara 60 menit. Antrean publikasi dan waktu penerbitan sumber dapat memperpanjang jeda. Tombol pembaruan memeriksa salinan situs.</p>
   <p>Cuaca dan udara adalah estimasi per jam dari <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0). Kualitas udara menggunakan Copernicus CAMS melalui Open-Meteo. Titik berdekatan bisa berbagi sel model. Belum ada pengukuran akurasi lokal. Waktu unduh berbeda dari waktu penerbitan model.</p>
@@ -142,14 +142,25 @@
 </section>
 
 <section class="band dark" id="peta" data-tab="peta" hidden>
-  <h1 class="sub">Peta beban pemadaman</h1>
-  <p class="muted peta-intro">Warna mengikuti ukuran yang dipilih. Ketuk kelurahan atau jalan untuk melihat rincian jadwal. Peta tidak menunjukkan kondisi listrik aktual.</p>
+  <h1 class="sub">Peta terpadu Banjarmasin</h1>
+  <p class="muted peta-intro">Bandingkan jadwal PLN dengan prakiraan dan laporan sekitar. Ketuk wilayah atau penanda untuk melihat sumber dan waktunya.</p>
   <form class="peta-cari" id="peta-cari" role="search">
     <label class="sr" for="peta-q">Cari jalan atau kelurahan di peta</label>
     <input id="peta-q" type="search" list="peta-daftar" placeholder="Cari jalan atau kelurahan" autocomplete="off" enterkeyhint="search">
     <datalist id="peta-daftar"></datalist>
     <button type="submit" aria-label="Cari di peta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></button>
   </form>
+  <div class="panel-lapis">
+    <div class="baris-lapis"><label>Prakiraan <select id="metrik-alam">
+      <option value="temperature_2m">Suhu · °C</option><option value="precipitation_probability">Peluang hujan · %</option>
+      <option value="relative_humidity_2m">Kelembapan · %</option><option value="uv_index">Indeks UV</option>
+      <option value="us_aqi">US AQI</option><option value="pm2_5">PM2.5 · µg/m³</option><option value="">Sembunyikan</option>
+    </select></label><label>Jam prakiraan <select id="jam-lapis"></select></label>
+    <button class="ghost" type="button" id="cakup-insiden">Lihat semua kejadian</button></div>
+    <div class="baris-lapis" id="jenis-lapis" aria-label="Lapisan kejadian"></div>
+    <small id="info-lapis"></small>
+  </div>
+  <div class="baris-lapis"><label><input type="checkbox" id="lapis-pln" checked> Tampilkan wilayah, jalan dan kelompok PLN</label></div>
   <div class="peta-alat" role="toolbar" aria-label="Tampilan peta">
     <div class="seg" role="group" aria-label="Yang diwarnai">
       <button type="button" data-m="hari">Per tanggal</button><button type="button" data-m="malam" class="on" aria-pressed="true">Jam malam</button><button type="button" data-m="total">Total jam</button><button type="button" data-m="n">Frekuensi</button>
@@ -159,7 +170,10 @@
     <button type="button" id="peta-saya" class="chip" hidden>Wilayah saya</button>
   </div>
   <p id="peta-sorot" class="peta-sorot" aria-live="polite"></p>
-  <div id="map" role="region" aria-label="Peta pemadaman"></div>
+  <div id="map" role="region" aria-label="Peta jadwal, cuaca, udara dan kejadian"></div>
+  <aside class="panel-lapis" id="dekat-peta"></aside>
+  <details class="panel-lapis"><summary>Daftar kejadian dan ketersediaan sumber</summary><div id="daftar-insiden"></div>
+    <a href="https://e-damkar.banjarmasinkota.go.id/" target="_blank" rel="noopener noreferrer">Buka portal resmi e-Damkar Kota Banjarmasin ↗</a> · <a href="https://sip-banar.banjarmasinkota.go.id/karhutla">Karhutla BPBD</a><p>Data kedua portal resmi ini belum ditarik otomatis.</p></details>
   <div id="peta-hari" class="peta-hari" hidden>
     <div class="peta-tgl-baris">
       <button type="button" data-geser="-1" aria-label="Tanggal sebelumnya">‹</button>

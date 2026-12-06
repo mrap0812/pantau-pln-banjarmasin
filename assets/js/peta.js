@@ -1,5 +1,6 @@
 // Peta beban pemadaman (Leaflet dimuat hanya saat tab Peta dibuka).
 import {D, $, esc, fmt, tgl, jm, norm, store, nama, tagULP, urut, sekarang, diDalam, muatKel, muatJalan, muatSkrip, muatGaya, pada, halus} from './inti.js';
+import {pasangLingkungan,ringkasDekat} from './peta-lingkungan.js';
 import {buka} from './navigasi.js';
 
 let map, kelLayer, jalanLayer, titikLayer, metrik = 'malam';
@@ -46,9 +47,9 @@ function peta() {
     if (!sentuh) { l.bindTooltip(() => tipKel(f), {sticky: true, direction: 'top', opacity: .95});
       l.on('mouseover', () => l.setStyle({weight: 3, color: '#ffd400'})); l.on('mouseout', () => kelLayer.resetStyle(l)); }
   }}).addTo(map);
-  const jalan = jalanLayer = L.geoJSON(D.JALAN, {style: gayaJalan, onEachFeature: (f, l) => l.bindPopup(() => `<b>${esc(f.properties.nama)}</b><br>${f.properties.kelompok.map(kd => `<a href="#cek" data-kode="${esc(kd)}">Kelompok ${esc(kd)}</a>`).join(', ')}${f.properties.bersama ? '<br><i>disebut "sebagian" oleh beberapa kelompok</i>' : ''}`)}).addTo(map);
+  const jalan = jalanLayer = L.geoJSON(D.JALAN, {style: gayaJalan, onEachFeature: (f, l) => l.bindPopup(() => `<b>${esc(f.properties.nama)}</b><br>${f.properties.kelompok.map(kd => `<a href="#cek" data-kode="${esc(kd)}">Kelompok ${esc(kd)}</a>`).join(', ')}${f.properties.bersama ? '<br><i>disebut "sebagian" oleh beberapa kelompok</i>' : ''}${ringkasDekat(l.getBounds().getCenter())}`)}).addTo(map);
   const titik = titikLayer = L.layerGroup(D.KALL.filter(g => g.titik).map(g => L.marker([g.titik[1], g.titik[0]], {icon: L.divIcon({className: 'penanda', html: `<span>${esc(g.kode)}</span>`, iconSize: null})})
-    .bindPopup(() => `<b>${esc(g.kode)} · ${esc(g.nama)}</b><br>${D.ST[g.kode]?.n || 0}× · ${fmt(D.ST[g.kode]?.tot || 0)} jam · ${fmt(D.ST[g.kode]?.mal || 0)} jam malam<br><a href="#cek" data-kode="${esc(g.kode)}">Lihat jadwal</a> · <a href="https://www.google.com/maps/search/?api=1&query=${g.titik[1]},${g.titik[0]}" rel="noopener noreferrer" target="_blank">Google Maps</a>`))).addTo(map);
+    .bindPopup(() => `<b>${esc(g.kode)} · ${esc(g.nama)}</b><br>${D.ST[g.kode]?.n || 0}× · ${fmt(D.ST[g.kode]?.tot || 0)} jam · ${fmt(D.ST[g.kode]?.mal || 0)} jam malam<br><a href="#cek" data-kode="${esc(g.kode)}">Lihat jadwal</a>${ringkasDekat(L.latLng(g.titik[1],g.titik[0]))} · <a href="https://www.google.com/maps/search/?api=1&query=${g.titik[1]},${g.titik[0]}" rel="noopener noreferrer" target="_blank">Google Maps</a>`))).addTo(map);
   L.control.layers({'Peta jalan': osm, 'Citra satelit': sat}, {'Kelurahan': kelLayer, 'Ruas jalan': jalan, 'Penanda kelompok': titik}).addTo(map);
   L.control.scale({imperial: false}).addTo(map);
   // nama kelurahan tampil saat diperbesar
@@ -81,7 +82,7 @@ function peta() {
   const area = L.geoJSON({type: 'FeatureCollection', features: D.KEL.features.filter(f => f.properties.kelompok.length)}).getBounds();
   const pas = () => { map.invalidateSize(); map.fitBounds(area.isValid() ? area : kelLayer.getBounds(), {padding: [8, 8]}); kecilkan(); };
   $('#luas').onclick = () => { map.closePopup(); pas(); };
-  pas(); setTimeout(pas, 300);
+  pas();
   pilihMetrik = m => { metrik = m; document.querySelectorAll('#peta .seg button').forEach(x => { x.classList.toggle('on', x.dataset.m === m); x.setAttribute('aria-pressed', x.dataset.m === m); }); gayaPeta(); };
   document.querySelectorAll('#peta .seg button').forEach(b => b.addEventListener('click', () => pilihMetrik(b.dataset.m)));
   const sel = $('#peta-tgl');
@@ -211,7 +212,7 @@ function popupKel(f, ll) {
     : `<b>${esc(kd)}</b> ${esc(tagULP(kd) + nama(kd))}: ${D.ST[kd]?.n || 0}×, ${fmt(D.ST[kd]?.tot || 0)} jam (${fmt(D.ST[kd]?.mal || 0)} malam)`;
   const ks = (p.sebagian || []).filter(k => D.ST[k]), daftar = a => a.map(kd => `${baris(kd)} · <a href="#cek" data-kode="${esc(kd)}">jadwal</a>`).join('<br>');
   const isi = (kk.length ? daftar(kk) : '') + (ks.length ? `${kk.length ? '<br>' : ''}<i>Sebagian wilayah, hanya di jalan yang disebut pengumuman:</i><br>${daftar(ks)}` : '') || 'Tidak ada kelompok terpetakan di sini untuk pilihan ULP ini.';
-  L.popup({maxWidth: 320, autoPanPaddingTopLeft: [56, 12], autoPanPaddingBottomRight: [12, 12]}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
+  L.popup({maxWidth: 320, autoPanPaddingTopLeft: [56, 12], autoPanPaddingBottomRight: [12, 12]}).setLatLng(ll).setContent(`<b>${esc(p.jenis || 'Kel.')} ${esc(p.nama)}</b> · Kec. ${esc(p.kecamatan)}${metrik === 'hari' ? ` · ${esc(tgl(TGL_PETA))}` : ''}<br>${isi}${ringkasDekat(ll)}<br><small>Satu kelurahan bisa dilayani beberapa kelompok; pastikan dengan nama jalan Anda.</small>`).openOn(map);
 }
 function legenda() {
   const m = maxNilai();
@@ -232,8 +233,10 @@ export async function mulai() {
   $('#map').innerHTML = '';
   peta();
   if (!map) throw new Error('peta belum termuat');   // tab Peta akan mencoba lagi saat dibuka berikutnya
+  pasangLingkungan(map,[kelLayer,jalanLayer,titikLayer].filter(Boolean));
   pada('render', () => { map?.closePopup(); gayaPeta(); }); pada('kel', gayaPeta);
   pada('tab', t => { if (t === 'peta') setTimeout(() => map.invalidateSize(), 0); });
   document.addEventListener('click', ev => { if (ev.target.id === 'hapus-sorot') { SOROT = null; gayaPeta(); } });
 }
 
+export {fokusAlam} from './peta-lingkungan.js';
