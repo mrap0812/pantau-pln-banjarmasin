@@ -184,22 +184,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1385117/pemadaman-listrik-di-tanahbumbu-selasa-24-november-2026-siang-sejumlah-kecamatan-terdampak": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "6476db3c97dfbbdd92b40da89173ecb5fe7266dfab17605781dc991db0d3b925",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386288/pemadaman-bergilir-tak-kunjung-usai-fdm-banjarmasin-desak-audit-pln-kalselteng": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "846a2cd2af0daa86717a3ae4217bcef248b8f94888929161c61256d8f655a2df",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1369984/daftar-wilayah-pemadaman-listrik-di-banjarbaru-dan-martapura-selasa-28-juli-2026-mulai-1800-wita": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "5a6252403c2487cdbebf98df03ca2acd20b503656ce73757239bb8fc66d8d4cd",
@@ -971,14 +955,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "37adf34dde0765cb7aef5cda0dd7560289684da305141b117c1bcc2490feb215",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/dampak-pemadaman-listrik-internet-lemot-ganggu-konten-kreator-hingga-umkm/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "cba9a215d84a5c642e7e3c4ff9ba34cdd2fdb2d3347be2dca15c8b3884a74052",
@@ -1012,6 +988,30 @@
  "https://poroskalimantan.com/dprd-tanah-bumbu-desak-pln-transparan-ungkap-penyebab-pemadaman-listrik/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1385117/pemadaman-listrik-di-tanahbumbu-selasa-24-november-2026-siang-sejumlah-kecamatan-terdampak": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "d1d4286318fbe4f202df02b522a5147b046419e1d8812f4be9ea0ca32bce329c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386288/pemadaman-bergilir-tak-kunjung-usai-fdm-banjarmasin-desak-audit-pln-kalselteng": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "bca3229b2dc4c27a2b985e714822b902a136d0a285c5254fcc58aa56c80835a2",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "c02bd61ac6164e6c5326447ba0b101e78b4ff9c396c51dafd382441f06a24ca7",
   "fakta": [],
   "tahan": false,
   "http": {},
