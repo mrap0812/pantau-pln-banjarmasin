@@ -647,7 +647,10 @@
   "sha": "3cfd3d71f10505069d7f2080fb09c10be6dc35d86186744ce6454328510ffeca",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"1773d-661f7cd7cb1d9\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 14:19:52 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
@@ -914,22 +917,15 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "8945128a826ec0d518dd07221b3f76632dcbb2c17812cac214da2930cf142c6c",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 10:49:56 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "2d32189b68a42f8e7f125fe8641f1f9bbb033714d0404df83e80e1ec6cbe89de",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"17b65-661f7cd5e15de\"",
+   "If-Modified-Since": "Sun, 06 Dec 2026 14:19:50 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
@@ -1003,6 +999,16 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:43:46 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "4bd059d4ea2758f28dae0755c9f18b0c5856ce58fa8894f51ea290d8c6c56659",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 14:49:48 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
