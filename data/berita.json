@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-07T06:49:38.669548+00:00",
+ "diperbarui": "2026-12-07T07:19:44.370811+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Jadwalkan Pemadaman Listrik 7 Desember di Kalsel dan Kukar",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1haVFKaFNHblhnMXoyM2JvN190U2NtYmRFYm5Ba3VjdFhKV083VzVJanNvSHdTYmhhRktjVHZTWWxxaXNPZmVzMDRTZVZoTHEzQTBHdExISlZqQXRkMzlMeFJIaTU4SkljYURZSjRqODVxcFFYM3c",
+   "sumber": "Peradaban.id",
+   "terbit": "2026-12-07T07:07:51+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN Services Unit Pelaksana Kalimantan 2 Raih Penghargaan Zero Accident dari Pemprov Kalsel",
    "url": "https://poroskalimantan.com/pln-services-unit-pelaksana-kalimantan-2-raih-penghargaan-zero-accident-dari-pemprov-kalsel/",
@@ -1045,13 +1052,6 @@
    "judul": "AHLI ULM Beberkan Dampak Teknis Pemadaman Listrik Kalselteng di PTUN Banjarmasin",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWThaSWhfTndHQVN2NXZzOTZ3TUg5b2xFaUpicXduQmYyamtTck9ZY1VORUFsX0ZGYVRnTkZDRExaa1lZODgybjFnVjZaLWJDbXB6bXdkck1YVllPc0hYSUE3ZWFYY2RxUFEzbzZJazBZOUFiMnhmNlppeEhUeUV5NUwxRjBmUFI0UXNzcWNTUHk1ZlBQbXl4V3RpWFhIUjVmcWNnQk9mYVREVUk",
    "sumber": "Suar Indonesia",
-   "terbit": "2026-11-05T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 5 November 2026, Banjarmasin-Banjarbaru Mati Lampu 3,5 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSS1SeEYyVXplX09Ral9jeDRYNktWMTBwUXh2cHBFNDZibXpzVUgtemNJRHRzeFF2c2s5TzlvTFpKeTJ0N3h1eXFBb0s4bEhNbWk3TXdrY0h5SkF1bnEzYnZYMVV1M25qX29fRmpoQXkydXJBaTFfdkd0RlNsZ1JlVXFHak82WGpUWDlHNFNlYUNZeWVIS3lfZ2FFOTdtVDh4aHY4cDgwSzFSdm12cFhUa0cxYVJWVkJZX3hkMXVMV28yMFdrQ3pfU1R6dXlfZjBFb2Rhejd3b3dTTHVKeEUwaw",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-11-05T08:00:00+00:00",
    "ringkas": ""
   }
