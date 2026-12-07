@@ -22,7 +22,7 @@ for n in 1 2 3 4; do
     git add data/{berita,jadwal,berita_diproses,perlu_tinjau,sinkron}.json
   fi
   python alat/validasi.py
-  if ! git diff --cached --quiet; then
+  if ! git diff --cached --quiet && python alat/perlu_terbit.py; then
     git commit -m "data: sinkronisasi $mode"
     if ! git push origin HEAD:main; then
       echo "::warning::Publikasi gagal pada percobaan $n. Membaca ulang main."

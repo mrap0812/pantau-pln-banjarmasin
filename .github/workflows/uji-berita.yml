@@ -31,6 +31,8 @@ jobs:
       - run: python alat/rekonsiliasi.py --siklus
       - run: bash tests/uji-publikasi.sh
       - run: node --test tests/*.mjs
+      - name: Periksa modul JS (variabel belum diimpor, impor tak terpakai)
+        run: npm install --no-save --no-audit --no-fund eslint@9 globals@15 && npx eslint assets/js
       - run: python -m pip install playwright==1.55.0
       - run: python tests/antarmuka.py
       - uses: actions/upload-artifact@v4

@@ -709,3 +709,11 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
  #cuaca .hari-alam{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){#peta *,#peta *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== Audit kontras (WCAG AA) ===== */
+/* Di bagian gelap, --red berwarna merah muda terang: teks putih di atasnya tidak terbaca (2,2:1). */
+#gim #g-mulai,#gim #g-ulang{color:#102536}
+/* Jadwal yang sudah lewat: pudarkan latar, bukan teksnya. */
+.gw-seg.lewat{opacity:1;background:color-mix(in srgb,var(--day) 40%,var(--bg));color:var(--ink)}
+.gw-seg.malam.lewat{background:color-mix(in srgb,var(--red) 30%,var(--bg));color:var(--ink)}
+/* Sel kalender siang: teks gelap penuh agar lolos 4,5:1. */
+.kal td.d{color:light-dark(#0a1825,#08131c)}

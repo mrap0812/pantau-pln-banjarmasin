@@ -1,5 +1,5 @@
 // Lainnya: arsip pengumuman, berita, data terbuka.
-import {D, $, esc, tgl, jm, norm, amanUrl, kecil, nama, unduh, getJSON, SINGKAT, pada} from './inti.js';
+import {D, $, esc, tgl, jm, amanUrl, kecil, nama, unduh, getJSON, SINGKAT, pada} from './inti.js';
 
 function poster() {
   const ig = D.CFG.instagram_pln, wa = D.CFG.saluran_wa_pln;

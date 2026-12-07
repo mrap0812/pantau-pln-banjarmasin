@@ -1,5 +1,5 @@
 // Template surat: laporan awal SP4N, tanggapan, Ombudsman, dan surat ke Pemko.
-import {D, $, fmt, esc, tgl, HARI, store, unduh, nama, ulpDari, sekarang, ULPS, awalBersama, statULP, gini, SINGKAT, pada, siarkan} from './inti.js';
+import {D, $, fmt, esc, tgl, HARI, store, unduh, nama, ulpDari, sekarang, awalBersama, statULP, gini, SINGKAT, pada, siarkan} from './inti.js';
 
 function tulisLaporan() {
   const v = id => ($(id)?.value || '').trim(), kd = v('#f-kel'); if (!kd) return;

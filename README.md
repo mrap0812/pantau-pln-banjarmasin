@@ -138,3 +138,8 @@ Poster: simpan gambarnya di `assets/poster/<id>.jpg` (atau URL publik) dan isi k
 - Pemetaan jalan → kelurahan adalah perkiraan dan bukan peta jaringan PLN.
 - Cakupan hanya ULP Lambung Mangkurat dan ULP Ahmad Yani. Wilayah yang tidak muncul ≠ tidak pernah padam.
 - Koreksi data dicatat di kolom `catatan_verifikator` pada Sheet.
+
+### Commit data otomatis
+
+`alat/terbit.sh` hanya membuat commit bila isi data berubah (`alat/perlu_terbit.py`). Perubahan yang cuma stempel waktu atau penghitung diagnostik (`cek`, `sukses`, `diperiksa`, `akses`, `gagal`) ditahan dan diterbitkan paling sering sekali per jam, cukup untuk menjaga keterangan "diperiksa ... lalu" di situs tetap segar.
+
