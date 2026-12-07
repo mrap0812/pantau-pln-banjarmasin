@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-07T10:49:37.322041+00:00",
+ "diperbarui": "2026-12-07T11:49:49.158989+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Trafo Listrik Meledak di Jalan Kolonel Sugiono Banjarmasin, Satu Mobil Hangus dan Warga Terluka",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYnp1UUNIb3VyWjVnRjNHYUpvZlA1dlBYVno1dFhjVDdlYm5FN2FrN0NFUXozel96ZUhtSjZyWUloeVNQUjJpdzZJUUxVaFhlZ1g0bGtxVW43RFgySFd6c3JJSFhHR2NmMHE4MzNHVktHT1ltMzFfcm50ZjVzejk3c1I1WlRPaUh1TllXOW1sUlloOHZORUdGeVl0Snh5bDM2cVEtQVctZkdQYnp1azdXeGtEV1dZaHVMRlI0SFd1aXdQajIwQS1DRFpLWmRTamIxSUNpZWNpUTgyR2lM",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-07T11:29:46+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN Jadwalkan Pemadaman Listrik 7 Desember di Kalsel dan Kukar",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1haVFKaFNHblhnMXoyM2JvN190U2NtYmRFYm5Ba3VjdFhKV083VzVJanNvSHdTYmhhRktjVHZTWWxxaXNPZmVzMDRTZVZoTHEzQTBHdExISlZqQXRkMzlMeFJIaTU4SkljYURZSjRqODVxcFFYM3c",
@@ -538,6 +545,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-27T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Tiga Kecamatan di Tanahbumbu Malam Ini 27 November 2026 Padam Listrik, Ini Wilayah Terdampak",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo",
    "sumber": "Tribunnews.com",
@@ -549,13 +563,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T05:54:12+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-27T03:58:24+00:00",
    "ringkas": ""
   },
   {
@@ -694,7 +701,7 @@
   {
    "judul": "Apresiasi Dedikasi Guru Pesantren, YBM PLN Salurkan Insentif untuk 9 Pendidik di Banjar",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHRRRFhIN1FobTlMZHBjV1V0d2hMaWNOMkdvTk9mOGFYR3ZBRlAzZnJRSzNFOVZBdEdmZnpQOE0yZlo3OWRPZFFnek1wQjVkZHhxNVJBeV9LT1kwUUZwRnBDeXY2Mkt0SG9sSXZIbU5lY0YxNGJLN2NlaGtWTmpFb1BkMFdkTjEtNFdTaXFpNWRJRFBjTW1SWUNuYUVCanVZOGV1RDRaOVdQUQ",
-   "sumber": "Dutatv.com",
+   "sumber": "Duta TV",
    "terbit": "2026-11-24T02:11:58+00:00",
    "ringkas": ""
   },
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 6 November 2026, Banjarmasin Mati Lampu Saat Jumatan",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1B2RkhIeTVrb2tmeGp5M2hFT3VRSUlwUGpITFNrc0ZJQktwdmFRcS1SNWpIcHpyWjN1YTRoSENMalltZVpBVnFhNGpWMU9oZUpaVlFmQjZJWVZiZ25va21aZEM0dXQyTHV0MEl1dnhqZnd1dXY5ZFAxOUoya3QwRzMxMm5fMlNlLUVJTEVNUmoyNWF4cFFpNGo1eHliNWxpNlFjZFVXR1p3VnRobFFHa2tleTdCSnZxbjZiUTBMQzdhM3E0SXNmOFE0Z1BqOVpXRjhnWG1Hc1ljQQ",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-11-06T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Ahli ULM Bongkar Dampak Pemadaman Listrik Kalselteng di PTUN, LBH BN : Kerugian Masyarakat harus Dipertanggungjawabkan",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWFQMFBwQUc2dmE2WnJORDBEV2RVUUhUNEI2d3ZUbFB6eXBhXzkyOTZhdERYaWdOQ0pZXzBqVzZyUFlkZzdCRTRTcWtMaVBSMkxnYWtqMU15Zk00OWp5R1Vqb21paEdOZ1NmM3JuTm1RSzB1eTV1Tml5X3JKV29CbnFRLUdQNDFFczFHUGZEUkxielJEcUVmdElzNzU2Z0s0ckE1X25LakRab2t3Z2RGSEZDdzdjRFVWTWw2cFZGdzdCYXBJQjlMZktVNUkxcjZ5bzNtbFln",
-   "sumber": "Wartaniaga.com",
    "terbit": "2026-11-06T08:00:00+00:00",
    "ringkas": ""
   }

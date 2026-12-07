@@ -23,22 +23,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1366116/jadwal-potensi-pemadaman-listrik-di-kalsel-hari-ini-selasa-23-juni-2026-cek-di-wilayah-banjarmasin": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385830/jadwal-pemadaman-listrik-di-banjarmasin-30-november-2026-simak-pula-martapura-dan-banjarbaru": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385951/10-tahun-padam-gubernur-kalsel-dan-bupati-tabalong-pimpin-penyalaan-kembali-api-tugu-obor-mabuun": "2026-12-01T12:24+08:00",
- "https://banjarmasin.tribunnews.com/kalsel/1386075/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-1-desember-2026-sekumpul-terdampak": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "0cfe4a77e3c453710a7dfc3d4db4a5534d092250a6f8757052d3a78b412f82f7",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1385255/informasi-pemadaman-listrik-di-martapura-dan-banjarbaru-25-november-2026-giliran-siang": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "337bed9e974fb53f58961d2ac5b3af2ff83d1e78aaf3714972867b039d2ec7b8",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://wartabanjar.com/2026/12/01/jadwal-pemadaman-listrik-di-banjarbaru-batola-dan-banjarmasin-hari-ini-awal-desember": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "55343e71b9efae92c8a26c5ea0704dac64b779f35178bab1a1c3c66a6f7f7c00",
@@ -541,14 +525,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "49882e0d9ee177b9b2d81895c1a53b64109c78fb3ea76b5e14682f3df567c8b3",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/07/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-hari-ini-termasuk-asrama-haji": {
   "awal": "2026-12-07T09:49+08:00",
   "sha": "bd3ab4b76bfa27a03544097515b1a21bfd26d670a90daa18d628c1e76fab2245",
@@ -569,24 +545,6 @@
    ]
   ],
   "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "d566bf3be6e28a250bb0d082bd0b714878a659e1a32a9d5d9d4c2312df9bd98f",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Mon, 07 Dec 2026 02:49:55 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "350d1c5995ee361c40843875601d82603569ed1de092f8dd077c64bbf1603e69",
-  "fakta": [],
-  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1048,6 +1006,48 @@
   "http": {
    "If-None-Match": "\"115269-1796642408;;;\""
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/lampu-emergency-dicari-sejak-pemadaman-listrik-bergilir-stok-di-toko-cepat-habis/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "e34f3c6edfdee5dd7da1d19a1f05fd9c7d2ab67d62560cc31a813ec25d32a13d",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 11:50:07 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "c607c6d6584d534562d0399c55e1345f84b77c38a3e9a31f1575489b1d923c12",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "b6d651cb95d8c603f47bbb93c8b3494717bee645d61c9ef52ab0848dc725ebda",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1385255/informasi-pemadaman-listrik-di-martapura-dan-banjarbaru-25-november-2026-giliran-siang": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "386dd8df22f09cedcee4d0501e88d1b46caf37daa57ce060d6e53ed72c7b95e7",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386075/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-1-desember-2026-sekumpul-terdampak": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "6d9e766397cce96221e7783ab2a9e176af3be56d7c92ba26c69a76bcd002f5a3",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
