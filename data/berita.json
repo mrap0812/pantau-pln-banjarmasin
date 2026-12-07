@@ -1,12 +1,6 @@
 {
- "diperbarui": "2026-12-07T08:20:14.712295+00:00",
+ "diperbarui": "2026-12-07T08:49:57.615216+00:00",
  "gagal": [
-  "Google News: HTTPError",
-  "Google News: HTTPError",
-  "Google News: HTTPError",
-  "Google News: HTTPError",
-  "Google News: HTTPError",
-  "Google News: HTTPError",
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
@@ -369,6 +363,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Polres Tabalong Lakukan Pelayanan Aksi Penyampaian Aspirasi Terkait Pemadaman Listrik Bergilir",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU2lyaloxX0E1dnFabFdXeDVybjF2VEgwVmktRGx5YVpMWkZod2xBeFV3N01Ra2RfaFJ1bXh2eDUzY25fNEVsYy1KRW1yTVd4SmdpRkxORlJpZVU2MlU5b3lLaFM5aENpRFBxLV8ycHpUWHd1NEN5NXppek12dkYxTUsxM2hHdGZYQndLZDJOazlQUTJwV2ZhNzN6ZUlLY0RkNXBFdU1IandES2RVY0lxMU1LR2ZoeW9pSWtWcGtSNVduSzRFVWlZWnF0d0dKQWs",
+   "sumber": "Polri",
+   "terbit": "2026-12-01T10:17:52+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Listrik Sering Padam, Warga Komplek BIRB Banjarmasin Layangkan Teguran ke PLN",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
    "sumber": "Jurnal Banua",
@@ -537,13 +538,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-27T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Tiga Kecamatan di Tanahbumbu Malam Ini 27 November 2026 Padam Listrik, Ini Wilayah Terdampak",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo",
    "sumber": "Tribunnews.com",
@@ -555,6 +549,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T05:54:12+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-27T03:58:24+00:00",
    "ringkas": ""
   },
   {
@@ -1052,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOWFQMFBwQUc2dmE2WnJORDBEV2RVUUhUNEI2d3ZUbFB6eXBhXzkyOTZhdERYaWdOQ0pZXzBqVzZyUFlkZzdCRTRTcWtMaVBSMkxnYWtqMU15Zk00OWp5R1Vqb21paEdOZ1NmM3JuTm1RSzB1eTV1Tml5X3JKV29CbnFRLUdQNDFFczFHUGZEUkxielJEcUVmdElzNzU2Z0s0ckE1X25LakRab2t3Z2RGSEZDdzdjRFVWTWw2cFZGdzdCYXBJQjlMZktVNUkxcjZ5bzNtbFln",
    "sumber": "Wartaniaga.com",
    "terbit": "2026-11-06T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "AHLI ULM Beberkan Dampak Teknis Pemadaman Listrik Kalselteng di PTUN Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWThaSWhfTndHQVN2NXZzOTZ3TUg5b2xFaUpicXduQmYyamtTck9ZY1VORUFsX0ZGYVRnTkZDRExaa1lZODgybjFnVjZaLWJDbXB6bXdkck1YVllPc0hYSUE3ZWFYY2RxUFEzbzZJazBZOUFiMnhmNlppeEhUeUV5NUwxRjBmUFI0UXNzcWNTUHk1ZlBQbXl4V3RpWFhIUjVmcWNnQk9mYVREVUk",
-   "sumber": "Suar Indonesia",
-   "terbit": "2026-11-05T08:00:00+00:00",
    "ringkas": ""
   }
  ]
