@@ -1,11 +1,25 @@
 {
- "diperbarui": "2026-12-07T05:50:01.699576+00:00",
+ "diperbarui": "2026-12-07T06:19:41.040271+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Services Unit Pelaksana Kalimantan 2 Raih Penghargaan Zero Accident dari Pemprov Kalsel",
+   "url": "https://poroskalimantan.com/pln-services-unit-pelaksana-kalimantan-2-raih-penghargaan-zero-accident-dari-pemprov-kalsel/",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-07T06:03:16+00:00",
+   "ringkas": "BANJARBARU, Poros Kalimantan – PT PLN Services Unit Pelaksana Kalimantan 2 menerima Penghargaan Kecelakaan Nihil (Zero Accident) dari Pemerintah Provinsi Kalimantan Selatan. Penghargaan tersebut diberikan sebagai bentuk apresiasi atas komit"
+  },
+  {
+   "judul": "PLN Services Kalimantan 2 Raih Penghargaan Zero Accident dari Pemprov Kalsel",
+   "url": "https://pojokbanua.com/pln-services-kalimantan-2-raih-penghargaan-zero-accident-dari-pemprov-kalsel/",
+   "sumber": "Pojok Banua",
+   "terbit": "2026-12-07T06:01:29+00:00",
+   "ringkas": "POJOKBANUA, BANJARBARU – PT PLN Services Unit Pelaksana Kalimantan 2 terus memperkuat penerapan budaya Keselamatan dan Kesehatan Kerja (K3) sebagai bagian dari upaya menjaga keselamatan seluruh pekerja dan mendukung keandalan operasional pe"
+  },
   {
    "judul": "PLN Jadwalkan Pemadaman Bergilir di Kalsel dan Kaltim",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TbU51MXpXLS0yZnZ4QU9TTUxkaTJySmw2aWJvQnVlX0wwUXRVVF9UWEpVTThScnVFSVoyWGJCbXI3TU5iV2tTTHRvSFpkemdSc1pr",
@@ -1040,20 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSS1SeEYyVXplX09Ral9jeDRYNktWMTBwUXh2cHBFNDZibXpzVUgtemNJRHRzeFF2c2s5TzlvTFpKeTJ0N3h1eXFBb0s4bEhNbWk3TXdrY0h5SkF1bnEzYnZYMVV1M25qX29fRmpoQXkydXJBaTFfdkd0RlNsZ1JlVXFHak82WGpUWDlHNFNlYUNZeWVIS3lfZ2FFOTdtVDh4aHY4cDgwSzFSdm12cFhUa0cxYVJWVkJZX3hkMXVMV28yMFdrQ3pfU1R6dXlfZjBFb2Rhejd3b3dTTHVKeEUwaw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-05T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Ahli ULM Bongkar Dampak Teknis Pemadaman Listrik Kalsel – Teng di PTUN, LBH BN Kerugian Masyarakat Harus Dipertanggung Jawabkan – Kalimantan Kita",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLTI2TTZJQkg3cTFQRFZFSTU4TzNpeXFxQ1JKWGhUVUYyR19fYkMzZUg3eV9lbHU2T1ZCaEV0UUtsLWFUMFpPSnh1T0xXNGctRXZfVXUxWXNaZWxQb2JWSk91X2RuRFMxWldqMms5cVd2U1h0Q01Ma0V3OUlBWk1JaFRDTHd5bURfOFlHalZMNGttc1FaaVFXTWNXWnlkdkxPYWthM2VPS2VSYUN0ekxORXkyZkJiZGZFa0tOby1ZUzFPNkFNdHMzWEFFU0V1QndjalN0NXprcGxzam12WHc",
-   "sumber": "Kaki News",
-   "terbit": "2026-11-05T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Listrik Terus Padam di Banjarmasin, Wakil Wali Kota Sambangi Kantor PLN",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEpBamo1MUhTVFlaOFRoT0Z1bS14aVZnN0NIWXBudXNjNDM1QjdHYXJGZGk2dDRScVllZ2V6OHM1bzRmZFFDdTRzcFhuaThGVXkyMk5fMENUVHZEVGJLNVZ0c09vdlNBUXVETmlZYUVWblBPZTZzUW1XdlZJWENINGhGZXhiSG90ZnUwUGF1Ymg3dnVXcWlQU0Rnakx6UFJtZFBaaFdFeUw",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-11-04T10:39:00+00:00",
    "ringkas": ""
   }
  ]

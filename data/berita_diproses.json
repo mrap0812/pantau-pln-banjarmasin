@@ -585,36 +585,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "62bd1e4bb9c125c4b0725f3ee1bffb86b6226baffdfc9f61febea89b81c6cf4d",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"107070-1796577599;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "99acc4c6241fa6279cff7f71efa74ae97f0e592446e8d7e20c41ed3be75f89a0",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"107071-1796577604;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "1d379642994220417b5f2c21d2e3f41b789a798da907032b96c3ffe7781f13aa",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"107777-1796581197;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "e3720db58586696bcb70405c1accea05a1d406e1937d72c34834f24c5825efb0",
@@ -650,16 +620,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:32:19 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "7b9ed26d2d8c03b9443e694fd5bc12932137570f914a109bd22f57ae7fedaac0",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"108001-1796583026;;;\""
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1052,6 +1012,38 @@
   "http": {
    "If-None-Match": "\"112336-1796622642;;;\""
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/hasil-sidang-hari-ini-lbh-bn-tegaskan-gm-pln-kalselteng-wajib-bertanggung-jawab-atas-pemadaman-dan-kompensasi-pelanggan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
