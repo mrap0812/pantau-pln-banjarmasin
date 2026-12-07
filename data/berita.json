@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-07T11:49:49.158989+00:00",
+ "diperbarui": "2026-12-07T13:19:38.384475+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Pemuda dan Mahasiswa Kalimantan di Jakarta Akan Gelar Aksi Damai di Kejaksaan Agung RI dan PLN Pusat, Desak Audit Investigatif hingga Ganti Rugi",
+   "url": "https://jejakrekam.com/pemuda-dan-mahasiswa-kalimantan-di-jakarta-akan-gelar-aksi-damai-di-kejaksaan-agung-ri-dan-pln-pusat-desak-audit-investigatif-hingga-ganti-rugi/",
+   "sumber": "Jejak Rekam",
+   "terbit": "2026-12-07T13:13:39+00:00",
+   "ringkas": "ALIANSI pemuda dan mahasiswa asal Kalimantan yang berdomisili di wilayah Jakarta dan sekitarnya berencana menggelar aksi penyampaian aspirasi secara damai di dua titik strategis, yakni Gedung Kejaksaan Agung Republik Indonesia (Kejagung RI)"
+  },
   {
    "judul": "Trafo Listrik Meledak di Jalan Kolonel Sugiono Banjarmasin, Satu Mobil Hangus dan Warga Terluka",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYnp1UUNIb3VyWjVnRjNHYUpvZlA1dlBYVno1dFhjVDdlYm5FN2FrN0NFUXozel96ZUhtSjZyWUloeVNQUjJpdzZJUUxVaFhlZ1g0bGtxVW43RFgySFd6c3JJSFhHR2NmMHE4MzNHVktHT1ltMzFfcm50ZjVzejk3c1I1WlRPaUh1TllXOW1sUlloOHZORUdGeVl0Snh5bDM2cVEtQVctZkdQYnp1azdXeGtEV1dZaHVMRlI0SFd1aXdQajIwQS1DRFpLWmRTamIxSUNpZWNpUTgyR2lM",
@@ -419,13 +426,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Warga Bontang Terus Mati Lampu, PLN Ungkap Jadwal Normalisasi Pembangkit",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlFFeE9PeXQwRndBU0xVVzhEaWdxYUh5T0Q5RkJDeFdrdk5sS09XVmk4Slh2NS1NUVh6SDc0Y19Dd0VCX0hEdUoyY0pwZTNMWDh1WmhmMTBjUE9rSVZhbTBNRktPVEtQSkpUZXAwel9taFdaY0NSRlhNbHlxWkFxakhpUGE4a2cwMG5ROGloYktyMDV3VFN3TGRpYjZRX182SFdmUWdGVWR0SS15M2ZHUURIbGI",
-   "sumber": "EKSPOSKALTIM",
-   "terbit": "2026-11-30T19:45:39+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Isi Tuntutan Massa Yang Mendatangi PLN Tanjung Kalsel, Singgung Kerugian Akibat Mati Listrik",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVmlobktoVnZLNHotQzNoVWRCckJLTXNOM1BXQXNRMjNsZVpZTUZyMFlFWmdZdWd4RXhSSkZYWno0SC02bEpUZDBkRm9xa08yb0FfYlhLMjloV21RVjExdUU2cmxXMTlobUFuZ3Bva0ozVTdQQWkxVVNlaXhBZGZBRVcxTnNCMEZyZGZzN0ZTeU96SEdsVkczOGF6bHR1Y1hkemhhZ1BERHFhd1d3a2J4cXRpSHdnT2tZZ1NkeGlOWWR1WnE4M3pGZXB4LXlKcUxaQmQ0a0JIaHY",
    "sumber": "Tribunnews.com",
@@ -444,6 +444,13 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVG42UFJhV3BDVFdQMFdYZFdHYVAwUG0yaG90aHRNaS04X1g0c1REUWdnUzhkYWRFWDRwVUFDYUNncUJrV1UtMWJrN3RoYXNOczlyVmFHaHRXRUZUOGdxdG56SVBURWlMOWpuZHpoWlMxY1dZa0xlQkxUcHR2c1RCT0dqc2g0N3NaLTJxQ0NaVExVVHFGUldLX2pR",
    "sumber": "Dutatv.com",
    "terbit": "2026-11-30T09:35:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Warga Bontang Terus Mati Lampu, PLN Ungkap Jadwal Normalisasi Pembangkit",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlFFeE9PeXQwRndBU0xVVzhEaWdxYUh5T0Q5RkJDeFdrdk5sS09XVmk4Slh2NS1NUVh6SDc0Y19Dd0VCX0hEdUoyY0pwZTNMWDh1WmhmMTBjUE9rSVZhbTBNRktPVEtQSkpUZXAwel9taFdaY0NSRlhNbHlxWkFxakhpUGE4a2cwMG5ROGloYktyMDV3VFN3TGRpYjZRX182SFdmUWdGVWR0SS15M2ZHUURIbGI",
+   "sumber": "EKSPOSKALTIM",
+   "terbit": "2026-11-30T07:45:21+00:00",
    "ringkas": ""
   },
   {
@@ -701,7 +708,7 @@
   {
    "judul": "Apresiasi Dedikasi Guru Pesantren, YBM PLN Salurkan Insentif untuk 9 Pendidik di Banjar",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHRRRFhIN1FobTlMZHBjV1V0d2hMaWNOMkdvTk9mOGFYR3ZBRlAzZnJRSzNFOVZBdEdmZnpQOE0yZlo3OWRPZFFnek1wQjVkZHhxNVJBeV9LT1kwUUZwRnBDeXY2Mkt0SG9sSXZIbU5lY0YxNGJLN2NlaGtWTmpFb1BkMFdkTjEtNFdTaXFpNWRJRFBjTW1SWUNuYUVCanVZOGV1RDRaOVdQUQ",
-   "sumber": "Duta TV",
+   "sumber": "Dutatv.com",
    "terbit": "2026-11-24T02:11:58+00:00",
    "ringkas": ""
   },
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarbaru Banjarmasin dan Barito Kuala Hari ini",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVkF1dzg1emRjbndFRWNVV21jdWw0V0pseGdRTWdENnpHeFI5dlliLXRaMTJ0Z1Z2eEJhNGtmbDJINkdaWHhpbGVwM1k4d1FTeFdPb0FtSTJfZnZURVcxZVZfaHphUk5HMkNnVVBINFptT2J3NzBRTlZiSDF2VmgxbHNMT24xUnFIckQ1cW9UMVpLWGgyWFJDaWJoMlJOY2JJNGZqN3FDWE5tX0Vkb2J3WA",
    "sumber": "Warta Banjar",
-   "terbit": "2026-11-06T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Jumat 6 November 2026, Banjarmasin Mati Lampu Saat Jumatan",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT1B2RkhIeTVrb2tmeGp5M2hFT3VRSUlwUGpITFNrc0ZJQktwdmFRcS1SNWpIcHpyWjN1YTRoSENMalltZVpBVnFhNGpWMU9oZUpaVlFmQjZJWVZiZ25va21aZEM0dXQyTHV0MEl1dnhqZnd1dXY5ZFAxOUoya3QwRzMxMm5fMlNlLUVJTEVNUmoyNWF4cFFpNGo1eHliNWxpNlFjZFVXR1p3VnRobFFHa2tleTdCSnZxbjZiUTBMQzdhM3E0SXNmOFE0Z1BqOVpXRjhnWG1Hc1ljQQ",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-11-06T08:00:00+00:00",
    "ringkas": ""
   }
