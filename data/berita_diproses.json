@@ -555,27 +555,11 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/balikpapan-hingga-samarinda-terdampak-pemadaman-listrik-12-november-2026/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "4b76f23ac80b0e0e36c545c93b478dd9c1a1bff98d9d91e7a9f3031b50ea3f55",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "2d32189b68a42f8e7f125fe8641f1f9bbb033714d0404df83e80e1ec6cbe89de",
   "fakta": [],
   "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "30aaa9b65a227584a6308c9343e56b312181280c49806252e268ae2181a813cf",
-  "fakta": [],
-  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -614,16 +598,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 14:19:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "4bd059d4ea2758f28dae0755c9f18b0c5856ce58fa8894f51ea290d8c6c56659",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 14:49:48 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -897,9 +871,7 @@
   "sha": "49882e0d9ee177b9b2d81895c1a53b64109c78fb3ea76b5e14682f3df567c8b3",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Mon, 07 Dec 2026 00:47:26 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartabanjar.com/2026/12/07/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-hari-ini-termasuk-asrama-haji": {
@@ -1044,6 +1016,34 @@
   "fakta": [],
   "tahan": true,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "6904a2647407907115eacb0119bc0cb77d891540b3c8cd07ab99ed75d786099f",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 03:19:54 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/balikpapan-hingga-samarinda-terdampak-pemadaman-listrik-12-november-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "fd5cdd99e7872a496d1d857bcfadb42b5be27b9cc32d8c44a137d7b4eef795ce",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/protes-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "49882e0d9ee177b9b2d81895c1a53b64109c78fb3ea76b5e14682f3df567c8b3",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 02:40:06 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
