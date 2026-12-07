@@ -23,22 +23,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1366116/jadwal-potensi-pemadaman-listrik-di-kalsel-hari-ini-selasa-23-juni-2026-cek-di-wilayah-banjarmasin": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385830/jadwal-pemadaman-listrik-di-banjarmasin-30-november-2026-simak-pula-martapura-dan-banjarbaru": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385951/10-tahun-padam-gubernur-kalsel-dan-bupati-tabalong-pimpin-penyalaan-kembali-api-tugu-obor-mabuun": "2026-12-01T12:24+08:00",
- "https://banjarmasin.tribunnews.com/kalsel/1370027/banyak-terapkan-kandang-close-house-peternakan-ayam-di-banjar-rawan-kematian-saat-listrik-padam": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "646fb5244ff2aaa787173e233a74e32b83bd40dc8aa85ccd26b6fe79fec0ed53",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386329/gmpd-gelar-aksi-di-banjarbaru-soal-pemadaman-listrik-ini-penjelasan-manajemen-pln-uid-kalselteng": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "1d1d79a5beb0a0fa60efe18bd5df780e6822936a02950c6240702474a853303c",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1370115/belum-ada-laporan-kematian-ayam-broiler-akibat-pemadaman-listrik-dan-cuaca-panas-di-hss": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "c63005ba980e36b6c171fd468471448b9e21e1144b7c44b838051b08fd602639",
@@ -312,71 +296,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386484/jadwal-pemadaman-listrik-di-kalsel-5-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
-  "awal": "2026-12-05T13:20+08:00",
-  "sha": "b80f6cfb475c89e83ca3505eaec7f2479bf583b4aae7bd8642fd592daf4f46a0",
-  "fakta": [
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "14:00",
-    "17:30",
-    "G"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "14:00",
-    "17:30",
-    "H"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "14:00",
-    "17:30",
-    "I"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "14:00",
-    "17:30",
-    "J"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "17:00",
-    "20:30",
-    "C"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "17:00",
-    "20:30",
-    "D"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "17:00",
-    "20:30",
-    "E"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-05",
-    "20:00",
-    "23:00",
-    "A"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/04/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-padam-8-jam": {
   "awal": "2026-12-05T18:50+08:00",
   "sha": "7d27d049b02f7cfb753475f57ed062052e4bbc8976332ac2e01da46ebc64d4b1",
@@ -558,16 +477,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:44:06 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "8b5875c2dd37a159d67c16ca68fbc377b9016aa07e257a3bb2719ad193175439",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 18:19:53 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1043,6 +952,97 @@
  "https://banjarmasin.tribunnews.com/kalsel/1386289/fdm-banjarmasin-desak-audit-pln-kalselteng-imbas-pemadaman-listrik-berkepanjangan": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "6e604f06569ba9591b8ca5ec0b3c677bde0eb19b1504469340bb45fe4e8dfc8b",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "03d7afa170f0fa50423fb3c54eb7a46a0747d56f899a325234f888f53f3bc748",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 07:47:29 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386329/gmpd-gelar-aksi-di-banjarbaru-soal-pemadaman-listrik-ini-penjelasan-manajemen-pln-uid-kalselteng": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "f27ad53f373949419a82484e046ee409ef291f0f2b33a0b5bd109cecfd8fcf01",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386484/jadwal-pemadaman-listrik-di-kalsel-5-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-05T13:20+08:00",
+  "sha": "322712381eb7bbede6bf4a665866a6be02b5683c157599cf5730f7026b2dd621",
+  "fakta": [
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "14:00",
+    "17:30",
+    "G"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "14:00",
+    "17:30",
+    "H"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "14:00",
+    "17:30",
+    "I"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "14:00",
+    "17:30",
+    "J"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "17:00",
+    "20:30",
+    "C"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "17:00",
+    "20:30",
+    "D"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "17:00",
+    "20:30",
+    "E"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-05",
+    "20:00",
+    "23:00",
+    "A"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1370027/banyak-terapkan-kandang-close-house-peternakan-ayam-di-banjar-rawan-kematian-saat-listrik-padam": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "d9241e53e038ae7c896e9166f34f4a4a875e3d63ce7794ea2a916fe8e8fd01a4",
   "fakta": [],
   "tahan": false,
   "http": {},
