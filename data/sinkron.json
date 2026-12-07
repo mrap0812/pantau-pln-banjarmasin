@@ -4,8 +4,16 @@
    "dibaca": 3,
    "gagal": 0
   },
+  "pojokbanua.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
   "wartabanjar.com": {
-   "dibaca": 3,
+   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -118,7 +126,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-08T00:50:08+08:00",
+ "diperiksa": "2026-12-08T01:19:59+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
