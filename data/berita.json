@@ -1,10 +1,39 @@
 {
- "diperbarui": "2026-12-07T05:19:40.102610+00:00",
+ "diperbarui": "2026-12-07T05:50:01.699576+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Jadwalkan Pemadaman Bergilir di Kalsel dan Kaltim",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TbU51MXpXLS0yZnZ4QU9TTUxkaTJySmw2aWJvQnVlX0wwUXRVVF9UWEpVTThScnVFSVoyWGJCbXI3TU5iV2tTTHRvSFpkemdSc1pr",
+   "sumber": "شبكة تواصل الإخبارية",
+   "terbit": "2026-12-07T05:27:43+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN Jadwalkan Pemadaman Listrik di Kalsel dan Kaltim 7 Desember",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XdkVXNTZIU3dNZW1KWS1XNmZ3UzBMdWQ1X2FZMW54M3p0c0tSSWNyOV9Rc3FHcGdsT2R4QjBwdHl2LUl5c1pwcGVMWDQ4LWNfREU4",
+   "sumber": "شبكة تواصل الإخبارية",
+   "terbit": "2026-12-07T05:26:41+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN Atur Pemadaman Balikpapan Saat Pasokan Listrik Kaltim Defisit",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00N2s4b0hWeXJHeGN1V1pmeHRjejRqSmtFTUxST2JjcEgzN0JMWDNRM1JVZUpfb3RBd0ZFZTVxemR2Qk1Va1VKQlVyaHdGaVR0MkVuRmlZOFJua1JjUVhzU282MWlKNElLWkFaVmlNek52UURRbW53",
+   "sumber": "infotoday.id",
+   "terbit": "2026-12-07T05:26:35+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN Jadwalkan Pemadaman Listrik di Kalsel dan Kukar 7 Desember",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55S1R3cjNfb2VRVlNTX0hJb1d3Y1M2Nk5HNDBnYTdCdGZVWXZ2U2FqRUVsSTIzbjhiQnh6cVlXMlhUaG5wTDVwY0MyZml3VlZZWk8xZl9mV3BKWWpBQXVIRTRrc1AwWFdobXBMRTJnQQ",
+   "sumber": "infotoday.id",
+   "terbit": "2026-12-07T05:25:03+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Kalsel 7 Desember 2026: Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB",
@@ -1025,34 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNEpBamo1MUhTVFlaOFRoT0Z1bS14aVZnN0NIWXBudXNjNDM1QjdHYXJGZGk2dDRScVllZ2V6OHM1bzRmZFFDdTRzcFhuaThGVXkyMk5fMENUVHZEVGJLNVZ0c09vdlNBUXVETmlZYUVWblBPZTZzUW1XdlZJWENINGhGZXhiSG90ZnUwUGF1Ymg3dnVXcWlQU0Rnakx6UFJtZFBaaFdFeUw",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-04T10:39:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 4 November 2026, Alalak Selatan Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNTRtTkI4cjRyQzBwMzRRYVhIYjBSOUR2NmlxRzdxVkRBbF81TEJFYURQbkl4ZWlJY2YxbUctMU1jY1V2V3pNMXp5cTc2OVFQUnZtUm1WSEJyRUx6TzlHcnl3TEJNTTFOYkduSUV5dVdaV0FtVW56dXFmWWVQRkVabnA2RmNscnBVdjdMRUw5TGVjY3lVMzFhT2oyR2NyZ0RzUm14MjhsNk1iSWtBbjJuZFUzVEo5aW5fbExPdFBoVzhFaGxnRmVweXpB",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-04T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Tanpa Padam, PLN Lakukan Online Washing Isolator GI Asam-Asam sebagai Wujud Semangat Hari Pahlawan",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRHc1N090VVJLTHVjTHVOSmsySFBnUUJPTjZnaTQzbGFZNGFVbjl3MUJPQ0lBYmwxNjFrN1ZZS1AxM182U0M3bGprMUxvUjlkU0Zjc3dScGxwNjhkNFVSMm96cnppOFhWaW56TzVETXVZNUdkVFlvb2JhSnNoT2d2Y2dPa1dlUTZKZHdJ",
-   "sumber": "Rilis Kalimantan",
-   "terbit": "2026-11-04T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 3 November 2026, Sultan Adam Mati Listrik",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNENiRTFEdkgtRlFJM0NVekZ3MEtYZjZ5Q2lVdDRjQXhVQnBpanNpN2s0ZkhwYTJRLWlhdTdkUGlmRk5YMGIwWk54M2xxY05yR3QxNjdKc01ERU10YmRlUVROYmJ4QS01X2J6TllFSEh4UDVpckV1bGVyV2ZKOE0tbEtnZHJyajQ1MTEyVHBSQ0xpWVliSTBnUnpjQlZLQS1nTWFTR00tN1ZXRFVrcHdORTJkZ1dTc2diOWhNejZWUEpTcHluejBZQThB",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-03T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 2 November 2026, Simak Giliran Pagi Hari",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHYtXzd6OURWZ1I4czI4WTZZekdHR3QydnZ4dzZoZTdlZFVuYjl3SDFFaTNnZjJ4OExQMlNTdmFfY0lpMFZCWHg0Y2NaLVFIWHdvWE5VSUVtcW0xcGc2OFo5RTdxN1NTRnpBWmZURy1FUXVQbEVhRWR5VjdBY05pWTUxMEhJUjhmOUg4Yl9qMHplX0p3ZEQ3b195Um5HWnc4RzhxbTlSb1RuODJRUHBHQzNUMVZmd2VPWlZsNExYWndWaUJhbXYyaw",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-02T08:00:00+00:00",
    "ringkas": ""
   }
  ]

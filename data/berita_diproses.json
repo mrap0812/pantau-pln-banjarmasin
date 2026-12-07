@@ -699,14 +699,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "c02bd61ac6164e6c5326447ba0b101e78b4ff9c396c51dafd382441f06a24ca7",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386405/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-4-desember-2026-durasi-35-jam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "ad6157b889f166a435dc6707b602163a3a4170f14ecd9920b950812c211bbb9e",
@@ -785,16 +777,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "37a2d6c88e04fb67a9cec5b8df8216d39639579a21d421850b103709d7f70d47",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"108806-1796590198;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-kutim-bengalon-hingga-sangkulirang-terdampak/": {
   "awal": "2026-12-07T08:19+08:00",
   "sha": "3365f343a3f57a4bb13cbb76daf395ae3ce58cb0e7b58199dc50bfbd8ca9f601",
@@ -804,14 +786,6 @@
    "If-None-Match": "\"160e2-661fffd4a787f\"",
    "If-Modified-Since": "Mon, 07 Dec 2026 00:05:54 GMT"
   },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "32ccbe466272ec62a80eabe2c9dbb692a9b1f84e6acaa33d556d6b247f8dbb3b",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
@@ -861,24 +835,6 @@
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
-  "awal": "2026-12-05T03:49+08:00",
-  "sha": "c97ce70e3420f9c696d44211d7ec28321fa94691e9f3636fe85e52c754d9ac08",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "489274e0ec6d9f71349666d2088d812dc7c0464ef662b553e3a95b2ac3db54b8",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"111070-1796610005;;;\""
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://pojokbanua.com/terdampak-pemadaman-listrik-bergilir-umkm-di-banjarbaru-menjerit/": {
@@ -1044,6 +1000,58 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-07T13:50+08:00",
+  "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "50936c4ad40a06607f19fc4f7f016fa3c8673c4b648cdeb9d73414fe81140941",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/lbh-borneo-nusantara-buka-posko-pengaduan-pemadaman-listrik-bergilir-kalselteng/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "7c6852d6a3c3d77ff07cab5482341d54d0a5bed1ccda567bb2df5407784a5ad9",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"112335-1796622630;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "f321a61fc5b38d77e3e2a2b9860003d01146b404e009fb14167a31d6adb9aece",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "ca8c2288fcc93255559c5779af0fb4188ac3b3f753a33385ca0a65a8775ca511",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "9f31ef15fe4594e6b10b02ec2d9e499ea5679384fdf30b614f5b85edbcf61554",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"112336-1796622642;;;\""
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
