@@ -1005,7 +1005,10 @@
   "sha": "063e59a7ad6b61a6fc151597be247c9e1373c60b58813cc63b79ae639daae26a",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"16087-6620091d968d1\"",
+   "If-Modified-Since": "Mon, 07 Dec 2026 00:47:26 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
@@ -1013,7 +1016,9 @@
   "sha": "49882e0d9ee177b9b2d81895c1a53b64109c78fb3ea76b5e14682f3df567c8b3",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 00:47:26 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
