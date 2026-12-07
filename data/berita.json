@@ -1,7 +1,8 @@
 {
- "diperbarui": "2026-12-07T13:19:38.384475+00:00",
+ "diperbarui": "2026-12-07T13:49:39.706192+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -708,7 +709,7 @@
   {
    "judul": "Apresiasi Dedikasi Guru Pesantren, YBM PLN Salurkan Insentif untuk 9 Pendidik di Banjar",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHRRRFhIN1FobTlMZHBjV1V0d2hMaWNOMkdvTk9mOGFYR3ZBRlAzZnJRSzNFOVZBdEdmZnpQOE0yZlo3OWRPZFFnek1wQjVkZHhxNVJBeV9LT1kwUUZwRnBDeXY2Mkt0SG9sSXZIbU5lY0YxNGJLN2NlaGtWTmpFb1BkMFdkTjEtNFdTaXFpNWRJRFBjTW1SWUNuYUVCanVZOGV1RDRaOVdQUQ",
-   "sumber": "Dutatv.com",
+   "sumber": "Duta TV",
    "terbit": "2026-11-24T02:11:58+00:00",
    "ringkas": ""
   },

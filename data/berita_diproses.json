@@ -614,16 +614,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
-  "awal": "2026-12-06T21:49+08:00",
-  "sha": "244a25dcf3839122497c241f7db3a5ab9be1f97b856ed3dc8964e02595f2787b",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Mon, 07 Dec 2026 05:28:40 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
   "awal": "2026-12-07T00:19+08:00",
   "sha": "93dfd208bd701ebd584ede8a214f69b57790e8865667c6d7b2ebd95f0c7b8281",
@@ -1026,16 +1016,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "80deeec22223d7261d26466743f379f8f5c94b3ecf4fe164ad27f33373e0f49e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"115651-1796646000;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "4ffb0d37471346ecfb6505a3cb9839cf0a21cc35a7c38e1ff3a385c5d484c199",
@@ -1046,14 +1026,29 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
   "awal": "2026-12-04T23:10+08:00",
-  "sha": "fd51971ffc2983512a9aa6ed78bb4efe90be8da0ae282f3b352490466652f1e2",
+  "sha": "2205c60e6b1471def32c6bc84a88fdfdedf44ab98ed26ebfb218dfc8c3b0a0b2",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
+  "awal": "2026-12-06T21:49+08:00",
+  "sha": "03d44e81f17dc44779ac9292eeb92cc9f88ef4adc246e23a990db647362ac222",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-None-Match": "\"15d41-6620a5d56d644\"",
-   "If-Modified-Since": "Mon, 07 Dec 2026 12:28:35 GMT"
+   "If-Modified-Since": "Mon, 07 Dec 2026 11:36:22 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
