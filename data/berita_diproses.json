@@ -555,14 +555,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "2d32189b68a42f8e7f125fe8641f1f9bbb033714d0404df83e80e1ec6cbe89de",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
@@ -588,16 +580,6 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:21:27 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "baba74bdc3823aa72d9ad4c3c5f4b18ff2d67738e3cba368984f3a0685e55756",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 14:19:52 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -897,16 +879,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "49e1fe7a72cd901d99a0c4691b1b2a3f57786caf3ae4a124df27907174cfae2c",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Mon, 07 Dec 2026 01:49:55 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "ed05a63ae87cdc4209ec914883e6397e85fcf7ea60f73c972a9e1d3f701ccaaa",
@@ -1043,6 +1015,37 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Mon, 07 Dec 2026 02:40:06 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-listrik-bergilir-di-banjarbaru-bikin-pengelola-toko-frozen-food-waswas/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "167035d6f17b9e833e7cda72c6d48183b92519a152780434a00fffd082d179c8",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 03:49:54 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-9-wilayah-kaltim-cek-daftar-lokasinya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "22dc13beecf07ca4cb4dcb7988a84e0e7112f2071fe8dec3ef7a80d291045e03",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"17adb-6620306268a31\"",
+   "If-Modified-Since": "Mon, 07 Dec 2026 03:43:07 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "1cb1d190875837542d6b0276a61e3c4168463a712bb3e873d53c1db56221cd34",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 03:49:56 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
