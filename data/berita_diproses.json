@@ -784,14 +784,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
-  "awal": "2026-12-05T03:49+08:00",
-  "sha": "fa0a33eea64e73341d6a2c67b4dfb195aa4c8df567fb7bae2e3651988126f421",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/respons-pemadaman-listrik-wali-kota-banjarmasin-tuntut-klarifikasi-pihak-pln/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "441ce70f55340068ce9fd3e6c686a2503698c503a786d68a9622f48a2e06cbc3",
@@ -1044,6 +1036,14 @@
  "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "d05d9e236331a3dbe60dcea7eb1408a4906cdaa3e0e503e693baee591a9154c6",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "ff68a48b79f60b70dd68ae6a8f99ca67f21554cf4724925cf5433c1a32b5bc2b",
   "fakta": [],
   "tahan": false,
   "http": {},
