@@ -505,14 +505,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
-  "awal": "2026-12-04T22:33+08:00",
-  "sha": "d990cadad92c415ac899048457c02e1cb9fd05d893ca75dd148b9203324de3fc",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pemadaman-listrik-dan-antrean-bbm-dprd-kukar-minta-solusi-konkret/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "3cfd3d71f10505069d7f2080fb09c10be6dc35d86186744ce6454328510ffeca",
@@ -613,14 +605,6 @@
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 08:31:29 GMT"
   },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "972a10d77566f179143cb7634b412d59f8205128642ae0ebfd72d6e1e2f31948",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/buntut-pemadaman-bergilir-pln-uid-kalselteng-didesak-audit-manajemen-dan-penuhi-janji-normalisasi-listrik/": {
@@ -1011,6 +995,22 @@
  "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "32ccbe466272ec62a80eabe2c9dbb692a9b1f84e6acaa33d556d6b247f8dbb3b",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-samarinda-14-november-ini-74-wilayah-terdampak/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "063e59a7ad6b61a6fc151597be247c9e1373c60b58813cc63b79ae639daae26a",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/hppmtl-desak-pln-hentikan-pemadaman-bergilir-dprd-tanah-laut-fasilitasi-dialog/": {
+  "awal": "2026-12-04T22:33+08:00",
+  "sha": "49882e0d9ee177b9b2d81895c1a53b64109c78fb3ea76b5e14682f3df567c8b3",
   "fakta": [],
   "tahan": false,
   "http": {},
