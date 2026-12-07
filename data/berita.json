@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-07T00:49:37.971462+00:00",
+ "diperbarui": "2026-12-07T01:49:38.406561+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Batola Hari ini, Termasuk Asrama Haji",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQajlhSTN5SGtjektoMnNKcWY0ZXlzR085RUxKNzRtZ3hHRHhLSTR0R2FPbEtwTkhuNUU1QmNaSHNTTEJXcnVvUUxCdDhuRTlteEI3UzB3NjVlU0VGbVQ0ZjFSeDZfcFFhRTlCWWN2anlZQkMxbmxsT0RrNTZETjdXVEJqTGxRNEVjMm11cjlaT21KSGpGZkV4TTF3VVhoeTFQSTRqS3V3SVRjcWRrMXdSWkhlM3AxcUI0aE4wWXowbw",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-07T01:37:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Pemadaman Bergilir, PLN Kalselteng Janjikan Kompensasi untuk Pelanggan",
    "url": "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUhfSDUwMVpyT19vZzY0THVZeWo4UFl4cVVJVm9sbFNYcGpfR2NjSkJfaEZpQVF6Y0dJUGtGVjB5aHRfTDVscmN4cHpMVTlVZ182WHd1ZzBhN0xjYmdfZGxtZWRfQkpCejNROHo2TWUtUEFwLXphdG82Wkd6bFp2Q3ZaaGhScTVZNHpScEtnckRoQ3ZYMXl1a3BRYW9MNG84aXFESl9YYm5iQVJlT2c",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-02T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 1 November 2026, Sungai Andai Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR3BfSkdtUHVWNzJaYUNiakpSTzhwMndoN092TXVQaUtUb2hKQTRkbnVUNWY5MElsbUhqR0NoY3ZCVDF2aGU0RzBUYTRsT1pHY3lYMHBTUVNYUVB2c3JMb1dMZGxoSXJRTWJsUWE1cURIQW5qVW5RaTN6b2RUZmJQblkyZ1NWYm1aNWdKbFB6bzZ4dnZDMTFTZzhRbnpDM0xjY0M5ZE5WcmVJb0U4R3A5emtrUExLYkpaTGFEdnh3ZWdqQWh2bTZn",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-01T07:00:00+00:00",
    "ringkas": ""
   }
  ]

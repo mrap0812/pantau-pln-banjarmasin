@@ -651,16 +651,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "0dec5fa02928e6280865f2547116d97c45d4386bfef6ef0a1691bdde3f003326",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 13:43:46 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/ketua-dprd-kapuas-minta-pln-berikan-kompensasi-atas-pemadaman-listrik/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "4bd059d4ea2758f28dae0755c9f18b0c5856ce58fa8894f51ea290d8c6c56659",
@@ -671,40 +661,12 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "25f44aa2f6637b8250a8a832a5eec8c8e1f210eae71d553c6c731aaaed0276b7",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "ffe539bb9bb8c5e8ccf32b707cdd9b3bbc59d783bd56f6ba85e6224111aad809",
   "fakta": [],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "efaa6915d384e13eaec5f5f0452e6506b639a9d9059e0167208103c70f94e651",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 13:51:26 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "6720dedab18b2bd42ec17e5c7e36dd4cf251904e08ace7358b474465f98fb737",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 13:54:19 GMT"
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
@@ -1019,6 +981,70 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/07/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-batola-hari-ini-termasuk-asrama-haji": {
+  "awal": "2026-12-07T09:49+08:00",
+  "sha": "bd3ab4b76bfa27a03544097515b1a21bfd26d670a90daa18d628c1e76fab2245",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-07",
+    "10:00",
+    "13:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-07",
+    "10:00",
+    "13:30",
+    "Y2"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pln-minta-maaf-imbas-pemadaman-bergilir-targetkan-listrik-pulih-bulan-ini/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "49e1fe7a72cd901d99a0c4691b1b2a3f57786caf3ae4a124df27907174cfae2c",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 01:49:55 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/14-kawasan-balikpapan-terdampak-pemadaman-listrik-31-oktober-2026/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "ed05a63ae87cdc4209ec914883e6397e85fcf7ea60f73c972a9e1d3f701ccaaa",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"15a6d-66200f1f06532\"",
+   "If-Modified-Since": "Mon, 07 Dec 2026 01:14:18 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/wali-kota-dialog-dengan-masyarakat-banjarbaru-tampung-aspirasi-hingga-keluhan-pemadaman-bergilir/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "52dc2e6f9aade8336071c8bdab32544338b0ea5d51490244ba2676b45b511cf5",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 01:49:56 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-kembali-terjadi-pln-sebut-sejumlah-pembangkit-masih-pemulihan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "f8e13b80eab772561c44596b1962c34207553ce63f1336a185571726872766ce",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 01:49:56 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
