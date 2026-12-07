@@ -539,22 +539,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "76989a26abe7935c56e68add0ed85b437a3b85475da3b81dafe49b85978b257f",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "10fd40a72b663ee02b9f1b587b074686a8b1536e1da31de1db92011057ad9271",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
@@ -571,24 +555,6 @@
   "http": {
    "If-Modified-Since": "Sun, 06 Dec 2026 13:24:53 GMT"
   },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "efccd3c6f8acda537ca93a680e5163ac5a210cf1dbd59b7a5aa7d0fb785474c5",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 13:21:27 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "ffe539bb9bb8c5e8ccf32b707cdd9b3bbc59d783bd56f6ba85e6224111aad809",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
@@ -1044,6 +1010,40 @@
   "http": {
    "If-Modified-Since": "Mon, 07 Dec 2026 04:20:08 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "c97f76f3f03b06eac9415b3f1243c6e0160ec17eb33a5a9060cc0da53fd30cab",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "14c196f0ae15467c6c117a3880632a77c6cec7f9b528a968811a1c87f16e2db6",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/prabowo-pinta-bahlil-atasi-masalah-listrik-padam-di-kalimantan/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "9f870f176b6d1c902b6b13141546b541ed7d0eb15427fd7a7295cb38d39fe410",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 07 Dec 2026 04:50:04 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/jadwal-pemadaman-listrik-salatiga-27-28-oktober-2026-cek-wilayahnya/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "52a3a5268ed9425782b1a56c1269778dc3530a3a63d52e620c1348ca741832a4",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

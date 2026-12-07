@@ -1,10 +1,18 @@
 {
- "diperbarui": "2026-12-07T04:19:39.526402+00:00",
+ "diperbarui": "2026-12-07T04:49:40.069588+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel 7 Desember 2026: Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-07T04:18:47+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Batola Hari ini, Termasuk Asrama Haji",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQajlhSTN5SGtjektoMnNKcWY0ZXlzR085RUxKNzRtZ3hHRHhLSTR0R2FPbEtwTkhuNUU1QmNaSHNTTEJXcnVvUUxCdDhuRTlteEI3UzB3NjVlU0VGbVQ0ZjFSeDZfcFFhRTlCWWN2anlZQkMxbmxsT0RrNTZETjdXVEJqTGxRNEVjMm11cjlaT21KSGpGZkV4TTF3VVhoeTFQSTRqS3V3SVRjcWRrMXdSWkhlM3AxcUI0aE4wWXowbw",
@@ -475,13 +483,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-27T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Tiga Kecamatan di Tanahbumbu Malam Ini 27 November 2026 Padam Listrik, Ini Wilayah Terdampak",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo",
    "sumber": "Tribunnews.com",
@@ -493,6 +494,13 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T05:54:12+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-27T03:58:24+00:00",
    "ringkas": ""
   },
   {
@@ -1045,13 +1053,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 2 November 2026, Simak Giliran Pagi Hari",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcHYtXzd6OURWZ1I4czI4WTZZekdHR3QydnZ4dzZoZTdlZFVuYjl3SDFFaTNnZjJ4OExQMlNTdmFfY0lpMFZCWHg0Y2NaLVFIWHdvWE5VSUVtcW0xcGc2OFo5RTdxN1NTRnpBWmZURy1FUXVQbEVhRWR5VjdBY05pWTUxMEhJUjhmOUg4Yl9qMHplX0p3ZEQ3b195Um5HWnc4RzhxbTlSb1RuODJRUHBHQzNUMVZmd2VPWlZsNExYWndWaUJhbXYyaw",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-11-02T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin dan Banjarbaru Sampai Jam 11 Malam",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQUhfSDUwMVpyT19vZzY0THVZeWo4UFl4cVVJVm9sbFNYcGpfR2NjSkJfaEZpQVF6Y0dJUGtGVjB5aHRfTDVscmN4cHpMVTlVZ182WHd1ZzBhN0xjYmdfZGxtZWRfQkpCejNROHo2TWUtUEFwLXphdG82Wkd6bFp2Q3ZaaGhScTVZNHpScEtnckRoQ3ZYMXl1a3BRYW9MNG84aXFESl9YYm5iQVJlT2c",
-   "sumber": "Warta Banjar",
    "terbit": "2026-11-02T08:00:00+00:00",
    "ringkas": ""
   }
