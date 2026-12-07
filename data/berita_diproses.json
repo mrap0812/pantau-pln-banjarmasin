@@ -585,14 +585,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
-  "awal": "2026-12-07T13:50+08:00",
-  "sha": "5497e76f10767742b71c7e10b0ebc2d27d8a420d57e62df8ee8886f64c4315ce",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386289/fdm-banjarmasin-desak-audit-pln-kalselteng-imbas-pemadaman-listrik-berkepanjangan": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "6e604f06569ba9591b8ca5ec0b3c677bde0eb19b1504469340bb45fe4e8dfc8b",
@@ -1046,7 +1038,15 @@
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
   "awal": "2026-12-07T00:19+08:00",
-  "sha": "d4a93e99d6531b61d4322315f15444352072a85d92645f964275d608a098e754",
+  "sha": "5e57f3cf6fdaf0d16745d9b9ec8571a7ab6cc6529da68dc05eea9e110241040e",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-07T13:50+08:00",
+  "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
   "fakta": [],
   "tahan": false,
   "http": {},
