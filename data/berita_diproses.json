@@ -988,7 +988,10 @@
   "sha": "df9c45c5091f83c03498d051ff04ea300f3cb5ac9151e9736f0d3e721fb9c328",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"15c6d-662115dfa67e5\"",
+   "If-Modified-Since": "Mon, 07 Dec 2026 20:49:50 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
