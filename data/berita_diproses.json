@@ -622,22 +622,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/ahli-ulm-bongkar-dampak-pemadaman-listrik-kalselteng-di-ptun-lbh-bn-kerugian-masyarakat-harus-dipertanggungjawabkan/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "f5026686d087a5aa961460713664e1daffa11c75769626ccbde97721f77523da",
@@ -1048,6 +1032,26 @@
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/legalitas-tindakan-pemadaman-listrik-di-kalsel-kalteng-mulai-diuji-di-hadapan-majelis-hakim/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "fc9f0852eca28e4578113630b9ac09e00c077165b19b7a55fadd3a2a58c54b37",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"115650-1796645996;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/gugatan-pemadaman-listrik-ahli-hukum-administrasi-negara-uji-tanggung-jawab-pln-di-ptun/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "80deeec22223d7261d26466743f379f8f5c94b3ecf4fe164ad27f33373e0f49e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"115651-1796646000;;;\""
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
