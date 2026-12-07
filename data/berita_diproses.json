@@ -23,25 +23,9 @@
  "https://banjarmasin.tribunnews.com/kalsel/1366116/jadwal-potensi-pemadaman-listrik-di-kalsel-hari-ini-selasa-23-juni-2026-cek-di-wilayah-banjarmasin": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385830/jadwal-pemadaman-listrik-di-banjarmasin-30-november-2026-simak-pula-martapura-dan-banjarbaru": "2026-11-30T13:58+08:00",
  "https://banjarmasin.tribunnews.com/kalsel/1385951/10-tahun-padam-gubernur-kalsel-dan-bupati-tabalong-pimpin-penyalaan-kembali-api-tugu-obor-mabuun": "2026-12-01T12:24+08:00",
- "https://banjarmasin.tribunnews.com/kalsel/1385134/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-24-november-2026-padam-hingga-tengah-malam": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "324b942e60a0f8fb4559a80a1bf80ce5ae9c23d2d5e6a42d5e4f215f0f54f561",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1370027/banyak-terapkan-kandang-close-house-peternakan-ayam-di-banjar-rawan-kematian-saat-listrik-padam": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "646fb5244ff2aaa787173e233a74e32b83bd40dc8aa85ccd26b6fe79fec0ed53",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "2e108bca85466c40b097caf4eaa582526bfa4a9ba101e4df600e33e86fcb4817"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386289/fdm-banjarmasin-desak-audit-pln-kalselteng-imbas-pemadaman-listrik-berkepanjangan": {
-  "awal": "2026-12-04T22:49+08:00",
-  "sha": "94b98471349f44afffa22d77fd8fa5a782822e761ecd4525f83fccca3a14e501",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -547,14 +531,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
-  "awal": "2026-12-07T00:19+08:00",
-  "sha": "5e57f3cf6fdaf0d16745d9b9ec8571a7ab6cc6529da68dc05eea9e110241040e",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "36564b6a99e3522fbc3451c5786539c4f330c3570ea9bf9c6f6faae086a8f996",
@@ -952,14 +928,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
-  "awal": "2026-12-07T13:50+08:00",
-  "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "50936c4ad40a06607f19fc4f7f016fa3c8673c4b648cdeb9d73414fe81140941",
@@ -1046,6 +1014,38 @@
   "http": {
    "If-Modified-Since": "Mon, 07 Dec 2026 05:28:40 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
+  "awal": "2026-12-07T00:19+08:00",
+  "sha": "93dfd208bd701ebd584ede8a214f69b57790e8865667c6d7b2ebd95f0c7b8281",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1385134/jadwal-pemadaman-listrik-di-martapura-dan-banjarbaru-24-november-2026-padam-hingga-tengah-malam": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "85544f1831b6788f308c24aab69eeecef1b3f6de45ba9e0ba67b90b4ae9ce434",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-07T13:50+08:00",
+  "sha": "5497e76f10767742b71c7e10b0ebc2d27d8a420d57e62df8ee8886f64c4315ce",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386289/fdm-banjarmasin-desak-audit-pln-kalselteng-imbas-pemadaman-listrik-berkepanjangan": {
+  "awal": "2026-12-04T22:49+08:00",
+  "sha": "6e604f06569ba9591b8ca5ec0b3c677bde0eb19b1504469340bb45fe4e8dfc8b",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
