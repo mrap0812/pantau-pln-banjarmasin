@@ -988,10 +988,7 @@
   "sha": "df9c45c5091f83c03498d051ff04ea300f3cb5ac9151e9736f0d3e721fb9c328",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15c6d-6620e4965fd90\"",
-   "If-Modified-Since": "Mon, 07 Dec 2026 17:09:20 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/11/pemadaman-listrik-kembali-berulang-pemko-banjarmasin-layangkan-surat-pln-tindaklanjuti-gangguan/": {
@@ -1007,22 +1004,6 @@
  "https://poroskalimantan.com/pemadaman-listrik-bergilir-kembali-melanda-tanah-bumbu/": {
   "awal": "2026-12-04T22:33+08:00",
   "sha": "d05d9e236331a3dbe60dcea7eb1408a4906cdaa3e0e503e693baee591a9154c6",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "8fd23de5ece079ad93f64ca0d4409b8566880bf55a5d9456cdeadcaa09a164ed",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "8d9ec4aefaefd4d0b8124e42c8e61f291183b0c7af12eeb396fed9d233774dec",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -1047,6 +1028,22 @@
  "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
   "awal": "2026-12-05T03:49+08:00",
   "sha": "d915702487bb8f271529f79523ceebfaad8adea49c1734d07a582873997925d3",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "e4d856f04bc875d41d18f4aafbe0ac4b13980a2ef4dc52fa68a422aebe6256b8",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "a51bcaa897b31c1d4fde7c96a3d442b3ceee6143bf0654357bcff1fe1bd92c43",
   "fakta": [],
   "tahan": false,
   "http": {},
