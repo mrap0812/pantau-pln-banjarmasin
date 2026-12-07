@@ -416,24 +416,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "53c33cf990e5c6f4daf76747927c9657ef3eaed628b5ec6b7620a39b9abda3c1",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
-  "awal": "2026-12-04T22:58+08:00",
-  "sha": "36564b6a99e3522fbc3451c5786539c4f330c3570ea9bf9c6f6faae086a8f996",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"107068-1796577597;;;\""
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "e3720db58586696bcb70405c1accea05a1d406e1937d72c34834f24c5825efb0",
@@ -1045,6 +1027,26 @@
   "tahan": false,
   "http": {
    "If-None-Match": "\"114950-1796640599;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/bank-kalsel-pastikan-layanan-tetap-normal-meski-terdampak-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "6629180f296b5677c7ce19e9810ca2143db5caabf897b2157fe49de22f25c72e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"115267-1796642404;;;\""
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartaniaga.com/dprd-kotabaru-minta-pln-terbuka-soal-pemadaman-bergilir-pln-ungkap-penyebab-gangguan-dan-langkah-penanganannya/": {
+  "awal": "2026-12-04T22:58+08:00",
+  "sha": "79844abdcae5fef64479da51cfab6826963c7e200d6b348a6313569edc4b7119",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"115269-1796642408;;;\""
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
