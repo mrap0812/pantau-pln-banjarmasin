@@ -1,19 +1,15 @@
 {
  "akses": {
-  "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 3
-  },
   "jejakrekam.com": {
-   "dibaca": 1,
+   "dibaca": 3,
    "gagal": 0
   },
-  "pojokbanua.com": {
+  "prudensi.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 2,
    "gagal": 0
   }
  },
@@ -87,6 +83,13 @@
  "berita": "2026-12-07T14:19:38.802942+00:00",
  "celah": [
   {
+   "tanggal": "2026-12-08",
+   "ulp": [
+    "Ahmad Yani",
+    "Lambung Mangkurat"
+   ]
+  },
+  {
    "tanggal": "2026-12-07",
    "ulp": [
     "Lambung Mangkurat"
@@ -119,7 +122,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-07T23:50:02+08:00",
+ "diperiksa": "2026-12-08T00:20:04+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"

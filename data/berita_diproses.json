@@ -706,14 +706,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "3b4445e9589084a024acbb7dc694f211ba5036417d50903825bdc263c0fdb38b",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://jejakrekam.com/lbh-borneo-nusantara-buka-posko-aduan-pemadaman-listrik/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "ed08290af1ba01cd9204d890e326a789e42c725f6a306bcf67bbc2389eb6590d",
@@ -771,14 +763,6 @@
  "https://banjarmasin.tribunnews.com/kalsel/1370115/belum-ada-laporan-kematian-ayam-broiler-akibat-pemadaman-listrik-dan-cuaca-panas-di-hss": {
   "awal": "2026-12-04T22:49+08:00",
   "sha": "f452a5ee03f946a075b5b754e7fa6420184f46b67e1de4dcc0f7d046892c1267",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "5fa4192118e0f3df58a8f9d8fdf7582debdb754533d1ea7a329b52d36fd78a42",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -997,14 +981,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
-  "awal": "2026-12-05T02:49+08:00",
-  "sha": "1a09b18569968e8130accb5b42bc654e358d14f6704078b9c632eb96cd25f3e3",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-listrik-bergilir-masih-terjadi-aliansi-masyarakat-demo-pln-kalselteng/": {
   "awal": "2026-12-04T22:58+08:00",
   "sha": "f070c9583e75988fb89f0ea473cbb49e2d170aa1f97db54a25bb246aa75a3570",
@@ -1044,6 +1020,30 @@
  "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
   "awal": "2026-12-05T03:49+08:00",
   "sha": "ff68a48b79f60b70dd68ae6a8f99ca67f21554cf4724925cf5433c1a32b5bc2b",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bukan-cuma-maki-di-medsos-konsumen-bisa-tuntut-kompensasi-pemadaman-listrik/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "d30c0eed24b840db0b09edd46ab67175bc7482f2709d34a5638ddea72262d5d1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/bank-kalsel-pastikan-layanan-tetap-optimal-di-tengah-pemadaman-listrik-bergilir/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "d390c3de30ec0fe2178a4cf46e04acd12cc0c6cd957658449ad49594a14a4dff",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
+  "awal": "2026-12-05T02:49+08:00",
+  "sha": "67d0e1b55f9861e599c97be4139fb9ee55e2528367028764595d40f4373f5f22",
   "fakta": [],
   "tahan": false,
   "http": {},
