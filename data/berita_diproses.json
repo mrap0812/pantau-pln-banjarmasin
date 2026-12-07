@@ -430,14 +430,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
-  "awal": "2026-12-05T03:49+08:00",
-  "sha": "401fc1626d5c6f2f6e6af600d21a7b61061b13efbe151c24fb294abf6c7333b1",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386269/jadwal-pemadaman-listrik-di-martapura-dan-banjarmasin-kamis-3-desember-2026-durasi-sampai-malam": {
   "awal": "2026-12-03T14:42+08:00",
   "sha": "f6aabbae1d5f51495cd847ab431d6c42e88dd7afab725ecc1b10041fe4bb016b",
@@ -553,16 +545,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "55b36d9ea7e51572851a3bfe10f24c7e041d0aa0a53f0121d4c9509f7dbf545e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 06 Dec 2026 07:31:40 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-sabang-jadwalkan-pemadaman-listrik-bergilir-17-21-november-2026/": {
   "awal": "2026-12-04T23:10+08:00",
   "sha": "6122d3ccebfe1d4f5fb964572c8c63c54f3715c990a0877695fa23c93addf01f",
@@ -574,14 +556,6 @@
  "https://jejakrekam.com/terima-penjelasan-resmi-dari-pln-wali-kota-yamin-sebut-pemadaman-listrik-dipicu-gangguan-teknis/": {
   "awal": "2026-12-05T02:49+08:00",
   "sha": "10fd40a72b663ee02b9f1b587b074686a8b1536e1da31de1db92011057ad9271",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
-  "awal": "2026-12-04T23:10+08:00",
-  "sha": "ce2081b6e019962a85f93df8c0884ccb19f04355d61eb00e7d580112e0a33033",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -1019,6 +993,32 @@
   "http": {
    "If-Modified-Since": "Mon, 07 Dec 2026 00:47:26 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/apa-kata-gubernur-soal-pemadaman-listrik-bergilir-di-kalsel/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "3a6a796d5d7746d75926a0ddeb87b8584f8a1c4ce4758535a654e16c4e4870ff",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 06 Dec 2026 13:24:24 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-listrik-di-dua-wilayah-bali-hari-ini/": {
+  "awal": "2026-12-04T23:10+08:00",
+  "sha": "33710b5fb06de165aa5bc19b31e913fe3ae6efff9792ccd6332405cddac3d9b0",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/pemadaman-listrik-bergilir-batu-bara-berlimpah-fauzan-ramon-sebut-seperti-ayam-mati-di-lumbung-padi/": {
+  "awal": "2026-12-05T03:49+08:00",
+  "sha": "cbf2a0e2a775b838665c0dee28a269f57a26dfe8f5da3e282c7098e92ee902d0",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
