@@ -709,3 +709,24 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
  #cuaca .hari-alam{grid-template-columns:1fr}
 }
 @media(prefers-reduced-motion:reduce){#peta *,#peta *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+/* ===== Audit kontras (WCAG AA) ===== */
+/* Di bagian gelap, --red berwarna merah muda terang: teks putih di atasnya tidak terbaca (2,2:1). */
+#gim #g-mulai,#gim #g-ulang{color:#102536}
+/* Jadwal yang sudah lewat: pudarkan latar, bukan teksnya. */
+.gw-seg.lewat{opacity:1;background:color-mix(in srgb,var(--day) 40%,var(--bg));color:var(--ink)}
+.gw-seg.malam.lewat{background:color-mix(in srgb,var(--red) 30%,var(--bg));color:var(--ink)}
+/* Sel kalender siang: teks gelap penuh agar lolos 4,5:1. */
+.kal td.d{color:light-dark(#0a1825,#08131c)}
+
+/* ===== Audit tampilan 8 Des ===== */
+/* Status data: hanya ringkas di luar Beranda; rincian pantauan sumber hanya di Beranda dan Lainnya. */
+main:has(#beranda[hidden])>.band.kondisi{padding-block:6px}main:has(#beranda[hidden]) #usia-data{display:none}
+main:has(#beranda[hidden]):has(#lainnya[hidden])>.panel-sinkron{display:none}
+main:has(#cek:not([hidden])) #cakupan,main:has(#statistik:not([hidden])) #cakupan,main:has(#lapor:not([hidden])) #cakupan{display:block}
+main>#cakupan{display:none}
+/* Peta: nama kelurahan di daftar terdampak tadinya putih di atas panel putih. */
+#peta .peta-top .linkish{color:var(--ink);text-decoration:underline;text-underline-offset:2px}
+#peta .peta-top small{color:var(--mut)}
+/* Formulir lapor: kotak centang tidak ikut menyusut pada teks dua baris. */
+.dampak input[type=checkbox]{flex:none}
+.pin-alam.model.kembar:not(.leaflet-popup-open){display:none}

@@ -12,6 +12,16 @@ class Handler(SimpleHTTPRequestHandler):
         pass
 
 
+def penanda_model(page):
+    """Lima titik model; bila nilainya identik, peta cukup menampilkan satu penanda dan menyebutkannya."""
+    page.wait_for_function("document.querySelectorAll('#map .pin-alam.model').length > 0")
+    n = page.locator('#map .pin-alam.model').count()
+    if n == 1:
+        expect(page.locator('#ket-model')).to_contain_text('ditampilkan satu')
+    else:
+        assert n == 5, n
+
+
 server = ThreadingHTTPServer(('127.0.0.1',0),Handler)
 threading.Thread(target=server.serve_forever,daemon=True).start()
 base = f'http://127.0.0.1:{server.server_port}/'
@@ -76,7 +86,7 @@ with sync_playwright() as pw:
             if tab == 'peta':
                 assert page.locator('#map').bounding_box()['y'] < 130
                 page.wait_for_selector('#jenis-lapis button',state='attached')
-                expect(page.locator('#map .model')).to_have_count(5)
+                penanda_model(page)
                 page.select_option('#metrik-alam','')
                 expect(page.locator('#map .model')).to_have_count(0)
                 page.select_option('#metrik-alam','temperature_2m')
@@ -125,7 +135,7 @@ with sync_playwright() as pw:
                 foto('lapisan')
                 page.click('#luas')
                 page.select_option('#metrik-alam','temperature_2m')
-                expect(page.locator('#map .pin-alam.model')).to_have_count(5)
+                penanda_model(page)
                 page.select_option('#metrik-alam','us_aqi')
                 page.select_option('#jam-lapis',index=1)
                 page.click('[data-jenis="flood"]')

@@ -13,6 +13,7 @@ git config user.email uji@example.org
 mkdir alat data
 for f in berita jadwal berita_diproses perlu_tinjau sinkron; do echo awal > "data/$f.json"; done
 touch alat/{validasi,rekonsiliasi,jadwal_dari_berita}.py
+cp "$root/alat/perlu_terbit.py" alat/
 echo 'open("data/jadwal.json","a").write("otomatis\\n")' > alat/ambil_berita.py
 git add .
 git commit -qm awal

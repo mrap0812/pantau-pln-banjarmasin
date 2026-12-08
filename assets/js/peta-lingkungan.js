@@ -76,14 +76,16 @@ function gambar(paksa=false){
   const udara=['us_aqi','pm2_5'].includes(k), sumberModel=udara?d.udara:d.cuaca;
   const kategori=$('#metrik-alam').selectedOptions[0].textContent;
   let tersedia=0;
-  for(const [n,pos] of titik())if(k){
-    const v=baca(n,k);
-    if(v==='—')continue;
+  const nilai=k?titik().map(([n,pos])=>[n,pos,baca(n,k)]).filter(x=>x[2]!=='—'):[];
+  // nilai identik di semua titik (satu sel model) cukup ditampilkan sekali agar peta tidak penuh label kembar
+  const seragam=nilai.length>1&&new Set(nilai.map(x=>x[2])).size===1;
+  nilai.forEach(([n,pos,v],i)=>{
     tersedia++;
-    marker(n,pos,'model',v,n+' · '+kategori+' · '+v+' · '+jam(waktu())+' WITA',rincian(n));
-  }
+    // penanda kembar tetap dibuat (popup dari panel cuaca tetap bisa dibuka), hanya tidak digambar
+    marker(n,pos,'model'+(seragam&&i?' kembar':''),v,n+' · '+kategori+' · '+v+' · '+jam(waktu())+' WITA',rincian(n));
+  });
   $('#ket-model').textContent=!k?'Penanda prakiraan disembunyikan.':!tersedia?'Prakiraan belum tersedia untuk jam ini.':
-    'Hijau · '+tersedia+' titik model Open-Meteo'+(lama(sumberModel,udara?9000:5400)?' · data tertunda':'')+' · Waktu prakiraan terpisah dari jadwal PLN.';
+    'Hijau · '+tersedia+' titik model Open-Meteo'+(seragam?' (nilainya sama, ditampilkan satu)':'')+(lama(sumberModel,udara?9000:5400)?' · data tertunda':'')+' · Waktu prakiraan terpisah dari jadwal PLN.';
 
   for(const b of document.querySelectorAll('#jenis-lapis button')){
     const j=b.dataset.jenis;
