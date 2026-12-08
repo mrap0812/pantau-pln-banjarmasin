@@ -1,47 +1,42 @@
 import json, tempfile, unittest
 from pathlib import Path
 from unittest.mock import patch
-from datetime import datetime,timezone
 from alat import lingkungan as l
 
+def jam(n=3):
+    t=[l.NOW-l.NOW%3600+i*3600 for i in range(n)]
+    return dict(time=t,**{k:[1.0]*n for k in l.CUACA.split(',')})
+
 class Lingkungan(unittest.TestCase):
-    def test_radius_waktu_dan_duplikat(self):
-        def fitur(lon,t):
-            return dict(geometry=dict(coordinates=[lon,-3.31]),properties=dict(
-                disaster_type='flood',created_at=datetime.fromtimestamp(t,timezone.utc).isoformat()))
-        f=fitur(114.59,l.NOW-60)
-        rows=[f,f,fitur(115.9,l.NOW),fitur(114.59,l.NOW-86401)]
-        with patch.object(l,'baca',return_value=json.dumps(dict(result=dict(features=rows)))):
-            self.assertEqual(len(l.laporan()),1)
-
-    def test_sumber_gagal(self):
-        with tempfile.TemporaryDirectory() as tmp, patch.object(l,'DATA',Path(tmp)/'data.json'),patch.object(l,'baca',side_effect=TimeoutError),patch.object(l,'urlopen',side_effect=TimeoutError):
-            l.DATA.write_text(json.dumps(dict(api=dict(sukses=1,isi=[]))))
+    def jalankan(self,awal,**kw):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(l,'DATA',Path(tmp)/'data.json'), patch.object(l,'baca',**kw):
+            if awal is not None: l.DATA.write_text(json.dumps(awal))
             l.main()
-            hasil=json.loads(l.DATA.read_text())
-            self.assertEqual(hasil['api']['sukses'],1)
-            self.assertGreater(hasil['api']['cek'],1)
-            self.assertNotIn('sukses',hasil['laporan'])
+            return json.loads(l.DATA.read_text())
 
-    def test_titik_panas_utc(self):
-        t=datetime.fromtimestamp(l.NOW-600,timezone.utc)
-        row=f'-3.31,114.59,{t:%Y-%m-%d},{t:%H%M},n\n'
-        with patch.object(l,'baca',return_value='latitude,longitude,acq_date,acq_time,confidence\n'+row*2):
-            self.assertEqual(len(l.api()),1)
+    def test_hanya_cuaca_dan_titik_kecamatan(self):
+        rows=[dict(hourly=jam()) for _ in l.LOKASI]
+        d=self.jalankan(None,return_value=json.dumps(rows))
+        self.assertEqual(set(d),{'cuaca','titik'})
+        self.assertEqual(d['cuaca']['sukses'],l.NOW)
+        self.assertIn('Banjarmasin Utara',d['titik'])
+        self.assertNotIn('Kayutangi',json.dumps(d))
 
-    def test_damkar_hanya_fasilitas_publik(self):
-        import io
-        rows=[dict(type='unit',name='Pos A',lat=-3.31,lng=114.59,details={'Telepon':'pribadi'}),
-              dict(type='unit',name='Tanpa titik',lat=None,lng=None),
-              dict(type='unit',name='Jauh',lat=-4.5,lng=114.59),
-              dict(type='hydrant',lat=-3.31,lng=114.58)]
-        with patch.object(l,'urlopen',return_value=io.BytesIO(json.dumps(rows).encode())):
-            d=l.damkar()
-        self.assertEqual((d['total'],len(d['pos']),len(d['hidran'])),(3,1,1))
-        self.assertNotIn('pribadi',json.dumps(d))
+    def test_sumber_gagal_simpan_salinan_lama(self):
+        lama=dict(cuaca=dict(cek=1,sukses=1,isi={'x':1}),udara=dict(cek=1),damkar=dict(cek=1))
+        d=self.jalankan(lama,side_effect=TimeoutError)
+        self.assertEqual(d['cuaca']['sukses'],1)
+        self.assertGreater(d['cuaca']['cek'],1)
+        self.assertEqual(set(d),{'cuaca','titik'})
 
-    def test_arsip_bergulir(self):
-        x=dict(jenis='fire',lat=-3.3,lon=114.59,t=l.NOW-600)
-        lama=dict(x,t=l.NOW-604801)
-        d=l.riwayat({'riwayat':{'laporan':[x,lama]}},{'laporan':{'isi':[x]}})
-        self.assertEqual(d['laporan'],[x])
+    def test_model_kedaluwarsa_ditolak(self):
+        h=jam();h['time']=[t-86400*3 for t in h['time']]
+        with patch.object(l,'baca',return_value=json.dumps([dict(hourly=h)]*len(l.LOKASI))):
+            with self.assertRaises(ValueError): l.model()
+
+    def test_belum_waktunya_tidak_mengambil(self):
+        lama=dict(cuaca=dict(cek=l.NOW-60,sukses=l.NOW-60,isi={}))
+        d=self.jalankan(lama,side_effect=AssertionError('tidak boleh dipanggil'))
+        self.assertEqual(d['cuaca']['cek'],l.NOW-60)
+
+if __name__=='__main__': unittest.main()

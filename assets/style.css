@@ -457,10 +457,9 @@ h2.h3{margin-top:2rem}
 .hero-kiri .cari-cepat input{color-scheme:light}
 }
 
-/* Cuaca dan kualitas udara */
-.ringkas-alam,.alat-alam{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-.ringkas-alam{margin-top:18px;padding:16px;background:var(--wash);color:var(--sea);border-radius:14px;text-decoration:none}
-.ringkas-alam strong{margin-left:auto}
+.alat-alam{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+
+
 .alat-alam select{font:inherit;padding:10px;border:1px solid var(--day);background:var(--panel);color:var(--ink);max-width:100%}
 #cuaca h2{margin-top:2rem}
 #cuaca p{max-width:78ch}
@@ -478,8 +477,8 @@ h2.h3{margin-top:2rem}
 .hujan{display:inline-block;width:65px;margin-left:7px;background:var(--soft);border-radius:6px;overflow:hidden}
 .hujan i{display:block;height:8px;background:var(--sea)}
 .hari-alam{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
-.hari-alam article,#kejadian section{background:var(--panel);border:1px solid var(--edge);border-radius:14px;padding:18px;margin-bottom:12px}
-#kejadian h3{margin:0}
+.hari-alam article{background:var(--panel);border:1px solid var(--edge);border-radius:14px;padding:18px;margin-bottom:12px}
+
 #cuaca .lama{color:light-dark(#903d00,#ffbf78);font-weight:700}
 @media(max-width:1040px){.tab .panjang{display:none}}
 @media(max-width:899px){.tab{grid-template-columns:repeat(6,minmax(0,1fr))}.tab a{font-size:clamp(9px,2.65vw,12px)}}
@@ -487,26 +486,25 @@ h2.h3{margin-top:2rem}
 
 #cuaca summary{cursor:pointer;font-weight:700;padding-block:12px}
 #cuaca .alat-alam label{max-width:100%}
-@media(max-width:520px){#beranda .ringkas-alam{order:2}.ringkas-alam span{flex:1 1 100%}.ringkas-alam strong{display:none}}
 
-/* Peta terpadu menggunakan warna bentuk dan label yang berbeda dari arsiran PLN. */
-.panel-lapis{background:var(--panel);border:1px solid var(--edge);border-radius:16px;padding:16px;margin:12px auto}
+
+
 .baris-lapis{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
 .baris-lapis label{font-weight:650}
 .baris-lapis select{display:block;width:100%;font:inherit;background:var(--soft);color:var(--ink);border:1px solid var(--day);padding:10px;margin-top:4px}
-#jenis-lapis{margin:14px 0}
-#jenis-lapis button{min-height:44px;border-left:5px solid var(--pin)}
-#jenis-lapis button[aria-pressed=true]{background:var(--wash);border-block-color:var(--sea)}
-#jenis-lapis button[aria-pressed=false]{text-decoration:line-through;color:var(--mut)}
-#info-lapis,.panel-lapis p{color:var(--mut);line-height:1.6}
-.panel-lapis summary{cursor:pointer;font-weight:700}
-.panel-lapis a{color:var(--sea);text-underline-offset:3px}
-.panel-lapis hr{border:0;border-top:1px solid var(--edge)}
-#cakup-insiden:disabled{opacity:.58;cursor:default}
-:is(.pin-alam,#jenis-lapis button).flood{--pin:#155caa}
-:is(.pin-alam,#jenis-lapis button).fire{--pin:#a72637}
-:is(.pin-alam,#jenis-lapis button).haze{--pin:#60528c}
-:is(.pin-alam,#jenis-lapis button).hotspot{--pin:#a44708}
+
+
+
+
+
+
+
+
+
+
+
+
+
 #map .pin-alam{background:var(--pin,#00675f);border:2px solid white;color:white;box-shadow:0 2px 7px #0009;border-radius:50%;font:700 15px/1 system-ui;display:grid;place-items:center;box-sizing:border-box}
 #map .pin-alam.model{border-radius:9px}
 #map .pin-alam:focus-visible{outline:4px solid #ffcf43}
@@ -514,18 +512,18 @@ h2.h3{margin-top:2rem}
 #map .leaflet-popup-content a{color:#00635f;text-underline-offset:3px}
 @media(max-width:620px){
   .baris-lapis label{flex:1 1 130px}
-  #jenis-lapis{display:grid;grid-template-columns:1fr 1fr}
-  #jenis-lapis button{font-size:.88rem;padding:8px}
-  .panel-lapis{padding:12px}
-  #cakup-insiden{width:100%;justify-content:center}
+  
+  
+  
+  
 }
-.kontrol-peta .panel-lapis{margin-top:0}
+
 .kontrol-peta summary{min-height:32px}
 .kontrol-peta .baris-lapis label{flex:1 1 128px}
 .kontrol-peta .seg{flex-wrap:wrap;border:1px solid var(--edge)}
 .kontrol-peta .seg button{flex:1 1 42%}
-.kontrol-peta #jenis-lapis{display:grid;grid-template-columns:1fr 1fr}
-.kontrol-peta #jenis-lapis button{font-size:.88rem;padding:8px}
+
+
 .kontrol-peta #samakan-jam{margin-top:10px}
 .kontrol-peta #info-jam:empty{display:none}
 .kanvas-peta .legend{line-height:1.45}
@@ -539,32 +537,32 @@ h2.h3{margin-top:2rem}
  .kanvas-peta{order:-1}
  .kanvas-peta #map:not(.penuh){height:46vh;min-height:280px}
 }
-.rujukan-kota{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px;margin:10px 0;color:var(--mut);font-size:.92rem}
-.rujukan-kota a{color:var(--sea);padding-block:7px;text-underline-offset:4px}
+
+
 .kanvas-peta:has(#map.penuh){position:static}
 #peta .leaflet-popup-content hr{border:0;border-top:1px solid #ccdbe4;margin:10px 0}
 #peta .leaflet-popup-content a{display:inline-block;padding-block:5px}
 #peta #info-jam{font-size:.92rem;color:var(--mut)}
-#peta #info-lapis{display:block}
+
 #peta #map .pin-alam{line-height:1}
 #peta #map .pin-alam.model{font-size:14px}
-#peta .panel-lapis .lama{color:#ffd391}
-#peta .panel-lapis li{padding-block:6px}
-#map .pin-alam.pos{--pin:#244880;border-radius:8px}
-#map .pin-alam.hidran{--pin:#00607c;border-radius:8px}
-#jenis-lapis .hidran{--pin:#55cce0}
-#jenis-lapis .pos{--pin:#649fee}
-#jenis-lapis button[aria-pressed=false]{text-decoration:none;opacity:.82;border-style:dashed}
-#jenis-lapis button[aria-pressed=true]::after{content:" ✓";margin-left:auto;padding-left:4px}
-#peta .panel-lapis .pos-info{font-size:.9rem;color:var(--mut)}
+
+
+
+
+
+
+
+
+
 
 /* Peta dan linimasa berbagi ruang layar. */
 main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none}
 #peta.band{padding:14px clamp(12px,2vw,28px) 32px;max-width:none;background:#102333}
 #peta>*{max-width:1700px}
-#peta .kepala-live,.kepala-arus,.dasar-live,.legenda-live,.putar-live{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#peta .kepala-live,.kepala-arus,.dasar-live,.putar-live{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 #peta .kepala-live h1,.kepala-arus h2{font-size:1.35rem;margin:0;padding:0;border:0}
-#cap-live,.arus small,#jumlah-live,#info-bumi,.legenda-live{color:#bfd2df;font-size:.83rem}
+#cap-live,.arus small,#jumlah-live,#info-bumi{color:#bfd2df;font-size:.83rem}
 #atur-peta,.kepala-arus button{margin-left:auto}
 #peta .peta-cari{margin:10px auto;max-width:1700px}
 #peta .ruang-peta{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,365px);gap:14px;align-items:start}
@@ -584,9 +582,9 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
 #kabar-live button:is(:hover,[aria-pressed=true]){background:#23465a;border-color:#77dfce}
 #kabar-live b{display:block;font-size:1rem;color:white;margin:4px 0}
 #kabar-live .lencana{display:grid;place-items:center;height:34px;border-radius:50%;background:#405669;color:white;font-weight:800}
-#kabar-live .lencana.hotspot{background:#a44708}#kabar-live .lencana.fire{background:#a72637}#kabar-live .lencana.flood{background:#155caa}#kabar-live .lencana.haze{background:#60528c}
+
 #kabar-live .lencana.pln,#map .pin-alam.pln{background:#694808;color:white}
-.legenda-live{margin:8px 0}
+
 #peta #map:not(.penuh){height:calc(100dvh - 305px);min-height:380px;border-radius:12px}
 #ke-arus{display:none}
 #ukur-live[aria-pressed=true]{background:#f6c55b;color:#172333}
@@ -623,10 +621,10 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
 #map:not(.penuh) .leaflet-top{top:76px}
 #map .leaflet-bar,#map .leaflet-control-layers{border:0;box-shadow:0 2px 10px #1234;border-radius:10px;overflow:hidden}
 #map .leaflet-bar a{width:38px;height:38px;line-height:38px;color:#163749}
-#peta :is(.dasar-live,.legenda-live,.legend){padding:0 16px;color:var(--mut)}
+#peta :is(.dasar-live,.legend){padding:0 16px;color:var(--mut)}
 #peta .dasar-live{padding-top:10px}
 #peta :is(.arus,.dasar-live) :is(select,input:not([type=checkbox],[type=range])){color:var(--ink);background:#fff;border:1px solid #becdd5;border-radius:9px;padding:9px;min-width:0}
-#peta :is(#cap-live,.arus small,#jumlah-live,#info-bumi,.legenda-live,.muted){color:var(--mut)}
+#peta :is(#cap-live,.arus small,#jumlah-live,#info-bumi,.muted){color:var(--mut)}
 #peta .arus:not([hidden]){gap:12px}
 #peta .kepala-arus h2{font-size:1.55rem;letter-spacing:-.04em}
 #peta #semua-pin{min-height:38px}
@@ -643,10 +641,10 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
 #kabar-live b{color:#122f41;line-height:1.35;margin:5px 0}
 #kabar-live .lencana{font-size:17px;background:#146b74;color:white}
 #kabar-live .pln,#map .pin-alam.pln{background:#174350}
-#kabar-live .hotspot{background:#ad4809}
-#kabar-live .fire{background:#a72637}
-#kabar-live .flood{background:#155caa}
-#kabar-live .haze{background:#60528c}
+
+
+
+
 #tutup-lapis{margin-bottom:14px}
 #peta #ke-arus{margin:8px 16px}
 @media(max-width:959px){
@@ -678,8 +676,8 @@ main:has(#peta:not([hidden]))>:is(.kondisi,.panel-sinkron,#cakupan){display:none
 .arsiran i{display:inline-block;width:78px;height:10px;border-radius:3px;background:linear-gradient(90deg,#f6e7e9,#e97a8c,#e4002b,#8f001b)}
 #peta .seg button{color:var(--ink);background:white}
 #peta .seg button.on{background:var(--sea);color:white}
-#peta .jam-baca output,#peta .panel-lapis .lama{color:#974200}
-#peta .rujukan-kota{margin-inline:auto}
+#peta .jam-baca output{color:#974200}
+
 @media(min-width:960px){#peta #map:not(.penuh){height:calc(100dvh - 188px)}}
 
 /* Prakiraan dan jadwal memakai kanvas yang sama, dengan waktu masing-masing. */

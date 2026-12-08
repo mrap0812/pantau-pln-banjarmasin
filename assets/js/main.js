@@ -1,4 +1,3 @@
-import './lingkungan.js';
 import {D, $, getJSON, jam, hitung, render, siarkan, esc, amanUrl, tgl} from './inti.js';
 import * as beranda from './beranda.js';
 import * as cari from './cari.js';

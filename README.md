@@ -4,30 +4,13 @@ Situs statis pantauan warga atas pemadaman bergilir PLN UP3 Banjarmasin, yaitu U
 
 Saat ini, situs memiliki fitur berupa cek wilayah (+ tautan berbagi `?kel=KODE`), peta kelurahan/desa + ruas jalan, statistik siang/malam, tren harian, indeks ketimpangan (Gini) per ULP, berita otomatis, arsip poster, dan template laporan SP4N-LAPOR. Perbandingan antar-ULP memakai periode yang sama (mulai tanggal data terakhir yang tersedia di semua ULP), bisa diubah di filter.
 
-## Cuaca dan lingkungan
+## Peta pemadaman
 
-Buka Peta dan pilih Rincian cuaca. Tautan lama `#cuaca` membuka panel yang sama. Jalankan `python alat/lingkungan.py` untuk menghasilkan `data/lingkungan.json`. GitHub Actions menjalankannya bersama siklus berita. Browser memakai satu salinan bersama, tanpa mengirim alamat pengguna ke penyedia prakiraan. Waktu cek dan unduh sukses disimpan terpisah per sumber. Jika permintaan gagal, salinan lama dipertahankan dan diberi tanda.
+Tab Peta mewarnai kelurahan dan ruas jalan menurut jadwal PLN (per tanggal dan jam, total jam, jam malam, atau frekuensi). Linimasa di sampingnya memuat satu catatan per kelompok per jadwal dan bisa diputar sampai batas waktu pilihan. Peta dasar: jalan OpenStreetMap atau citra arsip Esri. Pin dapat dibuat di tengah peta, lewat klik kanan, atau pencarian lintang dan bujur. Rute dibuka di Google Maps.
 
-| Sumber | Jeda minimum antarpercobaan | Arti data |
-|---|---:|---|
-| Open-Meteo Forecast | 30 menit | Model per jam. Peluang dan volume hujan memakai akhir interval |
-| CAMS melalui Open-Meteo | 60 menit | Model polusi regional, US AQI, PM2.5, PM10 dan CO |
-| PetaBencana | 10 menit | Laporan banjir, api dan asap dalam 24 jam |
-| NASA FIRMS VIIRS dan MODIS | 30 menit | Anomali panas 24 jam, dapat terlambat atau tertutup awan |
+## Cuaca (opsional)
 
-Interval aktual mengikuti antrean Actions, publikasi Pages dan ketersediaan sumber. Untuk perluasan, tambahkan titik di LOKASI, pecah permintaan per wilayah dan sesuaikan pusat serta radius kejadian yang kini tetap di Banjarmasin Tengah. Evaluasi prakiraan terhadap observasi lokal sebelum mengklaim akurasi. Gunakan Brier score dan diagram kalibrasi untuk hujan, serta galat absolut rata-rata untuk suhu dan kelembapan, dipisahkan menurut lokasi dan jarak waktu prakiraan.
-
-## Peta kejadian
-
-Tab Peta menampilkan linimasa dan penanda yang saling terhubung. Setiap jadwal diwakili satu catatan per kelompok. Beberapa pengamatan dapat merujuk kejadian yang sama. Pemutaran menampilkan catatan secara kumulatif sampai batas waktu pilihan. Arsip lingkungan bergulir tujuh hari sejak pengumpulan dimulai. Posko dan hidran tersedia di pengaturan lapisan.
-
-Pilih jalan OpenStreetMap, citra arsip Esri atau citra harian NASA GIBS (NOAA-21, NOAA-20 atau Aqua) dalam UTC. Citra beresolusi regional dan bisa tertutup awan. Waktu citra, prakiraan, dan linimasa terpisah. Pin dapat dibuat di tengah peta, lewat klik kanan atau pencarian lintang dan bujur. Pengukuran mengikuti garis antartitik. Rute jalan dibuka di Google Maps.
-
-## Peta terpadu
-
-Tab Peta memakai data yang sama dengan Cuaca. Lapisan prakiraan menampilkan nilai di titik acuan tanpa interpolasi antarjalan. Jam prakiraan dapat dipakai untuk memilih waktu PLN bila tanggal tersedia. Catatan warga dan satelit tetap memakai jendela 24 jam.
-
-Peta publik [e-Damkar Kota Banjarmasin](https://e-damkar.banjarmasinkota.go.id/) memasok lokasi posko dan hidran. Hanya nama posko dan koordinat dalam radius yang diterbitkan. Nomor kontak tidak disalin. Lapisan fasilitas bersifat opsional dan dikelompokkan saat peta diperkecil. Pembacaan ulang ditargetkan setiap enam jam, atau minimal 15 menit setelah kegagalan. Ketersediaan petugas, kondisi hidran dan insiden aktif tidak dapat disimpulkan dari lokasi fasilitas.
+Lapisan cuaca mati secara bawaan dan `data/lingkungan.json` baru diunduh browser setelah pengguna menyalakannya atau membuka `#cuaca`. Isinya prakiraan per jam [Open-Meteo](https://open-meteo.com/) (CC BY 4.0) untuk lima titik acuan kecamatan: Banjarmasin Tengah, Utara, Selatan, Timur, dan Barat. Titik itu bukan batas wilayah, dan titik berdekatan bisa berbagi sel model sehingga nilainya sama. `python alat/lingkungan.py` dijalankan bersama siklus berita dengan jeda minimum 30 menit. Jika permintaan gagal, salinan lama dipertahankan dan diberi tanda. Akurasi lokal belum diukur.
 
 ## Isi folder
 

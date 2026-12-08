@@ -1,9 +1,10 @@
 import {D,$,esc,amanUrl,pada} from './inti.js';
-import {lingkungan,jam,detik,jenis} from './lingkungan.js';
 
-const ikon={pln:'⚡',fire:'K',haze:'A',hotspot:'◆',flood:'B'};
-const asal={laporan:'PetaBencana',api:'Suomi NPP',noaa20:'NOAA-20',noaa21:'NOAA-21',modis:'MODIS'};
-let map,layer,pins=new Map(),items=[],pilihan='',timer,tertunda=new URL(location.href).searchParams.get('kejadian');
+// Linimasa jadwal PLN per kelompok.
+const waktuF=new Intl.DateTimeFormat('id-ID',{timeZone:'Asia/Makassar',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+const jam=t=>waktuF.format(t*1000);
+const detik=()=>Math.floor(Date.now()/1000);
+let map,layer,pins=new Map(),items=[],pilihan='',timer,tertunda=new URL(location.href).searchParams.get('jadwal');
 let tanggal='', jamPeta=null, sebelumnya='24';
 export function waktuWilayah(hari,jam){
   const pilih=$('#rentang-live');
@@ -25,15 +26,7 @@ function lepasTanggal(){
 const rentang=()=>$('#rentang-live').value;
 const taut=(url,label)=>`<a href="${esc(amanUrl(url))}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 function koleksi(){
-  const d=lingkungan(),rows=[];
-  for(const [k,n] of Object.entries(asal)){
-    for(const x of d.riwayat?.[k]||d[k]?.isi||[]){
-      const id=[k,x.t,x.lat,x.lon].join('|'),lap=k==='laporan';
-      rows.push({id,t:x.t,pos:[x.lat,x.lon],jenis:x.jenis,judul:jenis[x.jenis]+' · '+String(x.d).replace('.',',')+' km dari pusat',asal:n,
-        ket:lap?'Laporan warga, kondisi terkini belum dikonfirmasi.':'Anomali panas satelit, belum tentu kebakaran.',
-        bukti:taut(lap?'https://petabencana.id/':'https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@'+x.lon+','+x.lat+',12z','Peta sumber')});
-    }
-  }
+  const rows=[];
   for(const e of D.J)for(const kode of e.kelompok){
     const g=D.K.find(x=>x.kode===kode);if(!g?.titik)continue;
     const awal=Date.parse(e.tanggal+'T00:00:00+08:00')/1000;
@@ -45,7 +38,7 @@ function koleksi(){
 }
 function detail(x){
   const [a,b]=x.pos;
-  return `<strong>${esc(x.judul)}</strong><br>${jam(x.t)} WITA · ${esc(x.asal)}<br>${esc(x.ket)}<br>${x.bukti}<hr>${a.toFixed(4)}, ${b.toFixed(4)} · ${taut('https://www.google.com/maps/dir/?api=1&destination='+a+','+b,'Rute Google Maps')}<br><a href="?kejadian=${encodeURIComponent(x.id)}#peta">Tautan kejadian</a>`;
+  return `<strong>${esc(x.judul)}</strong><br>${jam(x.t)} WITA · ${esc(x.asal)}<br>${esc(x.ket)}<br>${x.bukti}<hr>${a.toFixed(4)}, ${b.toFixed(4)} · ${taut('https://www.google.com/maps/dir/?api=1&destination='+a+','+b,'Rute Google Maps')}<br><a href="?jadwal=${encodeURIComponent(x.id)}#peta">Tautan jadwal</a>`;
 }
 function tandai(id,geser){
   pilihan=id;
@@ -56,8 +49,8 @@ function tandai(id,geser){
 }
 function daftar(){
   const v=items.filter(x=>!$('#area-live').checked||map.getBounds().contains(x.pos));
-  $('#jumlah-live').textContent=v.length+' catatan lokasi · '+(rentang()==='depan'?'terdekat dahulu':'terbaru dahulu');
-  $('#kabar-live').innerHTML=v.map(x=>`<button type="button" data-kabar="${esc(x.id)}" aria-pressed="${pilihan===x.id}"><span class="lencana ${x.jenis}">${ikon[x.jenis]}</span><span><small>${jam(x.t)} · ${esc(x.asal)}</small><b>${esc(x.judul)}</b>${esc(x.ket)}</span></button>`).join('')||'<p>Tidak ada catatan yang cocok. Perluas waktu atau area. Periksa juga lapisan aktif.</p>';
+  $('#jumlah-live').textContent=v.length+' jadwal kelompok · '+(rentang()==='depan'?'terdekat dahulu':'terbaru dahulu');
+  $('#kabar-live').innerHTML=v.map(x=>`<button type="button" data-kabar="${esc(x.id)}" aria-pressed="${pilihan===x.id}"><span class="lencana pln">⚡</span><span><small>${jam(x.t)} · ${esc(x.asal)}</small><b>${esc(x.judul)}</b>${esc(x.ket)}</span></button>`).join('')||'<p>Tidak ada jadwal yang cocok. Perluas waktu atau area.</p>';
 }
 function berhenti(){clearInterval(timer);timer=null;$('#putar-live').textContent='▶ Putar';}
 function gambar(){
@@ -66,16 +59,15 @@ function gambar(){
   const batas=tanggal?awal+(jamPeta===null?86399:jamPeta*3600):depan?Infinity:awal+(now-awal)*Number($('#waktu-live').value)/100;
   $('#waktu-live').disabled=$('#putar-live').disabled=depan||!!tanggal;
   $('#baca-live').textContent=tanggal?'Mengikuti peta · '+jam(batas)+' WITA':depan?'Jadwal berikutnya':'Hingga '+jam(batas)+' WITA';
-  const q=$('#cari-live').value.trim().toLowerCase(),j=$('#jenis-live').value;
-  items=koleksi().filter(x=>(depan?x.jenis==='pln'&&x.t>now:x.t<=batas&&(x.akhir?x.akhir>(tanggal&&jamPeta!==null?batas:awal):x.t>=awal))&&(!j||x.jenis===j)&&
-    (x.jenis==='pln'||$('#jenis-lapis [data-jenis="'+x.jenis+'"]')?.getAttribute('aria-pressed')==='true')&&
+  const q=$('#cari-live').value.trim().toLowerCase();
+  items=koleksi().filter(x=>(depan?x.t>now:x.t<=batas&&(x.akhir?x.akhir>(tanggal&&jamPeta!==null?batas:awal):x.t>=awal))&&
     (x.judul+' '+x.asal).toLowerCase().includes(q)).sort((a,b)=>depan?a.t-b.t:b.t-a.t);
   const terbuka=pins.get(pilihan)?.isPopupOpen();
   layer.clearLayers();pins.clear();
   const grup=new Map();
   for(const x of items){const key=x.pos.join(',');if(!grup.has(key))grup.set(key,[]);grup.get(key).push(x);}
   for(const g of grup.values()){
-    const x=g[0],icon=L.divIcon({className:'pin-alam '+x.jenis,html:ikon[x.jenis]+(g.length>1?g.length:''),iconSize:[38,38]});
+    const x=g[0],icon=L.divIcon({className:'pin-alam pln',html:'⚡'+(g.length>1?g.length:''),iconSize:[38,38]});
     const m=L.marker(x.pos,{icon,title:x.judul,alt:x.judul,zIndexOffset:850}).addTo(layer)
       .bindPopup(()=>g.slice().sort((a,b)=>Number(b.id===pilihan)-Number(a.id===pilihan)).map(detail).join('<hr>'),{maxHeight:260});
     m.on('click',()=>{if($('.arus').hidden)$('#atur-peta').click();tandai(x.id,true);m.setPopupContent(g.map(detail).join('<hr>'));});
@@ -85,9 +77,7 @@ function gambar(){
   if(terbuka)pins.get(pilihan)?.openPopup();
   $('#semua-pin').disabled=!items.length;
   if(tertunda)$('#jumlah-live').textContent+=' · Tautan belum ditemukan dalam data dan filter aktif.';
-  const kendala=Object.keys(asal).filter(k=>{const s=lingkungan()[k];return !s?.sukses||s.sukses!==s.cek||now-s.sukses>(k==='laporan'?1800:5400);});
-  const cek=Object.keys(asal).map(k=>lingkungan()[k]?.cek).filter(Boolean);
-  $('#cap-live').textContent=cek.length?'Lingkungan · '+jam(Math.max(...cek))+' WITA'+(kendala.length?' · '+kendala.length+' sumber tertunda':''):'Data lingkungan belum tersedia';
+  $('#cap-live').textContent=D.J.length?'Jadwal PLN · '+D.J.length+' pengumuman dalam filter':'Belum ada jadwal dalam filter';
 }
 function fokus(id){
   const m=pins.get(id);if(!m)return;
@@ -100,22 +90,20 @@ function fokus(id){
 export function bukaKabar(id){
   const x=koleksi().find(x=>x.id===id);if(!x)return false;
   tertunda=null;lepasTanggal();berhenti();$('#rentang-live').value=x.t>detik()?'depan':'168';
-  $('#jenis-live').value=$('#cari-live').value='';$('#waktu-live').value=100;$('#area-live').checked=false;
-  $('#jenis-lapis [data-jenis="'+x.jenis+'"]')?.setAttribute('aria-pressed','true');
+  $('#cari-live').value='';$('#waktu-live').value=100;$('#area-live').checked=false;
   gambar();fokus(id);return pins.has(id);
 }
 export function pasangArus(m){
   map=m;layer=L.layerGroup().addTo(map);
   const perbarui=()=>{if(!tertunda||!bukaKabar(tertunda))gambar();};
   const saatTerlihat=()=>{if(!$('#peta').hidden)perbarui();};
-  pada('lingkungan',saatTerlihat);pada('render',saatTerlihat);
+  pada('render',saatTerlihat);
   pada('tab',t=>{if(t!=='peta')berhenti();else perbarui();});
   map.on('moveend',()=>{if($('#area-live').checked)daftar();});
   $('#kabar-live').onclick=e=>{const b=e.target.closest('[data-kabar]');if(b)fokus(b.dataset.kabar);};
   $('#area-live').onchange=daftar;
   document.addEventListener('visibilitychange',()=>{if(document.hidden)berhenti();});
-  $('#jenis-lapis').addEventListener('click',gambar);
-  for(const id of ['rentang-live','jenis-live','cari-live','waktu-live'])$('#'+id).oninput=()=>{if(id==='rentang-live')lepasTanggal();berhenti();gambar();};
+  for(const id of ['rentang-live','cari-live','waktu-live'])$('#'+id).oninput=()=>{if(id==='rentang-live')lepasTanggal();berhenti();gambar();};
   $('#semua-pin').onclick=()=>{map.fitBounds(items.map(x=>x.pos),{padding:[44,44],maxZoom:14});$('#map').scrollIntoView({block:'center'});};
   $('#putar-live').onclick=()=>{
     if(timer)return berhenti();
@@ -128,7 +116,7 @@ export function pasangArus(m){
   $('#atur-peta').onclick=()=>{
     const o=$('#opsi-peta');o.hidden=!o.hidden;$('#atur-peta').setAttribute('aria-expanded',!o.hidden);
     $('.arus').hidden=!o.hidden;map.invalidateSize();
-    $('#atur-peta span').textContent=o.hidden?'Lapisan':'Linimasa';
+    $('#atur-peta span').textContent=o.hidden?'Pengaturan':'Linimasa';
     if(!o.hidden && matchMedia('(max-width:959px)').matches)o.scrollIntoView({block:'start'});
   };
   perbarui();

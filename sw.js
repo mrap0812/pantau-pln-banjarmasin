@@ -1,6 +1,6 @@
 /* Service worker: situs tetap bisa dibuka saat sinyal/listrik padam.
    Data (JSON) diambil dari jaringan dulu, jatuh ke cache bila offline. */
-const VERSI = 'pantau-pln-v44';
+const VERSI = 'pantau-pln-v45';
 // Yang dibutuhkan beranda dan cek wilayah saat offline. Peta, berita, dan gim ikut tersimpan setelah pernah dibuka.
 const JS = ['main', 'lingkungan', 'peta-lingkungan', 'linimasa', 'inti', 'navigasi', 'beranda', 'cari', 'warga', 'peta', 'statistik', 'lapor', 'lainnya', 'gim-modul', 'gerak'].map(n => `assets/js/${n}.js`);
 const INTI = ['./', 'index.html', 'assets/style.css', 'assets/gim.js', 'assets/ikon.svg', 'assets/vendor/font/archivo.css', 'assets/vendor/font/archivo-latin.woff2', 'config.json', 'data/jadwal.json', 'data/kelompok.json', ...JS];
@@ -28,7 +28,7 @@ async function ambil(request) {
     if (!r.ok) throw Error('Respons gagal');
     if (url.pathname.endsWith('/lingkungan.json')) {
       const d = await r.clone().json();
-      if (!d?.cuaca || !d?.udara) throw Error('Format lingkungan');
+      if (!d?.cuaca) throw Error('Format lingkungan');
     }
     if (utama) {
       const isi = await r.clone().json();

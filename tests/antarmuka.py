@@ -38,9 +38,8 @@ with sync_playwright() as pw:
         env=json.loads(Path('data/lingkungan.json').read_text())
         # Waktu model tetap tersedia meski salinan sumber sudah kedaluwarsa.
         jam=int(time.time())//3600*3600
-        for sumber,k in [('cuaca','temperature_2m'),('udara','us_aqi')]:
-            env[sumber]['isi']={n:dict(time=[jam+i*3600 for i in range(26)],**{k:list(range(26))}) for n in env['titik']}
-        env.setdefault('riwayat',{})['laporan']=[dict(jenis='flood',t=int(time.time())-600,lat=-3.31,lon=114.59,d=1)]
+        env['cuaca']['isi']={n:dict(time=[jam+i*3600 for i in range(26)],temperature_2m=list(range(26))) for n in env['titik']}
+        assert set(env)=={'cuaca','titik'}
         page.route('**/data/lingkungan.json',lambda r:r.fulfill(json=env))
         def foto(tab):
             page.evaluate('document.fonts.ready.then(() => window.scrollTo(0,0))')
@@ -53,7 +52,6 @@ with sync_playwright() as pw:
         page.wait_for_selector('#jam-alam tr')
         expect(page.locator('#jam-alam tr')).to_have_count(24)
         expect(page.locator('#hari-alam article')).to_have_count(3)
-        expect(page.locator('#kejadian section')).to_have_count(5)
         expect(page.locator('[data-ke="cuaca"]')).to_have_count(0)
         expect(page.locator('[data-ke="peta"]')).to_have_attribute('aria-current','page')
         expect(page.locator('#peta #cuaca')).to_be_visible()
@@ -66,8 +64,8 @@ with sync_playwright() as pw:
         expect(page.locator('#cuaca')).to_be_hidden()
         page.click('#lihat-cuaca')
         if page.locator('#titik option').count()>1:
-            page.select_option('#titik',label='Kayutangi')
-            expect(page.locator('.langit')).to_contain_text('Kayutangi')
+            page.select_option('#titik',label='Banjarmasin Utara')
+            expect(page.locator('.langit')).to_contain_text('Banjarmasin Utara')
         page.goto(base+'#beranda')
         page.select_option('#f-periode','semua')
         page.fill('#q-cepat','Pondok Metro')
@@ -85,11 +83,13 @@ with sync_playwright() as pw:
             foto(tab)
             if tab == 'peta':
                 assert page.locator('#map').bounding_box()['y'] < 130
-                page.wait_for_selector('#jenis-lapis button',state='attached')
-                penanda_model(page)
-                page.select_option('#metrik-alam','')
+                # Peta fokus PLN: cuaca mati secara bawaan, tanpa lapisan kejadian.
+                expect(page.locator('#metrik-alam')).to_have_value('')
                 expect(page.locator('#map .model')).to_have_count(0)
+                expect(page.locator('#samakan-jam')).to_be_hidden()
+                assert page.locator('#jenis-lapis,#jenis-live,#kejadian,#dekat-peta').count()==0
                 page.select_option('#metrik-alam','temperature_2m')
+                penanda_model(page)
                 wilayah=page.locator('#warna-kel')
                 expect(wilayah).to_be_checked()
                 expect(page.locator('#legend')).to_be_visible()
@@ -109,24 +109,18 @@ with sync_playwright() as pw:
                 page.select_option('#mode-kel','n')
                 expect(wilayah).to_be_checked()
                 expect(page.locator('#legend')).to_contain_text('kali')
-                page.select_option('#jenis-live','flood')
+                page.select_option('#rentang-live','168')
                 page.locator('[data-kabar]').first.click()
-                expect(page.locator('.leaflet-popup-content')).to_contain_text('PetaBencana')
+                expect(page.locator('.leaflet-popup-content')).to_contain_text('Jadwal PLN')
                 page.fill('#peta-q','-3.31,114.59')
                 page.press('#peta-q','Enter')
                 expect(page.locator('.leaflet-popup-content')).to_have_count(1)
                 expect(page.locator('.leaflet-popup-content')).to_contain_text('Tautan lokasi')
                 page.select_option('#rentang-live','168')
-                page.select_option('#jenis-live','pln')
                 page.click('#putar-live')
                 page.click('#putar-live')
-                page.select_option('#dasar-live','nasa')
-                expect(page.locator('#hari-bumi')).to_be_visible()
-                expect(page.locator('#pilih-sensor')).to_have_value('VIIRS_NOAA21')
-                page.select_option('#pilih-sensor','VIIRS_NOAA20')
-                hari=page.input_value('#hari-bumi')
-                page.click('[data-hari-bumi="-1"]')
-                assert page.input_value('#hari-bumi') < hari
+                page.select_option('#dasar-live','sat')
+                expect(page.locator('#info-bumi')).to_contain_text('Esri')
                 page.select_option('#dasar-live','jalan')
                 page.click('#ukur-live')
                 expect(page.locator('#hasil-ukur')).to_contain_text('Ketuk')
@@ -136,23 +130,16 @@ with sync_playwright() as pw:
                 page.click('#luas')
                 page.select_option('#metrik-alam','temperature_2m')
                 penanda_model(page)
-                page.select_option('#metrik-alam','us_aqi')
                 page.select_option('#jam-lapis',index=1)
-                page.click('[data-jenis="flood"]')
-                expect(page.locator('[data-jenis="flood"]')).to_have_attribute('aria-pressed','false')
-                page.click('[data-jenis="pos"]')
-                if page.inner_text('[data-jenis="pos"]').split()[-1] not in ('0','—'):
-                    page.wait_for_selector('.pin-alam.pos')
-                page.click('[data-jenis="pos"]')
                 page.click('#samakan-jam')
                 expect(page.locator('#info-jam')).not_to_be_empty()
                 page.uncheck('#lapis-pln')
                 page.check('#lapis-pln')
                 page.goto(base+'#cuaca')
                 page.click('[data-peta-cuaca]')
-                expect(page.locator('.leaflet-popup-content')).to_contain_text('Kayutangi')
+                expect(page.locator('.leaflet-popup-content')).to_contain_text('Banjarmasin Utara')
                 page.click('.leaflet-popup-content [data-prakiraan]')
-                expect(page.locator('#titik')).to_have_value('Kayutangi')
+                expect(page.locator('#titik')).to_have_value('Banjarmasin Utara')
             if tab == 'statistik':
                 for mode in ['n','mal','pct','tot']:
                     page.click('#urut-bar [data-u="'+mode+'"]')
