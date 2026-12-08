@@ -8,12 +8,8 @@
    "dibaca": 1,
    "gagal": 0
   },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 2,
    "gagal": 0
   }
  },
@@ -84,7 +80,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-07T23:49:44.056096+00:00",
+ "berita": "2026-12-08T00:19:44.845864+00:00",
  "celah": [
   {
    "tanggal": "2026-12-08",
@@ -126,13 +122,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-08T07:50:00+08:00",
+ "diperiksa": "2026-12-08T08:20:00+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "37a7effe31bff49e29f86e91897e4019f14473454ca4d8079857f84dc86773a4",
+  "berita": "a6303952e3b0564431ebfbfb3133dfc9d7af4b0e7fcbe05dd466951a095f19ba",
   "jadwal": "9958eeb52a3d4b9ff37d3875fb606c46d98c2028de853e29e1ce9a07f0fa76e9",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
