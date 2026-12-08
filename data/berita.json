@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-08T12:19:45.371501+00:00",
+ "diperbarui": "2026-12-08T14:19:41.229423+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "GM PLN: Perbaikan kelistrikan Kalselteng dilakukan bertahap",
+   "url": "https://kalsel.antaranews.com/berita/549287/gm-pln-perbaikan-kelistrikan-kalselteng-dilakukan-bertahap",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-08T13:37:29+00:00",
+   "ringkas": "General Manager PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah Iwan Soelistijono mengatakan upaya perbaikan kondisi kelistrikan di wilayah Kalselteng dilakukan bertahap melalui langkah jangka ..."
+  },
   {
    "judul": "Jelang 5 Rajab, PLN Kerahkan 693 Personel dan 16 Posko Siaga di Banjarbaru hingga Martapura",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzlKQ3ZfY3BXNVN4UWZkZHlSb3R0cW5HRF9BUV9BLVRkckoyUVJHaWI3M0lqSjB0WVlvZHJiNkw0TUo5cmNaNTNuc1ZlbUpTMmNnZFlOUTZibHpEREpqM3pUWHpNVkVXcGNRSFVjYng1cWE4RWk4THFickZCTW5ZeUU4QWpINzl1VV92NTBLdnBmRXZEV3NaYVVjeHhaRWRmUjFmVUludktNdHpidUVxNXg2VEdUeS13V0xONkVBeUE5VGc",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-11T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik PLN di Banjarbaru Banjarmasin dan Batola Hari ini",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanBndG9hZFN4cVRtMmdJaGVhUTl4bElNUnUwbEczODRRcE5qVlNfN21UMmFKVUJqNkktRzJjMmFfdU1aWGJ0cFlKZGNhRmdib0twcUN6VkR4ME1yRkl5akk1WHI5Y3FGYnRDU0tDaG1xZVppWXBlZEJnWjhlMGpYMjdKSk1QNnNlN2NPMEtzaDhFMHZvbXZsNE9UUnNXcm14UFZiNlJCSldDYTZpU1E",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-11-11T03:01:00+00:00",
    "ringkas": ""
   }
  ]
