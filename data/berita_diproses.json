@@ -1031,16 +1031,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
-  "awal": "2026-12-06T21:49+08:00",
-  "sha": "5770f8945bdc1bac938a046f31b716f40c0da9a8acb8cee47e75986eb6e8feb8",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Tue, 08 Dec 2026 02:50:34 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
   "awal": "2026-12-07T00:19+08:00",
   "sha": "d4a93e99d6531b61d4322315f15444352072a85d92645f964275d608a098e754",
@@ -1065,6 +1055,16 @@
   "http": {
    "If-None-Match": "\"162a4-66218128d7cfe\"",
    "If-Modified-Since": "Tue, 08 Dec 2026 04:49:50 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
+  "awal": "2026-12-06T21:49+08:00",
+  "sha": "e1d87b3dcbd2be942d0d170aa3f65c6d2319607b4b424f8141c3c2663788c71e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Tue, 08 Dec 2026 05:50:01 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
