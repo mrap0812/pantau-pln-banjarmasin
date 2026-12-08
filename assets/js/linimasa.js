@@ -29,7 +29,7 @@ function koleksi(){
   for(const [k,n] of Object.entries(asal)){
     for(const x of d.riwayat?.[k]||d[k]?.isi||[]){
       const id=[k,x.t,x.lat,x.lon].join('|'),lap=k==='laporan';
-      rows.push({id,t:x.t,pos:[x.lat,x.lon],jenis:x.jenis,judul:jenis[x.jenis]+' · '+x.d+' km dari pusat',asal:n,
+      rows.push({id,t:x.t,pos:[x.lat,x.lon],jenis:x.jenis,judul:jenis[x.jenis]+' · '+String(x.d).replace('.',',')+' km dari pusat',asal:n,
         ket:lap?'Laporan warga, kondisi terkini belum dikonfirmasi.':'Anomali panas satelit, belum tentu kebakaran.',
         bukti:taut(lap?'https://petabencana.id/':'https://firms.modaps.eosdis.nasa.gov/map/#d:24hrs;@'+x.lon+','+x.lat+',12z','Peta sumber')});
     }
@@ -38,7 +38,7 @@ function koleksi(){
     const g=D.K.find(x=>x.kode===kode);if(!g?.titik)continue;
     const awal=Date.parse(e.tanggal+'T00:00:00+08:00')/1000;
     rows.push({id:e.id+'-'+kode,t:awal+3600*e.a,akhir:awal+3600*e.b,pos:[g.titik[1],g.titik[0]],jenis:'pln',
-      judul:kode+' · '+g.nama,asal:'Jadwal PLN · '+e.ulp,ket:'Estimasi '+e.mulai+'–'+e.selesai+' WITA. Titik mewakili kelompok.',
+      judul:kode+' · '+g.nama,asal:'Jadwal PLN · '+e.ulp,ket:'Estimasi '+e.mulai.replace(':','.')+'-'+e.selesai.replace(':','.')+' WITA',
       bukti:[e.poster&&taut(e.poster,'Poster'),e.sumber_url&&taut(e.sumber_url,'Berita'),`<a href="#cek" data-kode="${esc(kode)}">Cek wilayah</a>`].filter(Boolean).join(' · ')});
   }
   return rows;

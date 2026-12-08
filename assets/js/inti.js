@@ -24,7 +24,7 @@ function hitung() {
   D.J = D.JALL.filter(e => (D.F.ulp === 'semua' || e.ulp === D.F.ulp) && e.tanggal >= dari);
   const cakupan = $('#cakupan');
   if (cakupan) cakupan.textContent = (D.F.ulp === 'semua' ? 'Semua ULP' : 'ULP '+D.F.ulp) +
-    (D.J.length ? ' · '+tgl(D.J[0].tanggal)+' – '+tgl(D.J.at(-1).tanggal)+' · '+D.J.length+' sesi dalam filter' : ' · Belum ada sesi');
+    (D.J.length ? ' · '+tgl(D.J[0].tanggal)+' s.d. '+tgl(D.J.at(-1).tanggal)+' · '+D.J.length+' sesi dalam filter' : ' · Belum ada sesi');
   D.GANGGUAN = (D.semuaGangguan || []).filter(e => (D.F.ulp === 'semua' || e.ulp === D.F.ulp) && e.tanggal >= dari);
   D.K = D.KALL.filter(g => D.F.ulp === 'semua' || (g.ulp || 'Lambung Mangkurat') === D.F.ulp);
   D.ST = {}; D.K.forEach(g => D.ST[g.kode] = {n:0, tot:0, mal:0, ev:[]});

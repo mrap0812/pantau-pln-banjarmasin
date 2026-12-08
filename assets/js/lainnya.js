@@ -56,9 +56,14 @@ function berita(br) {
         (jenis.value === 'cocok' ? D.sinkron?.artikel?.[b.url] === 'Sesi cocok' :
           /jadwal|pemadaman bergilir|giliran padam/i.test(b.judul)));
     });
-    $('#jumlah-berita').textContent = list.length + ' dari ' + br.berita.length + ' berita';
-    ol.innerHTML = list.slice(0, batas).map(b => `<li><time datetime="${esc(b.terbit || '')}">${esc(rel(b.terbit))}</time><div>${/jadwal pemadaman|jadwal padam|pemadaman bergilir/i.test(b.judul) ? '<span class="tag">jadwal</span>' : ''}<a href="${esc(amanUrl(b.url))}" rel="noopener noreferrer" target="_blank">${esc(b.judul)}</a><small>${esc(b.sumber)}</small>${D.sinkron?.artikel?.[b.url] ? '<strong class="status-artikel">'+esc(D.sinkron.artikel[b.url])+'</strong>' : ''}</div></li>`).join('') || '<li><span></span><span class="muted">Tidak ada yang cocok.</span></li>';
-    lagi.hidden = list.length <= batas; };
+    // judul yang sama dari beberapa media digabung jadi satu baris
+    const sama = new Map(), unik = [];
+    for (const b of list) { const k = b.judul.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+      if (sama.has(k)) { const u = sama.get(k); if (!u.lain.includes(b.sumber) && b.sumber !== u.sumber) u.lain.push(b.sumber); continue; }
+      const u = {...b, lain: []}; sama.set(k, u); unik.push(u); }
+    $('#jumlah-berita').textContent = unik.length + ' berita' + (unik.length < list.length ? ` (${list.length - unik.length} judul kembar digabung)` : '') + (list.length < br.berita.length ? ' sesuai saringan' : '');
+    ol.innerHTML = unik.slice(0, batas).map(b => `<li><time datetime="${esc(b.terbit || '')}">${esc(rel(b.terbit))}</time><div>${/jadwal pemadaman|jadwal padam|pemadaman bergilir/i.test(b.judul) ? '<span class="tag">jadwal</span>' : ''}<a href="${esc(amanUrl(b.url))}" rel="noopener noreferrer" target="_blank">${esc(b.judul)}</a><small>${esc(b.sumber)}${b.lain.length ? ' · juga di ' + esc(b.lain.join(', ')) : ''}</small>${D.sinkron?.artikel?.[b.url] ? '<strong class="status-artikel">'+esc(D.sinkron.artikel[b.url])+'</strong>' : ''}</div></li>`).join('') || '<li><span></span><span class="muted">Tidak ada yang cocok.</span></li>';
+    lagi.hidden = unik.length <= batas; };
   jenis.onchange = q.oninput = () => { batas = 25; tampil(); }; lagi.onclick = () => { batas += 25; tampil(); }; tampil();
 }
 

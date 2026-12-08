@@ -33,9 +33,8 @@ function kondisi() {
   $('.kondisi').classList.toggle('waspada', !!masalah);
   $('#sumber-data').textContent = !aktif ? 'Data belum tersedia' : offline ? 'Salinan tersimpan atau koneksi terputus' :
     gagal ? 'Pembaruan tertunda' : lambat ? 'Pemeriksaan sumber belum mutakhir' :
-    lama ? 'Jadwal belum diperbarui selama 48 jam' : 'Jadwal Banjarmasin · WITA';
-  $('#usia-data').textContent = aktif ? 'Jadwal diperbarui ' + jamLokal(paket.jadwal.diperbarui) +
-    '. Waktu padam dan menyala adalah perkiraan.' + (belum ? ' Ada '+belum+' berita dengan tanggal yang belum tercatat. Lihat pantauan sumber.' : '') : 'Periksa koneksi lalu coba lagi.';
+    lama ? 'Jadwal belum diperbarui selama 48 jam' : 'Jadwal diperbarui ' + jamLokal(paket.jadwal.diperbarui);
+  $('#usia-data').textContent = aktif ? 'Semua jam dalam WITA. Waktu padam dan menyala adalah perkiraan.' + (belum ? ' Ada '+belum+' berita dengan tanggal yang belum tercatat. Lihat pantauan sumber.' : '') : 'Periksa koneksi lalu coba lagi.';
   $('#muat-ulang').textContent = sibuk ? 'Memeriksa…' : gagal ? 'Coba lagi' : 'Perbarui';
   $('#muat-ulang').disabled = sibuk;
 }
@@ -51,8 +50,8 @@ function panel(s) {
   const beda = s.selisih || [], kosong = s.celah || [], rss = s.gagal || [];
   const tertunda = Object.values(s.artikel || {}).filter(x => x !== 'Sesi cocok' && x !== 'Sumber tercatat').length;
   const gagal = rss.length + akses.filter(([,x]) => x.gagal).length;
-  $('#ringkas-sinkron').textContent = 'Pantauan sumber · ' + jamLokal(s.diperiksa) +
-    ' · ' + tertunda + ' berita belum sepenuhnya cocok' + (gagal ? ' · ada kendala akses' : '');
+  $('#ringkas-sinkron').textContent = 'Pemeriksaan sumber terakhir ' + jamLokal(s.diperiksa) +
+    (tertunda ? ' · ' + tertunda + ' berita masih dicocokkan' : '') + (gagal ? ' · sebagian sumber sedang tidak terbaca' : '') + ' (rincian)';
   const daftar = (xs, fn, kosong) => xs.length ? '<ul>'+xs.map(x=>'<li>'+fn(x)+'</li>').join('')+'</ul>' : '<p>'+kosong+'</p>';
   isi.innerHTML = '<p>Waktu di atas adalah pemeriksaan sumber yang terakhir dicatat. Jika hasil sama, pencatatan berikutnya menunggu sekitar satu jam. Berita terakhir berubah ' +
     esc(jamLokal(s.berita)) + '. Ada <b>' + esc(s.antre) + '</b> blok dalam antrean pemeriksaan.</p>' +
