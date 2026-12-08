@@ -1106,7 +1106,10 @@
   "sha": "7451024c89fb1e36b14898e6d78108e1df8b8153db29b30da6a8584e9eafc7a0",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"15c4a-66223cf344c1e\"",
+   "If-Modified-Since": "Tue, 08 Dec 2026 18:49:59 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak": {
