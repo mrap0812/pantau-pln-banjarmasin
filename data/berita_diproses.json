@@ -1048,5 +1048,21 @@
   "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/08/jadwal-pemadaman-listrik-di-banjarmasin-banjarbaru-dan-batola-termasuk-stadion-lambung-mangkurat": {
+  "awal": "2026-12-08T10:19+08:00",
+  "sha": "20a6819077fa3737bad2989d954d396050ef903bb2fec8493a7c3cecbb02b994",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-08",
+    "10:00",
+    "13:30",
+    "Y7"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
