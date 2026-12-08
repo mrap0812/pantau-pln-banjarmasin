@@ -1062,10 +1062,7 @@
   "sha": "f7448d9cba8976cfab7c347d0d2dedb7476ceb35fca2ebcb05c46b894920284d",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15e7a-6621a96626202\"",
-   "If-Modified-Since": "Tue, 08 Dec 2026 07:49:51 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartabanjar.com/2026/12/03/jadwal-pemadaman-listrik-di-banjarbaru-banjarmasin-dan-batola-termasuk-asrama-haji": {
