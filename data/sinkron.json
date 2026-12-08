@@ -2,18 +2,10 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 3
-  },
-  "pojokbanua.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
+   "gagal": 4
   },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 2,
    "gagal": 0
   }
  },
@@ -75,13 +67,12 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0Zva3JZczlFRW5oQXNuYWFJRFZublg1V3MwV0RseVFzNUdBNjNSeGpBRzdtY2FVbEJMWjk0cVE0VnZVT2JQeGtnUGVJQmJZdkNLeVZnbVNYM1hkaFV4YWFKTDN0RTltdkRxWi1Uc0czdzlpMlRPaGV2clBOTGhJS3N4aXpZQ3FvcHp5bjlDY2FaSjdsQ3RwdjBmVVBIRVpDTm9FbFd6LUVRZmNsV0RIYlpqcWV3V1hFRUQtN24zYlgyWGx5SnJUSG9R": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxOV2loUzhkekxweWJPQ3BweVE1WldmT2pRU1AtajVtQ0NhVklEbWY4V2xYSnl0cVQ0UDl0VVh6MFB0X25HdWZyb2lhYlUteXROZjMtdzhtcENYaTVBUU1fUFhKTWFzV2EtdmE1VGtzLUhEN0dOWUc2amxvQ2JkcHZDUTk0akRUcks3eXp4TVNOd21Ca0lpeFJFWU5uem04Mkl6aVl5Z3A2bG5VUkZ1TEp6ZUlZVVJDempvR2VZTFlfSWFja19yVnBUNkNn": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGNXRmdpeWx1U1A0d19OQ1dTdlFKOUZtWHUtTl9WcS0wOTlSTlNCOVhpNzZvWEdTSXdmd2l0bWZhc2c1ZHg2Q04ybmhPUUYxTUQ0YnFuek5YQnVhQ3RKVWl0SmNRRjR4N2l0QWJrM0dOaEZQUkZuU3JCSlM3U3BYMHpKLUo4cWRLcldRaU9maEgwSVdueUlORDZmS3Raekk5YXYwcDZrR0p5SldUMjRZY0J2d3Vwd0QyS3RjUWlORWYxaVBBUTNOYUJn": "Tanggal belum ada di jadwal",
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkJ0TlcydVJucFBOcDRwY09hOU50d1VSRjJVOG55enZlRjBGTkNaWGVkX0haU04tWkVlZ3EyUklvZlBfc1F5SHlIbzYwSzNHbFoyb0xmclZWS3Y0U2Z1NUVjUVRzQU1IbUQ2aWhvQTRfU19IZlVscC1xdDdxMUJDT2NIRzRwZ1pYdlZZa1gzOGQybXZ1NjA1WGt1TzZ3QzlMTmg1clZpZXR3dUJjd3RTcnljaFNFUVMxQ09Ccnd6WldKbUV2dnE1S0Y5QW4": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSmIxUEFydGxjYlJ0MEM0TzBZMTg3UDF2Q2lfUGdqSWltdFY1SHRYSVdacWU5dTNUdHJYcG1lbGdMVlFXM0tPQUo0N0hYendBTGFPRG5ObkxFb3BaU2F5M2xValZGV2s2QzlnSXNkVzV2dEJzRTNYc2l3QXMyRGthdnEzV0Y0eVdmbFpROG9fYU9LMGpTRzlQMUtlMjdfOEszZnJSTElhQlkwVFlfV1Vva2wzTEFlazNZc2NiQXI3WF9mRmRoSjV5TGY1NzVEdw": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-08T11:19:39.826059+00:00",
+ "berita": "2026-12-08T12:19:45.371501+00:00",
  "celah": [
   {
    "tanggal": "2026-12-07",
@@ -116,13 +107,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-08T19:49:52+08:00",
+ "diperiksa": "2026-12-08T20:20:02+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "6975ce09ef55250288cc68c1f85e5276d1757f31aa4e45d6c14ae998770f6e5a",
+  "berita": "69918d66999e6152bbe6b2342950fc51ea21bb0a676f36b15e3ddd8b0d3fcc24",
   "jadwal": "15008f48b3044d3cc1f0637506b6c80777f3cfa98b8be4c844943e44bfc508eb",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },

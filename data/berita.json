@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-08T11:19:39.826059+00:00",
+ "diperbarui": "2026-12-08T12:19:45.371501+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jelang 5 Rajab, PLN Kerahkan 693 Personel dan 16 Posko Siaga di Banjarbaru hingga Martapura",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZzlKQ3ZfY3BXNVN4UWZkZHlSb3R0cW5HRF9BUV9BLVRkckoyUVJHaWI3M0lqSjB0WVlvZHJiNkw0TUo5cmNaNTNuc1ZlbUpTMmNnZFlOUTZibHpEREpqM3pUWHpNVkVXcGNRSFVjYng1cWE4RWk4THFickZCTW5ZeUU4QWpINzl1VV92NTBLdnBmRXZEV3NaYVVjeHhaRWRmUjFmVUludktNdHpidUVxNXg2VEdUeS13V0xONkVBeUE5VGc",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-08T12:08:28+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN Paparkan Strategi Pemulihan Pasokan Listrik Kalselteng kepada Ombudsman",
    "url": "https://pojokbanua.com/pln-paparkan-strategi-pemulihan-pasokan-listrik-kalselteng-kepada-ombudsman/",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanBndG9hZFN4cVRtMmdJaGVhUTl4bElNUnUwbEczODRRcE5qVlNfN21UMmFKVUJqNkktRzJjMmFfdU1aWGJ0cFlKZGNhRmdib0twcUN6VkR4ME1yRkl5akk1WHI5Y3FGYnRDU0tDaG1xZVppWXBlZEJnWjhlMGpYMjdKSk1QNnNlN2NPMEtzaDhFMHZvbXZsNE9UUnNXcm14UFZiNlJCSldDYTZpU1E",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-11T03:01:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 10 November 2026, Giliran Sore hingga Malam",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWkJ0TlcydVJucFBOcDRwY09hOU50d1VSRjJVOG55enZlRjBGTkNaWGVkX0haU04tWkVlZ3EyUklvZlBfc1F5SHlIbzYwSzNHbFoyb0xmclZWS3Y0U2Z1NUVjUVRzQU1IbUQ2aWhvQTRfU19IZlVscC1xdDdxMUJDT2NIRzRwZ1pYdlZZa1gzOGQybXZ1NjA1WGt1TzZ3QzlMTmg1clZpZXR3dUJjd3RTcnljaFNFUVMxQ09Ccnd6WldKbUV2dnE1S0Y5QW4",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-10T08:00:00+00:00",
    "ringkas": ""
   }
  ]
