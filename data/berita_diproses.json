@@ -1047,17 +1047,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-kutim-bengalon-hingga-sangkulirang-terdampak/": {
-  "awal": "2026-12-07T08:19+08:00",
-  "sha": "6ecc71a1db61e414be3d4fa761f24b8c6f857cd01f67692dfff88e17924f2088",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"162a4-66218128d7cfe\"",
-   "If-Modified-Since": "Tue, 08 Dec 2026 04:49:50 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
   "awal": "2026-12-06T21:49+08:00",
   "sha": "e1d87b3dcbd2be942d0d170aa3f65c6d2319607b4b424f8141c3c2663788c71e",
@@ -1066,6 +1055,14 @@
   "http": {
    "If-Modified-Since": "Tue, 08 Dec 2026 05:50:01 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-kutim-bengalon-hingga-sangkulirang-terdampak/": {
+  "awal": "2026-12-07T08:19+08:00",
+  "sha": "23851093b380df7f919c303aef8089e436b2aa1ed8f04813726e5f1320620470",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
