@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-08T06:19:40.571938+00:00",
+ "diperbarui": "2026-12-08T07:19:45.886005+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Pemadaman Listrik di Tanahbumbu Sore Ini, Ini Daerah Terdampak",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb1NWOWhfRUVlaFhHbmpBOHJybFhBQkpEeFRQMi1SNng3MHBXZFU5S3phUndiZk1YT1k3Ym1IUV9GWC0yUTlSdHRyRnp6RE1iUXZXS0F0N3BpcXJmejB4SWpsLThZbUxIREpGbnM4Y3VGMVc0YmRMZXFZM3FQVXpmdGh4VWM0UzZzUWdvT3VwN3JfWUFRRGhzVmdrVV9iSklENGZlX3hsZG9SSFJJUHBhcA",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-08T06:53:13+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 8 Desember 2026, Aranio Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaHpzQ3BBZ2w2bnE5Mm1WbWQ0YldzY3VldXVqRklXZGtHNEdSaFJIQUVfU1lYZ3paajkxSml0MzlTSUU1Y2JhUjlnQWpHVkN3bGVXc2hyU3M3bkZvT3NKeUpMUEswZlR1Q3ViT01tY0tvRkEwNkUxY0ZwQ29hVzdlb0dJTkhKalZSVHBtLXMyTVBZVkdETkNYNlh4WTlTOEZDYU12dV9uTkIxVkpvemYtZ2pzNUdrQ0xORFVSMXIzRmNQTlhNUTJlb1dBeXJVWmFOQ3FNRG9QUQ",
@@ -923,13 +930,6 @@
    "ringkas": ""
   },
   {
-   "judul": "PLN salurkan kendaraan roda tiga bagi pejuang lingkungan di Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2xQVS1qZDFmWV9aWFJyTVZVZU5xQ04wTERKazYzaEpMTjk3MENiWEpNQXRzSWd5RWlENUV4NzNDRkZIOHpXQTdUVklBMXlEN2VrZFJwUHpMSFQwMTByYVV0clJ1OHVob3MyelhabERiTWJpbkswYXp0Y2htbnlyVE1nS2k3Yy1SRW05Y2NFTTY2MkFBNEhRb0NuUTRadVZ1dGN0d3Y2TERNYVVZVFlwRnMyaEtKd28",
-   "sumber": "ANTARA News Kalteng",
-   "terbit": "2026-11-17T09:11:04+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN Salurkan Kendaraan Roda Tiga di Banjarmasin",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdlZ1LWpnczNWZHIxVm1pckkxMXpuWjdfVHZ5Ukg2Y0ZDV3ZBa0tqbkJSZ29rWVBtMDJRSUJCX3FiNUEzYnhVdm1KR3FYUXlYX2NZalhlRmVHM1IxSjM1V2EzNFQ1RlhqalVyMGphWkpTZkQtQmUzYkRtQlBmRFZlcGEwZHYyWUFDYmJUU0hwMy1VcEx6M0RncEw1dnUwWnJPM3MwVHE5N3RMVG4wQXU1U09FWnZSdEZwd2tBVWNXN2F5aGlUQUJBMGZsbw",
    "sumber": "Tribunnews.com",
@@ -947,6 +947,13 @@
    "judul": "PLN edukasi siswa MTsN 7 Tanah Laut tentang keselamatan ketenagalistrikan",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3pEVEVEVnlTZGtoVFAxa0lGSVVfMnRaZzFfcV85ZWc1eVFCLXFlT1ZXUFBZQUVpblhCZVRxMUtlZkhEYmhweVNoN1JoQnNLMlpCcnNYSkNrU3d4akUwTXBEVkw1VElmQXFYT3dlRHRua1hremxWMVZhX0FHMXAyVHlGcS1KdkhwbENDTTBObDVkczV1dUdlZmMzMERYOUNYUXo1cGl1NHctYzRCbWg5cXdyNm9Od2Vl0gG-AUFVX3lxTE5IbC1yVDAyLWViNXNENm1WMmRnNjY1eF80YUpXTFM3RW1YLXo3Nm84elBkeWQ2NG1pdm1LY0Z0WVM4LTlTZTJtcS1lTjJOUlh4MHpjLWZZRVVYckVXNHlKN29fX3pLNUtsUHZfcEhITE9YcDgzLUdiN2dhMTRGZWxIR0RxN25Wa1RwWUswNk5sX1liZTlEenhxM2V4cnBhN2hrdnplc1dXcXdpZmxoZWRMVEViTGZQTEdmM1RVWlE",
    "sumber": "ANTARA News",
+   "terbit": "2026-11-17T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN salurkan kendaraan roda tiga bagi pejuang lingkungan di Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2xQVS1qZDFmWV9aWFJyTVZVZU5xQ04wTERKazYzaEpMTjk3MENiWEpNQXRzSWd5RWlENUV4NzNDRkZIOHpXQTdUVklBMXlEN2VrZFJwUHpMSFQwMTByYVV0clJ1OHVob3MyelhabERiTWJpbkswYXp0Y2htbnlyVE1nS2k3Yy1SRW05Y2NFTTY2MkFBNEhRb0NuUTRadVZ1dGN0d3Y2TERNYVVZVFlwRnMyaEtKd28",
+   "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-17T08:00:00+00:00",
    "ringkas": ""
   },
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 9 November 2026, Berlanjut hingga Malam Hari",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORThJWWJhZklJZjc4QUFoRzJjV0QzNzhoU0Jab2Zjbk1HanJwTWhscUhoY3NWTUdJdHhXOERyZ0tKRG9GNElGTGU5NVdTWklvT2ZTbjMyU09Da0FfNkE4cDl2T01vaTM4bUM3OGRKY3ptZ01tRGw5TXBGMmFKT202UGRNcERNVi1aVzZnc2JraXN3d2o5bkhRa1d6UVN6OUJEMVh1Wjh5MHZud2JHQ1RZUnA1RXJRQkNKTlA3VVo4NXhCYmROUWhuLURMbFYtZw",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-11-09T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Listrik Padam di Banjarmasin Banjarbaru dan Batola Hari ini, Sampai Jam 11 Malam",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR25zWTBzTGFUR2cxZFNXT1BGWjk1NmRCNUhGbE9rM3dlU3RLMjllRDFZTnhlYzFUQXBuN214R2J1ZThseFV1TmxKZnVodDdrZjE5NGZwQ1FhVm1Nc2RfanAyd0pBMVNBSWN4V19tdEJpdWx1SUQ3Vk00OEI5dENIT3JPZ2NzRkV2cFVuM25EVENQajdkTUE5VW40b1E5OUpWVVRmNjFKcHBObTBHdUJXMHR0UmlMRWhrSmVPRnln",
-   "sumber": "Warta Banjar",
    "terbit": "2026-11-09T08:00:00+00:00",
    "ringkas": ""
   }
