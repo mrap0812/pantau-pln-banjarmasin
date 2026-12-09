@@ -1192,7 +1192,10 @@
   "sha": "c310bb78c44d19e3b281d33dcdc20462f1ce9baea090949f0113c3704b43a4f3",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"15a1c-66229adf0d7f7\"",
+   "If-Modified-Since": "Wed, 09 Dec 2026 01:50:11 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
