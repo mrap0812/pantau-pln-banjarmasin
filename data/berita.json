@@ -1,10 +1,18 @@
 {
- "diperbarui": "2026-12-09T00:49:40.035005+00:00",
+ "diperbarui": "2026-12-09T01:19:55.477410+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Di Hadapan Ombudsman, GM PLN Jelaskan Upaya Perbaikan Kondisi Kelistrikan Kalselteng",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamo2eEFsUm9yc3IxbmROTTVuSjB1NkhQVzJtZzVQOVpPSnBBT3FIUk5wWUt4MmxfY1FuRjM2REV4UG9SZmZXSEpaS3dhcDFrNzZFa25kenVhRENRZGtQTzNld2U0dmpuZElGVjljVzZDa2VCaWxTdm81d1RZSmVSaFRpYVA",
+   "sumber": "Habar Digital",
+   "terbit": "2026-12-09T00:52:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Kalsel Harus Menyala! Forkot Tagih Kepastian Listrik ke PLTU Asam Asam, Rakyat Jangan Dibiarkan Gelap Tanpa Kabar",
    "url": "https://jejakrekam.com/kalsel-harus-menyala-forkot-tagih-kepastian-listrik-ke-pltu-asam-asam-rakyat-jangan-dibiarkan-gelap-tanpa-kabar/",
@@ -559,18 +567,18 @@
    "ringkas": "PT PLN (Persero) Unit Pelaksana Pelayanan Pelanggan (UP3) Barabai, Kalimantan Selatan, menyiapkan sebanyak 100 bibit pohon untuk mendukung penghijauan lingkungan kerja hingga seluruh unit layanan sebagai bentuk kepedulian ..."
   },
   {
+   "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
+   "sumber": "ANTARA News",
+   "terbit": "2026-11-28T14:50:58+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN UID Kalselteng gandeng Kejati Kalteng perkuat pengamanan infrastruktur jelang Nataru",
    "url": "https://kalsel.antaranews.com/berita/547511/pln-uid-kalselteng-gandeng-kejati-kalteng-perkuat-pengamanan-infrastruktur-jelang-nataru",
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-11-28T14:17:55+00:00",
    "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah memperkuat sinergi dengan Kejaksaan Tinggi Kalimantan Tengah untuk mengawal pembangunan dan pengamanan aset infrastruktur ketenagalistrikan menjelang ..."
-  },
-  {
-   "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
-   "sumber": "ANTARA News",
-   "terbit": "2026-11-28T08:00:00+00:00",
-   "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik PT PLN Hari ini di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",
@@ -1045,13 +1053,6 @@
    "judul": "Warga Tanjung Pagar Keluhkan Air Sering Macet dan Listrik Padam",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXM3SG1kRGl6aHAxV3Y4U0FlQjRtZFJGVmFJR29ISEJwNmlDZnR6UzY4ZzFldXhna3U2LUlCWldmRHpOVlIzTmRwdkNXMjVHa2d6MjBlVGFJalM0eUNWRVlsa3AzcXRncDhyZjdZaWZaaEdLNUlSdW9JdXppYUZUdnVOZllwY0djQmxseg",
    "sumber": "Rilis Kalimantan",
-   "terbit": "2026-11-12T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel, Kamis 12 November 2026, Banjarmasin-Banjarbaru Mulai Jam 10.00",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSU5PQ1Iwa1lfeDdzdDRQR0U3V3M0dm8yT3VmRFFPWWxVdlFIV2djLTgtVXAxbHZfdmNPR3VWcmRVSnl3aHVBYVlPT3ZNdWtadHExM2w4R1Q3M1luN3VxbnQ2N2Vub0t1eVBUXzhfbzdJS2NlaUNrZVlOLXNScmZzUDlUV0hDTGRQZHg1MF9jMGdka0NDSVUteUQyTTlBN1hUQmFreXg2WTBjeHJkTFZWVkZoYzdjdG55VGx2UUgyWWJVSmwxRmZEMm9nbnl5WjgxbHF3dWpIUXlqZW1SekE",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-11-12T08:00:00+00:00",
    "ringkas": ""
   }
