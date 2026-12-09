@@ -2,14 +2,14 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 3
+   "gagal": 2
   },
   "prudensi.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -105,7 +105,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-10T02:32:57+08:00",
+ "diperiksa": "2026-12-10T02:49:54+08:00",
  "gagal": [
   "Warta Banjar: HTTPError"
  ],
