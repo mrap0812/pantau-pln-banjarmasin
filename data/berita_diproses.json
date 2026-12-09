@@ -1177,14 +1177,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
-  "awal": "2026-12-07T00:19+08:00",
-  "sha": "5e57f3cf6fdaf0d16745d9b9ec8571a7ab6cc6529da68dc05eea9e110241040e",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
   "awal": "2026-12-06T21:49+08:00",
   "sha": "a20196c5e0c2510fc51afeef8d2555ff7b06924c387c15199f191e73ada41086",
@@ -1200,6 +1192,132 @@
   "sha": "d771c32af64c7eeb4cd2870f4babb11ad8b2fab8cc31aed3d4b873760c3507df",
   "fakta": [],
   "tahan": true,
+  "http": {
+   "If-None-Match": "\"15e60-66230cd024ec4\"",
+   "If-Modified-Since": "Wed, 09 Dec 2026 10:19:57 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "cc4f7521a5c82edebcea6fd1ae95cd4c8a4ff0ea488264066eab78de7a5e5370",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "Y3"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "Y6"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "Y4"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "Y7"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "Y8"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "19:00",
+    "21:30",
+    "Y1"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "M"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "C"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "E"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "18:00",
+    "21:30",
+    "K"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "21:00",
+    "23:30",
+    "G"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "21:00",
+    "23:30",
+    "H"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "21:00",
+    "23:30",
+    "J"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "7419579687768ebcf3207aa0ea2f1587e89610d069b096fa66638ef5b11dff62",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
+  "awal": "2026-12-07T00:19+08:00",
+  "sha": "d4a93e99d6531b61d4322315f15444352072a85d92645f964275d608a098e754",
+  "fakta": [],
+  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }

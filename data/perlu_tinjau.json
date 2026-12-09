@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-08T18:49+08:00",
+ "diperbarui": "2026-12-09T18:49+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1439,6 +1439,30 @@
    "mulai": "",
    "selesai": "",
    "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak",
+   "teks_tak_dikenal": "Format atau wilayah belum dikenali"
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-12-09",
+   "mulai": "21:00",
+   "selesai": "23:30",
+   "teks_tak_dikenal": "p m noor manunggal, gub soebardjo, sman 11, batu zamrud, batu merah, batu pirus, ar rahman",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya",
+   "teks_tak_dikenal": "Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: []"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya",
    "teks_tak_dikenal": "Format atau wilayah belum dikenali"
   }
  ]
