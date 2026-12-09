@@ -1,8 +1,7 @@
 {
- "diperbarui": "2026-12-09T01:19:55.477410+00:00",
+ "diperbarui": "2026-12-09T01:49:54.024667+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -567,18 +566,18 @@
    "ringkas": "PT PLN (Persero) Unit Pelaksana Pelayanan Pelanggan (UP3) Barabai, Kalimantan Selatan, menyiapkan sebanyak 100 bibit pohon untuk mendukung penghijauan lingkungan kerja hingga seluruh unit layanan sebagai bentuk kepedulian ..."
   },
   {
-   "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
-   "sumber": "ANTARA News",
-   "terbit": "2026-11-28T14:50:58+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "PLN UID Kalselteng gandeng Kejati Kalteng perkuat pengamanan infrastruktur jelang Nataru",
    "url": "https://kalsel.antaranews.com/berita/547511/pln-uid-kalselteng-gandeng-kejati-kalteng-perkuat-pengamanan-infrastruktur-jelang-nataru",
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-11-28T14:17:55+00:00",
    "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah memperkuat sinergi dengan Kejaksaan Tinggi Kalimantan Tengah untuk mengawal pembangunan dan pengamanan aset infrastruktur ketenagalistrikan menjelang ..."
+  },
+  {
+   "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
+   "sumber": "ANTARA News",
+   "terbit": "2026-11-28T08:00:00+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik PT PLN Hari ini di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",

@@ -1,11 +1,7 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 3
-  },
-  "pojokbanua.com": {
-   "dibaca": 1,
+   "dibaca": 2,
    "gagal": 0
   },
   "prudensi.com": {
@@ -13,7 +9,7 @@
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -76,7 +72,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-09T01:19:55.477410+00:00",
+ "berita": "2026-12-09T01:49:54.024667+00:00",
  "celah": [
   {
    "tanggal": "2026-12-09",
@@ -111,14 +107,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-09T09:20:15+08:00",
+ "diperiksa": "2026-12-09T09:50:13+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "64252ee83046497fee8dd0af742501bed1d5d8b3be550871782f656eb6352c7d",
+  "berita": "1d6b5b07ed01655a5bacf067cdaa03ae2f63b2b3331860ea2970f125d6e43cf1",
   "jadwal": "15008f48b3044d3cc1f0637506b6c80777f3cfa98b8be4c844943e44bfc508eb",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },

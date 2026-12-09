@@ -1031,22 +1031,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
-  "awal": "2026-12-07T00:19+08:00",
-  "sha": "d4a93e99d6531b61d4322315f15444352072a85d92645f964275d608a098e754",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
-  "awal": "2026-12-07T13:50+08:00",
-  "sha": "5497e76f10767742b71c7e10b0ebc2d27d8a420d57e62df8ee8886f64c4315ce",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/03/jadwal-pemadaman-listrik-di-banjarbaru-banjarmasin-dan-batola-termasuk-asrama-haji": {
   "awal": "2026-12-08T15:49+08:00",
   "sha": "1af95d1a1195351480e20cf9092fb0c35855b592d752cdde865ceae78e258b69",
@@ -1185,17 +1169,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-kutim-bengalon-hingga-sangkulirang-terdampak/": {
-  "awal": "2026-12-07T08:19+08:00",
-  "sha": "3a98b9d8549463ea1d568f8a228ff20da2804ad52e82e3853615b665aed5e344",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"153c2-66228d6632ebd\"",
-   "If-Modified-Since": "Wed, 09 Dec 2026 00:49:55 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://pojokbanua.com/pemadaman-bergilir-pln-kalselteng-janjikan-kompensasi-untuk-pelanggan/": {
   "awal": "2026-12-06T21:49+08:00",
   "sha": "1fa70707420fd19b0341ba4bb355deb9b9d65c15e2f53a4f513269d245e55312",
@@ -1204,6 +1177,30 @@
   "http": {
    "If-Modified-Since": "Wed, 09 Dec 2026 01:20:12 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-07T13:50+08:00",
+  "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-kutim-bengalon-hingga-sangkulirang-terdampak/": {
+  "awal": "2026-12-07T08:19+08:00",
+  "sha": "c310bb78c44d19e3b281d33dcdc20462f1ce9baea090949f0113c3704b43a4f3",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
+  "awal": "2026-12-07T00:19+08:00",
+  "sha": "5e57f3cf6fdaf0d16745d9b9ec8571a7ab6cc6529da68dc05eea9e110241040e",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
