@@ -1197,13 +1197,10 @@
  },
  "https://prudensi.com/pln-umumkan-pemadaman-listrik-di-kutim-bengalon-hingga-sangkulirang-terdampak/": {
   "awal": "2026-12-07T08:19+08:00",
-  "sha": "a0b690766d0c191bf7d7305e7ad4b305c55c05fcf1b522392014f3516fc0fa34",
+  "sha": "519b51f496925c0eb36780f0a12beb5207a002271ec0f92c359a6d3b2cb829f2",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15d02-6622c8c69c3c5\"",
-   "If-Modified-Since": "Wed, 09 Dec 2026 05:15:34 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-09T04:19:41.111977+00:00",
+ "diperbarui": "2026-12-09T06:49:43.685722+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Banjar 9 Desember 2026, Aranio Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTklFOU1yZ3pRTzFOOTVyX1RnUDJfaHZFcXZLb3RBbzR6WDFlZUxqZGZQSFJiY0ZBY1lXUXJwWEw2aU5sT3RJaG9NNjU5TnlnZTVtSGViM2YzbFVWbUpqZkJ5UTdMeEF4a2hMaUIyUTFqVmt0dlFDd25LSGtXQ3ZQSlpWRU96WmFKWV92UHNPcXFrR2lCOEIwYnFHdUd4Y1NYN01VdXZ1SXdWSFhzUzVmSkVQbzFqN2FuN29HRVYtYjBWN29vZU4tbGs4c0Z3dXMxT2dB",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-09T06:29:15+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN Buka Suara soal Trafo Meledak Picu Kebakaran di Pekapuran Laut Banjarmasin, Begini Penjelasannya",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHc4NWYwMmFQTTJpNGZHdXo3OTBJX3dSTThpNVlDai1UNjBWUmlRenR0YjNoTlJOb21jU21ab0VLaTdCamc0WXduemVUSHpyeWVjUDBJZDM4OUVYeGF6LUdDcV8yQ0pHdDlwT0wxYmpIemxfYWZCeFphR0VCWDNtQlk0bXB0dE5OODVMb3k1MnBNdElzaS1RRVB5MXBURGxWNm5kNzlZRldqVEoxeGxuc1RTQmN0Q3Boa2dWdXh1alVTWFhWWmJuazVDVmRBZGc",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEFyakJDNWlIUUdZb25PR0RNZU1ZV2c0Wm9SVFJhUGJPM0NuZWdUR3YxeFpVX2xEQXpXaG9oQVdGekNqTUt2TmZxVlhIb2R3X2RmM3AwM2hJODdqZ3duUmFxSkgyYkRlaUJUZDdiQ01mdzIzUXlKVVFTTVhaUmRLOWU5Ty1UTXVXNzZTRlR6bngyaXdkYUxOd0RtTHY2ZHc2WDd2U1ZR",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-17T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 16 November 2026, Basirih Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdktIR3RJbFExN0ZRdHMybDE5VzJWOUNUNzk2cU0xMGNFRDJ6NkZBdUJnUkNXY2tXLThtOHFnd1NWYW5SWVhFVTZKTVNzR1A4M3JzQTk5dEhqbkp3SEQ3d2lvYjlDRzdMSzlzWVAwMmN3NlVLSlhNZkYwdmVrRTJUcGRseXdoVGZua1d1VVpMTnVwSEh4TVM1YXFQNEFndllybUpabU1wemlZd0h1aDg4MFF3dkFuUXlJNS1mLUpKbU9MclU",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-16T08:00:00+00:00",
    "ringkas": ""
   }
  ]
