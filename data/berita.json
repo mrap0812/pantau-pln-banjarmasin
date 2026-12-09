@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-09T06:49:43.685722+00:00",
+ "diperbarui": "2026-12-09T08:49:40.354949+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Tanggapi Dugaan Trafo Picu Kebakaran di Kolonel Sugiono Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkh6V1plODBCTkZ6RUFfYVVmdFdyckhFZ1NKUFR0NDVONXVNdkMwNnpaeG00N1ZRbEptVGsyU0xlQmxYXzBBeDBhQXh1LTdaUkVPZGdRR3FRdTJ6QnVoRl9oZ0RqXzhiUlJZUHdwWGxhcnVrT0w0QTJNTnAtU1JFYURhdUVmX3JBM1MtcHB5YnFzeGNkbnVGR0cyTUtrVFJ6VC0xY2FmbUtwSndOaFlsOW05SHNuNzdOYzFkVlBrSmdGWUdmYzdEZm90cnQxOTdH0gHWAUFVX3lxTE5fNldhaFBTSUlSY0wyWi0wSWJyalRkNzZVTG5vVjl5ZWpIeWIxOFoxaHhjdzJMQlVCejdILUNGX0d6Q2F2TVREZEh2UzZFWHdPRUJ4akVZQWpiMGU3N01QRVZoRWh3bklqRDlHNkNwb3gwS3BQcEl4SFRYazVNRTk5S3dQUmRSVE5hVE5aYmJiSi1DWjBWSTloRU1GQTdQMjFKanhLWkJ5bHdvaURFNzJwRkpja1RuVm02YW1ybHNhbWMwWXZEcFE1dERNSFAtMzJXel94Nmc",
+   "sumber": "Radar Banjarmasin",
+   "terbit": "2026-12-09T07:57:46+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Banjar 9 Desember 2026, Aranio Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTklFOU1yZ3pRTzFOOTVyX1RnUDJfaHZFcXZLb3RBbzR6WDFlZUxqZGZQSFJiY0ZBY1lXUXJwWEw2aU5sT3RJaG9NNjU5TnlnZTVtSGViM2YzbFVWbUpqZkJ5UTdMeEF4a2hMaUIyUTFqVmt0dlFDd25LSGtXQ3ZQSlpWRU96WmFKWV92UHNPcXFrR2lCOEIwYnFHdUd4Y1NYN01VdXZ1SXdWSFhzUzVmSkVQbzFqN2FuN29HRVYtYjBWN29vZU4tbGs4c0Z3dXMxT2dB",
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin dan Banjarbaru Mulai Jam 10 Pagi",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZE5NVndiNVdlY1pjZ1laaWNiUUhQWnVKQzVLVDVhRHNIVWR4allRRHpwbFl3SFQ3cHBRNWNVc083MXNiVC1zYnl5MGVfNlNLRkRQanZORXMzdU1PQ3Q5X0tReXQ2MlMyYnZkSndoRXNONms4dGpKWmNNS2pfbHFCREhOcndmOXQ3WERvN2tHNzFXQ29hWWVNUWNBQUg3Z2FPakFLNThzRXlPZjA",
    "sumber": "Warta Banjar",
-   "terbit": "2026-11-17T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN Edukasi Siswa MTsN 7 Tanah Laut tentang Bahaya dan Keselamatan Listrik",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTEFyakJDNWlIUUdZb25PR0RNZU1ZV2c0Wm9SVFJhUGJPM0NuZWdUR3YxeFpVX2xEQXpXaG9oQVdGekNqTUt2TmZxVlhIb2R3X2RmM3AwM2hJODdqZ3duUmFxSkgyYkRlaUJUZDdiQ01mdzIzUXlKVVFTTVhaUmRLOWU5Ty1UTXVXNzZTRlR6bngyaXdkYUxOd0RtTHY2ZHc2WDd2U1ZR",
-   "sumber": "Poros Kalimantan",
    "terbit": "2026-11-17T08:00:00+00:00",
    "ringkas": ""
   }
