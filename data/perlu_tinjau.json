@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-09T18:49+08:00",
+ "diperbarui": "2026-12-10T06:19+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1463,6 +1463,22 @@
    "mulai": "",
    "selesai": "",
    "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya",
+   "teks_tak_dikenal": "Format atau wilayah belum dikenali"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu",
+   "teks_tak_dikenal": "Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: [('Ahmad Yani', '2026-12-09', '13:00', '16:30', 'Y2'), ('Ahmad Yani', '2026-12-09', '13:00', '16:30', 'Y3'), ('Ahmad Yani', '2026-12-09', '13:00', '16:30', 'Y6'), ('Ahmad Yani', '2026-12-09', '16:00', '19:30', 'Y4'), ('Ahmad Yani', '2026-12-09', '16:00', '19:30', 'Y7'), ('Ahmad Yani', '2026-12-09', '16:00', '19:30', 'Y8'), ('Ahmad Yani', '2026-12-09', '19:00', '21:30', 'Y1'), ('Lambung Mangkurat', '2026-12-09', '13:00', '16:30', 'M'), ('Lambung Mangkurat', '2026-12-09', '16:00', '19:30', 'C'), ('Lambung Mangkurat', '2026-12"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu",
    "teks_tak_dikenal": "Format atau wilayah belum dikenali"
   }
  ]
