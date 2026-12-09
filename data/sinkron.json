@@ -4,8 +4,12 @@
    "dibaca": 0,
    "gagal": 3
   },
+  "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
   "wartabanjar.com": {
-   "dibaca": 3,
+   "dibaca": 2,
    "gagal": 0
   }
  },
@@ -66,7 +70,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-09T15:19:39.655206+00:00",
+ "berita": "2026-12-09T15:49:40.402259+00:00",
  "celah": [
   {
    "tanggal": "2026-12-07",
@@ -94,12 +98,12 @@
    ]
   }
  ],
- "diperiksa": "2026-12-09T23:19:54+08:00",
+ "diperiksa": "2026-12-09T23:49:57+08:00",
  "gagal": [
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "503caa7f8a541213b47cfdb71297b15643dcdbe8f26a16685a3b13c3f5ec8052",
+  "berita": "32de9a4e1d6b5f1b2b6a133fddae0cf05f7741a842eda067c2ec1804ec6c57c6",
   "jadwal": "fd3bdce6044560cab260baa8bd497b5d424fda0701516a58e3c6733da76e1d3c",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },

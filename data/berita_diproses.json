@@ -1182,10 +1182,7 @@
   "sha": "d771c32af64c7eeb4cd2870f4babb11ad8b2fab8cc31aed3d4b873760c3507df",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15e60-66232d3ab70bb\"",
-   "If-Modified-Since": "Wed, 09 Dec 2026 12:44:59 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
