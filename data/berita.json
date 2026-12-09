@@ -1,9 +1,25 @@
 {
- "diperbarui": "2026-12-09T12:49:39.939996+00:00",
+ "diperbarui": "2026-12-09T14:50:03.928293+00:00",
  "gagal": [
+  "RRI Banjarmasin: TimeoutError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "GM PLN perkuat koordinasi dengan Kapolda Kalsel jelang 5 Rajab dan Nataru",
+   "url": "https://kalsel.antaranews.com/berita/549527/gm-pln-perkuat-koordinasi-dengan-kapolda-kalsel-jelang-5-rajab-dan-nataru",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-09T14:38:49+00:00",
+   "ringkas": "General Manager PLN UID Kalimantan Selatan dan Kalimantan Tengah Iwan Soelistijono, memperkuat koordinasi dengan Kepolisian Daerah Kalimantan Selatan untuk memastikan kesiapan dukungan kelistrikan menjelang perayaan Natal dan ..."
+  },
+  {
+   "judul": "Ledakan Trafo Bikin Geger Banjarmasin, Syahmardian : Pertanyakan K3 PLN: Kenapa Api Menyembur Besar?",
+   "url": "https://jejakrekam.com/ledakan-trafo-bikin-geger-banjarmasin-syahmardian-pertanyakan-k3-pln-kenapa-api-menyembur-besar/",
+   "sumber": "Jejak Rekam",
+   "terbit": "2026-12-09T14:01:35+00:00",
+   "ringkas": "WARGA Jalan Kolonel Sugiono, Kota Banjarmasin, dikagetkan dengan peristiwa meledaknya trafo PLN pada Senin (7/12/2026). DALAM peristiwa tersebut, api dilaporkan membakar 2 unit sepeda motor, 1 unit mobil, serta 1 bangunan toko arang. Pemili"
+  },
   {
    "judul": "FORKOT Banjarmasin Desak Kepastian Listrik Kalsel, Pertanyakan Kapan PLTU Asam Asam Kembali Normal",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUUFZLXA2Tk5oOUZoa0RjY1NKWkp6LV9zcGFMdjlOWGYzYW50RGNjN1F5OTlyS2REYXZCVDRGeS1PT1hQMG5Fc2Q1T3VNcWVYeGlJSWVUaTZMSzhHVHFrZEc3N19nTWp0MjhpRWZKcm5xTXpvSzJROVluSWV2QTM2Tk1MN1Z6N0ZxRnZUdmN3NVFmQ0FmZkZUU2ZicGIzMnRLRy1lWVgxdFp3Y3EtaXZxSzh1MXdMNkF5T1NiZTQxeVpPS2Q2Tk81SnVKbnY",
@@ -1037,20 +1053,6 @@
    "judul": "PLN edukasi siswa MTsN 7 Tanah Laut tentang keselamatan ketenagalistrikan",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM3pEVEVEVnlTZGtoVFAxa0lGSVVfMnRaZzFfcV85ZWc1eVFCLXFlT1ZXUFBZQUVpblhCZVRxMUtlZkhEYmhweVNoN1JoQnNLMlpCcnNYSkNrU3d4akUwTXBEVkw1VElmQXFYT3dlRHRua1hremxWMVZhX0FHMXAyVHlGcS1KdkhwbENDTTBObDVkczV1dUdlZmMzMERYOUNYUXo1cGl1NHctYzRCbWg5cXdyNm9Od2Vl0gG-AUFVX3lxTE5IbC1yVDAyLWViNXNENm1WMmRnNjY1eF80YUpXTFM3RW1YLXo3Nm84elBkeWQ2NG1pdm1LY0Z0WVM4LTlTZTJtcS1lTjJOUlh4MHpjLWZZRVVYckVXNHlKN29fX3pLNUtsUHZfcEhITE9YcDgzLUdiN2dhMTRGZWxIR0RxN25Wa1RwWUswNk5sX1liZTlEenhxM2V4cnBhN2hrdnplc1dXcXdpZmxoZWRMVEViTGZQTEdmM1RVWlE",
    "sumber": "ANTARA News",
-   "terbit": "2026-11-17T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN salurkan kendaraan roda tiga bagi pejuang lingkungan di Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2xQVS1qZDFmWV9aWFJyTVZVZU5xQ04wTERKazYzaEpMTjk3MENiWEpNQXRzSWd5RWlENUV4NzNDRkZIOHpXQTdUVklBMXlEN2VrZFJwUHpMSFQwMTByYVV0clJ1OHVob3MyelhabERiTWJpbkswYXp0Y2htbnlyVE1nS2k3Yy1SRW05Y2NFTTY2MkFBNEhRb0NuUTRadVZ1dGN0d3Y2TERNYVVZVFlwRnMyaEtKd28",
-   "sumber": "ANTARA News Kalteng",
-   "terbit": "2026-11-17T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Dukung Kebersihan Lingkungan, PLN Salurkan Kendaraan Pengangkut Sampah di Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmJxbGY2VUdTQVJTQ0NIQndXMFRJZXRzYl9EUUxEWTkwZF9fUmEyU3ZYZmFOYUJJcVY2TlY5Vzd3QXlON0xicEp6aGJfS2drS19YRTdpMDFBaHM3UFpNMmxTU2xYdlMweXEtYkJ1T2hxcHFBbkp2QkhCYnZYaGd0X1lEbnprU2ZOYVBYemdIdnY3M25KU0xTSTRGUDlrR01SaHJyZGVzaFdfOXJORFhpRkQ1bw",
-   "sumber": "Poros Kalimantan",
    "terbit": "2026-11-17T08:00:00+00:00",
    "ringkas": ""
   }
