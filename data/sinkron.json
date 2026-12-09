@@ -4,7 +4,7 @@
    "dibaca": 0,
    "gagal": 5
   },
-  "pojokbanua.com": {
+  "wartabanjar.com": {
    "dibaca": 1,
    "gagal": 0
   }
@@ -94,7 +94,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-09T21:19:55+08:00",
+ "diperiksa": "2026-12-09T21:50:00+08:00",
  "gagal": [
   "Warta Banjar: HTTPError"
  ],
