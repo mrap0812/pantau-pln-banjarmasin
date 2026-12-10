@@ -1,10 +1,16 @@
 {
- "diperbarui": "2026-12-10T05:49:55.790922+00:00",
+ "diperbarui": "2026-12-10T06:19:40.302710+00:00",
  "gagal": [
-  "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Mati Lampu PLN Kalsel Kamis 10 Desember 2026",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjFSNU5JMTF4RHhJdDczb0c2SDBSUjlaOHBkN1B4NEdHbWtHZE13T3BLaEFjc2VpaHdKNXc3QXNCME9pM1V4RU9fbEl1a1hrNi1GVzlkU0dJY1J5RFFWYWRxNTFuYnc0YkpXaDJ3dTFSYW9OWXd3dzVrcFZqNEZxcHd2MUFkZFlZSzlRRzBPSXdsWE1LTlYxRTczcHB4T2tPVEZN",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-10T05:52:18+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Habiskan Rp1,95 Miliar, Pemko Banjarmasin Luncurkan Lima Ambulans Listrik | LPP RRI",
    "url": "https://www.rri.co.id/banjarmasin/regional/2968737/habiskan-rp195-miliar-pemko-banjarmasin-luncurkan-lima-ambulans-listrik",
@@ -1044,13 +1050,6 @@
   {
    "judul": "Dukung Pejuang Kebersihan Lingkungan, PLN salurkan Kendaraan Roda Tiga di Banjarmasin",
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWnNXV1l1dUNEdjd2ckFfRW9EdUdwZE42WVU5WXAwMno1QlI2MFhoYU0tY1RBbzJ3ZTA3VDc4WnlSR2hxQlY4RnFMVzMyczNEYXAyWnJfMFR1azJ5Y3ZlUG5QcHFHYnRqblU2cFlWdDBXd3IwYmE1VXkwd0NjNjV5SXV6THRhOXhSWFZEdHJndFN1X1N0OHQwR09uMDR5dGRDTXdCR00wZHdBbWozWEhxQXdCSTgwa0JjcnM2b1lKdkkzdld1LVg4bFhjbDJCbEMwc0lUWUY5RUZLYTdGSnEtdmRTVVYwY3Zya0ljNUxGOEhhMGVOZ09vcGZOSS02UQ",
-   "sumber": "kalselpos",
-   "terbit": "2026-11-18T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN edukasi Keselamatan Ketenagalistrikan kepada Siswa MTsN 7 Tala",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVnZycXZXc3ZlOXVkSVY1aWc3ckVoZFFhSHRMREM3d21RMHBsaVdPVjNqZTBwY25XZ1VUMGxyd0s3VVJvOTVsVE9zSlpqZFpTNkcxY1hVdFprMDk1UVNFanp0YjkwRVVPb0Y5ZF8tdUIzLXh3UHNpcUFwX3VDM2o0VHZCZ1hMY1dNbFFIMnR5QlBaMUotMUxXbUxQVlF0dVQ1a0R6SE5WYk02ZmJ2MnRmT0F1bV9iY3p2S0Yxa2pFLTQ4Zzc1UUhPd18xWWdmVTM0aFBNeHVOUDdtcDB3SHFrTjVtOW9GQVUxUHI2Umpn",
    "sumber": "kalselpos",
    "terbit": "2026-11-18T08:00:00+00:00",
    "ringkas": ""
