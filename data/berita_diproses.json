@@ -1320,5 +1320,42 @@
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat": {
+  "awal": "2026-12-10T11:19+08:00",
+  "sha": "81e2feb8f9ae582816a04e63fb3957013be65c51cf01ba6621399b676e8af446",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y7"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "I"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

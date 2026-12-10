@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T09:49+08:00",
+ "diperbarui": "2026-12-10T11:19+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1544,6 +1544,38 @@
    "selesai": "21:30",
    "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu",
    "teks_tak_dikenal": "Periksa tanggal/revisi ['Y1']"
+  },
+  {
+   "ulp": "",
+   "tanggal": "2026-12-10",
+   "mulai": "18:00",
+   "selesai": "21:00",
+   "sumber_url": "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat",
+   "teks_tak_dikenal": "Kelompok belum cocok atau di luar cakupan. WITA. \n \n\n \n \n \n \n \n \n \n 1 \n 2 \n \n \n \n \n \n \n \n \n \n\n\n \n \n \n WARTA KALSEL \n \n Lagi-lagi Jadwal Pemadaman Listrik di Banjarmasin dan Banjar Hari ini, Termasuk Kantor Indosat\n\n \n \n \n \n"
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "12:30",
+   "sumber_url": "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat",
+   "teks_tak_dikenal": "Konfirmasi tanggal pemadaman ['Y1']"
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-10",
+   "mulai": "12:00",
+   "selesai": "15:30",
+   "sumber_url": "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat",
+   "teks_tak_dikenal": "Konfirmasi tanggal pemadaman ['Y2', 'Y7']"
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "12:30",
+   "sumber_url": "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat",
+   "teks_tak_dikenal": "Konfirmasi tanggal pemadaman ['I']"
   }
  ]
 }
