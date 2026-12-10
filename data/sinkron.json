@@ -2,14 +2,10 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 3
-  },
-  "radarbanjarmasin.jawapos.com": {
-   "dibaca": 1,
-   "gagal": 0
+   "gagal": 5
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -51,7 +47,6 @@
   "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZEppS2tkTmlEZ2pmMC15b3NFcTdFcGhYT0poR0p2OGZncE11aWh5M3NQVGtyckFfcHV3SHQ5dTkzZDFlV0FNZVg3U0NOZG9iaTFkeHpGNk5FWXByVXRrcG8ydlZiZ3F2OEZfRm81NUFmTll5amw3QVNmTExQbVVXSHRGZ2RKNmpyWjlWRGdSLXl3SEFzYThQbjhUVDlUOHpPN0w0cQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB": "Belum tertaut",
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNExULWZpWEE5dEItbXBzSmh2clViQjhUQXRDNFJiWnloRlA4TklhRFJscHNzcnE5SHB1dWtWOHlzV0l5ODlUZnVnZXhDalhHeEtQcnRrNHd2c1ZqeFJ1T251Q0JzSkN1RDN5SDlWdTdMWldrSFNvR1VOQVRxdWt4aVpMMlJkVWw2bERCZ1pKejhzVWw5SXo4dmo3THNWbV9iMmpWZ3pMWF8tSTZGUEN3eG1XdWYxUQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHhTdGo5RUV4R0t6RjNLZlA4Q3NkSTRKTkJlMi1nVEM1V3hnOHBNSThlV0N5clY4eGlZU3VHWmY5cHNPYzdjRXZjME5hU0tzM2RpemNkdmUxSEp1X3IteHdDOEJDTXdVZ2swTFBwZnlDU3pwY1JYb3ItdjNMQ1hqNDdkaFBWS1ZKU2EzREFCX2hoU1dSTWhzeE5oVk8yUjZudk82SHNkZnBMUm1GYTZ2OWItbFRNVGM": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQV9tQldkei1ySXQ3YldSRjN0TVlhRldVeFFNRThwbTduUEVXaXk4YXdGb3Z4WldiMXAyQkJ2cm9CZFgzQ2YyNUE1WDBsd2RzekQtU0pEbUtPYWlDWWpyY1pfTHhrTzZuMU5GdG9hWFZIQW1uQjFMcmJYVGR6eDJGNGZmaWtCUmhWeF93TUVUNUcwSVdfdU9YdEJ2cjdteF9vdGlCbW9GekEyWC1DcUlGZ2VfYkFaaWVt": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakcwamxGYkZxdE1zYmM0VktMQ080b0xPeXp6OHpmM2Y5UDlycnRKN2dEcV96NEg3YnFoV3Nqb2dxZ0YxLUZBaElrWWl6WmtZZC1vVFhFQWVybVRsZ05JWERMNmpMcXY2Q3pKcXhKSnoxR2JrYVROOUdqTW9TRWxIQkpPWG80VFp0am8wYnlheXNZU2J2cnVkMk9NejY5NzBJQ1dtbW9fZ0VNWDN3aFRERFdEa19VbzIzUXc": "Belum tertaut",
@@ -72,7 +67,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-10T07:19:39.588064+00:00",
+ "berita": "2026-12-10T07:49:39.170131+00:00",
  "celah": [
   {
    "tanggal": "2026-12-10",
@@ -107,12 +102,12 @@
    ]
   }
  ],
- "diperiksa": "2026-12-10T15:19:53+08:00",
+ "diperiksa": "2026-12-10T15:49:54+08:00",
  "gagal": [
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "a8b23e85652809d38220538dc4c4cf884c1f651e3cb71ff47317f83b91e27e60",
+  "berita": "5108550e375fba5446777e93107e2132e849a1058947dc8ff2c6877e79aaee50",
   "jadwal": "fd3bdce6044560cab260baa8bd497b5d424fda0701516a58e3c6733da76e1d3c",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
