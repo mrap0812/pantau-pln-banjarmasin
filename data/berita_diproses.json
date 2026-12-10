@@ -1075,14 +1075,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
-  "awal": "2026-12-07T13:50+08:00",
-  "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
   "awal": "2026-12-09T18:49+08:00",
   "sha": "7419579687768ebcf3207aa0ea2f1587e89610d069b096fa66638ef5b11dff62",
@@ -1120,9 +1112,132 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak": {
+  "awal": "2026-12-08T18:49+08:00",
+  "sha": "b368b5fb43df743da4046f6b8b112fe341c0dd64d595a00fd0ce4174ceb5953f",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "cc4f7521a5c82edebcea6fd1ae95cd4c8a4ff0ea488264066eab78de7a5e5370",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "Y3"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "Y6"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "Y4"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "Y7"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "Y8"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-09",
+    "19:00",
+    "21:30",
+    "Y1"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "13:00",
+    "16:30",
+    "M"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "C"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "16:00",
+    "19:30",
+    "E"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "18:00",
+    "21:30",
+    "K"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "21:00",
+    "23:30",
+    "G"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "21:00",
+    "23:30",
+    "H"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-09",
+    "21:00",
+    "23:30",
+    "J"
+   ]
+  ],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-07T13:50+08:00",
+  "sha": "5497e76f10767742b71c7e10b0ebc2d27d8a420d57e62df8ee8886f64c4315ce",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://banjarmasin.tribunnews.com/kalsel/1386841/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-8-desember-2026-aranio-mati-lampu": {
   "awal": "2026-12-08T18:49+08:00",
-  "sha": "4e9a339c02cf60b3fe85f41d48c5f7a1b3a242a6c6a271bffd1539407388aa30",
+  "sha": "14139bd44868ef9a0def48ac76d96163311ef981ee2362fc032f0f499b7f19f2",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1203,22 +1318,6 @@
    ]
   ],
   "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak": {
-  "awal": "2026-12-08T18:49+08:00",
-  "sha": "1b8b72e162949ff3c8f630d6875ca68d79163032b583cc16c116ac8fdb4f4dd5",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
-  "awal": "2026-12-09T18:49+08:00",
-  "sha": "084b47718ff72f73698d23d34e98473ed6a24dd6955d69c101bfaec0965b4424",
-  "fakta": [],
-  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
