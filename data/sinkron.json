@@ -66,7 +66,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut"
  },
- "berita": "2026-12-10T00:20:06.347882+00:00",
+ "berita": "2026-12-10T00:49:46.188539+00:00",
  "celah": [
   {
    "tanggal": "2026-12-10",
@@ -101,13 +101,12 @@
    ]
   }
  ],
- "diperiksa": "2026-12-10T08:20:26+08:00",
+ "diperiksa": "2026-12-10T08:50:07+08:00",
  "gagal": [
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "6c7bac4aaca5519d21d3ac4d88a75a89e3c9e2a534c76da98346fc07c24e8d99",
+  "berita": "84275d25e49b1e0552804643351458684eee12890d20ecf7fb76d04f891013f0",
   "jadwal": "fd3bdce6044560cab260baa8bd497b5d424fda0701516a58e3c6733da76e1d3c",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
