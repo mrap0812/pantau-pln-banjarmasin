@@ -1075,14 +1075,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
-  "awal": "2026-12-09T18:49+08:00",
-  "sha": "7419579687768ebcf3207aa0ea2f1587e89610d069b096fa66638ef5b11dff62",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386626/jadwal-pemadaman-listrik-di-barabai-hingga-tanjung-6-desember-2026-durasi-35-jam": {
   "awal": "2026-12-07T00:19+08:00",
   "sha": "d4a93e99d6531b61d4322315f15444352072a85d92645f964275d608a098e754",
@@ -1301,6 +1293,14 @@
   "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
   "fakta": [],
   "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "f1141fb48774adafe09f6d65726cff02f35dbd910600cdffff3f456d69c8e61f",
+  "fakta": [],
+  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
