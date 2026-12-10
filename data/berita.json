@@ -1,9 +1,16 @@
 {
- "diperbarui": "2026-12-10T13:19:43.865515+00:00",
+ "diperbarui": "2026-12-10T13:49:40.258567+00:00",
  "gagal": [
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Ketua DPRD Kalsel Minta PLN Jaga Pasokan Listrik Jelang 5 Rajab",
+   "url": "https://kalimantanpost.com/2026/12/ketua-dprd-kalsel-minta-pln-jaga-pasokan-listrik-jelang-5-rajab/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-10T13:21:16+00:00",
+   "ringkas": "BANJARMASIN, Kalimantanpost.com – Ketua DPRD Kalimantan Selatan, Supian HK, meminta PT PLN memastikan pasokan listrik tetap stabil menjelang pelaksanaan kegiatan..."
+  },
   {
    "judul": "PLN diminta jaga pasokan listrik jelang momen 5 Rajab",
    "url": "https://kalsel.antaranews.com/berita/549771/pln-diminta-jaga-pasokan-listrik-jelang-momen-5-rajab",
@@ -17,6 +24,13 @@
    "sumber": "Pojok Banua",
    "terbit": "2026-12-10T12:11:44+00:00",
    "ringkas": "POJOKBANUA, JAKARTA – Aliansi masyarakat yang tergabung dalam Solidaritas Masyarakat Untuk Keadilan (SMUK) menggelar aksi damai sebagai bentuk protes atas pemadaman listrik berkepanjangan di wilayah Kalimantan, khususnya Kalimantan Selatan "
+  },
+  {
+   "judul": "Pemkot Banjarmasin luncurkan 13 armada trans berbasis listrik",
+   "url": "https://kalsel.antaranews.com/berita/549735/pemkot-banjarmasin-luncurkan-13-armada-trans-berbasis-listrik",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-10T11:21:14+00:00",
+   "ringkas": "Pemerintah Kota Banjarmasin, Kalimantan Selatan meluncurkan 13 armada Trans Banjarmasin berbasis listrik untuk pengembangan transportasi ramah lingkungan bagi masyarakat.Wali Kota Banjarmasin Muhammad Yamin HR di ..."
   },
   {
    "judul": "Instansi Pemerintah Diminta Hemat Daya Listrik.",
@@ -1038,20 +1052,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckloenlIaVpXdlkzZzdMUlk5Y0FUd0hOOXVKaU91RjRfeTM5MzRUR1AwVlpReWFrb0JOT0RueG9FVnA1RHBaZzBzcDc2dDR1c2NSdmlXdkF6YWx3QkZFbUgxWmxhOU1OMnFGNWtCelByTjBvRnVKQ1RCaGdzM0pLVkRyUGFYUnFPWW51aE1wNUZ4WjhmMDdjcFk4NnZST0k0MFU1elhQUWlaNVhPS1RxNzZEeWxpaHNsU0haWkoyWWs1a29adGlwM3N3bnREUklrZnJDemF2UVhud0g5Z1FJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-21T05:57:14+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Dukung Pendidikan Anak Yatim, YBM PLN UP3 Tanbu Salurkan Santunan dan Bantuan Rumah Belajar Rampa",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQVQ0aEpFRFdZWng0bVFtYnBJcnIwb1ZxVFl1VHNiZ2U5SkF5WGFteGR2RzVmT1lxaGpBTnhacGQwOTRDVkJKOU5uQkRxa2NIX0QyMXpza1NqLTZEZ1NZVlItcVgzNGxyVXlPUGlnaVpVTkZUV28xeVlPenlndm1kcXpYNW43OHlzMjFBUHEwbVpCVERUalVlMlpsZXRsM3hJbUpUSGZyQV9wRUp1cDlUZUF2M3RvNWpORkFNX0dZNVJwbkZnT0pibGxGSXMzSnVyeVdMVTl3Wmpnek0",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-21T05:31:12+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN salurkan kendaraan roda tiga dukung pejuang kebersihan lingkungan",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdGpyQnRXT3hSTmR0amNuZVlSZkhfQkx2ZTFib1h1VzBkRXh0TGRIRTBjQ3VHMkR3bGVOZ2ZYMm5wN1V5WEJNR0N5My1TNG5GYkUxRnV6Q2JNVkMxZHY5TTdYZlpWQWcxT2YwaFcxaHBNaWpJTi13NjdoQzJHNTZTTEFINUVBSnZrc1VZaE5NM2hQa0VVVlBTRW5aSG5uRC1KdHU3MVJGcG5TbWxsQTlGUVMwZ9IBuAFBVV95cUxQSnA5dWh5dEUtazdhR0dMM1FER3lHT1QydHF2UnZjVl9LcmdqbzgzWVdUd25CajEzM1pjWTNmVmtVV0M1aXQzMUMtSmxjQU51SDIxTUJVNlJwYjZSbnNrVUh6TkdkMmk1QTFRTE8wLV9JZ0RQVW9nQjk0eFB1Y0tfUFFHSmJFekx3UlB3WmotTnFBc2hFbUplTE95Vk5kOHRickVYVGJKbkFLcWo0TGd3VUhLbFFIQlQ2",
-   "sumber": "ANTARA News Kalsel",
-   "terbit": "2026-11-20T11:10:35+00:00",
    "ringkas": ""
   }
  ]
