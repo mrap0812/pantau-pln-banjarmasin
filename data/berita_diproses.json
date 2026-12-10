@@ -1149,14 +1149,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
-  "awal": "2026-12-10T11:49+08:00",
-  "sha": "a7a8dfe4f4f6f9615667db41f24a6e59c0e144ff530d89d6009315ef7973e8a0",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
   "awal": "2026-12-10T13:49+08:00",
   "sha": "d72e47e47942a6be212a3894cfdf5f026761f3bf62b8b1ad1bd4d87dd7d9faf7",
@@ -1301,6 +1293,14 @@
   "sha": "f1141fb48774adafe09f6d65726cff02f35dbd910600cdffff3f456d69c8e61f",
   "fakta": [],
   "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
+  "awal": "2026-12-10T11:49+08:00",
+  "sha": "47be26f52bc38ca8f9dafc1caf607004a095fc2ba9b721ac3c5639ec2a89d47d",
+  "fakta": [],
+  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
