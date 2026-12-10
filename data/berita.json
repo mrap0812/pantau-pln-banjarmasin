@@ -1,9 +1,16 @@
 {
- "diperbarui": "2026-12-10T13:49:40.258567+00:00",
+ "diperbarui": "2026-12-10T14:19:39.124134+00:00",
  "gagal": [
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Pemkot Banjarmasin luncurkan lima ambulans listrik gratis bagi warga",
+   "url": "https://kalsel.antaranews.com/berita/549795/pemkot-banjarmasin-luncurkan-lima-ambulans-listrik-gratis-bagi-warga",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-10T13:27:38+00:00",
+   "ringkas": "Pemerintah Kota Banjarmasin, Kalimantan Selatan, mengoperasikan lima ambulans listrik gratis untuk memperkuat pelayanan kesehatan bagi warga kota itu. Wali Kota Banjarmasin H Muhammad Yamin HR meresmikan ..."
+  },
   {
    "judul": "Ketua DPRD Kalsel Minta PLN Jaga Pasokan Listrik Jelang 5 Rajab",
    "url": "https://kalimantanpost.com/2026/12/ketua-dprd-kalsel-minta-pln-jaga-pasokan-listrik-jelang-5-rajab/",
@@ -51,6 +58,13 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNWFTRTBsSUFsMXhua2x1Qlp6TnRsbWcwQXJCN2hLVGZCN3BqamhweDZ0d3JXVXRGY0lNX2pZZlpEdlMwVGdISkoxbDhfRDh3ZGpuZnpvVFB3a0s4Nnhjc0RwVFZ3RVEtd2lvYlZadUNPTkJ4RklHUi1jOThXYUhUV2xGc0ZYemFRaEJ5SzJqTXEzZk16UTVSMjkta2Z3d0tXVjBiNWJBREFsbVgzcDZfTGZxUTFWckJTX0J4VzczV09idV9IcHc",
    "sumber": "Warta Banjar",
    "terbit": "2026-12-10T09:03:26+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Supian HK Harapkan Tidak Ada Pemadaman Listrik Saat dan Pascapelaksanaan 5 Rajab",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaG1uRDdKRUZQdHhoMW94YS03VXJJZmtrY1VxNmFETjgzX2NuazkwQVNuNXphYVZHOHh3VjI0azhZS2k5OVhzbDM2MjNVTW5BTnQyQThIZUw3dUdwTjZYM1hMN3NxaGNLZ2ZCQ3N3LU1NSnNqcDBmWm14VVRxaFA2QTdyUDNHemNiUWdVQmg3NkJkcW5WbWRVdko1ZTYxZzhmVkxibnVITGVlc3ptNGFF",
+   "sumber": "Barito Post",
+   "terbit": "2026-12-10T08:29:47+00:00",
    "ringkas": ""
   },
   {
@@ -1038,20 +1052,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3NJMnp2RzVzTnQwZGVTYzJjZ2tzS25KSUhUQmZ1TFVMb1dLN2YxVlJwdFNXWkUwQ2hoMlRtclpEMmN6SXhseFBCRkRQajBIRmJqelFiUkJOVVBibldQUWx3N2FTZERxclNmTGJiTnVJdThfRTJfUFh2QTMyUEJLTmpyZ01fVld0TDFiLXdSYkhRbHBmRi1YRU9XcUFkWWpLZ1VUVnZ2UnBVYk01S2NHWDFwc2xLc3ppWXl3NQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-21T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Sabtu 21 November 2026, Berlangsung Hingga Tengah Malam",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWkZEWGtzVmExenhDMEVFQV9EdkJjc2xlM3NJWEEyMVRuV2otNE5DNW5Dd25MdWRxWERxZ2NMTDVrcW44ZUM1T1hoSVJSUm1DUTFhcmNBRm5fNTUtR1Y0b2VtaXJwVHMzaDByVUNNVjNGWG02N200aFF1TllPME1oZXBMMm9FU1dkN3J2UUI5SmhaTFZaNEQyaS1KZVpoNWNDRGwzV2JkTlFYSlV6QnNibEdrdENMd0diQ0xrWjBQUS1NSzREUE1hWGkySWdUaS1tem5KWTBackI4NDVJ",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-21T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru, Sabtu 21 November 2026, Sampai Jam 23.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQckloenlIaVpXdlkzZzdMUlk5Y0FUd0hOOXVKaU91RjRfeTM5MzRUR1AwVlpReWFrb0JOT0RueG9FVnA1RHBaZzBzcDc2dDR1c2NSdmlXdkF6YWx3QkZFbUgxWmxhOU1OMnFGNWtCelByTjBvRnVKQ1RCaGdzM0pLVkRyUGFYUnFPWW51aE1wNUZ4WjhmMDdjcFk4NnZST0k0MFU1elhQUWlaNVhPS1RxNzZEeWxpaHNsU0haWkoyWWs1a29adGlwM3N3bnREUklrZnJDemF2UVhud0g5Z1FJ",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-21T05:57:14+00:00",
    "ringkas": ""
   }
  ]
