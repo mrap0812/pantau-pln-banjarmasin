@@ -1120,124 +1120,91 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
-  "awal": "2026-12-09T18:49+08:00",
-  "sha": "cc4f7521a5c82edebcea6fd1ae95cd4c8a4ff0ea488264066eab78de7a5e5370",
+ "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat": {
+  "awal": "2026-12-10T11:19+08:00",
+  "sha": "81e2feb8f9ae582816a04e63fb3957013be65c51cf01ba6621399b676e8af446",
   "fakta": [
    [
     "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
     "Y2"
    ],
    [
     "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y3"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y6"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y4"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
+    "2026-12-10",
+    "12:00",
+    "15:30",
     "Y7"
    ],
    [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y8"
-   ],
+    "Lambung Mangkurat",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "I"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
+  "awal": "2026-12-10T11:49+08:00",
+  "sha": "a7a8dfe4f4f6f9615667db41f24a6e59c0e144ff530d89d6009315ef7973e8a0",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
+  "awal": "2026-12-10T13:49+08:00",
+  "sha": "d72e47e47942a6be212a3894cfdf5f026761f3bf62b8b1ad1bd4d87dd7d9faf7",
+  "fakta": [
    [
     "Ahmad Yani",
-    "2026-12-09",
-    "19:00",
-    "21:30",
+    "2026-12-10",
+    "09:00",
+    "12:30",
     "Y1"
    ],
    [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "M"
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y7"
    ],
    [
     "Lambung Mangkurat",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "C"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "E"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "18:00",
-    "21:30",
-    "K"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "G"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "H"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "J"
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "I"
    ]
   ],
   "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
-  "awal": "2026-12-07T13:50+08:00",
-  "sha": "5497e76f10767742b71c7e10b0ebc2d27d8a420d57e62df8ee8886f64c4315ce",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386841/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-8-desember-2026-aranio-mati-lampu": {
   "awal": "2026-12-08T18:49+08:00",
-  "sha": "14139bd44868ef9a0def48ac76d96163311ef981ee2362fc032f0f499b7f19f2",
+  "sha": "4e9a339c02cf60b3fe85f41d48c5f7a1b3a242a6c6a271bffd1539407388aa30",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1321,46 +1288,17 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat": {
-  "awal": "2026-12-10T11:19+08:00",
-  "sha": "81e2feb8f9ae582816a04e63fb3957013be65c51cf01ba6621399b676e8af446",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "09:00",
-    "12:30",
-    "Y1"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "12:00",
-    "15:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "12:00",
-    "15:30",
-    "Y7"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-10",
-    "09:00",
-    "12:30",
-    "I"
-   ]
-  ],
-  "tahan": false,
+ "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "084b47718ff72f73698d23d34e98473ed6a24dd6955d69c101bfaec0965b4424",
+  "fakta": [],
+  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
-  "awal": "2026-12-10T11:49+08:00",
-  "sha": "a7a8dfe4f4f6f9615667db41f24a6e59c0e144ff530d89d6009315ef7973e8a0",
+ "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
+  "awal": "2026-12-07T13:50+08:00",
+  "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
   "fakta": [],
   "tahan": false,
   "http": {},

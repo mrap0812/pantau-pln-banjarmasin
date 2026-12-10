@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T11:19+08:00",
+ "diperbarui": "2026-12-10T13:49+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1576,6 +1576,38 @@
    "selesai": "12:30",
    "sumber_url": "https://wartabanjar.com/2026/12/10/lagi-lagi-jadwal-pemadaman-listrik-di-banjarmasin-dan-banjar-hari-ini-termasuk-kantor-indosat",
    "teks_tak_dikenal": "Konfirmasi tanggal pemadaman ['I']"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar",
+   "teks_tak_dikenal": "Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: []"
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "12:30",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar",
+   "teks_tak_dikenal": "Periksa tanggal/revisi ['Y1']"
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-12-10",
+   "mulai": "09:00",
+   "selesai": "12:30",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar",
+   "teks_tak_dikenal": "Periksa tanggal/revisi ['I']"
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-10",
+   "mulai": "12:00",
+   "selesai": "15:30",
+   "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar",
+   "teks_tak_dikenal": "Periksa tanggal/revisi ['Y2', 'Y7']"
   }
  ]
 }
