@@ -1,7 +1,8 @@
 {
- "diperbarui": "2026-12-11T18:19:38.491105+00:00",
+ "diperbarui": "2026-12-11T22:19:53.722728+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -867,13 +868,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
-   "sumber": "Kalteng Ekspres",
-   "terbit": "2026-11-27T14:17:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "PLN dan BIN perkuat deteksi dini ancaman infrastruktur kelistrikan di Kalselteng",
    "url": "https://kalsel.antaranews.com/berita/547311/pln-dan-bin-perkuat-deteksi-dini-ancaman-infrastruktur-kelistrikan-di-kalselteng",
    "sumber": "ANTARA Kalsel",
@@ -885,6 +879,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTldlTEFWYVhObnZQb05mVkh1cmpDYm5VLUM5SUxLVDRQR2NLVzRvWEVXTmhGY3hXcy1KWVdGcS1XM3FCYVFGbFBISVplRlotVEZ0Y2lqZzl3TGs3SjlzR24yVWt0TldLZnVZUXRTWnp2dWZoZFY3ZVljNWlSQXJxZHlSRzVwUGJBZzd0RFltWnYxX2I0UkV4X3A4ZGc5REZDU2I2NVZnOWRhM2Q1MGN3N3VVdTFRaGN2",
    "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-27T11:19:57+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
+   "sumber": "Kalteng Ekspres",
+   "terbit": "2026-11-27T08:00:00+00:00",
    "ringkas": ""
   },
   {
