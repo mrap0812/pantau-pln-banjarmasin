@@ -1,10 +1,24 @@
 {
- "diperbarui": "2026-12-11T05:49:42.079009+00:00",
+ "diperbarui": "2026-12-11T06:49:38.839542+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Kerahkan 693 Personel dan Siapkan 16 Posko Siaga untuk Amankan Listrik 5 Rajab",
+   "url": "https://pojokbanua.com/pln-kerahkan-693-personel-dan-siapkan-16-posko-siaga-untuk-amankan-listrik-5-rajab/",
+   "sumber": "Pojok Banua",
+   "terbit": "2026-12-11T06:25:08+00:00",
+   "ringkas": "POJOKBANUA, BANJARBARU – PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah (UID Kalselteng) menyiapkan pengamanan kelistrikan menjelang peringatan rutin 5 Rajab di kawasan Mushala Ar-Raudhah, Sekumpul, Martapur"
+  },
+  {
+   "judul": "PLN Kerahkan 693 Personel dan Siapkan 16 Posko Siaga untuk Amankan Listrik 5 Rajab",
+   "url": "https://poroskalimantan.com/pln-kerahkan-693-personel-dan-siapkan-16-posko-siaga-untuk-amankan-listrik-5-rajab/",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-11T06:24:33+00:00",
+   "ringkas": "BANJARBARU, Poros Kalimantan – PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah (UID Kalselteng) menyiapkan pengamanan kelistrikan menjelang peringatan rutin 5 Rajab di kawasan Mushala Ar-Raudhah, Sekumpul, Ma"
+  },
   {
    "judul": "Diingatkan, PLN Jaga Pasokan Listrik Jelang 5 Rajab",
    "url": "https://kalimantanpost.com/2026/12/diingatkan-pln-jaga-pasokan-listrik-jelang-5-rajab/",
@@ -790,17 +804,17 @@
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Sabtu 28 November 2026, Mulai Jam 12",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-28T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik PT PLN Hari ini di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-28T03:15:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Sabtu 28 November 2026, Mulai Jam 12",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-28T02:42:22+00:00",
    "ringkas": ""
   },
   {
@@ -1039,20 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRTZTMllDVmEyazY3ekl0SkR0ZW9VZVd3QXdIcmdCSG41RDJpYlhnczJ4YkFrMFRwSmoySjJlU2JLX2NLOW1GTUNuNGlnN3FpSjBlT0JMZG95MzFROGYxZjN5ai1FX2dael9VV25xVzBEM21uNDlnbzk5QnhlMWZlUFM0WTZVb21EVmdpLTJTVUNjTl93NW9iVnpzRFBqbmVRa1pWRkRaejUyc3hmUzI1dFJnRThwbjZUTjg0WQ",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-23T02:33:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarbaru dan Martapura, Minggu 22 November 2026, Mulai Jam 5 Sore",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQXzlNQWFVN0NqWWNVdjBxdFNfVFE0NXU3clBXSW1mU2RINlE0ZE80X1lrM1lJT2FGTTRpNm5iakNVWEdHcGk3OG9YbnpBNk1XaWtSU0EweENYemFuajdaSVJsU1RFclk1ZS1tRWtVc21nMWJtR2pvUkxDZHZ4LXV1dmFKMERMZUo5ODdacVhYZU81LWxHRVN3cXM5UUQ1TTF0bG1NZlRtQzBMMTRSNDR0RW55UWVpMUJIRW0yd1lJRXdaX3JuQzZKSVg2ZG12UUhXU3Rab3Brbi1xVU0",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-22T08:16:06+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 22 November 2026, Sungai Andai Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0Zva3JZczlFRW5oQXNuYWFJRFZublg1V3MwV0RseVFzNUdBNjNSeGpBRzdtY2FVbEJMWjk0cVE0VnZVT2JQeGtnUGVJQmJZdkNLeVZnbVNYM1hkaFV4YWFKTDN0RTltdkRxWi1Uc0czdzlpMlRPaGV2clBOTGhJS3N4aXpZQ3FvcHp5bjlDY2FaSjdsQ3RwdjBmVVBIRVpDTm9FbFd6LUVRZmNsV0RIYlpqcWV3V1hFRUQtN24zYlgyWGx5SnJUSG9R",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-22T08:00:00+00:00",
    "ringkas": ""
   }
  ]
