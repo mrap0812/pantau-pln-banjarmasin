@@ -1,0 +1,54 @@
+{
+ "url": "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu",
+ "diambil": "2026-12-11T16:50:24+08:00",
+ "sha256_halaman": "2a7296052e031fa48716ce8a7a817209b2dba58adeec3659a0e227412244c606",
+ "pengumuman": "Hari/Tanggal: Jumat, 11 Desember 2026\n ULP Lambung Mangkurat\n Estimasi Waktu: 13.00 WITA s.d. 16.30 WITA\n Wilayah:\n PT Surya Satria\n PM Noor Gg. Manunggal\n Gg. Emas Urai\n G g. Simpang Rahmat dan Sekitarnya\n ULP Ahmad Yani\nEstimasi Waktu: 12.30 WITA s.d. 16.00 WITA\nWilayah:\n Perpusda\n Mahligai\n Jl. A. Yani Km 4 Sampai 10\n Manarap\n Bunyamin Residence\n Handil Satu\n Handil Dua\n Handil Bahalang dan Sekitarnya\nEstimasi Waktu: 13.00 WITA s.d. 16.30 WITA\nWilayah:\n Indosat\n Telkomsel\n Rattan Inn\n Lima Cahaya\n Happy Puppy\n Hotel Royal Jelita\n Inul Vista\n Giant Market\n Beruntung\n Pemurus Dalam\n Tatah Belayung\n Tembikar dan Sekitarnya\nEstimasi Waktu: 13.00 WITA s.d. 16.30 WITA\nWilayah:\n Karya Tani\n Pembina IV\n Komplek D'Padis\n R Land\n Rahayu Ujung\n Jl. Sungai Lulut Sebagian dan Sekitarnya\n Gub. Soebardjo\n Mantuil\n Lingkar Selatan\n Tatah Bangkal\n Tatah Layap\n Tatah Hampalam\n Mekarsari dan Sekitarnya\nEstimasi Waktu: 16.00 WITA s.d. 19.30 WITA\n Wilayah:\n Jl. Tembus Mantuil\n Jembatan Basirih\n Petro Andalan\n Komplek 10\n Kelayan B\n Kelayan Selatan\n Jl. KS Tubun dan Sekitarnya\n Catatan:",
+ "terbaca": [
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-12-11",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "H"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-11",
+   "mulai": "12:30",
+   "selesai": "16:00",
+   "kelompok": [
+    "Y1"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-11",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "Y5"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-11",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "Y3",
+    "Y4"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-11",
+   "mulai": "16:00",
+   "selesai": "19:30",
+   "kelompok": [
+    "Y6"
+   ]
+  }
+ ]
+}
