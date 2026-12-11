@@ -2,14 +2,22 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 5
+   "gagal": 2
+  },
+  "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "radarbanjarmasin.jawapos.com": {
+   "dibaca": 1,
+   "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 3,
    "gagal": 0
   }
  },
- "antre": 204,
+ "antre": 209,
  "artikel": {
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c": "Tanggal ada, rincian belum dicocokkan",
@@ -65,7 +73,6 @@
   {
    "tanggal": "2026-12-11",
    "ulp": [
-    "Ahmad Yani",
     "Lambung Mangkurat"
    ]
   },
@@ -96,17 +103,17 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T11:19:53+08:00",
+ "diperiksa": "2026-12-11T11:50:03+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
   "berita": "3d972380a510e6119096f680ddd6b9d60341496f4f95251ed440bedd7f843cfe",
-  "jadwal": "fd3bdce6044560cab260baa8bd497b5d424fda0701516a58e3c6733da76e1d3c",
+  "jadwal": "442c5c3fff86742c2f719db4ac411a7a262cd5358911e169ab92a96d80214ac0",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
- "jadwal": "2026-12-09T18:49:41+08:00",
+ "jadwal": "2026-12-11T11:49:41+08:00",
  "portal": {
   "banjarmasin.tribunnews.com": "Banjarmasin Post",
   "jejakrekam.com": "Jejak Rekam",
@@ -121,6 +128,13 @@
   "wartaniaga.com": "Warta Niaga"
  },
  "sebagian": [
+  {
+   "jam": "16:00–19:30",
+   "kelompok": "Y3",
+   "rincian": "Sebagian Y3 (3/13 nama). Periksa cakupan: basirih, mantuil, tembus mantuil",
+   "tanggal": "2026-12-11",
+   "url": "https://wartabanjar.com/2026/12/11/jadwal-pemadaman-listrik-pln-hari-ini-di-banjarmasin-dan-batola-termasuk-kantor-ojk"
+  },
   {
    "jam": "20:00–23:00",
    "kelompok": "Y3",

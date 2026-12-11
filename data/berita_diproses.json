@@ -1304,14 +1304,37 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://wartabanjar.com/2026/12/11/jadwal-pemadaman-listrik-pln-hari-ini-di-banjarmasin-dan-batola-termasuk-kantor-ojk": {
+  "awal": "2026-12-11T11:49+08:00",
+  "sha": "bf510301e4de32233aebdc907d737bbd008fcba43970b1121f3ddae34c6913d4",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "13:00",
+    "16:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "16:00",
+    "19:30",
+    "Y6"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
   "awal": "2026-12-11T08:49+08:00",
-  "sha": "2fb995973fb9d5b2f68bc896cdc75a552d7f21c963cbf577bc78635828cb5411",
+  "sha": "676ca7e361b33337d5cadf06896646be25a43d664f5659a62c9c8583f1e25b24",
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"155fe-662525ad3f5ad\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 02:21:50 GMT"
+   "If-None-Match": "\"15682-66253787c8990\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 03:41:43 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
