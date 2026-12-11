@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-11T14:49:39.653537+00:00",
+ "diperbarui": "2026-12-11T15:19:40.041013+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN upayakan tambahan daya 40 MW tangani kelistrikan Kota Banjarmasin",
+   "url": "https://kalsel.antaranews.com/berita/550019/pln-upayakan-tambahan-daya-40-mw-tangani-kelistrikan-kota-banjarmasin",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-11T15:03:03+00:00",
+   "ringkas": "PT PLN Kalimantan Selatan dan Kalimantan Tengah (Kalselteng) mengupayakan penambahan daya sebesar 40 megawatt (MW) untuk penanganan kelistrikan di Kota Banjarmasin, Kalimantan Selatan, yang sering mengalami pemadaman.Manajer ..."
+  },
   {
    "judul": "PLN siagakan 693 personel dan 16 Posko pengamanan kelistrikan 5 Rajab",
    "url": "https://kalsel.antaranews.com/berita/550007/pln-siagakan-693-personel-dan-16-posko-pengamanan-kelistrikan-5-rajab",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-24T01:28:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Tabalong Kalsel, Senin 23 November 2026, Pukul 18.00-21.00 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcWQwdDI2UTY4ekV5d3dxbWQ3X0NpdFFmVFZwVjg3c0c1Y3BHRjk1c1huZmdaX1lRZTNHZjJubi1Wdjd2S0E0V0hhSnhUN2lSOFdNOW5fSGtqNVJjaXZzQmR1djczSXNyM004VlV3VnFnWXpYaHcyWUk3dlYtd0FiTU5CUHVIb29NQWRESE5wdzRTT2RsemZVejdob0x6VHpad1lob0hOVFJjMnBtNmdfWGVra3Q4Z3lHSU1rNWRDS3lQT3hBU3J3MlRJemtLWkk4MWtv",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-23T10:03:00+00:00",
    "ringkas": ""
   }
  ]
