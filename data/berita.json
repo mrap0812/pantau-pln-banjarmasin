@@ -1,8 +1,7 @@
 {
- "diperbarui": "2026-12-11T08:49:45.512216+00:00",
+ "diperbarui": "2026-12-11T09:19:49.214686+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -896,6 +895,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu - Halaman 4",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVG5ubFgwRWk3YU5DUXJMM1JsbkpEalRqUVdFbzRPdGNKYWF4YVJBSVJVSjlZdXFXVnNyMXRDQ0R6eTl5d3VqZ1JlNks3bUNZVXVhb0lRbVlKYXdWRW9lRTE2M1NiUXllLXhRZ1VaeWpJbS1UU0FVeGl0SldiU1FVV25RMzRQQ3ZDM3ppR3FIYzJyc2hzUFdvZFVXVjRtOVlEZmhEN1plTVNBb09VQ0F4NXZkX2JKbGZkVWNiVTNib0FxbnowNWRneHd2djU2MkdfSWhnS1pTeWs4LV9ZVmN5bm1vbw",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-26T11:45:23+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw",
    "sumber": "Tribunnews.com",
@@ -1047,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQVd2ZGRhazIxQUtBb1I3Z1RVaXl4dk9nYzc0UVVBYS1MRlR0SlNtTUdsTzFpbExFeVhvcC1ma290dzZweVlDX2VJRVRiRktPQUpiWHFIemd0TFlxU0ZxSnYwT1RwNnRzTUxJWmlNNUZjc2lRYnVhY1pHSmlSbl9ZQjhNUE92a09HenZndXdjUW94NkNqcUE",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-23T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Wali Kota Banjarmasin Bagikan 52 Kendaraan Listrik Pengangkut Sampah ke Seluruh Kelurahan",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWVJQzIzYmpMMEpIUkc4NHNfazdBd3NaT1BzWG92YmVOYmdNTmJrYi01NGdFcXk2dHBGSW1YMkpiMV95emdLZ0tZcGN2dU16YkM0ME00NGlTcnc0SFZMVEc3LUFVTlRxUHRkbzNlczU4SGxiTGxMazBMbWRKaTAyc2ZvSWRpSk9yNndJNzlyNHMtaTFfbDNrY2pGNFp4WUg1b3RoblJURkFKT1dWeHZMR2FrX0p3eDlCNHZnZko1QzBFdw",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-11-23T07:15:00+00:00",
    "ringkas": ""
   }
  ]

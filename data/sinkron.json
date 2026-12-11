@@ -1,19 +1,19 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 4,
+   "dibaca": 2,
    "gagal": 0
   },
   "kalimantanpost.com": {
    "dibaca": 1,
    "gagal": 0
   },
-  "prudensi.com": {
+  "radarbanjarmasin.jawapos.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 2,
    "gagal": 0
   }
  },
@@ -39,6 +39,7 @@
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYTZ0YkIycE5IUkkyb3NUdXNsR2E2YWZxeEN6ZzNRMTFvV25fV3hBbHZqNGxrckpTQlFoQmhTNjkyQ3ZkU2RXbkhhTU9YZGs3LTRqR3FmdDk0a1hxQ1o5R3U0WUswdVdEV2VSR0JHWVhCeHFWU2l0bGtXamhVNG44czVYc3VudEpuZmw1LXpELXFqUWZ1aHp5VHAtWVQ2bUJXcmg3NXFLbHlpYXdVOS1iMFVZUG43VzFzRnBROUhXZ09CS0l3eFg4c2tPTi1lYk5sM1Y0eHJOSU9sZ25uUHFpVl93": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeGZGZHcwR3h3M3dJb09zZDh3Y1MtbjhxandnTkVmd3VmbFNVOGVaeVEtd19RNUp6OFN3VlBfZVpNWlVSZVY5d2wzWGhPMG91Unp4WVRwTlZtcFdGbTFJM1JrWGFFUmlwMy0zb0hWcjAtMk9hckFCN2hjX1BnUGFiNnVOb083dGQ3dHZDWjl3ZTFzOVNybmhOb0hzalhJdHg2Y01mcjh3ejFvdnFXTENZQ0g4NXUtVDB5eEZzd01KSU43SlVlaTZ1M3ZjcXludnE2d2xsQzJKVU5BUlQ5UlBLa01B": "Tanggal ada, rincian belum dicocokkan",
+  "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVG5ubFgwRWk3YU5DUXJMM1JsbkpEalRqUVdFbzRPdGNKYWF4YVJBSVJVSjlZdXFXVnNyMXRDQ0R6eTl5d3VqZ1JlNks3bUNZVXVhb0lRbVlKYXdWRW9lRTE2M1NiUXllLXhRZ1VaeWpJbS1UU0FVeGl0SldiU1FVV25RMzRQQ3ZDM3ppR3FIYzJyc2hzUFdvZFVXVjRtOVlEZmhEN1plTVNBb09VQ0F4NXZkX2JKbGZkVWNiVTNib0FxbnowNWRneHd2djU2MkdfSWhnS1pTeWs4LV9ZVmN5bm1vbw": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5XdkVXNTZIU3dNZW1KWS1XNmZ3UzBMdWQ1X2FZMW54M3p0c0tSSWNyOV9Rc3FHcGdsT2R4QjBwdHl2LUl5c1pwcGVMWDQ4LWNfREU4": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TbU51MXpXLS0yZnZ4QU9TTUxkaTJySmw2aWJvQnVlX0wwUXRVVF9UWEpVTThScnVFSVoyWGJCbXI3TU5iV2tTTHRvSFpkemdSc1pr": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMib0FVX3lxTE55S1R3cjNfb2VRVlNTX0hJb1d3Y1M2Nk5HNDBnYTdCdGZVWXZ2U2FqRUVsSTIzbjhiQnh6cVlXMlhUaG5wTDVwY0MyZml3VlZZWk8xZl9mV3BKWWpBQXVIRTRrc1AwWFdobXBMRTJnQQ": "Belum tertaut",
@@ -64,7 +65,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-11T08:49:45.512216+00:00",
+ "berita": "2026-12-11T09:19:49.214686+00:00",
  "celah": [
   {
    "tanggal": "2026-12-10",
@@ -93,14 +94,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T16:50:01+08:00",
+ "diperiksa": "2026-12-11T17:20:10+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "1e16307f256032788e1bcadbfe93bf7210539a4a8f3c00e52823d56e095f5422",
+  "berita": "5b12dff5be8f25a6c7c3da7f034fa8cc0808c684b0e3b276aa03c93bf558606d",
   "jadwal": "c67b3b66986ed6f148ef9797ec2af518c55d3760d9327987758e77470d314c76",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
