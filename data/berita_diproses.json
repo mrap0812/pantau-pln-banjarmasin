@@ -1205,10 +1205,7 @@
   "sha": "38ef5963aa252d9a0a3d2dc1f09c60c3c0fec24292c5c39b885e060b79ce4a1d",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"157ee-66263905bdf88\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 22:53:43 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
@@ -1490,11 +1487,11 @@
  },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "d56e659e7eee83a2fa5d1db5a792657d8480bde691e1bf25c0733c337de3d18d",
+  "sha": "c43c2c0715e11d01b468d0c2160367710b37b057697c8ecf80946f3a55635057",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Fri, 11 Dec 2026 22:20:14 GMT"
+   "If-Modified-Since": "Fri, 11 Dec 2026 23:50:16 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
