@@ -2,13 +2,17 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 2
+   "gagal": 1
   },
   "kalimantanpost.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "radarbanjarmasin.jawapos.com": {
    "dibaca": 1,
    "gagal": 0
   },
@@ -98,7 +102,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-12T00:19:57+08:00",
+ "diperiksa": "2026-12-12T00:26:23+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
