@@ -1,18 +1,10 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 3,
-   "gagal": 0
+   "dibaca": 0,
+   "gagal": 5
   },
   "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "radarbanjarmasin.jawapos.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "wartabanjar.com": {
    "dibaca": 1,
    "gagal": 0
   }
@@ -68,7 +60,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-11T01:19:45.285696+00:00",
+ "berita": "2026-12-11T01:49:38.874245+00:00",
  "celah": [
   {
    "tanggal": "2026-12-11",
@@ -104,15 +96,12 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T09:20:07+08:00",
+ "diperiksa": "2026-12-11T09:49:51+08:00",
  "gagal": [
-  "RRI Banjarmasin: HTTPError",
-  "Pojok Banua: HTTPError",
-  "Warta Banjar: HTTPError",
-  "Poros Kalimantan: HTTPError"
+  "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "26b584afd4969b275a82172a64ef435e540478a8a5a74a68429d24e1c24c7c16",
+  "berita": "f6ccf12e08b72fe9c5ef164db4766da8a12e844c1966cb0b3353e7289132abb1",
   "jadwal": "fd3bdce6044560cab260baa8bd497b5d424fda0701516a58e3c6733da76e1d3c",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
