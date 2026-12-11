@@ -1,9 +1,17 @@
 {
- "diperbarui": "2026-12-11T00:19:43.394385+00:00",
+ "diperbarui": "2026-12-11T00:49:47.007785+00:00",
  "gagal": [
+  "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Umumkan Jadwal Pemadaman Listrik PPU, Petung hingga Nipah-Nipah Terdampak",
+   "url": "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/",
+   "sumber": "Prudensi",
+   "terbit": "2026-12-11T00:24:43+00:00",
+   "ringkas": "PENAJAM – Proses pemulihan sistem kelistrikan di Kalimantan membuat sejumlah wilayah di Kabupaten Penajam Paser..."
+  },
   {
    "judul": "Pemkot Banjarmasin luncurkan lima ambulans listrik gratis bagi warga",
    "url": "https://kalsel.antaranews.com/berita/549795/pemkot-banjarmasin-luncurkan-lima-ambulans-listrik-gratis-bagi-warga",
@@ -1045,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3Qtc0p3bTFVeHhpYjNPM1hKOV84R2NQS29CZUlCZU9Pek5kelM1c1N2ZlB1UUxvMHVpUkVkUFQ1QS1GdXV1ck9OZW5sTlhEWEg2UlBnRm9WcGZfRTJUQnNHNjBmWWliV25tRGk1SkV1WEp2YW1aUVRxaDYteDd2U1FTeTZHUEs2cUR1akhpVXFGTHlCOXlsV05NQzR6MWlNcUVGZEpjdjU",
    "sumber": "RRI.co.id",
    "terbit": "2026-11-22T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru dan Batola, Termasuk Uniska dan ULM",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3NJMnp2RzVzTnQwZGVTYzJjZ2tzS25KSUhUQmZ1TFVMb1dLN2YxVlJwdFNXWkUwQ2hoMlRtclpEMmN6SXhseFBCRkRQajBIRmJqelFiUkJOVVBibldQUWx3N2FTZERxclNmTGJiTnVJdThfRTJfUFh2QTMyUEJLTmpyZ01fVld0TDFiLXdSYkhRbHBmRi1YRU9XcUFkWWpLZ1VUVnZ2UnBVYk01S2NHWDFwc2xLc3ppWXl3NQ",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-11-21T08:00:00+00:00",
    "ringkas": ""
   }
  ]

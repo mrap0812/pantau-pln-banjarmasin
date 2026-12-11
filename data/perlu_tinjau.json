@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-10T13:49+08:00",
+ "diperbarui": "2026-12-11T08:49+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1608,6 +1608,30 @@
    "selesai": "15:30",
    "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar",
    "teks_tak_dikenal": "Periksa tanggal/revisi ['Y2', 'Y7']"
+  },
+  {
+   "ulp": "",
+   "tanggal": "2026-12-11",
+   "mulai": "10:00",
+   "selesai": "14:00",
+   "sumber_url": "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/",
+   "teks_tak_dikenal": "Kelompok belum cocok atau di luar cakupan. Waktu Indonesia Tengah (WITA). Wilayah terdampak meliputi Silkar, Giri Purwa, Petung, Komplek B, Sidorejo, Perum Agis 1–3, dan Perum Pamulang.\n\n Selanjutnya, sesi kedua berlangsung"
+  },
+  {
+   "ulp": "",
+   "tanggal": "2026-12-11",
+   "mulai": "14:00",
+   "selesai": "18:00",
+   "sumber_url": "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/",
+   "teks_tak_dikenal": "Kelompok belum cocok atau di luar cakupan. WITA. Daerah yang masuk dalam jadwal tersebut mencakup Komplek Perkantoran Pemerintah Kabupaten (Pemkab) PPU, Kepolisian Resor (Polres) PPU, Sungai Parit, Nipah-Nipah, Lawe-Lawe, K"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/",
+   "teks_tak_dikenal": "Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: []"
   }
  ]
 }

@@ -1288,19 +1288,30 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
-  "awal": "2026-12-10T11:49+08:00",
-  "sha": "47be26f52bc38ca8f9dafc1caf607004a095fc2ba9b721ac3c5639ec2a89d47d",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak": {
   "awal": "2026-12-08T18:49+08:00",
   "sha": "1b8b72e162949ff3c8f630d6875ca68d79163032b583cc16c116ac8fdb4f4dd5",
   "fakta": [],
   "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "95877a6af3b894d83471617486acf4fdcba782dc9e13deccd8ae8e0adb1265a0",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"15a47-66250b9f0054a\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 00:25:16 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
+  "awal": "2026-12-10T11:49+08:00",
+  "sha": "05d78b123e5c76a5262bd82197f9b8d930824c9be7a6bc8cf5ac14598e7cf3d6",
+  "fakta": [],
+  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
