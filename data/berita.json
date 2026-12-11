@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-11T10:19:40.416841+00:00",
+ "diperbarui": "2026-12-11T10:49:39.129790+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
@@ -692,17 +692,17 @@
    "ringkas": ""
   },
   {
+   "judul": "Listrik Sering Padam, Warga Komplek BIRB Banjarmasin Layangkan Teguran ke PLN",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
+   "sumber": "Jurnal Banua",
+   "terbit": "2026-12-01T09:50:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Masih Sering Padam, Warga Kompleks BIRB Banjarmasin Layangkan Surat Protes dan Teguran ke PT PLN (Persero) ULP 3 A Yani",
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEsyd2VWc3ZWQXR6N1R0UHI0THVabFQxRzBETVlfb1BJbERjU1poYm1na1g4N3lHRXVveXlMbTd5VjU3eFoxQ2RXS3NRaXg0Smo4bW5vd1Iwc2NhVnJjcHc1aHJkendZM0Zhc1ctaUlHSjBVWGE2bWRLY2NUeDkxM2FnVlRISlBHX2lJalMzNWpsSmN5Z081bjlHdWQzQzJfMUVpWWF3OXBxNjc4VTdIaTljOXdwaWc0ZFN3VF9VQ3dic3pZekROYkM2UU9MUHJLdWhjcUljRmczbHAzUmJna0o1WnJGRVlKRC1J0gHwAUFVX3lxTE81YlJncVlVY2xHNHlPTjRhUkFCQTFUZ2Utb1ZVNE5xZU1XcEsxX1RhQkR5VTV1bG9IRng3UENUNS1mVFI3QVZfMGNpOU1TQTVvMEl2OGQ2YWMyazBBT2IzVDY1R0xISDhqYk85T2JfWlFpRW5QTm9LOUw0Tjl4VzIzRWVGUzBRbDRpVUhLMG40RURJWFpkQ0U4N2VkWEdzdzhpX3JpVVBQOGdTZlBIcXN4cEUtcFRmVzFyaHk5Njc5LWpCcmRCcUVrTWZYYU1fRXVYM1lQSnY1X1RlM183SjdkTDY2cHN1N1p5MDZNeUE2MQ",
    "sumber": "Kalimantan Live",
    "terbit": "2026-12-01T08:26:02+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Listrik Sering Padam, Warga Komplek BIRB Banjarmasin Layangkan Teguran ke PLN",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
-   "sumber": "Jurnal Banua",
-   "terbit": "2026-12-01T08:00:00+00:00",
    "ringkas": ""
   },
   {
@@ -895,6 +895,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu - Halaman 4",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVG5ubFgwRWk3YU5DUXJMM1JsbkpEalRqUVdFbzRPdGNKYWF4YVJBSVJVSjlZdXFXVnNyMXRDQ0R6eTl5d3VqZ1JlNks3bUNZVXVhb0lRbVlKYXdWRW9lRTE2M1NiUXllLXhRZ1VaeWpJbS1UU0FVeGl0SldiU1FVV25RMzRQQ3ZDM3ppR3FIYzJyc2hzUFdvZFVXVjRtOVlEZmhEN1plTVNBb09VQ0F4NXZkX2JKbGZkVWNiVTNib0FxbnowNWRneHd2djU2MkdfSWhnS1pTeWs4LV9ZVmN5bm1vbw",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-26T11:45:23+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw",
    "sumber": "Tribunnews.com",
@@ -912,13 +919,6 @@
    "judul": "Jadwal Pemadaman Listrik Banjarbaru Banjarmasin dan Batola, Termasuk Uvaya dan Stadion Lambung Mangkurat",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3lsZUFTLXdYako3TWxELUpzX2gwcU9QbkZuNjVsZ2xNZTdWOWFGQW5fanIxN1dmZUU5MnJUa2lCZ29Rck1VV2xUZmJGRGEzZlp3dk5iT0hFZnB2T1UtUS1PNXJhY2tXMmJDbkVYQkU0ZGJ2Z3lHWFdYN1FwdXQ5SXhWUUVhVC13eTd0T1lBdXpneldZbkkteA",
    "sumber": "Warta Banjar",
-   "terbit": "2026-11-26T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu - Halaman 4",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVG5ubFgwRWk3YU5DUXJMM1JsbkpEalRqUVdFbzRPdGNKYWF4YVJBSVJVSjlZdXFXVnNyMXRDQ0R6eTl5d3VqZ1JlNks3bUNZVXVhb0lRbVlKYXdWRW9lRTE2M1NiUXllLXhRZ1VaeWpJbS1UU0FVeGl0SldiU1FVV25RMzRQQ3ZDM3ppR3FIYzJyc2hzUFdvZFVXVjRtOVlEZmhEN1plTVNBb09VQ0F4NXZkX2JKbGZkVWNiVTNib0FxbnowNWRneHd2djU2MkdfSWhnS1pTeWs4LV9ZVmN5bm1vbw",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T08:00:00+00:00",
    "ringkas": ""
   },
