@@ -1214,8 +1214,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"157ee-662597a59b820\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 10:51:44 GMT"
+   "If-None-Match": "\"157ee-6625a0e28f0eb\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 11:33:04 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1490,11 +1490,11 @@
  },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "2847964971b75f75f891e57dd0dc319b29259588aa766c20d5aa806163fff1f6",
+  "sha": "a43b011b4fd4b64e36fdb79c2506d38afee15cf9df8f3771defd4e9170c95467",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Fri, 11 Dec 2026 10:20:02 GMT"
+   "If-Modified-Since": "Fri, 11 Dec 2026 11:49:58 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
