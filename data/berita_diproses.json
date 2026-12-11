@@ -1329,12 +1329,12 @@
  },
  "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
   "awal": "2026-12-11T08:49+08:00",
-  "sha": "f77ed6e5ab2d456c093041d8eb7689abc82c8e1a5df49f431cc93c9217f9463d",
+  "sha": "88718835823d4dabd1a554643d718127eb9e5f1b2322165fa0027ff8cc485fc5",
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"156e7-662549887be83\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 05:02:16 GMT"
+   "If-None-Match": "\"15644-66255994756f0\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 06:14:03 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
