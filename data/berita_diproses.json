@@ -1233,17 +1233,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
-  "awal": "2026-12-11T08:49+08:00",
-  "sha": "676ca7e361b33337d5cadf06896646be25a43d664f5659a62c9c8583f1e25b24",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"15682-66253787c8990\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 03:41:43 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
   "awal": "2026-12-09T18:49+08:00",
   "sha": "7419579687768ebcf3207aa0ea2f1587e89610d069b096fa66638ef5b11dff62",
@@ -1336,6 +1325,17 @@
   ],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "f77ed6e5ab2d456c093041d8eb7689abc82c8e1a5df49f431cc93c9217f9463d",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"156e7-662549887be83\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 05:02:16 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
