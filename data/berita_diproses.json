@@ -1214,8 +1214,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"157ee-6625a0e28f0eb\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 11:33:04 GMT"
+   "If-None-Match": "\"157ee-6625ac8d9573f\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 12:25:16 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
