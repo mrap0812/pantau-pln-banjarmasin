@@ -1251,17 +1251,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
-  "awal": "2026-12-11T08:49+08:00",
-  "sha": "de5a7e8f769c68fbb3671c6a228a406e22a10caa3119087a30b2ed050fd608af",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"156ee-66251e06a747c\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 01:47:37 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
   "awal": "2026-12-10T13:49+08:00",
   "sha": "d72e47e47942a6be212a3894cfdf5f026761f3bf62b8b1ad1bd4d87dd7d9faf7",
@@ -1313,6 +1302,17 @@
   "fakta": [],
   "tahan": true,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "2fb995973fb9d5b2f68bc896cdc75a552d7f21c963cbf577bc78635828cb5411",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"155fe-662525ad3f5ad\"",
+   "If-Modified-Since": "Fri, 11 Dec 2026 02:21:50 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
