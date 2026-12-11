@@ -1205,10 +1205,7 @@
   "sha": "38ef5963aa252d9a0a3d2dc1f09c60c3c0fec24292c5c39b885e060b79ce4a1d",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"157ef-6625ee6597b41\"",
-   "If-Modified-Since": "Fri, 11 Dec 2026 17:19:51 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
@@ -1480,22 +1477,22 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
-  "awal": "2026-12-11T16:49+08:00",
-  "sha": "e72a4419d18330dec50b36b7e2009cbd8b01146438a064e41c8f769c183515ab",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 11 Dec 2026 16:36:43 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
   "awal": "2026-12-10T11:49+08:00",
   "sha": "eed221f72edda2ec0971ddef56c57fe4078168e5e64829a9eb43215d8dd920e1",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
+  "awal": "2026-12-11T16:49+08:00",
+  "sha": "a93a2c73b4b3bdd3b46b40cf031e3ebdf85a4118de55bb3c8f8ecabaa14d3927",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 11 Dec 2026 18:50:09 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
