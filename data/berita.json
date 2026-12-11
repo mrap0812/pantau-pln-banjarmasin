@@ -1,8 +1,10 @@
 {
- "diperbarui": "2026-12-11T03:19:36.311729+00:00",
+ "diperbarui": "2026-12-11T04:19:45.289692+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Banjar: HTTPError"
+  "Pojok Banua: HTTPError",
+  "Warta Banjar: HTTPError",
+  "Poros Kalimantan: HTTPError"
  ],
  "berita": [
   {
@@ -783,17 +785,17 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Sabtu 28 November 2026, Mulai Jam 12",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-28T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik PT PLN Hari ini di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-28T03:15:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Sabtu 28 November 2026, Mulai Jam 12",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-28T02:42:22+00:00",
    "ringkas": ""
   },
   {

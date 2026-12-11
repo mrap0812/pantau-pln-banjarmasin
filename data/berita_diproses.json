@@ -1141,105 +1141,11 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1386841/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-8-desember-2026-aranio-mati-lampu": {
-  "awal": "2026-12-08T18:49+08:00",
-  "sha": "4e9a339c02cf60b3fe85f41d48c5f7a1b3a242a6c6a271bffd1539407388aa30",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-08",
-    "13:00",
-    "16:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-08",
-    "16:00",
-    "19:30",
-    "Y3"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-08",
-    "16:00",
-    "19:30",
-    "Y6"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-08",
-    "19:00",
-    "21:30",
-    "Y4"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "13:00",
-    "16:30",
-    "F"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "13:00",
-    "16:30",
-    "I"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "16:00",
-    "19:30",
-    "C"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "19:00",
-    "21:30",
-    "A"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "19:00",
-    "21:30",
-    "B"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "21:00",
-    "23:30",
-    "D"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-08",
-    "21:00",
-    "23:30",
-    "E"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386697/jadwal-pemadaman-listrik-di-kalsel-7-desember-2026-banjarmasin-banjarbaru-dan-martapura-mati-lampu": {
   "awal": "2026-12-07T13:50+08:00",
   "sha": "a1e6155d53494bd5f2a6ed8ea34caa04c69db1411ffbd30bdb73eb1b5bc2a466",
   "fakta": [],
   "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
-  "awal": "2026-12-09T18:49+08:00",
-  "sha": "f1141fb48774adafe09f6d65726cff02f35dbd910600cdffff3f456d69c8e61f",
-  "fakta": [],
-  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1336,6 +1242,100 @@
    "If-None-Match": "\"15682-66253787c8990\"",
    "If-Modified-Since": "Fri, 11 Dec 2026 03:41:43 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "7419579687768ebcf3207aa0ea2f1587e89610d069b096fa66638ef5b11dff62",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386841/jadwal-pemadaman-listrik-di-banjarmasin-hingga-martapura-8-desember-2026-aranio-mati-lampu": {
+  "awal": "2026-12-08T18:49+08:00",
+  "sha": "14139bd44868ef9a0def48ac76d96163311ef981ee2362fc032f0f499b7f19f2",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-08",
+    "13:00",
+    "16:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-08",
+    "16:00",
+    "19:30",
+    "Y3"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-08",
+    "16:00",
+    "19:30",
+    "Y6"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-08",
+    "19:00",
+    "21:30",
+    "Y4"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "13:00",
+    "16:30",
+    "F"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "13:00",
+    "16:30",
+    "I"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "16:00",
+    "19:30",
+    "C"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "19:00",
+    "21:30",
+    "A"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "19:00",
+    "21:30",
+    "B"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "21:00",
+    "23:30",
+    "D"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-08",
+    "21:00",
+    "23:30",
+    "E"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
