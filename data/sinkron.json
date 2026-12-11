@@ -1,8 +1,8 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 3
+   "dibaca": 4,
+   "gagal": 0
   },
   "radarbanjarmasin.jawapos.com": {
    "dibaca": 1,
@@ -64,12 +64,6 @@
  "berita": "2026-12-11T07:19:37.535227+00:00",
  "celah": [
   {
-   "tanggal": "2026-12-11",
-   "ulp": [
-    "Lambung Mangkurat"
-   ]
-  },
-  {
    "tanggal": "2026-12-10",
    "ulp": [
     "Ahmad Yani",
@@ -96,17 +90,17 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T15:19:58+08:00",
+ "diperiksa": "2026-12-11T15:50:19+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
   "berita": "78b456d9fae186239945fe28376292950866372b3e91a22fcaf3f12d98f0a27a",
-  "jadwal": "442c5c3fff86742c2f719db4ac411a7a262cd5358911e169ab92a96d80214ac0",
+  "jadwal": "c67b3b66986ed6f148ef9797ec2af518c55d3760d9327987758e77470d314c76",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
- "jadwal": "2026-12-11T11:49:41+08:00",
+ "jadwal": "2026-12-11T15:49:51+08:00",
  "portal": {
   "banjarmasin.tribunnews.com": "Banjarmasin Post",
   "jejakrekam.com": "Jejak Rekam",
