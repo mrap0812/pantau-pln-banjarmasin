@@ -2,15 +2,7 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 2
-  },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "radarbanjarmasin.jawapos.com": {
-   "dibaca": 1,
-   "gagal": 0
+   "gagal": 4
   },
   "wartabanjar.com": {
    "dibaca": 2,
@@ -51,7 +43,6 @@
   "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHhTdGo5RUV4R0t6RjNLZlA4Q3NkSTRKTkJlMi1nVEM1V3hnOHBNSThlV0N5clY4eGlZU3VHWmY5cHNPYzdjRXZjME5hU0tzM2RpemNkdmUxSEp1X3IteHdDOEJDTXdVZ2swTFBwZnlDU3pwY1JYb3ItdjNMQ1hqNDdkaFBWS1ZKU2EzREFCX2hoU1dSTWhzeE5oVk8yUjZudk82SHNkZnBMUm1GYTZ2OWItbFRNVGM": "Belum tertaut",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQV9tQldkei1ySXQ3YldSRjN0TVlhRldVeFFNRThwbTduUEVXaXk4YXdGb3Z4WldiMXAyQkJ2cm9CZFgzQ2YyNUE1WDBsd2RzekQtU0pEbUtPYWlDWWpyY1pfTHhrTzZuMU5GdG9hWFZIQW1uQjFMcmJYVGR6eDJGNGZmaWtCUmhWeF93TUVUNUcwSVdfdU9YdEJ2cjdteF9vdGlCbW9GekEyWC1DcUlGZ2VfYkFaaWVt": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakcwamxGYkZxdE1zYmM0VktMQ080b0xPeXp6OHpmM2Y5UDlycnRKN2dEcV96NEg3YnFoV3Nqb2dxZ0YxLUZBaElrWWl6WmtZZC1vVFhFQWVybVRsZ05JWERMNmpMcXY2Q3pKcXhKSnoxR2JrYVROOUdqTW9TRWxIQkpPWG80VFp0am8wYnlheXNZU2J2cnVkMk9NejY5NzBJQ1dtbW9fZ0VNWDN3aFRERFdEa19VbzIzUXc": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmY3RU1BNjBCdGcwZ0JqZVZ0MldwNlpsdUZ3QVNkS1ZlTl9Lanp3TUhkZWtQZjhabGxfSjU1X2g5Qmh4c2dyaEFPT0VXM0FEbEZFUC04WFBydUVyV25wSU55eWNRT0hRa0xpa3NXYXNPMU0yMzZ1NkJ1Z0NqekdHdTFUTkpCdnQ2X2FwazhpR2Y5Y3VuTzdVWEtuc19jOXJma2k2Y1ljWm5KdkItVWg5SGlZTENDWXUtWXpJ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV": "Belum tertaut",
@@ -68,7 +59,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-11T04:49:37.742309+00:00",
+ "berita": "2026-12-11T05:49:42.079009+00:00",
  "celah": [
   {
    "tanggal": "2026-12-11",
@@ -103,13 +94,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T13:20:01+08:00",
+ "diperiksa": "2026-12-11T13:49:59+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "fe9f3b1e7bde4cf53c505e09b5fc22306096323b7be1ad3888a8684dba791cea",
+  "berita": "6d5e418e9de4926175267ea4fabfc3cb029a9c9e1596bbe9ba11580cf7808ca6",
   "jadwal": "442c5c3fff86742c2f719db4ac411a7a262cd5358911e169ab92a96d80214ac0",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },

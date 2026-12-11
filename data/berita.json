@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-11T04:49:37.742309+00:00",
+ "diperbarui": "2026-12-11T05:49:42.079009+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Diingatkan, PLN Jaga Pasokan Listrik Jelang 5 Rajab",
+   "url": "https://kalimantanpost.com/2026/12/diingatkan-pln-jaga-pasokan-listrik-jelang-5-rajab/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-11T05:45:14+00:00",
+   "ringkas": "Banjarmasin, KP – Diingatkan, PLN jaga pasokan listrik tetap stabil menjelang pelaksanaan kegiatan rutin 5 Rajab 1448 Hijriah di Sekumpul,..."
+  },
   {
    "judul": "Job Fair Banjarmasin 2026 Buka 507 Lowongan Kerja, Pemkot Luncurkan 13 Armada Listrik",
    "url": "https://wartaniaga.com/job-fair-banjarmasin-2026-buka-507-lowongan-kerja-pemkot-luncurkan-13-armada-listrik/",
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 22 November 2026, Sungai Andai Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ0Zva3JZczlFRW5oQXNuYWFJRFZublg1V3MwV0RseVFzNUdBNjNSeGpBRzdtY2FVbEJMWjk0cVE0VnZVT2JQeGtnUGVJQmJZdkNLeVZnbVNYM1hkaFV4YWFKTDN0RTltdkRxWi1Uc0czdzlpMlRPaGV2clBOTGhJS3N4aXpZQ3FvcHp5bjlDY2FaSjdsQ3RwdjBmVVBIRVpDTm9FbFd6LUVRZmNsV0RIYlpqcWV3V1hFRUQtN24zYlgyWGx5SnJUSG9R",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-11-22T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Pemadaman Listrik di Banjarmasin, Saat ini Dijadwalkan di Kawasan Gubernur Subardjo",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQV9tQldkei1ySXQ3YldSRjN0TVlhRldVeFFNRThwbTduUEVXaXk4YXdGb3Z4WldiMXAyQkJ2cm9CZFgzQ2YyNUE1WDBsd2RzekQtU0pEbUtPYWlDWWpyY1pfTHhrTzZuMU5GdG9hWFZIQW1uQjFMcmJYVGR6eDJGNGZmaWtCUmhWeF93TUVUNUcwSVdfdU9YdEJ2cjdteF9vdGlCbW9GekEyWC1DcUlGZ2VfYkFaaWVt",
-   "sumber": "Warta Banjar",
    "terbit": "2026-11-22T08:00:00+00:00",
    "ringkas": ""
   }
