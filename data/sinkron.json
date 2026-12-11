@@ -2,7 +2,15 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 4
+   "gagal": 2
+  },
+  "kalimantanpost.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
   },
   "radarbanjarmasin.jawapos.com": {
    "dibaca": 1,
@@ -56,10 +64,9 @@
   "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGNXRmdpeWx1U1A0d19OQ1dTdlFKOUZtWHUtTl9WcS0wOTlSTlNCOVhpNzZvWEdTSXdmd2l0bWZhc2c1ZHg2Q04ybmhPUUYxTUQ0YnFuek5YQnVhQ3RKVWl0SmNRRjR4N2l0QWJrM0dOaEZQUkZuU3JCSlM3U3BYMHpKLUo4cWRLcldRaU9maEgwSVdueUlORDZmS3Raekk5YXYwcDZrR0p5SldUMjRZY0J2d3Vwd0QyS3RjUWlORWYxaVBBUTNOYUJn": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ": "Belum tertaut",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-11T15:19:40.041013+00:00",
+ "berita": "2026-12-11T15:49:38.299171+00:00",
  "celah": [
   {
    "tanggal": "2026-12-10",
@@ -88,13 +95,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T23:19:58+08:00",
+ "diperiksa": "2026-12-11T23:49:55+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "342c79c8ef639285f4f3e115d448cce5f2992cfa13c8795a9aaf763ee3779673",
+  "berita": "1b840002732192da8fd5fafe50b8d7c3f00fe2b336a465a356bb4429c6cc9210",
   "jadwal": "c67b3b66986ed6f148ef9797ec2af518c55d3760d9327987758e77470d314c76",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
