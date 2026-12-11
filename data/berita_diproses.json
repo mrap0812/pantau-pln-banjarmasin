@@ -1264,7 +1264,7 @@
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
   "awal": "2026-12-10T13:49+08:00",
-  "sha": "7120c0efdf431d40f26fdfadeefd5ef0bfff092f9072d28af3f9506eaf1f99a7",
+  "sha": "d72e47e47942a6be212a3894cfdf5f026761f3bf62b8b1ad1bd4d87dd7d9faf7",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1301,114 +1301,15 @@
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
   "awal": "2026-12-09T18:49+08:00",
-  "sha": "cc4f7521a5c82edebcea6fd1ae95cd4c8a4ff0ea488264066eab78de7a5e5370",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y3"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y6"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y4"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y7"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y8"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "19:00",
-    "21:30",
-    "Y1"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "M"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "C"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "E"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "18:00",
-    "21:30",
-    "K"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "G"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "H"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "J"
-   ]
-  ],
+  "sha": "084b47718ff72f73698d23d34e98473ed6a24dd6955d69c101bfaec0965b4424",
+  "fakta": [],
   "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak": {
   "awal": "2026-12-08T18:49+08:00",
-  "sha": "b368b5fb43df743da4046f6b8b112fe341c0dd64d595a00fd0ce4174ceb5953f",
+  "sha": "1b8b72e162949ff3c8f630d6875ca68d79163032b583cc16c116ac8fdb4f4dd5",
   "fakta": [],
   "tahan": true,
   "http": {},
