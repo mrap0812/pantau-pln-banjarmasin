@@ -1,10 +1,18 @@
 {
- "diperbarui": "2026-12-11T07:19:37.535227+00:00",
+ "diperbarui": "2026-12-11T08:49:45.512216+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
+   "url": "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-11T08:26:27+00:00",
+   "ringkas": "BANJARMASIN, Kalimantanpost.com – Dewan Perwakilan Rakyat Daerah (DPRD) Kota Banjarmasin memfasilitasi Rapat Dengar Pendapat (RDP) antara Forum Kota (Forkot) Banjarmasin..."
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 11 Desember 2026, KS Tubun Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2F0OUEwQzBYbVd2NGhiNlg1ZDVnazNkVE5hV3NDU2FYZmg1RmZMUWdzellLdDE3ZF9uU0FacHVEVjRvZWJZNWpmZUxneUtmcjAtMC1oMGFqYUdHV0N5bVREYnlkNzhHSHU3UDhIYXdNSm1oOG5MNVJLdmtnV09UOWRtM0hjb3NSZklkdzRxVHROWmhTTHpjUXRMbGlVNmpNUlBMXzJkTENERlpmd05BNlhiMmNiMmwzTTluSVkyX1MtNmpP",
@@ -1046,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWVJQzIzYmpMMEpIUkc4NHNfazdBd3NaT1BzWG92YmVOYmdNTmJrYi01NGdFcXk2dHBGSW1YMkpiMV95emdLZ0tZcGN2dU16YkM0ME00NGlTcnc0SFZMVEc3LUFVTlRxUHRkbzNlczU4SGxiTGxMazBMbWRKaTAyc2ZvSWRpSk9yNndJNzlyNHMtaTFfbDNrY2pGNFp4WUg1b3RoblJURkFKT1dWeHZMR2FrX0p3eDlCNHZnZko1QzBFdw",
    "sumber": "Warta Banjar",
    "terbit": "2026-11-23T07:15:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 23 November 2026, Tengah Malam Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVRtM0I2T3F4emVYRnpjcDZZd3Q5bml4bHhGa2ZJcm1Zam9kZDR5WGV6WUd0dnk1QS1pbFJXdnVVb0ZkakZpMXpxcnh6Qm1zUHdMT2djekJnMjNQcG5IQmtudGFVMjIyX0dNUnE1Z0RRV2RZRTE2SS1Bck5RNDdhQ1NRRnN4YlR6MHZnc0tRTkhpYy1CT3cyaUdyb0xUS1dUQU1QU040WTVDLTJJQkZqSF91dUhBdmk3VHFSMGY1WFRkX0NhakoyYUdSdDFnbkxIZzE3aGU5YjEyZEE",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-23T05:47:30+00:00",
    "ringkas": ""
   }
  ]

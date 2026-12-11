@@ -1,8 +1,16 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 5
+   "dibaca": 4,
+   "gagal": 0
+  },
+  "kalimantanpost.com": {
+   "dibaca": 1,
+   "gagal": 0
+  },
+  "prudensi.com": {
+   "dibaca": 1,
+   "gagal": 0
   },
   "wartabanjar.com": {
    "dibaca": 1,
@@ -21,7 +29,6 @@
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2hocHdRQ2tyZnJfYXRTOVdqVXEzaTlyak1QeTFsVGVOZHRGcF9zR0JoNzQweW96QXZFbTB1dERqNXJaeE8tcDJmWld5cXAwWjEyeUR0bzdJdDdna0NINXpsckF2TE5fclpSOTVRV1ZNUlpMcTFwZExjVDRibVRtN2RFTXc1ZFVxaUMwNVBmUERjclBFa19ocUtfZXkzTkxqdUpmQUp3MlM5RzFST25VU0lzeTY5alFxSmNYTmZOc0ZBNE5HcGRwY3ZpX3UyeVRFWGFvNko4cmpEaWc": "Tanggal ada, rincian belum dicocokkan",
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQRVRtM0I2T3F4emVYRnpjcDZZd3Q5bml4bHhGa2ZJcm1Zam9kZDR5WGV6WUd0dnk1QS1pbFJXdnVVb0ZkakZpMXpxcnh6Qm1zUHdMT2djekJnMjNQcG5IQmtudGFVMjIyX0dNUnE1Z0RRV2RZRTE2SS1Bck5RNDdhQ1NRRnN4YlR6MHZnc0tRTkhpYy1CT3cyaUdyb0xUS1dUQU1QU040WTVDLTJJQkZqSF91dUhBdmk3VHFSMGY1WFRkX0NhakoyYUdSdDFnbkxIZzE3aGU5YjEyZEE": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0NodjZoazV2VjZzTk53cnh0UWN6SzljbUtoVVFSRW9wbXVnLWJwZjkxVnZNS0g4cmllVVFxMXh0WDlxMk53R0NTNHB5dG94d0gwd3N3Q3pNajhMMzkyMmtiV1JVNXl5TDFtQ1VhaEpwU3J6eVV0dWd1U1NFY1NqTldFbVBsQVhUQ3FycTdVSmZCc05kWGlOREYxUmZhZkVyVEZvSHNMdHpTM2JhQ3VQNUdaRjl0WkxLOTlPNlRuaFlidkw3Wk9Wa21Wc0ZLbjhjcThMNllLV0p4U0o3b2c": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00": "Tanggal belum ada di jadwal",
@@ -57,7 +64,7 @@
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcVQ4a01lNGkxSXlXeENGNGVUdlRkVVhmVmI1OFRqZng3RkVYZ1RSZVBkRnE0LWMtVmdVMGp2N0x6UDZlaGtwdnhrZjQ0TWswbE41X0txdVBTS3UzQXd2RzZJNzhSc0pNbmFib2xIQURDYllySEUwWkRPZE5yTGJQazlpUU9jSTM2S3REX1JaZEQxREozMHlnbnVya25McjdHTGh4VDFubkRYc1BuUnZTOGtJNkdTNDlCV3lLbTBNUGRMdU1rQUdKRlkzamM4Zw": "Belum tertaut",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-11T07:19:37.535227+00:00",
+ "berita": "2026-12-11T08:49:45.512216+00:00",
  "celah": [
   {
    "tanggal": "2026-12-10",
@@ -86,13 +93,14 @@
    ]
   }
  ],
- "diperiksa": "2026-12-11T16:19:56+08:00",
+ "diperiksa": "2026-12-11T16:50:01+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "78b456d9fae186239945fe28376292950866372b3e91a22fcaf3f12d98f0a27a",
+  "berita": "1e16307f256032788e1bcadbfe93bf7210539a4a8f3c00e52823d56e095f5422",
   "jadwal": "c67b3b66986ed6f148ef9797ec2af518c55d3760d9327987758e77470d314c76",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
