@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-12T01:49:55.522428+00:00",
+ "diperbarui": "2026-12-12T02:49:54.756509+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Keluhan Pemadaman Disampaikan ke PLN, Wali Kota Banjarmasin Minta Penanganan Dipercepat",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVR5WmRveUhiQUFvdWtrQTIzZ3hiVFkzUVAyeHZabU1ZOXVyNXV1czJXZWhPUjYtRjRVOEs3YkxJRGtuNUZKZ0FoWUFUREswTUp3TE9KOTlrNU42UEY4OTJocTJrWmFDYy1Ocmt1WlRCYTQ4TktSNWQ3bzNFQ2MxMlJKVGlIdTNqNkFlbFdGTVk1Q0M3MlJfVFlENUhWYjVLaS1GVWpTY1gwVXdfSHhMa0doZHFmSVk",
+   "sumber": "Jurnal Kalimantan",
+   "terbit": "2026-12-12T02:19:24+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Wali Kota Banjarmasin Soroti Pemadaman Listrik, PLN Upayakan Tambahan Pasokan 40 MW",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkhkYm41ZjlnNTRITVVRYV9BTTBESTU2djlUcjZ5UVdlYi1uTmZGb3ZXSDJGOENmSGthYXFZUEpaa01LNHR3Y3ZGUUNxelluUVp4dTg2YWYtZFVGdUJfd1lZZWRKVXpGUXYzY3VTWHhkclhUdUdtOUpTTXVYV2FNSW5JUTVPczlqS2VCa1lxTV9UR09ZLW1sNUJVbUdNY1c3U1Q1QUY2OEQ2QmxIMGZXS3FNTUYtMVd3",
@@ -875,6 +882,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
+   "sumber": "Kalteng Ekspres",
+   "terbit": "2026-11-27T14:17:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN dan BIN perkuat deteksi dini ancaman infrastruktur kelistrikan di Kalselteng",
    "url": "https://kalsel.antaranews.com/berita/547311/pln-dan-bin-perkuat-deteksi-dini-ancaman-infrastruktur-kelistrikan-di-kalselteng",
    "sumber": "ANTARA Kalsel",
@@ -886,13 +900,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTldlTEFWYVhObnZQb05mVkh1cmpDYm5VLUM5SUxLVDRQR2NLVzRvWEVXTmhGY3hXcy1KWVdGcS1XM3FCYVFGbFBISVplRlotVEZ0Y2lqZzl3TGs3SjlzR24yVWt0TldLZnVZUXRTWnp2dWZoZFY3ZVljNWlSQXJxZHlSRzVwUGJBZzd0RFltWnYxX2I0UkV4X3A4ZGc5REZDU2I2NVZnOWRhM2Q1MGN3N3VVdTFRaGN2",
    "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-27T11:19:57+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
-   "sumber": "Kalteng Ekspres",
-   "terbit": "2026-11-27T08:00:00+00:00",
    "ringkas": ""
   },
   {
@@ -935,6 +942,13 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T11:45:23+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Sambut Nataru, YBM PLN Salurkan Bantuan Pendidikan 19 Santri Pondok Pesantren Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN2hkUVU3VmgyNnViMldUamdMeU5Ha3IwTENwcmI2UFl4UVB2SHFycjZhZ3c2VGo0a1pHTGpwemhqNHB6ckRXT25TUFNfV3dBR2U2NUtTM2p0UGZMSmpKMTZhY292d3dvVm94MUt1b2dpVDlqX1lSRjdaaWhZaHVtSTY5cWNiMFl5cTR3R05SSlFLTzFxVWFWU0otaWhtN2tIdi1MaldkbVJUSU5LT0hqaEdB",
+   "sumber": "PojokBanua.com",
+   "terbit": "2026-11-26T10:59:00+00:00",
    "ringkas": ""
   },
   {
@@ -1040,20 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0NodjZoazV2VjZzTk53cnh0UWN6SzljbUtoVVFSRW9wbXVnLWJwZjkxVnZNS0g4cmllVVFxMXh0WDlxMk53R0NTNHB5dG94d0gwd3N3Q3pNajhMMzkyMmtiV1JVNXl5TDFtQ1VhaEpwU3J6eVV0dWd1U1NFY1NqTldFbVBsQVhUQ3FycTdVSmZCc05kWGlOREYxUmZhZkVyVEZvSHNMdHpTM2JhQ3VQNUdaRjl0WkxLOTlPNlRuaFlidkw3Wk9Wa21Wc0ZLbjhjcThMNllLV0p4U0o3b2c",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T07:14:32+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 24 November 2026, Banua Anyar dan Teluk Tiram Padam",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdTFmQ21tNHU2UDlNNFpFNWplX25aNWZBeVl6VVpjaXdOd2F1dWU2aGZ1MHR0V1Y4ZVJUcVVhSTBUYlM0eFNoSkIyTTJZRE43UFZLYzl5U3VVM3JJcFNYdnRjUHhRLXpjM2VJZy1VQUtYMHNDWmEzZTYySDVqYUZPazRYcWpvLTdiVmF4NWotYTZsbDlFTW5ueFNnWGRVRmlrV2FvTVhOX2RJYzNrQkpzMWpXWFZCb1c5TUNNVDE1b05TSkVhU1NvSW16LTU5bTJqZmctOE96Yw",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-24T06:58:53+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Pemadaman Listrik di Tanahbumbu Selasa 24 November 2026 Siang, Sejumlah Kecamatan Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTNkQjlBUGZFZVJsNWREMzhoYVowak1SVUQ4dTNTM0RFR3ItUFdYZWFGMzh6dlNoZnVnMldFenJ1Tm1rOFdvZXUwbFV2ZUVJV3JPNzVEMHN5dzhGcV80S3Q4VVJ4U0FtVDRMZlcwRGtSYnBrM2RIWDlaRl9hNzlCTHNiaUNHMEQ3VGVPZHFaVkh4MnJOUEVmcGNOaWpsbm9FSFZXRlk5Y0RmdkYxY3BoUlRab200azBuUWNiellwU21Yb1MyT21NV2JRUlBTSl9EcnRleWlOZw",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-24T05:48:19+00:00",
    "ringkas": ""
   }
  ]
