@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-12T18:49:37.857840+00:00",
+ "diperbarui": "2026-12-12T19:49:36.471318+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN",
+   "url": "https://jejakrekam.com/pln/",
+   "sumber": "Jejak Rekam",
+   "terbit": "2026-12-12T19:41:20+00:00",
+   "ringkas": "Oleh : IBG Dharma Putra PEMADAMAN listrik bergilir yang melanda daerah Kalimantan Selatan, sudah berlangsung selama setengah tahun, sejak pertengahan tahun 2026, memicu beragam isu serta spekulasi di tengah masyarakat. Isu yang bertambah ga"
+  },
   {
    "judul": "Komponen utama tiba, PLN percepat pengoperasian kembali PLTGU Senipah",
    "url": "https://kalsel.antaranews.com/berita/550207/komponen-utama-tiba-pln-percepat-pengoperasian-kembali-pltgu-senipah",
@@ -1046,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUkdSQzMyNXNUMFhWS0NaeXdmSzFiTXEtdkVHaldseFlrZzltcXhMdnFiVDc0Tm9LLVl3SERaZC1rcUxHa1d0MnJnX0pDSUhJM1B1QXNOQ3pvWHJXRmFTVlVaNmk2blpSeDctMlFPWUtQbVY4SjZVdl9ST0MwMkc3T2IwNTdsbEFodGpCdktzLWZvWllQVTc4ZU9TSmFBZkpkeHI5dy03VWtGUEVXQU5kR0JRYUtoZi1tS1d0RTlMb3M4Y1U5WTBlZmM3MA",
    "sumber": "Kalimantan Post",
    "terbit": "2026-11-26T05:12:19+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Pemadaman Listrik di Gambut Marabahan Pelaihari 26 November 2026, Hotel Grand Tan Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWmhPSEdidWJPQUZxZ2cyaGdEejVudnZNY182Z2pjaFNoVXhqWFdqMS1EUUhQcllhMzJRTW9iY2RyZ1dRVDgyVVR1MExGc0phWEpDZ1BtZGszMVdmNUFobFFmWXNZMkVXV2FlZHhtZmxNRGpCSTBTN3p2ZVRCMmZ3ajhXQVo2ZDBsbjRMS2ZZYnltcnlVWDJlVGo5YUlOb3ZIeFFxdEdiQkVIbW82Z1NxazFjZWYteWxCWWtqdHd5V2thTmhnWDlnbzlCUXVSYWhMbzNlMndwNA",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-26T01:32:19+00:00",
    "ringkas": ""
   }
  ]

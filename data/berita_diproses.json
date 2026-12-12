@@ -1394,16 +1394,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
-  "awal": "2026-12-11T16:49+08:00",
-  "sha": "088ddf7d7ba77ba374da9c75396ce3b9fde95abf595dad6a895183c3cc09207a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 16:49:51 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://radarbanjarmasin.jawapos.com/banua/2612100006/pln-paringin-ungkap-biang-kerok-pemadaman-bergilir-di-balangan-ini-penjelasannya": {
   "awal": "2026-12-10T11:49+08:00",
   "sha": "649dc79b321bc78163677b5ecf556006b59e83ec7ed53a12ad1a7c357be9d401",
@@ -1429,6 +1419,16 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sat, 12 Dec 2026 19:20:08 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
+  "awal": "2026-12-11T16:49+08:00",
+  "sha": "e0b292ffb4446251f115693504931b19ba267b9a73d4daf9a066114ae9c989a2",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 12 Dec 2026 19:49:49 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
