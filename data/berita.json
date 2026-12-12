@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-12T08:22:48.933910+00:00",
+ "diperbarui": "2026-12-12T09:19:36.153920+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
@@ -846,17 +846,17 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Minggu 29 November 2026, Lebih 3 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-29T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Pemadaman Jago Merah di Prona Banjarmasin Diduga Memakan Korban, Anak 14 Tahun Tersetrum",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUdQZUUxQjlKeHQ5NmlEeVpPX05KVFl4UDAtMHlOaDYwZkY1WUVmemJpbVZzUzFfbm1adEFiTWY5V1Fxbm9rd0FmbnpmM0VnUXI0VjRUbUZWT1BXTGk1NXpvUkE1SkdPUUduTDlTT01Mb1k2cE9rdmE1YWlGMWUwc05NTzg0RVZIZ015NFJOSWdVNC1veDNxR0RtZ1QwYkxmdzRpQXZ3aV8zVUtDWGNNTVczbW8tODhiamRib0VuQjlZSU1XMnpvZ1JOc1M2dVhyNGZ3",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-29T06:10:29+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Minggu 29 November 2026, Lebih 3 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-29T03:43:29+00:00",
    "ringkas": ""
   },
   {
@@ -902,13 +902,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
-   "sumber": "Kalteng Ekspres",
-   "terbit": "2026-11-27T14:17:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "PLN dan BIN perkuat deteksi dini ancaman infrastruktur kelistrikan di Kalselteng",
    "url": "https://kalsel.antaranews.com/berita/547311/pln-dan-bin-perkuat-deteksi-dini-ancaman-infrastruktur-kelistrikan-di-kalselteng",
    "sumber": "ANTARA Kalsel",
@@ -920,6 +913,13 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTldlTEFWYVhObnZQb05mVkh1cmpDYm5VLUM5SUxLVDRQR2NLVzRvWEVXTmhGY3hXcy1KWVdGcS1XM3FCYVFGbFBISVplRlotVEZ0Y2lqZzl3TGs3SjlzR24yVWt0TldLZnVZUXRTWnp2dWZoZFY3ZVljNWlSQXJxZHlSRzVwUGJBZzd0RFltWnYxX2I0UkV4X3A4ZGc5REZDU2I2NVZnOWRhM2Q1MGN3N3VVdTFRaGN2",
    "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-27T11:19:57+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
+   "sumber": "Kalteng Ekspres",
+   "terbit": "2026-11-27T08:00:00+00:00",
    "ringkas": ""
   },
   {
