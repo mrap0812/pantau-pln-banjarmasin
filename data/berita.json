@@ -1,11 +1,24 @@
 {
- "diperbarui": "2026-12-12T03:19:41.087675+00:00",
+ "diperbarui": "2026-12-12T03:49:39.570106+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Wali Kota Sampaikan Keluhan Warga soal Pemadaman, PLN Upayakan Tambahan Daya 40 MW",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdE9vYVZVVXBXQVF1QlM5WUFtdTBQQm5hTUtVSHNwVy16Tl90ckppenRVVGUxYVlMU3ZxUk4zRnMzY0M3VDFnT1FjNWsxX2daaEJ5LXp4UmQ5VUozR2MtMHNuVkdjSUwzMVRUUGJaMjFzaTVHUUhpdXZTRFkwUW95NGxxRTAwdC1icTA5a0xEUUVOR0lSWlRmclJBQXRDd2YxN0pTdXpJcEx3ZU9sZGJDcU1yajJDZFhL",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-12T03:45:33+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Wali Kota Sampaikan Keluhan Warga soal Pemadaman, PLN Upayakan Tambahan Daya 40 MW",
+   "url": "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-12T03:45:33+00:00",
+   "ringkas": "Banjarmasin, KP – Wali Kota Banjarmasin H.M. Yamin HR menyampaikan keluhan masyarakat terkait pemadaman listrik yang belakangan terjadi kepada PLN..."
+  },
   {
    "judul": "Keluhan Pemadaman Disampaikan ke PLN, Wali Kota Banjarmasin Minta Penanganan Dipercepat",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYVR5WmRveUhiQUFvdWtrQTIzZ3hiVFkzUVAyeHZabU1ZOXVyNXV1czJXZWhPUjYtRjRVOEs3YkxJRGtuNUZKZ0FoWUFUREswTUp3TE9KOTlrNU42UEY4OTJocTJrWmFDYy1Ocmt1WlRCYTQ4TktSNWQ3bzNFQ2MxMlJKVGlIdTNqNkFlbFdGTVk1Q0M3MlJfVFlENUhWYjVLaS1GVWpTY1gwVXdfSHhMa0doZHFmSVk",
@@ -1040,20 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUk1VmZiY0VLZlBrLWFYQjdpUlRQbzZoVVlJZ1ZrNm96Um5pQVJNZnBoMVE5SXdJSkZNdTRBVEVleUZRakJYXzhaU2NuRTNYMVdrcUo2U1l2LW12YTBKcVJUWkloYU9wSkZ3STJxbWtXUlFsNkc5U1d6dEg5b3c1UnBCaktGcFJibnVNb0U3dmRHaWI2UTdGZGREclZ5YUgzcm96Vjh0MA",
    "sumber": "ANTARA News Kalteng",
    "terbit": "2026-11-24T09:24:41+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Pemadaman Listrik Bergilir di Banjarbaru, Lisa Halaby Temui Manajemen PLN",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa0k2MG1ETUIwS2xLQy1rU1UyY1pvYUsxT2JydWEyWHFYXzB4SkNrVlhpeURqdHF6b1A4UGJ2WjJpRUU0T25SVDZIdFNXUFVTZ0QxS284VVB6Vk4yeEZkWnVDME0zd0dvaEJqSHM2RnVEeFJBcUc0aVFUb2JPM196ZFB0ZU9ZXzMxaldST0k5QTFuTzZWbGlva3ZOV2Z2UmFEci0yTHFFeDdXN0lBT3dlWmQ5NmdsQTdZOXRmSURqUlloLXRpME5ROEpSQdIB0AFBVV95cUxOeXdWUDFWR1NYRGdkTzZqcWVwRUwtd3lfeV8wUTFuYTNJWlB0Q3N2SVF1YzNjOG5nTk9YZjNnMjE5aEZzQi1CeHZWNE9veVpmSE1DYkhiM1FTUk84QndxWkZrNEdMX0NPM0dLc0hsdFBNUWl1V1k4cDg4TXZLaERYWURIWHhBb3NpUndmZ1NTZHlpWUR2YlBiU3U5UGVEQlpLMXh1ZExObENrZVlpZzJVUUR1QjlyZXByRm9kSmVIZW8tclFyMG9LckRNWUM2aU92",
-   "sumber": "Radar Banjarmasin",
-   "terbit": "2026-11-24T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 24 November 2026, Padam hingga Tengah Malam",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU0NodjZoazV2VjZzTk53cnh0UWN6SzljbUtoVVFSRW9wbXVnLWJwZjkxVnZNS0g4cmllVVFxMXh0WDlxMk53R0NTNHB5dG94d0gwd3N3Q3pNajhMMzkyMmtiV1JVNXl5TDFtQ1VhaEpwU3J6eVV0dWd1U1NFY1NqTldFbVBsQVhUQ3FycTdVSmZCc05kWGlOREYxUmZhZkVyVEZvSHNMdHpTM2JhQ3VQNUdaRjl0WkxLOTlPNlRuaFlidkw3Wk9Wa21Wc0ZLbjhjcThMNllLV0p4U0o3b2c",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-24T07:14:32+00:00",
    "ringkas": ""
   }
  ]
