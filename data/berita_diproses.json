@@ -1422,13 +1422,21 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://www.rri.co.id/banjarmasin/regional/2974352/wali-kota-banjarmasin-desak-pln-atasi-pemadaman-tambahan-daya-40-mw-disiapkan": {
+  "awal": "2026-12-13T04:49+08:00",
+  "sha": "34853413ffdb09bef7e489ad2d2f3cb98e7e2355126a5cc18c1245aedb0cd806",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "e0b292ffb4446251f115693504931b19ba267b9a73d4daf9a066114ae9c989a2",
+  "sha": "ddd2a3ec0d2071fd33fce5c25e9dc1f900d970d353f08520f6ffdb520c3b1c64",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 19:49:49 GMT"
+   "If-Modified-Since": "Sat, 12 Dec 2026 20:49:52 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
