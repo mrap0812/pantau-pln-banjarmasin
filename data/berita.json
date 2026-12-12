@@ -1,10 +1,18 @@
 {
- "diperbarui": "2026-12-12T06:49:37.487144+00:00",
+ "diperbarui": "2026-12-12T07:19:55.525934+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Wali Kota Banjarmasin Desak PLN Atasi Pemadaman, Tambahan Daya 40 MW Disiapkan",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVFKa3VJOVc3VkpTTW1NQnVYSjk5UzdaZ3NMQWVYRXZIeHJtY3UtTFpHZ2hfUVpTZmxTcFpvajZTajV3X2dNR25fZXlXMXdzd3A4V0RabEQ0QWNPX0V4c3JSNkJBVXh3TGRYUHdVRnN2NWMxNm53blAtNU1pVW92VE81N05XMEpBM2M2VXloUDdjeEdKdENoRzVkelZ2WXZzc2RsRHpNZGc4cUUtYXU5VGh5cDZHenZjakkwZm9tU0Nhdw",
+   "sumber": "RRI.co.id",
+   "terbit": "2026-12-12T06:36:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Wali Kota Sampaikan Keluhan Warga soal Pemadaman, PLN Upayakan Tambahan Daya 40 MW",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdE9vYVZVVXBXQVF1QlM5WUFtdTBQQm5hTUtVSHNwVy16Tl90ckppenRVVGUxYVlMU3ZxUk4zRnMzY0M3VDFnT1FjNWsxX2daaEJ5LXp4UmQ5VUozR2MtMHNuVkdjSUwzMVRUUGJaMjFzaTVHUUhpdXZTRFkwUW95NGxxRTAwdC1icTA5a0xEUUVOR0lSWlRmclJBQXRDd2YxN0pTdXpJcEx3ZU9sZGJDcU1yajJDZFhL",
@@ -839,17 +847,17 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Minggu 29 November 2026, Lebih 3 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-29T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Pemadaman Jago Merah di Prona Banjarmasin Diduga Memakan Korban, Anak 14 Tahun Tersetrum",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUdQZUUxQjlKeHQ5NmlEeVpPX05KVFl4UDAtMHlOaDYwZkY1WUVmemJpbVZzUzFfbm1adEFiTWY5V1Fxbm9rd0FmbnpmM0VnUXI0VjRUbUZWT1BXTGk1NXpvUkE1SkdPUUduTDlTT01Mb1k2cE9rdmE1YWlGMWUwc05NTzg0RVZIZ015NFJOSWdVNC1veDNxR0RtZ1QwYkxmdzRpQXZ3aV8zVUtDWGNNTVczbW8tODhiamRib0VuQjlZSU1XMnpvZ1JOc1M2dVhyNGZ3",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-29T06:10:29+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Minggu 29 November 2026, Lebih 3 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-29T03:43:29+00:00",
    "ringkas": ""
   },
   {
@@ -1046,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckxKS1NOODVIUGwwN0tENW1FNlJaSUE0VFR2Rm13NjhCRERRY1NjZkpXaXVlMm5TS2tKZk9RaUNEZnRZNU9UemNBQ3ZaLXZuRXk0OVYwN0tPRHd6ZllrMEEteDZVVi1fWjczR0Rmbkl6SHNTU0FtYWc3UUp3NU9kclBoOVFvMm1aS2doOTlnVnM",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T21:50:05+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "YBM PLN salurkan insentif untuk sembilan pendidik di Banjar",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYUk1VmZiY0VLZlBrLWFYQjdpUlRQbzZoVVlJZ1ZrNm96Um5pQVJNZnBoMVE5SXdJSkZNdTRBVEVleUZRakJYXzhaU2NuRTNYMVdrcUo2U1l2LW12YTBKcVJUWkloYU9wSkZ3STJxbWtXUlFsNkc5U1d6dEg5b3c1UnBCaktGcFJibnVNb0U3dmRHaWI2UTdGZGREclZ5YUgzcm96Vjh0MA",
-   "sumber": "ANTARA News Kalteng",
-   "terbit": "2026-11-24T09:24:41+00:00",
    "ringkas": ""
   }
  ]
