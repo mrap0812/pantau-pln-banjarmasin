@@ -1149,220 +1149,9 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
-  "awal": "2026-12-11T15:49+08:00",
-  "sha": "52db1311e409559066e7a9b68bb969bcd84296a3702e3c9772fa9107a83e60d6",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-11",
-    "12:30",
-    "16:00",
-    "Y1"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-11",
-    "13:00",
-    "16:30",
-    "Y3"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-11",
-    "13:00",
-    "16:30",
-    "Y4"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-11",
-    "13:00",
-    "16:30",
-    "Y5"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-11",
-    "16:00",
-    "19:30",
-    "Y6"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-11",
-    "13:00",
-    "16:30",
-    "H"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
-  "awal": "2026-12-11T08:49+08:00",
-  "sha": "38ef5963aa252d9a0a3d2dc1f09c60c3c0fec24292c5c39b885e060b79ce4a1d",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
-  "awal": "2026-12-10T13:49+08:00",
-  "sha": "7120c0efdf431d40f26fdfadeefd5ef0bfff092f9072d28af3f9506eaf1f99a7",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "09:00",
-    "12:30",
-    "Y1"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "12:00",
-    "15:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "12:00",
-    "15:30",
-    "Y7"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-10",
-    "09:00",
-    "12:30",
-    "I"
-   ]
-  ],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
-  "awal": "2026-12-09T18:49+08:00",
-  "sha": "cc4f7521a5c82edebcea6fd1ae95cd4c8a4ff0ea488264066eab78de7a5e5370",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y3"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "Y6"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y4"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y7"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "Y8"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-09",
-    "19:00",
-    "21:30",
-    "Y1"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "13:00",
-    "16:30",
-    "M"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "C"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "16:00",
-    "19:30",
-    "E"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "18:00",
-    "21:30",
-    "K"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "G"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "H"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-09",
-    "21:00",
-    "23:30",
-    "J"
-   ]
-  ],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1386851/pemadaman-listrik-di-tanahbumbu-sore-ini-ini-daerah-terdampak": {
   "awal": "2026-12-08T18:49+08:00",
   "sha": "b368b5fb43df743da4046f6b8b112fe341c0dd64d595a00fd0ce4174ceb5953f",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
-  "awal": "2026-12-09T18:49+08:00",
-  "sha": "7419579687768ebcf3207aa0ea2f1587e89610d069b096fa66638ef5b11dff62",
   "fakta": [],
   "tahan": true,
   "http": {},
@@ -1493,6 +1282,118 @@
   "http": {
    "If-Modified-Since": "Fri, 11 Dec 2026 23:50:16 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
+  "awal": "2026-12-11T15:49+08:00",
+  "sha": "62e827259f9869ed1cd03866f3d7041bcce5995835bfbf12609cd3b7f7c8b878",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "12:30",
+    "16:00",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "13:00",
+    "16:30",
+    "Y3"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "13:00",
+    "16:30",
+    "Y4"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "13:00",
+    "16:30",
+    "Y5"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-11",
+    "16:00",
+    "19:30",
+    "Y6"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-11",
+    "13:00",
+    "16:30",
+    "H"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "b74dc56703966388f86148556f5f669cbdf35533accb9d3b8dd08d27595d7479",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
+  "awal": "2026-12-10T13:49+08:00",
+  "sha": "d72e47e47942a6be212a3894cfdf5f026761f3bf62b8b1ad1bd4d87dd7d9faf7",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y7"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "I"
+   ]
+  ],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386983/jadwal-pemadaman-listrik-di-banjarmasin-hingga-banjar-9-desember-2026-aranio-mati-lampu": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "084b47718ff72f73698d23d34e98473ed6a24dd6955d69c101bfaec0965b4424",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1386970/pln-umumkan-pemadaman-listrik-di-sejumlah-wilayah-hst-ini-daftar-lokasi-dan-jadwalnya": {
+  "awal": "2026-12-09T18:49+08:00",
+  "sha": "f1141fb48774adafe09f6d65726cff02f35dbd910600cdffff3f456d69c8e61f",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
