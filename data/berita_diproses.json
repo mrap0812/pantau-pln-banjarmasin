@@ -1274,16 +1274,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
-  "awal": "2026-12-11T16:49+08:00",
-  "sha": "c43c2c0715e11d01b468d0c2160367710b37b057697c8ecf80946f3a55635057",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Fri, 11 Dec 2026 23:50:16 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
   "awal": "2026-12-11T15:49+08:00",
   "sha": "62e827259f9869ed1cd03866f3d7041bcce5995835bfbf12609cd3b7f7c8b878",
@@ -1340,7 +1330,10 @@
   "sha": "b74dc56703966388f86148556f5f669cbdf35533accb9d3b8dd08d27595d7479",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"1540b-662653199e93f\"",
+   "If-Modified-Since": "Sat, 12 Dec 2026 00:50:23 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
@@ -1394,6 +1387,24 @@
   "fakta": [],
   "tahan": true,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-pln-upayakan-tambahan-pasokan-40-mw": {
+  "awal": "2026-12-12T09:19+08:00",
+  "sha": "910f94060f7d9aae96702ad801f210b7fb4eaa1e156bc6b26e01644d42335a83",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
+  "awal": "2026-12-11T16:49+08:00",
+  "sha": "78705a641f512dccab23800932f8654ba7760c7e51b923df8a2e42e9496702e8",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 12 Dec 2026 01:20:17 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

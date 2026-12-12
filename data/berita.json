@@ -1,13 +1,17 @@
 {
- "diperbarui": "2026-12-12T00:50:04.704291+00:00",
+ "diperbarui": "2026-12-12T01:19:54.285969+00:00",
  "gagal": [
-  "ANTARA Kalsel: URLError",
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Wali Kota Banjarmasin Soroti Pemadaman Listrik, PLN Upayakan Tambahan Pasokan 40 MW",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkhkYm41ZjlnNTRITVVRYV9BTTBESTU2djlUcjZ5UVdlYi1uTmZGb3ZXSDJGOENmSGthYXFZUEpaa01LNHR3Y3ZGUUNxelluUVp4dTg2YWYtZFVGdUJfd1lZZWRKVXpGUXYzY3VTWHhkclhUdUdtOUpTTXVYV2FNSW5JUTVPczlqS2VCa1lxTV9UR09ZLW1sNUJVbUdNY1c3U1Q1QUY2OEQ2QmxIMGZXS3FNTUYtMVd3",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-12T01:15:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN upayakan tambahan daya 40 MW tangani kelistrikan Kota Banjarmasin",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHQ4Z0g5c1cwSFNPSi1JdWZ1Y3ROZFFBT3NDQlV0b2JDQnhOR2x4M1Vad2FXUEpmUFNaTUNHVGg5OHhFRXROUDl0UHhiVG0xb05BRE01VnlZOGFlOS0zN3dMN1h5Y29CVWhhMy1rQVdJNjhyNUM2dUFvVU9VQmRFSXAzTThTMkV5MTFhOEdELXNqdDZSLUFYUWdXTGJBMFJDRzNKYnpLYUhCNm1PRmxDTGJPUdIBuAFBVV95cUxPRVBKZDc2ejdNMy1NR1VPYXM3TERvN2hxeGZaSlViQzRLRzM3VnhQbEQ3NUU5MkUweHItNUVsRGptUVNqSGFyOHhlckxaeHdtN0ZIcGtyUDZfRlhuSGJ5Z1dzRUJzSnNFQllKQ2tObWF3WGFwdmtFb2lxWGtyZm9LNTJiaWplSnRydV8zS3YyMEJKbXNxZ2U2VVExM2ZrR0pzOFlyMzM2eHVxeGoyaFVDeWQzZGFJMTBJ",
@@ -1049,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaTNkQjlBUGZFZVJsNWREMzhoYVowak1SVUQ4dTNTM0RFR3ItUFdYZWFGMzh6dlNoZnVnMldFenJ1Tm1rOFdvZXUwbFV2ZUVJV3JPNzVEMHN5dzhGcV80S3Q4VVJ4U0FtVDRMZlcwRGtSYnBrM2RIWDlaRl9hNzlCTHNiaUNHMEQ3VGVPZHFaVkh4MnJOUEVmcGNOaWpsbm9FSFZXRlk5Y0RmdkYxY3BoUlRab200azBuUWNiellwU21Yb1MyT21NV2JRUlBTSl9EcnRleWlOZw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-24T05:48:19+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Apresiasi Dedikasi Guru Pesantren, YBM PLN Salurkan Insentif untuk 9 Pendidik di Banjar",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORHRRRFhIN1FobTlMZHBjV1V0d2hMaWNOMkdvTk9mOGFYR3ZBRlAzZnJRSzNFOVZBdEdmZnpQOE0yZlo3OWRPZFFnek1wQjVkZHhxNVJBeV9LT1kwUUZwRnBDeXY2Mkt0SG9sSXZIbU5lY0YxNGJLN2NlaGtWTmpFb1BkMFdkTjEtNFdTaXFpNWRJRFBjTW1SWUNuYUVCanVZOGV1RDRaOVdQUQ",
-   "sumber": "Dutatv.com",
-   "terbit": "2026-11-24T02:11:58+00:00",
    "ringkas": ""
   }
  ]
