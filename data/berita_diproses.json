@@ -1402,16 +1402,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "e132dd4f03162f082ad136d51a2fb59877505c7ce722567156cbe237ab4e440e",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 19:20:08 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://www.rri.co.id/banjarmasin/regional/2974352/wali-kota-banjarmasin-desak-pln-atasi-pemadaman-tambahan-daya-40-mw-disiapkan": {
   "awal": "2026-12-13T04:49+08:00",
   "sha": "34853413ffdb09bef7e489ad2d2f3cb98e7e2355126a5cc18c1245aedb0cd806",
@@ -1437,6 +1427,16 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sat, 12 Dec 2026 21:19:52 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "d05988a5bb47d010799e7572cbf5bd4868d9bee52662442a53606a006ccf8f09",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 12 Dec 2026 21:49:48 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
