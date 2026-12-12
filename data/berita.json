@@ -1,10 +1,20 @@
 {
- "diperbarui": "2026-12-12T09:19:36.153920+00:00",
+ "diperbarui": "2026-12-12T12:20:01.014737+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Banjar: HTTPError"
+  "Jejak Rekam: TimeoutError",
+  "Pojok Banua: HTTPError",
+  "Warta Banjar: HTTPError",
+  "Poros Kalimantan: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Wali Kota Banjarmasin Soroti Pemadaman Listrik, Minta PLN Segera Cari Solusi",
+   "url": "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-12T12:18:47+00:00",
+   "ringkas": "BANJARMASIN, Kalimantanpost.com – Persoalan pemadaman listrik yang dikeluhkan masyarakat Kota Banjarmasin mendapat perhatian Wali Kota Banjarmasin, Muhammad Yamin. Ia meminta..."
+  },
   {
    "judul": "Wali Kota Banjarmasin Desak PLN Atasi Pemadaman, Tambahan Daya 40 MW Disiapkan",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVFKa3VJOVc3VkpTTW1NQnVYSjk5UzdaZ3NMQWVYRXZIeHJtY3UtTFpHZ2hfUVpTZmxTcFpvajZTajV3X2dNR25fZXlXMXdzd3A4V0RabEQ0QWNPX0V4c3JSNkJBVXh3TGRYUHdVRnN2NWMxNm53blAtNU1pVW92VE81N05XMEpBM2M2VXloUDdjeEdKdENoRzVkelZ2WXZzc2RsRHpNZGc4cUUtYXU5VGh5cDZHenZjakkwZm9tU0Nhdw",
@@ -1046,13 +1056,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1Z4Mmt5UTI0Z3dpd1M3TkZ0YWVlMmNUa0NUSkotc3hFZ2VxVXEzZUdxNmJMVEZrREd5U1JWeUJKLXptMTRqUTMtUTJBcUEzenBqVlRfUGJYakhTbDQ1UHBlWFJsODFSZkhBOEcwbzBwS3BhTlpnOHJGYS1ZbWttSGRhN2FzaUNMYkZHWW5WOENqZl82c2pOTUZhUy1FcWg5UVpiRzJBX2hxbnNQVEtIZVgtZEhNSElGSlFGaFNpYTdWLWpOVDFxeWJveVM0akhWeHc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-25T05:19:27+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Mencari Akar Masalah Listrik di Kalsel",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOckxKS1NOODVIUGwwN0tENW1FNlJaSUE0VFR2Rm13NjhCRERRY1NjZkpXaXVlMm5TS2tKZk9RaUNEZnRZNU9UemNBQ3ZaLXZuRXk0OVYwN0tPRHd6ZllrMEEteDZVVi1fWjczR0Rmbkl6SHNTU0FtYWc3UUp3NU9kclBoOVFvMm1aS2doOTlnVnM",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-24T21:50:05+00:00",
    "ringkas": ""
   }
  ]
