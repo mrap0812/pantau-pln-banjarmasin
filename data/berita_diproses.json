@@ -1314,9 +1314,66 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
+  "awal": "2026-12-10T13:49+08:00",
+  "sha": "7120c0efdf431d40f26fdfadeefd5ef0bfff092f9072d28af3f9506eaf1f99a7",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "Y1"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y2"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-10",
+    "12:00",
+    "15:30",
+    "Y7"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-10",
+    "09:00",
+    "12:30",
+    "I"
+   ]
+  ],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "ac70a1e69e8b3408af74fbc722d9b5ef004fbab84dad4459712e53bef693fc05",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 12 Dec 2026 15:49:58 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
+  "awal": "2026-12-11T16:49+08:00",
+  "sha": "c1567aace30f2ee00aab70f79d9a45e04e30ff4fad66477ff415838c73fbe40a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 12 Dec 2026 15:19:49 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
   "awal": "2026-12-11T15:49+08:00",
-  "sha": "52db1311e409559066e7a9b68bb969bcd84296a3702e3c9772fa9107a83e60d6",
+  "sha": "62e827259f9869ed1cd03866f3d7041bcce5995835bfbf12609cd3b7f7c8b878",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1365,70 +1422,13 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1387084/jadwal-mati-lampu-di-kalsel-kamis-10-desember-2026-wilayah-listrik-padam-di-banjarmasin-dan-banjar": {
-  "awal": "2026-12-10T13:49+08:00",
-  "sha": "7120c0efdf431d40f26fdfadeefd5ef0bfff092f9072d28af3f9506eaf1f99a7",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "09:00",
-    "12:30",
-    "Y1"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "12:00",
-    "15:30",
-    "Y2"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-10",
-    "12:00",
-    "15:30",
-    "Y7"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-10",
-    "09:00",
-    "12:30",
-    "I"
-   ]
-  ],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "a8b233eee60144768eaa5a196d589151f0674770fd3ba09540404e972760e15b",
+  "sha": "1f0ef997671e4b4ccf9fa13d7066d77945bbab63f948434196ddd460a50dfea7",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 13:20:20 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "ac70a1e69e8b3408af74fbc722d9b5ef004fbab84dad4459712e53bef693fc05",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 13:19:43 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
-  "awal": "2026-12-11T16:49+08:00",
-  "sha": "c1567aace30f2ee00aab70f79d9a45e04e30ff4fad66477ff415838c73fbe40a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 15:19:49 GMT"
+   "If-Modified-Since": "Sat, 12 Dec 2026 15:49:59 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }

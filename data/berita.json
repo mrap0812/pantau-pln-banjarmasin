@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-12T13:49:39.122479+00:00",
+ "diperbarui": "2026-12-12T15:49:41.720446+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Komponen utama tiba, PLN percepat pengoperasian kembali PLTGU Senipah",
+   "url": "https://kalsel.antaranews.com/berita/550207/komponen-utama-tiba-pln-percepat-pengoperasian-kembali-pltgu-senipah",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-12T15:25:13+00:00",
+   "ringkas": "PT PLN (Persero) mempercepat pemulihan operasional Pembangkit Listrik Tenaga Gas dan Uap (PLTGU) Senipah setelah komponen utama mesin pembangkit yang sebelumnya menjalani perbaikan di Houston, Amerika Serikat, tiba di Kalimantan ..."
+  },
   {
    "judul": "Wali Kota Banjarmasin Soroti Pemadaman Listrik, Minta PLN Segera Cari Solusi",
    "url": "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/",
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru dan Batola Hari ini, Termasuk RSUD Idaman",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa1ZWWFNwQVZ5Rm40bkFPTEVndEQwTWdXbWs0R1NVdkRsMVhnYmtvVGd2NU9LTnRsSW5GUF80OGF6T0hWbWxhcHlWc3pxLTFoN3F0Q3hFTHdURGJUOG1mcjB4VU9IcUJpdld6OE9UT1VOY3BQZlFXTEJNZm1mNGh4RVNpdGwtcUlXYTRjUDVWVHdWR0lZMG1ySzBmZXg5YXJCN2FTekRNN21jZE5Lb0hJSENYbGh6bVJqT0FZYTFfUkpLOUZQV3NN",
    "sumber": "Warta Banjar",
-   "terbit": "2026-11-25T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 25 November 2026, Giliran Pagi hingga Sore Hari",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-11-25T08:00:00+00:00",
    "ringkas": ""
   }
