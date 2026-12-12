@@ -1,11 +1,8 @@
 {
- "diperbarui": "2026-12-12T12:20:01.014737+00:00",
+ "diperbarui": "2026-12-12T12:49:42.084932+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
-  "Pojok Banua: HTTPError",
-  "Warta Banjar: HTTPError",
-  "Poros Kalimantan: HTTPError"
+  "Warta Banjar: HTTPError"
  ],
  "berita": [
   {
@@ -14,6 +11,13 @@
    "sumber": "Kalimantan Post",
    "terbit": "2026-12-12T12:18:47+00:00",
    "ringkas": "BANJARMASIN, Kalimantanpost.com – Persoalan pemadaman listrik yang dikeluhkan masyarakat Kota Banjarmasin mendapat perhatian Wali Kota Banjarmasin, Muhammad Yamin. Ia meminta..."
+  },
+  {
+   "judul": "Naik Motor Listrik Boncengan Kabinda! Gubernur Muhidin Blusukan ke Posko Sekumpul, Cicipi Gorengan Dapur Brimob",
+   "url": "https://jejakrekam.com/naik-motor-listrik-boncengan-kabinda-gubernur-muhidin-blusukan-ke-posko-sekumpul-cicipi-gorengan-dapur-brimob/",
+   "sumber": "Jejak Rekam",
+   "terbit": "2026-12-12T11:49:54+00:00",
+   "ringkas": "GUBERNUR Kalimantan Selatan H. Muhidin berbaur dengan masyarakat, jemaah serta rekawan saat meninjau sejumlah posko pelayanan dalam rangka memastikan kesiapan pelaksanaan Pengajian Rutin Malam Senin di kawasan Ring 1 Sekumpul, Martapura, Ka"
   },
   {
    "judul": "Wali Kota Banjarmasin Desak PLN Atasi Pemadaman, Tambahan Daya 40 MW Disiapkan",
@@ -1049,13 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORkVJMUdmc0R5TDZabWhYSlFkMG1GaE1xbjhwRExzTVdzM1lBSEJpQ1l5bTE5NVIzcmJKQVNLS3pmWG1DV1V3cDEyMFc2NjZjcEQzLXZEYzZtZVJMZXNXNzJkOFU1ZVZydVZVUGxqUnJibjVPZk5QN0dfSFZwdFZCMEtpNC1vd0NSUmtzbWxzUTlpNlJJUE44bUNDM2RhUlY5V25zUHd5dFFZdWZVY2ZMM05Fb05XNUNqZXlxR0c1NWNlQmpCUlpxZG9QVnY0YzdkTHc",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-25T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Informasi Pemadaman Listrik di Martapura dan Banjarbaru 25 November 2026, Giliran Siang",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPc1Z4Mmt5UTI0Z3dpd1M3TkZ0YWVlMmNUa0NUSkotc3hFZ2VxVXEzZUdxNmJMVEZrREd5U1JWeUJKLXptMTRqUTMtUTJBcUEzenBqVlRfUGJYakhTbDQ1UHBlWFJsODFSZkhBOEcwbzBwS3BhTlpnOHJGYS1ZbWttSGRhN2FzaUNMYkZHWW5WOENqZl82c2pOTUZhUy1FcWg5UVpiRzJBX2hxbnNQVEtIZVgtZEhNSElGSlFGaFNpYTdWLWpOVDFxeWJveVM0akhWeHc",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-25T05:19:27+00:00",
    "ringkas": ""
   }
  ]
