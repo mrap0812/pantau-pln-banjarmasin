@@ -1351,14 +1351,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
-  "awal": "2026-12-11T08:49+08:00",
-  "sha": "cf611a5b9618942ce47ef008fdb9a675372701d7f2e97205cc496d083432ba09",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
   "awal": "2026-12-11T15:49+08:00",
   "sha": "52db1311e409559066e7a9b68bb969bcd84296a3702e3c9772fa9107a83e60d6",
@@ -1412,31 +1404,39 @@
  },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
-  "sha": "bbb6e10df70c438151cbd61789bf9263bf95d4c5dc2d9d9db8d3565075faa4c9",
+  "sha": "2c5274eefe71de2f6553ab7a1b3a0c2eb492215790e1fbf787454668e31ed26c",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 13:19:54 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 14:19:53 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "e7f216c3394b2679141845cd36cb2e6f85cf59a118123ea33ed2101e26400066",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "ba83ae84b140973490dac66a598f110c115b37386ee9c4b00c715e2f2dde78d7",
+  "sha": "98c92f94866701c22310c278331c1b73b5017bdce410cf9a6bbba85f1203a6d6",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 13:44:49 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 14:19:52 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "99b468b0ab0d1a909913acd6627ac114dce70b6b2cb71f0f54c993829f349200",
+  "sha": "643fd52e639471805ab75c44cf69369ee6ae29a7a76898f53b17e633b89f8fb7",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 13:44:49 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 14:19:53 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
