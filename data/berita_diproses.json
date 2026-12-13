@@ -1418,8 +1418,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"14efa-66280970d5d17\"",
-   "If-Modified-Since": "Sun, 13 Dec 2026 09:31:29 GMT"
+   "If-None-Match": "\"14ef9-6628141d49def\"",
+   "If-Modified-Since": "Sun, 13 Dec 2026 10:19:15 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
