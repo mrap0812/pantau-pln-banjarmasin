@@ -1357,8 +1357,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"14efa-662821c99d819\"",
-   "If-Modified-Since": "Sun, 13 Dec 2026 11:20:25 GMT"
+   "If-None-Match": "\"14efa-662831cac11d2\"",
+   "If-Modified-Since": "Sun, 13 Dec 2026 12:32:01 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1415,31 +1415,31 @@
  },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
-  "sha": "f5de1825c48aa53ddbc9b11fc7f75834fc62fc804a79aa5e45abc1b4be2425b8",
+  "sha": "26252d694cae14978344f5bc77e67e8d159b72a7196aa565c661bf9cb5b4c5ee",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 11:49:47 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 12:49:51 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "00dc40f72dddb73c15535ef3291b2af82b1e865387c1ee4dee81d8b2b62a419b",
+  "sha": "21a4fc174ecdd8d5cd2e2211ae2650ab37da5f7daf109dbc5a92637e76dd7c20",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 12:19:49 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 12:49:51 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "ef8a281b7233295cd84eab4f7be32cf52ec4d9edacb96d339f323ba6d0ab8719",
+  "sha": "1d7cf1258d711c7b87e7d819957fc60d27fa91fb4912f1c8084a42809f7bb714",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 12:19:49 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 12:49:52 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
