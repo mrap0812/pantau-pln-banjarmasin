@@ -1,9 +1,7 @@
 {
- "diperbarui": "2026-12-13T13:44:27.305380+00:00",
+ "diperbarui": "2026-12-13T13:49:40.739934+00:00",
  "gagal": [
-  "Google News: HTTPError",
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
