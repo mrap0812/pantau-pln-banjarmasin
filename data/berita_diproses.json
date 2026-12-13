@@ -1402,16 +1402,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "0767c83995ebd7359bc85065b9f7c55fb7d14041a4320cbaf84dac9057fd371c",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 03:49:51 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
   "awal": "2026-12-11T08:49+08:00",
   "sha": "2612a7ce6725708228e2942ff1e475b847f7c1c64c0e3f1ea46b300953fc81a5",
@@ -1420,23 +1410,33 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
-  "awal": "2026-12-11T16:49+08:00",
-  "sha": "a137ef2cb473a60de8c4671b6803d3199ccd3123a3eb18584ec47c34f7503377",
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "cd519e881a58775fa0486911642eff775fdf77294986e83dbe9fb71d3363a7e3",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 06:19:53 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 06:21:43 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
+  "awal": "2026-12-11T16:49+08:00",
+  "sha": "9d31e99db07513916c99c8b1a75a9717c034adf33a6c4fc72772671a6a695fc6",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 13 Dec 2026 06:50:11 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "1dcf6a883d2b02e22c5d135dc149ab30c9ce4dcdda478632c9fd3bc16619a3e9",
+  "sha": "e9460c862f1d5565418a8f2649403434ac0d70670f3ed4437b08443950161d9a",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 06:19:52 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 06:50:11 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
