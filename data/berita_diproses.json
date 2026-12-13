@@ -1356,10 +1356,7 @@
   "sha": "e7f216c3394b2679141845cd36cb2e6f85cf59a118123ea33ed2101e26400066",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"14ed3-66288645032a5\"",
-   "If-Modified-Since": "Sun, 13 Dec 2026 18:49:58 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
@@ -1413,26 +1410,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
-  "awal": "2026-12-11T16:49+08:00",
-  "sha": "e9774c40df782cb7cd1ba7c2b7c8c23dfe4d3e013f38d9fc9bca35cdd2ca9563",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 18:49:59 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
-  "awal": "2026-12-12T11:49+08:00",
-  "sha": "4dd2542442f3dab0a23b11cd52246261cbcfd777e880a424e733bcf07a88c3c8",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 18:49:59 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
   "sha": "540c2d23c20cc8c36abc5204230aa0cedde995058ff1094d4f772b8e11d9b41a",
@@ -1440,6 +1417,26 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 13 Dec 2026 19:19:54 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
+  "awal": "2026-12-11T16:49+08:00",
+  "sha": "db0484fbab86b6173d198a4194cd3ac81ca1d3004fc6471d7d183c8be5540517",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 13 Dec 2026 20:19:49 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
+  "awal": "2026-12-12T11:49+08:00",
+  "sha": "8ab8f18dca788fa726578fd9a4a24a913964203daeced65dcfb076dd06b0888b",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 13 Dec 2026 20:19:49 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
