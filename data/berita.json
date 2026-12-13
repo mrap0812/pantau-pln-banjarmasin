@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-13T08:19:41.863543+00:00",
+ "diperbarui": "2026-12-13T08:49:39.143431+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "GM PLN pimpin apel, pastikan listrik 5 Rajab di Sekumpul Martapura aman",
+   "url": "https://kalsel.antaranews.com/berita/550271/gm-pln-pimpin-apel-pastikan-listrik-5-rajab-di-sekumpul-martapura-aman",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-13T06:58:48+00:00",
+   "ringkas": "General Manager PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah Iwan Soelistijono, memimpin apel siaga kelistrikan memastikan kesiapan personel dan peralatan mendukung kelancaran kegiatan rutin 5 ..."
+  },
   {
    "judul": "PLN",
    "url": "https://jejakrekam.com/pln/",
@@ -1047,13 +1054,6 @@
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T08:00:00+00:00",
    "ringkas": ""
-  },
-  {
-   "judul": "YBM PLN hadirkan Gerobak Cahaya di Kuala Kapuas dorong kemandirian UMKM",
-   "url": "https://kalsel.antaranews.com/berita/547063/ybm-pln-hadirkan-gerobak-cahaya-di-kuala-kapuas-dorong-kemandirian-umkm",
-   "sumber": "ANTARA Kalsel",
-   "terbit": "2026-11-26T06:28:48+00:00",
-   "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah melalui Yayasan Baitul Maal (YBM) PLN UP3 Kuala Kapuas menyalurkan bantuan zakat produktif berupa Gerobak Cahaya mendukung kemandirian pelaku usaha ..."
   }
  ]
 }
