@@ -1407,16 +1407,9 @@
   "sha": "2612a7ce6725708228e2942ff1e475b847f7c1c64c0e3f1ea46b300953fc81a5",
   "fakta": [],
   "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "cd519e881a58775fa0486911642eff775fdf77294986e83dbe9fb71d3363a7e3",
-  "fakta": [],
-  "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 06:21:43 GMT"
+   "If-None-Match": "\"1517b-6627e5625f8a9\"",
+   "If-Modified-Since": "Sun, 13 Dec 2026 06:50:10 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1437,6 +1430,16 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 13 Dec 2026 06:50:11 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "b45690ee1ce3a760d54e688c08adfcf3db3841a1f79a6b65bce9848dea009b6a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 13 Dec 2026 07:20:08 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
