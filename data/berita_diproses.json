@@ -1295,10 +1295,7 @@
   "sha": "a65ba07c5ab3de3e11c1fe480617c8d6a33a41091101f0d9a220c0081535df6d",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15eea-662786b98d504\"",
-   "If-Modified-Since": "Sat, 12 Dec 2026 23:46:41 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartabanjar.com/2026/12/12/jadwal-pemadaman-listrik-pln-hari-ini-di-batola-padam-8-jam": {
@@ -1413,16 +1410,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "d05988a5bb47d010799e7572cbf5bd4868d9bee52662442a53606a006ccf8f09",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 12 Dec 2026 21:49:48 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
   "sha": "dcc45ef960607174e20648371a578be6fb527e8d2f36e4a0784cb78bd23b75a8",
@@ -1440,6 +1427,16 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 13 Dec 2026 00:24:44 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "8e5f97c259915c420694d9afabbf05bcc6837904911b0d5e9488658ab315bb9b",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 13 Dec 2026 00:19:40 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
