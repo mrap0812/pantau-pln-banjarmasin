@@ -1351,9 +1351,27 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "e7f216c3394b2679141845cd36cb2e6f85cf59a118123ea33ed2101e26400066",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "5b4e2d31539781cd30e690dc034c6b6a27d9021d3db9bd60cac2d81434523b6a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sun, 13 Dec 2026 14:49:52 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://banjarmasin.tribunnews.com/kalsel/1387242/jadwal-pemadaman-listrik-di-banjarmasin-11-desember-2026-ks-tubun-mati-lampu": {
   "awal": "2026-12-11T15:49+08:00",
-  "sha": "52db1311e409559066e7a9b68bb969bcd84296a3702e3c9772fa9107a83e60d6",
+  "sha": "62e827259f9869ed1cd03866f3d7041bcce5995835bfbf12609cd3b7f7c8b878",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1402,44 +1420,23 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
-  "awal": "2026-12-11T08:49+08:00",
-  "sha": "e7f216c3394b2679141845cd36cb2e6f85cf59a118123ea33ed2101e26400066",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"14ed2-662849e5d10fb\"",
-   "If-Modified-Since": "Sun, 13 Dec 2026 14:19:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "5b4e2d31539781cd30e690dc034c6b6a27d9021d3db9bd60cac2d81434523b6a",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 14:49:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "150e5ebe9a8866958ec29e43198b659ea21c44da5746a738734de3eca60e25f6",
+  "sha": "18772a421d864f66a61183a08427de8d71316320d242b80117824c8278569340",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 15:19:55 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 15:50:23 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "4321cef10ba09d78674cebf4e6092de9849f8506061ef8f7eb1097af3f371ff1",
+  "sha": "90467d3b364b13396763435364a515f21507c0bd264d05a5f8a6b9144fa34922",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 15:19:55 GMT"
+   "If-Modified-Since": "Sun, 13 Dec 2026 15:50:23 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
