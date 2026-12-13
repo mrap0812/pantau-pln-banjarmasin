@@ -1,24 +1,12 @@
 {
  "akses": {
-  "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 1
-  },
   "kalimantanpost.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "prudensi.com": {
-   "dibaca": 1,
+   "dibaca": 3,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
-  },
-  "www.rri.co.id": {
-   "dibaca": 0,
-   "gagal": 1
   }
  },
  "antre": 214,
@@ -98,7 +86,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-13T15:20:08+08:00",
+ "diperiksa": "2026-12-13T15:50:19+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Niaga: ParseError",
