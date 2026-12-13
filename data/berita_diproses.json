@@ -1412,17 +1412,6 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
-  "awal": "2026-12-11T08:49+08:00",
-  "sha": "d41c445795ac59ee9630e876e3c8007769ed7a7d77b5f67253a2e89bc04957c9",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"15d45-6627c3c6fff60\"",
-   "If-Modified-Since": "Sun, 13 Dec 2026 04:19:49 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
   "sha": "b4c9dbc62e6e60b649cc34ed355b5935bd3ebd64e06bea645b3e570a1da21f64",
@@ -1441,6 +1430,14 @@
   "http": {
    "If-Modified-Since": "Sun, 13 Dec 2026 05:20:28 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": {
+  "awal": "2026-12-11T08:49+08:00",
+  "sha": "2612a7ce6725708228e2942ff1e475b847f7c1c64c0e3f1ea46b300953fc81a5",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
