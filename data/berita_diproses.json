@@ -1410,26 +1410,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
-  "awal": "2026-12-12T11:49+08:00",
-  "sha": "722377e6fd5ad9f9e9e8fe5dc60c1adf16b262c9727509dff5330dec8d46bfee",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Mon, 14 Dec 2026 08:19:54 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "2388fd1aae0950ea223670f7adce80558f515bbcf4105ce662d231177e4b9ec5",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Mon, 14 Dec 2026 08:19:55 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
   "sha": "d21687958c44ac4f504c0ec5f15743226c5b21dd8cee3c702b6428e3922693ad",
@@ -1437,6 +1417,26 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Mon, 14 Dec 2026 08:19:56 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "a959a429c3b4b78279b2d356a7fc8861098ce6cf794f50518bb5add7d63c735e",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 14 Dec 2026 09:19:54 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
+  "awal": "2026-12-12T11:49+08:00",
+  "sha": "426d04e3295f3bd2e882ccbed56f9cbda1a0bd0b6531fe821a00f7bc0878f6b4",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Mon, 14 Dec 2026 09:19:54 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
