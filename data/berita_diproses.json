@@ -1430,21 +1430,21 @@
  },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
-  "sha": "5f2ee1285678cabd7bb409e175a7fa3ee2285ee65a52d3754dca22f7710c94f2",
+  "sha": "142e23644556217c88cd8c813ed9b2afce27eea848af99d291ace2f996a288a6",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Mon, 14 Dec 2026 17:49:54 GMT"
+   "If-Modified-Since": "Mon, 14 Dec 2026 19:20:19 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "b9da5ba17bf009efb40fed774a495c2f610c835602ddbfe9d961f01c61f0adc0",
+  "sha": "5c2fead7d49d7e3676f636f1fbfe4d334f71d79ffa5c04c0eaed59ca7e5fa9e9",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Mon, 14 Dec 2026 17:49:55 GMT"
+   "If-Modified-Since": "Mon, 14 Dec 2026 19:20:20 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
