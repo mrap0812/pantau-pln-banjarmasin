@@ -1,8 +1,7 @@
 {
- "diperbarui": "2026-12-14T20:49:52.158738+00:00",
+ "diperbarui": "2026-12-14T21:19:42.389854+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -609,13 +608,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Komisi III DPRD Kalsel Tunggu Kehadiran Langsung GM PLN Bahas Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3Z1eDRTOTd5TnR5QkcyZzVJVXByemJUb3pCTjh4TE5iWDdNTjJQMDJtWGVpclBNZjFBWjdRZ2IzUGU3VEQ4UEVXV2ZJUElrZms0RE9JNkNib1ROMTB4dHdXaVM3VnctM0EzanhLUFlpOGlfT0JpemhuWmo2MHluLWU5Q3FZY19mVjlNUDU3MlJwWURDN1JUZGhfUWJEOGpTOVhvR1ZHejBnMEZwWTQ2QjR0b0hGNzZKSTBUZlAyTUtIYnZIS0tDVTBBMA",
-   "sumber": "RRI.co.id",
-   "terbit": "2026-12-04T08:56:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Tanahbumbu, Simak Wilayah Terdampak",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB",
    "sumber": "Tribunnews.com",
@@ -635,6 +627,13 @@
    "sumber": "Poros Kalimantan",
    "terbit": "2026-12-04T08:10:15+00:00",
    "ringkas": "LAMANDAU, Poros Kalimantan – PLN Services melalui Unit Pelaksana Kalimantan 2 mengoperasikan satu unit pembangkit diesel tambahan berdaya mampu pasok 400 kW di Pembangkit Listrik Tenaga Diesel (PLTD) Kudangan, Kabupaten Lamandau, Kalimantan"
+  },
+  {
+   "judul": "Komisi III DPRD Kalsel Tunggu Kehadiran Langsung GM PLN Bahas Pemadaman Listrik",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3Z1eDRTOTd5TnR5QkcyZzVJVXByemJUb3pCTjh4TE5iWDdNTjJQMDJtWGVpclBNZjFBWjdRZ2IzUGU3VEQ4UEVXV2ZJUElrZms0RE9JNkNib1ROMTB4dHdXaVM3VnctM0EzanhLUFlpOGlfT0JpemhuWmo2MHluLWU5Q3FZY19mVjlNUDU3MlJwWURDN1JUZGhfUWJEOGpTOVhvR1ZHejBnMEZwWTQ2QjR0b0hGNzZKSTBUZlAyTUtIYnZIS0tDVTBBMA",
+   "sumber": "RRI.co.id",
+   "terbit": "2026-12-04T08:00:00+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Pemadaman Listrik di Kalsel-Teng Digugat ke PTUN Banjarmasin, Putus Perkara 17 Desember",
@@ -721,13 +720,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Rosehan Desak PLN Buka-bukaan Soal Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmZKNVZsenhiVVVYY2FPTjM0UnJ0S2QxTEtpOE8za2ZCeGNRRTlCVnZDYXRCRkRqWTMyaUVYMXV1VU8ySTBVMXBjYlVBd2VTQkJVd0x5dmRjWTk0QzI2Y3hfckdOVzU0cl9yNENKckR0c0oxcnJ6bmYxUXdnck02RWJSb2xaNVlvSGZQejNqQktjN1FOS0Zkd21saHZ0dGotekJUaTNwSQ",
-   "sumber": "RRI.co.id",
-   "terbit": "2026-12-03T10:29:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "FDM Banjarmasin Desak Audit PLN Kalselteng, Imbas Pemadaman Listrik Berkepanjangan",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGRVR3RtYmlPSV9TdGFCeFZsQUY5OG9UMWVQR25HeGhNWG9ENWE3LWluaU5CZk9NUnE2MUhxdUFETFlTdVd1TlJ6REFpb09yT2ZjdnAtY0RuSU1ENmFWbWh0cDhLbXF3dVhSaEgtb1RxeDdTNVRSa0lMNzJYM3ljenRXYjhFbHA5ZnpjdVFsTVpUZXFES1d2NnloWlBaMk1oQUZ1TUUwQ19veWhObFg0by1NdWdsMVkzZnZyNkRqQkFhd2NFOGhBNU1wcw",
    "sumber": "Tribunnews.com",
@@ -739,6 +731,13 @@
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS29TY2VNTW96alliX2MyeFNETlZFWkVabzBJVVdpMHhYdEFiNkcxVXNmYUdOaUlnQ0loYjVyZlRvWkU3WTRuMFBONGFWakNuVkhrV3NrM1lyZ0hJN01ocVJLRnJ0VkJ4dnZ5QXJkVFVGa3QzQlBXVm1IM09qeW9ZZGRxTFN2Ni0zZUlMMU42NEVpNjl4bkI0M1JtZk5DXzBVc0Q4WC1Qb2FRaFNWTjhsMERzbkh1WEd2LWRHdndscmI4UnFNNU1Z",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T08:30:12+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Rosehan Desak PLN Buka-bukaan Soal Pemadaman Listrik",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmZKNVZsenhiVVVYY2FPTjM0UnJ0S2QxTEtpOE8za2ZCeGNRRTlCVnZDYXRCRkRqWTMyaUVYMXV1VU8ySTBVMXBjYlVBd2VTQkJVd0x5dmRjWTk0QzI2Y3hfckdOVzU0cl9yNENKckR0c0oxcnJ6bmYxUXdnck02RWJSb2xaNVlvSGZQejNqQktjN1FOS0Zkd21saHZ0dGotekJUaTNwSQ",
+   "sumber": "RRI.co.id",
+   "terbit": "2026-12-03T08:00:00+00:00",
    "ringkas": ""
   },
   {
