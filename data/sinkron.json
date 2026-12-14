@@ -5,11 +5,11 @@
    "gagal": 1
   },
   "kalimantanpost.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 1,
    "gagal": 0
   },
   "www.rri.co.id": {
@@ -101,7 +101,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-14T12:40:51+08:00",
+ "diperiksa": "2026-12-14T12:49:57+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
