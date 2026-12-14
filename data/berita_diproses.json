@@ -1422,21 +1422,21 @@
  },
  "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/": {
   "awal": "2026-12-11T16:49+08:00",
-  "sha": "21a4fc174ecdd8d5cd2e2211ae2650ab37da5f7daf109dbc5a92637e76dd7c20",
+  "sha": "ddb1d4063e37e624424986323cfca3349425767bdd04f64d35a1422f01990e32",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 23:19:59 GMT"
+   "If-Modified-Since": "Mon, 14 Dec 2026 00:19:56 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
   "awal": "2026-12-12T11:49+08:00",
-  "sha": "ad5d1032f524414f4a0dcefbf389ad10034123baca11c30455ab5f48d3b3c802",
+  "sha": "fa018ceec840da9e62ba0e90d3cfc1452f0a9656fc8c380ec8b5da19116f16de",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Sun, 13 Dec 2026 23:20:00 GMT"
+   "If-Modified-Since": "Mon, 14 Dec 2026 00:19:56 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
