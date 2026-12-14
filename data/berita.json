@@ -1,10 +1,25 @@
 {
- "diperbarui": "2026-12-14T03:19:51.781160+00:00",
+ "diperbarui": "2026-12-14T06:50:48.491610+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN permudah jamaah 5 Rajab di Sekumpul melalui 15 SPLU Mobile",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGRna2RnWkpLLXRGa1BqXzZvcXBVeG9FZkFPN1Q5WHQ1NXVaTFVOR3FENjZtcEtYVWlYQ291dk01UWRtWDh0aGRTSDdiaUthLVF2TVdVVzR0VDBGMjQxQXV1ajNiWTB5ZmFXZk1kOGFMVmFhSlJCTXZ3ZDlLYVVJN0R3U2JoRzF5dGtfcFRqNDBxdVkyN2lfYmVJODBsb3dvUFU0dGlrQTFJZ9IBrwFBVV95cUxOU2FuSHlkMnV1YTFwTlp0OE1CaTE3Ql9mcVl0QkxGYUJ0ZWp4OG9QUzBOUDBQQ1AzeXdjcWFzaWY5Z213THVpOHhjNkVITVgzbUhsbWFDeE5palZnMklNcktIb0JJNmYxV2JJYXJOd3JFVjFTT25fNjU4WDM1OVBEV0szX0U2RU9oTFBNVDRfNkEwZjc0TTM2Q2djMzd6OFRWSkhoQnJYa2w0WXdWVDlJ",
+   "sumber": "ANTARA News",
+   "terbit": "2026-12-14T05:27:30+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN permudah jamaah 5 Rajab di Sekumpul melalui 15 SPLU Mobile",
+   "url": "https://kalsel.antaranews.com/berita/550451/pln-permudah-jamaah-5-rajab-di-sekumpul-melalui-15-splu-mobile",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-14T05:27:30+00:00",
+   "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah menghadirkan kemudahan layanan kelistrikan bagi jamaah 5 Rajab di kawasan Sekumpul, Kabupaten Banjar, melalui penyediaan 15 unit Stasiun Pengisian ..."
+  },
   {
    "judul": "GM PLN pimpin apel, pastikan listrik 5 Rajab di Sekumpul Martapura aman",
    "url": "https://kalsel.antaranews.com/berita/550271/gm-pln-pimpin-apel-pastikan-listrik-5-rajab-di-sekumpul-martapura-aman",
@@ -1039,20 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcFFOWXlmRUdWWVE3WEVadDJqMWVobUdJQU9FMnlmMjJ2SU9ZRy12eXVVdkFRUVFYLWpoOGtGcTF1Nmc5YzRpQjEyVU1na0VsZG5SU190Vkg1bTFkeDB2NU82RXl4RzI1eDF4a1cwTVZxb2U3NkNvWDh6c0pfbHVSZ2w1bURmbGQ0dzZrUy1xd1JYbmJtYlY1YVNsa1JjQ1BSOFBpOVJwQTZYeUtNajRWcTB3Z1dIVzM3",
    "sumber": "Poros Kalimantan",
    "terbit": "2026-11-26T10:42:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik Banjarbaru Banjarmasin dan Batola, Termasuk Uvaya dan Stadion Lambung Mangkurat",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ3lsZUFTLXdYako3TWxELUpzX2gwcU9QbkZuNjVsZ2xNZTdWOWFGQW5fanIxN1dmZUU5MnJUa2lCZ29Rck1VV2xUZmJGRGEzZlp3dk5iT0hFZnB2T1UtUS1PNXJhY2tXMmJDbkVYQkU0ZGJ2Z3lHWFdYN1FwdXQ5SXhWUUVhVC13eTd0T1lBdXpneldZbkkteA",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-11-26T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik Kamis 26 November 2026, Banjarmasin, Gambut dan Banjarbaru Mati Lampu - Halaman 4",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVG5ubFgwRWk3YU5DUXJMM1JsbkpEalRqUVdFbzRPdGNKYWF4YVJBSVJVSjlZdXFXVnNyMXRDQ0R6eTl5d3VqZ1JlNks3bUNZVXVhb0lRbVlKYXdWRW9lRTE2M1NiUXllLXhRZ1VaeWpJbS1UU0FVeGl0SldiU1FVV25RMzRQQ3ZDM3ppR3FIYzJyc2hzUFdvZFVXVjRtOVlEZmhEN1plTVNBb09VQ0F4NXZkX2JKbGZkVWNiVTNib0FxbnowNWRneHd2djU2MkdfSWhnS1pTeWs4LV9ZVmN5bm1vbw",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-26T08:00:00+00:00",
    "ringkas": ""
   }
  ]
