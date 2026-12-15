@@ -1481,14 +1481,32 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"1581b-662ac0549445f\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 13:20:22 GMT"
+   "If-None-Match": "\"1581a-662acfd787afb\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 14:29:46 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "7d7d1c0f3914f039620e46c129e63a6a438da658d2d8d13f2a899fffbe1628b5",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Tue, 15 Dec 2026 11:49:57 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "af24cf3feb15dd92629c187eec2a6a03a0d32ec2c9b75bf5cab980a3be5cebe9",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
   "awal": "2026-12-15T14:50+08:00",
-  "sha": "7529f7c5222a184ffa73784e9b36368ae006c16adf1562eabf4d506235c2f284",
+  "sha": "52d5d78bf773f744d388e18d174b370e574dc6c0931434ceebdedbecc22fa480",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1530,27 +1548,9 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "7d7d1c0f3914f039620e46c129e63a6a438da658d2d8d13f2a899fffbe1628b5",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Tue, 15 Dec 2026 11:49:57 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387623/informasi-pemadaman-listrik-di-rantau-barabai-dan-tanjung-14-desember-2026-mulai-1700-wita": {
   "awal": "2026-12-14T22:49+08:00",
-  "sha": "48c7d3cc73cffc67a1873d476931175eda0e57a1b90749f5889b1f3ec0e796a5",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "af24cf3feb15dd92629c187eec2a6a03a0d32ec2c9b75bf5cab980a3be5cebe9",
+  "sha": "41a77bba1758aa44a5b95613bae4ff579bf9d32507ed5a609367fb0835508337",
   "fakta": [],
   "tahan": false,
   "http": {},
