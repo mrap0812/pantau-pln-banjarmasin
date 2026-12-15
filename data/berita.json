@@ -1,9 +1,7 @@
 {
- "diperbarui": "2026-12-15T16:20:01.030388+00:00",
+ "diperbarui": "2026-12-15T16:49:55.708875+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -715,6 +713,13 @@
    "ringkas": ""
   },
   {
+   "judul": "PLN Kalselteng Sudah Digugat, tapi Listrik Masih Padam",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QktUWlNvVzVob1EtcGYyeDM0RWRlR045TEc0eWpnZmlmcTk1MUtZT1pYMU5pdEZySk56ZmtsTURzenFXMEtielpaYy1HNHFpZERMcXE5Q1VoRjhzMktWdklCVk13TFhYZmZmZWZ4ZEZnRnRHU05KdktGakM",
+   "sumber": "Banjarhits",
+   "terbit": "2026-12-04T02:39:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Kalselteng diharapkan beri kenyamanan warga Banua",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUpvQy1sXzdMRTd2Y0M1UmJkS3B3X3UzdFdqMm5WNFZuOFh2RVZMOUdmemwyTVYzUk5DQUh5dURTc1drNjZHUF9KcnQ5dHI1OGsyZTg0NTY3RERoa1d1eGZ3Wm1CSWZCU2NwekItMW1xSm5ZNWR6T3EwX2NfMld4TGNiWW02M21keURjaksxNHgzckJaV3ZQeGNzWVNiUdIBowFBVV95cUxQQm0yenViM1h4TFNTVE16OVJuRHRJLUd2NHRwVUE5enNNX2dWb1RPMF8tUUoyRUh6LWVWRElsUWs2NnMzRDRRSTR5Q1R5cERRbFR4d0NQOTF2WWVYNk9YZGNkVFN0STBoRmY0bWF2aFBicTlBRlBVWnEtY08xRm1vUjRndzh5bU1yTk9IeVdwSDR6cE9EU1VScEp4ZXVKZS15OGJB",
    "sumber": "ANTARA News",
@@ -939,6 +944,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 30 November 2026, Simak Pula Martapura dan Banjarbaru",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-11-30T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Warga Bontang Terus Mati Lampu, PLN Ungkap Jadwal Normalisasi Pembangkit",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlFFeE9PeXQwRndBU0xVVzhEaWdxYUh5T0Q5RkJDeFdrdk5sS09XVmk4Slh2NS1NUVh6SDc0Y19Dd0VCX0hEdUoyY0pwZTNMWDh1WmhmMTBjUE9rSVZhbTBNRktPVEtQSkpUZXAwel9taFdaY0NSRlhNbHlxWkFxakhpUGE4a2cwMG5ROGloYktyMDV3VFN3TGRpYjZRX182SFdmUWdGVWR0SS15M2ZHUURIbGI",
    "sumber": "EKSPOSKALTIM",
@@ -950,13 +962,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGFNMmdBLThNakkwNXR6VWtxYmRsYUxvMHo3V0xhUmd0akJFY1pmNElqMEVEb3puMzh0VUl1SWxkSzFlMENTSkVqa3FHUGFtY0R5T2tUVGVxTWt1Ml9kRTZXazM2bDlWMjdsNmNPS281Tjh2ME1tVldfQktvaHRabDBBUEVTcVhhSVBrelVIbE1jRm0wRFJZdVpJLS1MdmRWb3g4OUNOZ0JiUQ",
    "sumber": "Habar Kalimantan",
    "terbit": "2026-11-30T07:20:12+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 30 November 2026, Simak Pula Martapura dan Banjarbaru",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-30T03:57:15+00:00",
    "ringkas": ""
   },
   {
@@ -1047,13 +1052,6 @@
    "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
    "sumber": "Kalteng Ekspres",
-   "terbit": "2026-11-27T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Jumat 27 November 2026, Sesi Malam Hingga Pukul 21.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T08:00:00+00:00",
    "ringkas": ""
   }
