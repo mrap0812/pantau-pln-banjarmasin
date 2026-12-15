@@ -1,12 +1,8 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "kalimantanpost.com": {
-   "dibaca": 1,
-   "gagal": 0
+   "dibaca": 0,
+   "gagal": 2
   },
   "prudensi.com": {
    "dibaca": 1,
@@ -57,7 +53,7 @@
   "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": "Perlu ditinjau",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-15T11:19:56.127559+00:00",
+ "berita": "2026-12-15T12:19:46.049748+00:00",
  "celah": [
   {
    "tanggal": "2026-12-14",
@@ -101,14 +97,12 @@
    ]
   }
  ],
- "diperiksa": "2026-12-15T19:49:57+08:00",
+ "diperiksa": "2026-12-15T20:20:12+08:00",
  "gagal": [
-  "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "dae4359cb943913bb3659e3b17b04998defde5a5b95482e8627265453300f197",
+  "berita": "af15176b94a5bdcc050c47850c5aa089aff0beb620484edd619757f664537055",
   "jadwal": "b890f7e28dbf771cb5f4c148252cd9e28ce96011c55426090bfb5e74a796b71a",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
