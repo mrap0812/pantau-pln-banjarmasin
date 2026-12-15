@@ -1538,22 +1538,22 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "08d66f56700800cdc7370eeb77debf5c84aefefa2596f5ef374e189e6b318c72",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Tue, 15 Dec 2026 07:20:28 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
   "sha": "3044634a286427810578686dd79d712ba13efef4625008d1b3f2148e04f84024",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "c371535bc1ac7f5023f275e4cc95e03c43900aec65fdd35e5e582bf5892be5b0",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Tue, 15 Dec 2026 07:50:20 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
