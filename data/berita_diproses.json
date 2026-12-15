@@ -1465,27 +1465,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "5277a68908832f2a6e2d7c30d59f7e77645f803de770095daa167812672cc7a2",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"15ccd-662a2ccd54c97\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 02:20:21 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
-  "awal": "2026-12-12T11:49+08:00",
-  "sha": "520a47e4cc9a4c236b76b4787813bd75845d2b02dbf8a42945a23c3d0e3935bc",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Tue, 15 Dec 2026 02:50:19 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
   "sha": "98c8955e98d0e4701cb697be0194bbb08602a6a2f4b2bd91ca70999882c65a2f",
@@ -1493,6 +1472,27 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Tue, 15 Dec 2026 02:50:20 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-sampaikan-keluhan-warga-soal-pemadaman-pln-upayakan-tambahan-daya-40-mw/": {
+  "awal": "2026-12-12T11:49+08:00",
+  "sha": "6c8abf333873bfd98261de79ca05de7b7f1de771f439fb78f7219c02df26dc9a",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Tue, 15 Dec 2026 03:20:13 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "b3b7cc35360fd3c511dc2785db5ca8907211797fd2ec5c5bba744e9dbc856ff6",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"156c0-662a3739bca11\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 03:06:59 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
