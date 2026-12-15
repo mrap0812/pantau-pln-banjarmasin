@@ -1,12 +1,18 @@
 {
- "diperbarui": "2026-12-15T04:50:01.467456+00:00",
+ "diperbarui": "2026-12-15T05:19:55.356683+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Mati Lampu di Kalsel Hari Ini 15 Desember 2026, Listrik Padam di Banjarmasin Mulai 13.00 Wita",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdlBQVFRETHRTaURJcGMzcDUtRXNUNEtXODh6MW04UnE0SE9Ud29qOEN2dlROS2FMejFuWlBMeGxlejFJSlotY1d3R3J6WUhlWjdTLWVia295QXRJYUMzZkRtZ2tQMFhKdTlkekthWkFtcW1RNFJLR01hNkR4MWdfNVNTVnlsUE5DY2s2WHVSMnN1SERvRXlvdC1yXzBXNnZzd1hYcGV0VEZYNEFmSmVILVVmLU9aYmRNX1FzcGhzOTlKdTFUa24tWGVVT2pjZUhzWkFpSG5VNzZTZHdxV1MtODd3",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-15T04:59:55+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Lampu Sekumpul yang Tak Pernah Padam",
    "url": "https://kalimantanpost.com/2026/12/lampu-sekumpul-yang-tak-pernah-padam/",
@@ -1048,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T07:21:02+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarbaru dan Martapura, Jumat 27 November 2026, Sampai Jam 23.30 Wita",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-27T05:54:12+00:00",
    "ringkas": ""
   }
  ]
