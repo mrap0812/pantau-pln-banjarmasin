@@ -4,13 +4,17 @@
    "dibaca": 0,
    "gagal": 2
   },
-  "prudensi.com": {
+  "kalimantanpost.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 3,
+   "dibaca": 2,
    "gagal": 0
+  },
+  "www.rri.co.id": {
+   "dibaca": 0,
+   "gagal": 1
   }
  },
  "antre": 227,
@@ -97,7 +101,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-15T16:20:20+08:00",
+ "diperiksa": "2026-12-15T16:50:15+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
