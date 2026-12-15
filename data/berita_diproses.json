@@ -1480,7 +1480,10 @@
   "sha": "b3b7cc35360fd3c511dc2785db5ca8907211797fd2ec5c5bba744e9dbc856ff6",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"156c0-662a40e7fece1\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 03:50:17 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
