@@ -1447,5 +1447,16 @@
    "If-Modified-Since": "Tue, 15 Dec 2026 00:20:19 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "250618addeee827729204b5081bd59c1b92e629def811301d9b952a69dfc8fd0",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"15711-662a12c3d548f\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 00:23:51 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

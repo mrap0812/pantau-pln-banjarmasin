@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-14T22:49+08:00",
+ "diperbarui": "2026-12-15T08:49+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -1720,6 +1720,30 @@
    "selesai": "",
    "sumber_url": "https://banjarmasin.tribunnews.com/kalsel/1387623/informasi-pemadaman-listrik-di-rantau-barabai-dan-tanjung-14-desember-2026-mulai-1700-wita",
    "teks_tak_dikenal": "Format atau wilayah belum dikenali"
+  },
+  {
+   "ulp": "",
+   "tanggal": "2026-12-15",
+   "mulai": "16:00",
+   "selesai": "20:00",
+   "sumber_url": "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/",
+   "teks_tak_dikenal": "Kelompok belum cocok atau di luar cakupan. Waktu Indonesia Tengah (WITA).\n\n Pemadaman tersebut merupakan bagian dari penyesuaian operasional sistem kelistrikan selama proses pemulihan berlangsung. Penghentian pasokan dilaku"
+  },
+  {
+   "ulp": "",
+   "tanggal": "2026-12-15",
+   "mulai": "16:00",
+   "selesai": "20:00",
+   "sumber_url": "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/",
+   "teks_tak_dikenal": "Kelompok belum cocok atau di luar cakupan. WITA merupakan jadwal yang direncanakan, bukan kepastian bahwa penghentian listrik akan berlangsung selama empat jam penuh.\n\n Kondisi ini membuat pelanggan di kawasan terdampak per"
+  },
+  {
+   "ulp": "",
+   "tanggal": "",
+   "mulai": "",
+   "selesai": "",
+   "sumber_url": "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/",
+   "teks_tak_dikenal": "Periksa revisi/pembatalan sebelum menerbitkan. Fakta lama yang hilang: []"
   }
  ]
 }

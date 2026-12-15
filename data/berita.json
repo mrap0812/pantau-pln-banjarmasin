@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-15T00:19:55.136246+00:00",
+ "diperbarui": "2026-12-15T00:49:56.109122+00:00",
  "gagal": [
   "ANTARA Kalsel: URLError",
   "RRI Banjarmasin: HTTPError",
@@ -7,6 +7,13 @@
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Jadwalkan Pemadaman di Balikpapan Utara, Ini Daftar Lokasinya",
+   "url": "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/",
+   "sumber": "Prudensi",
+   "terbit": "2026-12-15T00:23:04+00:00",
+   "ringkas": "BALIKPAPAN – Proses pemulihan sistem kelistrikan di Kalimantan masih berdampak terhadap pelayanan pelanggan. PT Perusahaan..."
+  },
   {
    "judul": "Informasi Pemadaman Listrik di Rantau, Barabai dan Tanjung 14 Desember 2026, Mulai 17.00 WITA",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbDVIaVB0MmFRZEltQmZWbnFTaE5DRm5aMzE3TWVXMlNqOElValdTLVV4OV9WbHl2dTlocXlfN1pSb00zVXhYTWhWZ3NndlMyelR4SkMtSmNQUFh5THdrNTZnT0pvU09PRU51ajk5VzBFVDg0QVBhT1lHRXh6VXVFejF2XzVBQ0xuZ2g4QTlqekFUdTJGYnZhRzVySTVFQ2wzQlAxZDViQlRndENlRWh0QzJHZXY1ZHdhekhzdlRYLWxXR1U3aXQzNkt0WnZpa0hOcHRob0ZRTQ",
@@ -1048,13 +1055,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSkhtS1pqcjdMdGJZbUd6LXhGbVBvOFJ0R01ORy1YdndIc0l2aEptNkFrUHk1RjZnYnFqWXJmTHVISjZhdXNYdW8yUS01em82V0hGV1dLUUlhZHNBYnY4YXgtZmlBTEp6Qm85d3NiUlM1ejRVNk9WOGxKZGZnYXFHQjk4MzhzNHdQb0pzdVFJcGJzb2VhTHdfZjNuMzBEQnVVbGQxaTMwNmwzTVpsSWhVMl93VGJlVlh4aThQUlBSa0xPaktFVmpVTExVR1hZSUNMbXlHU0ZLdmxDdw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-26T11:45:23+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Sambut Nataru, YBM PLN Salurkan Bantuan Pendidikan 19 Santri Pondok Pesantren Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPN2hkUVU3VmgyNnViMldUamdMeU5Ha3IwTENwcmI2UFl4UVB2SHFycjZhZ3c2VGo0a1pHTGpwemhqNHB6ckRXT25TUFNfV3dBR2U2NUtTM2p0UGZMSmpKMTZhY292d3dvVm94MUt1b2dpVDlqX1lSRjdaaWhZaHVtSTY5cWNiMFl5cTR3R05SSlFLTzFxVWFWU0otaWhtN2tIdi1MaldkbVJUSU5LT0hqaEdB",
-   "sumber": "PojokBanua.com",
-   "terbit": "2026-11-26T10:59:00+00:00",
    "ringkas": ""
   }
  ]
