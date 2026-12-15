@@ -1532,17 +1532,6 @@
   "sha": "455b373125f779218123c287cc341c3e3a6a1b2a9083e533f884fc534cfdb653",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"158b9-662a6fe1f6ee4\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 07:20:27 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "3044634a286427810578686dd79d712ba13efef4625008d1b3f2148e04f84024",
-  "fakta": [],
-  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1554,6 +1543,14 @@
   "http": {
    "If-Modified-Since": "Tue, 15 Dec 2026 07:50:20 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "639ea3523305b8203c10226b75d6e03784588e71c14836e2a2022a45ca457769",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
