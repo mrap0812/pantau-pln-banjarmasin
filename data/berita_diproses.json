@@ -1475,17 +1475,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "af50ebdc7af8002116f4b2e54d78c941a7ef5091a22300ea4ea70fcfaff2b62a",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"1581b-662b38ed30f15\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 22:19:55 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
   "sha": "7d7d1c0f3914f039620e46c129e63a6a438da658d2d8d13f2a899fffbe1628b5",
@@ -1550,9 +1539,17 @@
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "0a6692402a82016241b971d60cf13b43eed1a39e0eee8cc193a291975ca26fa9",
+  "sha": "c625820570575365f52e0311b732ef118a511bb141050f9b244106a26e024f67",
   "fakta": [],
   "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "1e263a5f6bdf2e50a22210b9809d515b8bac66ea4991e051bb781d4bc02c7a11",
+  "fakta": [],
+  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
