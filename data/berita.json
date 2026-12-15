@@ -1,11 +1,19 @@
 {
- "diperbarui": "2026-12-15T03:49:55.579852+00:00",
+ "diperbarui": "2026-12-15T04:50:01.467456+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Lampu Sekumpul yang Tak Pernah Padam",
+   "url": "https://kalimantanpost.com/2026/12/lampu-sekumpul-yang-tak-pernah-padam/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-15T04:34:27+00:00",
+   "ringkas": "Oleh : Afif AhmadSantri MA Al-Fatih Pelaihari Di Martapura, Kalimantan Selatan, ada satu momentum yang setiap tahun menghadirkan pemandangan luar..."
+  },
   {
    "judul": "Jadwal Pemadaman Listrik PT PLN di Banjarmasin, Banjar, dan Batola Hari ini",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXZUQmZjQ3JSR3JrRWZpeEdWYU52X0lPQ3VVQnZ2cWgyOFFuS0JOdHdUUTExR01TdnRqc1lwQjFEekw1NlZ3My1zLVBtdGpTSVp6azY0bjRjTmNlRm9mczZqUHJYamxDZ0lnaHZKXzNsWHEzUG5RNVJKa3lVb0N6ZkttNmZvcjQyNGRUWGlWbkNOLUVzRDlTY3lHUGo5T3BIS2c2bEFhRmNPRzA5",
@@ -861,6 +869,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Banjarbaru Batola dan Banjarmasin Hari ini Awal Desember",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-01T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Listrik Sering Padam, Warga Komplek BIRB Banjarmasin Layangkan Teguran ke PLN",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
    "sumber": "Jurnal Banua",
@@ -886,13 +901,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXdFcElWME9IV1BkQ1hEVndnXzJVV0VFaW9TRU13cnB4cGxFSkJKcjU0TkplMFdvZ3pqb3hXSWpxN3VRb214UlEwY3VYUkR3NjMyS2Q1UzVzWjNMZEhiT0VMLWhGeGQxSTVYNGxra1lwSHc5WlJ5cUtnNzktRXpfVHNRM2V1NGQtMnRpcWhwQlNXRDA",
    "sumber": "Kaki News",
    "terbit": "2026-12-01T04:07:10+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarbaru Batola dan Banjarmasin Hari ini Awal Desember",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-12-01T02:45:00+00:00",
    "ringkas": ""
   },
   {
@@ -1047,13 +1055,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcHVEY043b09DeVZqcXZhYnR2Qi1Jc2RNSjZDTmVENklQUDQ0MXlKUjZRMV9nMHJLU1B1WUt0SEs2TDRqR3dKYUNESHRGM0poNDJyLW1SSDdOOU9jbF8wMW1GTlIyY0ZwdV84TUZueGZBaUIzV08tQVBvYUZHSk1SalFEQ3gxaTFBOUhBVWRsVWlTQmxkRUJrS3FTcFhBT0FCTmdWVzdrbXBpcVgtRDRJdGhTNGVIMnNnc3E5RVl6b2dyZXRmLTBLRjhZdXVwRGxVZW54dklhZWJqNURIZ1hJ",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T05:54:12+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "“Tidak Bisa Dianggap Sepele Persoalan Kelistrikan”",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGdoalRDQ2tPOHdrYVVJTnAtMGYwNGo4eVFmYUp0N3NMeHl0MDV4M0RyV3JXVGNNb2ZPOTRpd3NvTlJ2bmxkaG5RNUhHeE40Z3V1OWpVR0p1MUVNMks2Vzlucm0wU1ByQW9WSEtRc2VQSjY4YURvQjVLN0Eydjlqd0lZWno0ajRTWlFDQQ",
-   "sumber": "Kalimantan Post",
-   "terbit": "2026-11-27T03:46:20+00:00",
    "ringkas": ""
   }
  ]
