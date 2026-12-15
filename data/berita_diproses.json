@@ -1496,9 +1496,17 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "b004079892ae19c779908c875c3c31a7cc726b676406a1d8e7ab1070ed9c1b77",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
   "awal": "2026-12-15T14:50+08:00",
-  "sha": "52d5d78bf773f744d388e18d174b370e574dc6c0931434ceebdedbecc22fa480",
+  "sha": "7529f7c5222a184ffa73784e9b36368ae006c16adf1562eabf4d506235c2f284",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1542,15 +1550,7 @@
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387623/informasi-pemadaman-listrik-di-rantau-barabai-dan-tanjung-14-desember-2026-mulai-1700-wita": {
   "awal": "2026-12-14T22:49+08:00",
-  "sha": "41a77bba1758aa44a5b95613bae4ff579bf9d32507ed5a609367fb0835508337",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "b2e4177f785a8a7cc6f385be439f72da178bc922cab5b97a997c531749e83108",
+  "sha": "48c7d3cc73cffc67a1873d476931175eda0e57a1b90749f5889b1f3ec0e796a5",
   "fakta": [],
   "tahan": false,
   "http": {},
