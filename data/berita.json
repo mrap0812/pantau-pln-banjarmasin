@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-15T05:19:55.356683+00:00",
+ "diperbarui": "2026-12-15T05:49:56.310376+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Masih Terus Terjadi, Pemadaman Listrik Bergilir di Banjarmasin Hari Ini, Jembatan Basirih Sekitarnya",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUk1ybXB6dVFlU0FkV25PU3BvSURDV3J6X2I1UW94UGswZ2ZoWVYxNk1XdnhjX2tMWHh1bVRjTWswbVdhR1M0NVl3WXhralBmNTBOUUltN3V5d1YyWTZWOHZ4LVBmVC1heHBtTVRQUFlFT0JnOHphNS1QNWhMZzVIWWFxMUFXV1M5M3JfUEJVSnRIdDdOYXh6X3hNM05MR1piLWE0RWVFMEFpNzhJdXVXZ1Fpa21ydkVXOXV5UmhsSkZOU3hkWlIyTDg1SUI0Zw",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-15T05:28:06+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Mati Lampu di Kalsel Hari Ini 15 Desember 2026, Listrik Padam di Banjarmasin Mulai 13.00 Wita",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdlBQVFRETHRTaURJcGMzcDUtRXNUNEtXODh6MW04UnE0SE9Ud29qOEN2dlROS2FMejFuWlBMeGxlejFJSlotY1d3R3J6WUhlWjdTLWVia295QXRJYUMzZkRtZ2tQMFhKdTlkekthWkFtcW1RNFJLR01hNkR4MWdfNVNTVnlsUE5DY2s2WHVSMnN1SERvRXlvdC1yXzBXNnZzd1hYcGV0VEZYNEFmSmVILVVmLU9aYmRNX1FzcGhzOTlKdTFUa24tWGVVT2pjZUhzWkFpSG5VNzZTZHdxV1MtODd3",
@@ -1047,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTkl2VHhtX0tUY2NESURHa2hWZ293UmlGZHZiMGgxcEFrcGkwRDRlMHBGOTJXUHhQQUcwUEdDVnFlVTQ4TXR3Tmw3cWNiU0tRd3pqU3plX3loZXdTdG5ud0paX0x5dXFUSFVBYU9HNEZjQXZMYzhyTjN2WXN4R0VwcURBRlU3ZGR3UTQzZEpaWmZuQjhCdzBFLWUwWHRJYUNkbEQyRnE5U2d1SVBobWU2VFZQQjdOUUFiZjlqYTRKbG1jSEp1bjZDQVRRdlhXVmpoYVFqVFdGZXpsdU5RNEhz",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-27T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Tiga Kecamatan di Tanahbumbu Malam Ini 27 November 2026 Padam Listrik, Ini Wilayah Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUktRZnVwaEJCeGtqSXJDZ1FIYjM5T0RrV1IyMnFCazh1bmpBaVA4VTNBY05pYjd1LWtTVUczc0RKM0hKVExkSUFCNEdqaUZwRjFNVzd4Mk9zbHFxTGNRWWREQ2lqWV9FcVRZcmptcDB6RjdMdkxOTnZ4RVNnLTNVQjBXdzI1WmRmV0FVLTZGcTkxd0sxTE1qMFYtSzRBc0NVZkZuc3drS1hSZ0poVjcwaHgybWdUNlczb0FJTG90bGI3OWRfbUVPazN4VEZaMi02b3RiUDJmLXo",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-27T07:21:02+00:00",
    "ringkas": ""
   }
  ]
