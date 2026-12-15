@@ -1488,7 +1488,10 @@
   "sha": "af50ebdc7af8002116f4b2e54d78c941a7ef5091a22300ea4ea70fcfaff2b62a",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"1581b-662ab2e1834a6\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 12:20:12 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
@@ -1547,7 +1550,7 @@
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "68714e4c6eccbd309b4cf58fa39575f16b1d2380650dafcb28eec6654f343180",
+  "sha": "39b70ae3e9d6da0bfc8e6c76fd579c5bd09bab4373f88c9161c35d375b198d35",
   "fakta": [],
   "tahan": false,
   "http": {},
