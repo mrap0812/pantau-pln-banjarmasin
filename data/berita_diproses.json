@@ -1483,29 +1483,76 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "792bdc0c188aaaab871a7e31fd5125ae0654aa196d4d647493c874c1f81efc46",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
   "awal": "2026-12-15T08:49+08:00",
   "sha": "c9e4090f58ef03f96f30bb97eeec68dfb26dea15b1966c6934d32a2f24261d57",
   "fakta": [],
   "tahan": true,
+  "http": {
+   "If-None-Match": "\"157c2-662a626b4f5b2\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 06:20:13 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
+  "awal": "2026-12-15T14:50+08:00",
+  "sha": "7529f7c5222a184ffa73784e9b36368ae006c16adf1562eabf4d506235c2f284",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-15",
+    "13:00",
+    "16:30",
+    "Y6"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-15",
+    "16:00",
+    "19:30",
+    "Y3"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-15",
+    "19:00",
+    "22:30",
+    "Y7"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-15",
+    "13:00",
+    "16:30",
+    "H"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-15",
+    "19:00",
+    "22:30",
+    "F"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "1224df64a7d9df2ac079dc0727ec711b8d777c54dfcb6217722b07c40c7b0587",
+  "fakta": [],
+  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
-  "sha": "1575dcd66e8aaf4bca5fd7246d5284463cd13014dfdb8468ec6512f92c86ece5",
+  "sha": "b5fcdd80d8f9b69be0c6befb6d8ae68934cd5a1af70bae4f5390a4cc9ece07da",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Tue, 15 Dec 2026 06:20:15 GMT"
+   "If-Modified-Since": "Tue, 15 Dec 2026 06:50:23 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
