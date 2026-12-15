@@ -1527,25 +1527,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "455b373125f779218123c287cc341c3e3a6a1b2a9083e533f884fc534cfdb653",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"158ba-662a8aa6a58c6\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 09:20:13 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "8a02d172f0c4b1f4199a484a8b9ebcaf12c7f90c5cef5985b8f9d698fffe0d93",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
   "awal": "2026-12-12T20:20+08:00",
   "sha": "88357664ee57c6322e81bcbc09a14a925f28c58ff89304c29b8b11c9f11bedd8",
@@ -1553,6 +1534,25 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Tue, 15 Dec 2026 09:50:19 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "97dca525d0ef0defcd23f1deb8508cec1c2c919edb41fb8c06baae754918d7b9",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "af50ebdc7af8002116f4b2e54d78c941a7ef5091a22300ea4ea70fcfaff2b62a",
+  "fakta": [],
+  "tahan": true,
+  "http": {
+   "If-None-Match": "\"1581b-662a95c6270e6\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 10:09:59 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
