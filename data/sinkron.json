@@ -1,8 +1,8 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 2,
-   "gagal": 0
+   "dibaca": 0,
+   "gagal": 2
   },
   "prudensi.com": {
    "dibaca": 1,
@@ -96,7 +96,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-16T05:50:05+08:00",
+ "diperiksa": "2026-12-16T06:19:55+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Niaga: ParseError",
