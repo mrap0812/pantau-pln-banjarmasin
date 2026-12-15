@@ -1444,8 +1444,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"157cc-662a1c56853ea\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 01:06:41 GMT"
+   "If-None-Match": "\"15a82-662a23bd0effe\"",
+   "If-Modified-Since": "Tue, 15 Dec 2026 01:39:48 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1457,6 +1457,43 @@
   "http": {
    "If-Modified-Since": "Tue, 15 Dec 2026 01:20:17 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/15/jadwal-pemadaman-listrik-pt-pln-di-banjarmasin-banjar-dan-batola-hari-ini": {
+  "awal": "2026-12-15T09:49+08:00",
+  "sha": "be57c61f3011da863d07b84816c92c471ccaa83ddd30422b6b9a64ab68a3e4a6",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-15",
+    "10:00",
+    "13:30",
+    "Y4"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-15",
+    "13:00",
+    "16:30",
+    "Y6"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-15",
+    "10:00",
+    "13:30",
+    "D"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-15",
+    "13:00",
+    "16:30",
+    "H"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }

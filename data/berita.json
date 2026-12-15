@@ -1,12 +1,18 @@
 {
- "diperbarui": "2026-12-15T01:19:56.237194+00:00",
+ "diperbarui": "2026-12-15T01:49:54.632897+00:00",
  "gagal": [
-  "ANTARA Kalsel: URLError",
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik PT PLN di Banjarmasin, Banjar, dan Batola Hari ini",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTXZUQmZjQ3JSR3JrRWZpeEdWYU52X0lPQ3VVQnZ2cWgyOFFuS0JOdHdUUTExR01TdnRqc1lwQjFEekw1NlZ3My1zLVBtdGpTSVp6azY0bjRjTmNlRm9mczZqUHJYamxDZ0lnaHZKXzNsWHEzUG5RNVJKa3lVb0N6ZkttNmZvcjQyNGRUWGlWbkNOLUVzRDlTY3lHUGo5T3BIS2c2bEFhRmNPRzA5",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-15T01:41:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN Jadwalkan Pemadaman di Balikpapan Utara, Ini Daftar Lokasinya",
    "url": "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/",
@@ -1048,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMGdoalRDQ2tPOHdrYVVJTnAtMGYwNGo4eVFmYUp0N3NMeHl0MDV4M0RyV3JXVGNNb2ZPOTRpd3NvTlJ2bmxkaG5RNUhHeE40Z3V1OWpVR0p1MUVNMks2Vzlucm0wU1ByQW9WSEtRc2VQSjY4YURvQjVLN0Eydjlqd0lZWno0ajRTWlFDQQ",
    "sumber": "Kalimantan Post",
    "terbit": "2026-11-27T03:46:20+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Sambut Nataru, PLN UP3 Barabai Siapkan 100 Bibit Pohon untuk Penghijauan",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTUo3T2lBeGl5cERUQUFiRm45T3Nia0Izd1FmU3BZRW5pcWVRZXVNX1dnaHVXcG1aV0ZtV2JBSWw0V2FLazFpTW12ejhrQ293TzNZbGtvTkFfSjNnTjV5NlBUS1RnZlJtMXBoNUl6UXF0eUZRVDNPTEVteTdWeGVoU2tQOF92bU1Nc1Z2SGRmYkVGWXFFVmllMTNtZnhaNGNiLWpzZGZuUFhCQmZtTXlKMmZtV2h2RTdkUk9LUnhfcjfSAcYBQVVfeXFMT0FwYnUzOWZublg0dkZtc3Uyb3JYTmJobnVhZzlsQldxV3A5Z0g1YTYtdDVGcTBwQ3RmeUZaakdlcHBnVWk0ams3RF9rQ25nZFlBdklJV2V3N3EwaHRxX3RxR01xXzA5dE5UclpJQnZDeWFUMmZtelNCNnlGbXJfdDA5am1qd2R3ei02T3lzcTNST0xXZHJMYV93dnNfZktWWjd4Sjc4VGN0dTJvNTdnOWkzYkFKbmRIYzVmTlQ0ZDBtTWUwRlN3",
-   "sumber": "Jawa Pos",
-   "terbit": "2026-11-27T00:58:00+00:00",
    "ringkas": ""
   }
  ]
