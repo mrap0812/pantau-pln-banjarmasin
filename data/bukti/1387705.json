@@ -1,0 +1,53 @@
+{
+ "url": "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita",
+ "diambil": "2026-12-15T15:19:43+08:00",
+ "sha256_halaman": "ee1f9f76ca79a74e1b70600db9449424c9c7881b7a21cfb4d487b470c5405c79",
+ "pengumuman": "Estimasi Waktu : 13.00 WITA s.d. 16.30 WITA\n Wilayah:\n JI Tembus Mantuil, Jembatan Basirih, Petro Andalan, Komplek 10, Kelayan B, Kelayan Selatan, Ji KS tubun dan sekitarnya\n Estimasi Waktu : 16.00 WITA s.d.19.30 WITA\n Wilayah :\n Gub Soebardjo, Mantuil, Lingkar Selatan, Tatah Bangkal, Tatah Layap,Tatah Hampalam, Mekarsari dan sekitarnya\n Estimasi Waktu : 19.00 WITA s.d.22.30 WITA\n Wilayah :\n JI Ayani Km 8 -km 10, Kantor OJK, Indosat dan sekitarnya\n Lambung Mangkurat\n Estimasi Waktu : 13.00 WITA s.d. 16.30 WITA\n Wilayah:\n PT Surya Satria, PM Noor Gg. Manunggal, Gg. Emas Urai, Gg. Simpang Rahmat sebagian, dan sekitarnya\n Estimasi Waktu: 19.00 WITA s.d. 22.30 WITA\n Wilayah :\n PM Noor, Belitung sebagian,Simpangang Anem, hasan basri sebagian, Pangeran, AK Timur,Sei Jingah, Masjid Jami, Sultan Adam sebagian, Jahri Saleh, Kenanga, Sungai Jingah, JI. P.Hidayatullah benua anyar sebagian dan sekitarnya\n Apabila terjadi listrik padam namun di luar dari wilayah tertera, maka dapat dipastikan hal tersebut terjadi karena adanya gangguan.\n Jika mengalami hal tersebut, dapat dilaporkan menggunakan aplikasi PLN Mobile atau hubungi (WA) 0811 5187 038 agar gangguan dapat ditangani dengan segera dan pasokan listrikdapat kembali normal.",
+ "terbaca": [
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-15",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "Y6"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-15",
+   "mulai": "16:00",
+   "selesai": "19:30",
+   "kelompok": [
+    "Y3"
+   ]
+  },
+  {
+   "ulp": "Ahmad Yani",
+   "tanggal": "2026-12-15",
+   "mulai": "19:00",
+   "selesai": "22:30",
+   "kelompok": [
+    "Y7"
+   ]
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-12-15",
+   "mulai": "13:00",
+   "selesai": "16:30",
+   "kelompok": [
+    "H"
+   ]
+  },
+  {
+   "ulp": "Lambung Mangkurat",
+   "tanggal": "2026-12-15",
+   "mulai": "19:00",
+   "selesai": "22:30",
+   "kelompok": [
+    "F"
+   ]
+  }
+ ]
+}
