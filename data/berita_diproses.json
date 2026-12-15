@@ -1475,27 +1475,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "9c4dd2322338a6f3687ebcbf6e98137e08433f5862e04ba19a055f273231401a",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"156e4-662a5505d121d\"",
-   "If-Modified-Since": "Tue, 15 Dec 2026 05:20:17 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
-  "awal": "2026-12-12T20:20+08:00",
-  "sha": "89576830c389e3a479fc1852f18b736c14e4e31f6e00731cc883d0a2309b239d",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Tue, 15 Dec 2026 05:20:18 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/15/masih-terus-terjadi-pemadaman-listrik-bergilir-di-banjarmasin-hari-ini-jembatan-basirih-sekitarnya": {
   "awal": "2026-12-15T13:49+08:00",
   "sha": "1c68e3911fc9fcef0e6107ae9b58736e1cd5a1e5f285e566dff2a7588314ee71",
@@ -1506,10 +1485,28 @@
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "436e39bd719fd535da75eacab0e831b5943731b05066c778b46454f52135b8f0",
+  "sha": "792bdc0c188aaaab871a7e31fd5125ae0654aa196d4d647493c874c1f81efc46",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "c9e4090f58ef03f96f30bb97eeec68dfb26dea15b1966c6934d32a2f24261d57",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://kalimantanpost.com/2026/12/wali-kota-banjarmasin-soroti-pemadaman-listrik-minta-pln-segera-cari-solusi/": {
+  "awal": "2026-12-12T20:20+08:00",
+  "sha": "1575dcd66e8aaf4bca5fd7246d5284463cd13014dfdb8468ec6512f92c86ece5",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Tue, 15 Dec 2026 06:20:15 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
