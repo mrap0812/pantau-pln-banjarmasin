@@ -1,9 +1,8 @@
 {
- "diperbarui": "2026-12-16T08:49:40.847444+00:00",
+ "diperbarui": "2026-12-16T09:19:40.384488+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Banjar: HTTPError",
-  "Poros Kalimantan: HTTPError"
+  "Warta Banjar: HTTPError"
  ],
  "berita": [
   {
@@ -686,13 +685,6 @@
    "ringkas": "PT PLN (Persero) mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pemeliharaan sejumlah unit pembangkit guna memperkuat pasokan listrik pada Sistem Interkoneksi Kalimantan. Selain itu, PLN ..."
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-04T09:25:01+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Tanahbumbu, Simak Wilayah Terdampak",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB",
    "sumber": "Tribunnews.com",
@@ -717,6 +709,13 @@
    "judul": "Komisi III DPRD Kalsel Tunggu Kehadiran Langsung GM PLN Bahas Pemadaman Listrik",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3Z1eDRTOTd5TnR5QkcyZzVJVXByemJUb3pCTjh4TE5iWDdNTjJQMDJtWGVpclBNZjFBWjdRZ2IzUGU3VEQ4UEVXV2ZJUElrZms0RE9JNkNib1ROMTB4dHdXaVM3VnctM0EzanhLUFlpOGlfT0JpemhuWmo2MHluLWU5Q3FZY19mVjlNUDU3MlJwWURDN1JUZGhfUWJEOGpTOVhvR1ZHejBnMEZwWTQ2QjR0b0hGNzZKSTBUZlAyTUtIYnZIS0tDVTBBMA",
    "sumber": "RRI.co.id",
+   "terbit": "2026-12-04T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
+   "sumber": "Tribunnews.com",
    "terbit": "2026-12-04T08:00:00+00:00",
    "ringkas": ""
   },
