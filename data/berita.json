@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-16T05:19:40.733985+00:00",
+ "diperbarui": "2026-12-16T06:19:40.561673+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
@@ -18,6 +18,13 @@
    "sumber": "Warta Banjar",
    "terbit": "2026-12-16T01:32:00+00:00",
    "ringkas": ""
+  },
+  {
+   "judul": "Lewat Program Bidan Cahaya, YBM PLN Bantu Penuhi Gizi 200 Warga Manggar Baru",
+   "url": "https://poroskalimantan.com/lewat-program-bidan-cahaya-ybm-pln-bantu-penuhi-gizi-200-warga-manggar-baru/",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-15T09:07:08+00:00",
+   "ringkas": "BALIKPAPAN, Poros Kalimantan — Yayasan Baitul Maal (YBM) PT PLN (Persero) Unit Induk Pembangunan Kalimantan Bagian Timur (UIP KLT) kembali menyalurkan manfaat zakat pegawai PLN melalui program Bidan Cahaya: Berbagi Makanan Tambahan untuk Ba"
   },
   {
    "judul": "Masih Terus Terjadi, Pemadaman Listrik Bergilir di Banjarmasin Hari Ini, Jembatan Basirih Sekitarnya",
@@ -1047,13 +1054,6 @@
    "sumber": "ShalokalIndonesia.com",
    "terbit": "2026-11-27T23:03:39+00:00",
    "ringkas": ""
-  },
-  {
-   "judul": "PLN dan BIN perkuat deteksi dini ancaman infrastruktur kelistrikan di Kalselteng",
-   "url": "https://kalsel.antaranews.com/berita/547311/pln-dan-bin-perkuat-deteksi-dini-ancaman-infrastruktur-kelistrikan-di-kalselteng",
-   "sumber": "ANTARA Kalsel",
-   "terbit": "2026-11-27T13:28:50+00:00",
-   "ringkas": "PT PLN (Persero) memperkuat pengamanan infrastruktur kelistrikan di Kalimantan Selatan dan Kalimantan Tengah melalui kerja sama dengan Badan Intelijen Negara (BIN) untuk meningkatkan deteksi dini potensi gangguan demi menjaga ..."
   }
  ]
 }
