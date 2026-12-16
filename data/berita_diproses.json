@@ -1584,14 +1584,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
-  "awal": "2026-12-16T17:49+08:00",
-  "sha": "d44a7276fc253845d870c8cfb5069ee5021eeb6989f692a6805d5c7e68fd0f86",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/16/pln-janji-setop-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026": {
   "awal": "2026-12-16T16:49+08:00",
   "sha": "96641c35c2254c49407b033da9148a27dac3bc3cc6d87c5c11510151d80bd85c",
@@ -1620,7 +1612,15 @@
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "34c1e46a77859a562bc523f1e9e8b4a1df13244b71525de76d1415b19f621fd7",
+  "sha": "43a2ec636547abe48800d8332a0e0cdbf110ca90ea5e8850b7084cc01a534f21",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
+  "awal": "2026-12-16T17:49+08:00",
+  "sha": "4f53785d572263e1c50225ebee545559d1f4d5f4ec86cc8fd9c87a23ec0aaba3",
   "fakta": [],
   "tahan": false,
   "http": {},
