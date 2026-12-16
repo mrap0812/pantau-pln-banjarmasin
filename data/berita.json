@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-16T00:49:40.452029+00:00",
+ "diperbarui": "2026-12-16T01:49:40.933106+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola,",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUl0aXl0cW1tSEVaVVN2SU9waUhweW56WC15VHZBQ2JZaXhGcEttcExzM01ycFJCV3p3Tmd2ODhRTnAtamE1c1dBTjRBeG03X01RbldGWERwQ0xHLU5lT2l3Smt5UWtkTldMNS1GRm9xbDItdXUyQTdzU0RTQjBodm93bGhSSk91RHVDb0wyUGl2cEE",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-16T01:32:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Masih Terus Terjadi, Pemadaman Listrik Bergilir di Banjarmasin Hari Ini, Jembatan Basirih Sekitarnya",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUk1ybXB6dVFlU0FkV25PU3BvSURDV3J6X2I1UW94UGswZ2ZoWVYxNk1XdnhjX2tMWHh1bVRjTWswbVdhR1M0NVl3WXhralBmNTBOUUltN3V5d1YyWTZWOHZ4LVBmVC1heHBtTVRQUFlFT0JnOHphNS1QNWhMZzVIWWFxMUFXV1M5M3JfUEJVSnRIdDdOYXh6X3hNM05MR1piLWE0RWVFMEFpNzhJdXVXZ1Fpa21ydkVXOXV5UmhsSkZOU3hkWlIyTDg1SUI0Zw",
@@ -1045,13 +1052,6 @@
    "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTldlTEFWYVhObnZQb05mVkh1cmpDYm5VLUM5SUxLVDRQR2NLVzRvWEVXTmhGY3hXcy1KWVdGcS1XM3FCYVFGbFBISVplRlotVEZ0Y2lqZzl3TGs3SjlzR24yVWt0TldLZnVZUXRTWnp2dWZoZFY3ZVljNWlSQXJxZHlSRzVwUGJBZzd0RFltWnYxX2I0UkV4X3A4ZGc5REZDU2I2NVZnOWRhM2Q1MGN3N3VVdTFRaGN2",
    "sumber": "ANTARA News Kalteng",
-   "terbit": "2026-11-27T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3JhWmswMmtxNEpUUndWMlRtUFFaZExvcnJiYnFfYUZTOUJ6dlhTSXJPVU54VUR1SVV4Y3YxUGJpdnJoT0NzR3NYYldiZm92blc3QmZOMFhkRTd3YTVXcHhlY1BqMUJtQ0VHYWNUWkdrMGZpcUE4cFJLZ0hUM1BKVTlpOW1ZNV81UWFuLVBJdWNZSXdOMjRxQ3pScEpDTG5EMEFOb3RMeTN6MFpmY2lhUm1zcw",
-   "sumber": "Kalteng Ekspres",
    "terbit": "2026-11-27T08:00:00+00:00",
    "ringkas": ""
   }
