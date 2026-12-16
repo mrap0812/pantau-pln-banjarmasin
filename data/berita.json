@@ -1,11 +1,24 @@
 {
- "diperbarui": "2026-12-16T06:49:38.341516+00:00",
+ "diperbarui": "2026-12-16T07:19:51.420731+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN Janji Hentikan Pemadaman Bergilir di Kalsel Mulai 18 Desember 2026",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXBQMHlPZHpWU3M3WWFTa1lMWjJqSGdjaTdKM1pUTVRnejM4V2sxQU5MYlR4Y3Nfam1JV0VRb2RqT2xlR1cxNEV5QWFZWTBNVFRNcW5Uek5YT1UwWTY5eE5oU2FpUmJmVWlQbjk2MTg3dzEyYkcwS0N0YmNvczdUdUFkdHI5MkszSHFTcVBCWG4tcmZTV3dId2plRmFDZmcz",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-16T06:54:25+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN Janji Hentikan Pemadaman Bergilir di Kalsel Mulai 18 Desember 2026",
+   "url": "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-16T06:52:40+00:00",
+   "ringkas": "BANJARBARU, Poros Kalimantan – PT PLN berkomitmen menghentikan pemadaman listrik bergilir di wilayah Kalimantan Selatan mulai 18 Desember 2026, bertepatan dengan dimulainya periode siaga Natal dan Tahun Baru (Nataru) 2027. Komitmen tersebut"
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 16 Desember 2026, Lingkar Selatan Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTTlpelhSTGpFWThGSUdUbl9keENMeHdqSndaelczV0FBVzB3Yy1id2xudndwNVBoVlk2ZnozNy1TOV9PWXNtb00zdEhQVEJlcVR1RkZqOWZwZVdPZlUyQXBxTjV2V01ORC10SzRIWkl0WXpHNmVGMnRMWWZwdDVHVVNkcXBNM3pXcjJOMjk0MjRCRDlKWDBhQy1JbW5FbTM1T0toVWdGcXZhNjFQRDRxdk1UVjJpQ1JtUG51QmZaQmxibVlPbW9HX1pCUnNmQQ",
@@ -672,13 +685,6 @@
    "ringkas": "PT PLN (Persero) mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pemeliharaan sejumlah unit pembangkit guna memperkuat pasokan listrik pada Sistem Interkoneksi Kalimantan. Selain itu, PLN ..."
   },
   {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-04T09:25:01+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Tanahbumbu, Simak Wilayah Terdampak",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaVFFRTFTWGdiMklwQ0ljOEIyU0pvaFJ4VUVGZHVSODkzVmdGNi1nOUpxaHRnRjVxWUxmbnNxMG9nVzJ6VjF2c3pOWVVkZDhlYnRRLWNLMUUyZUZ1WWRPTVZPR1h1azcwR1FXTUhzMHlUWUo5VGNTOXJoV2FOMzNsc1pDQzRXTW5hT2w0ZlZ5YXdoNmhzNVB3VE16eWhWWE04UVo5cmVqM090bzJRZWs4cFhB",
    "sumber": "Tribunnews.com",
@@ -703,6 +709,13 @@
    "judul": "Komisi III DPRD Kalsel Tunggu Kehadiran Langsung GM PLN Bahas Pemadaman Listrik",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNd3Z1eDRTOTd5TnR5QkcyZzVJVXByemJUb3pCTjh4TE5iWDdNTjJQMDJtWGVpclBNZjFBWjdRZ2IzUGU3VEQ4UEVXV2ZJUElrZms0RE9JNkNib1ROMTB4dHdXaVM3VnctM0EzanhLUFlpOGlfT0JpemhuWmo2MHluLWU5Q3FZY19mVjlNUDU3MlJwWURDN1JUZGhfUWJEOGpTOVhvR1ZHejBnMEZwWTQ2QjR0b0hGNzZKSTBUZlAyTUtIYnZIS0tDVTBBMA",
    "sumber": "RRI.co.id",
+   "terbit": "2026-12-04T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
+   "sumber": "Tribunnews.com",
    "terbit": "2026-12-04T08:00:00+00:00",
    "ringkas": ""
   },
@@ -1040,20 +1053,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
    "sumber": "ANTARA News",
    "terbit": "2026-11-28T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Banjarbaru, Martapura, Sabtu 28 November 2026, Mulai Jam 12",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVFZBLUdEaW1nRzhVRHplR3o4ZGl6US1FT1k5Y1BSNDk3X2FjbTNFa00tMEMyUEtheElXelVwYTVSNDhZeF9MMDgzQVY0dWYzT3ZGdGpKX2xYcnBXRktVa1FFNjg3ZWNBRlRHS2hKcGk5czZRTGx5MDExVHdNRUs1Z3NiS0s3ekQ2Qy1MRUhoT3p6Z0hISTNCTjRXanZaa3dFWmlEZXh0UWUwRVBtTUJhYXNPeUlnN0Z5YldMamprb2hZX2tJSVpSbERqbG5tbVNJRXFQRFpiMDdBV05HTmlz",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-11-28T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jelang Nataru, YBM PLN Ringankan biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE80dFNRNk9raGNlVXBUNkxBNjJrUUJqLThsaHFRWTdEQk8zbHUwa2VEbElZdHJKNGNINVE2ZXNiYzJhTWtQQUNtamduWFh6czVUeENDZnBTcVY5ejVyUDlPOUV5eG1jMXZ4Mndhb3BaTFowVjJMeEpXUEI4OGZxRzdQNTgxNUltUzdiN1RsTXhLRE1yclhCWm5HOEtpNm95UG9DQ05lcmZXMk9RRkhhYw",
-   "sumber": "kalselpos",
-   "terbit": "2026-11-28T04:11:58+00:00",
    "ringkas": ""
   }
  ]
