@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-16T01:49:40.933106+00:00",
+ "diperbarui": "2026-12-16T02:49:38.522461+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola Hari ini, Termasuk Sungai Andai",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-16T01:32:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola,",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUl0aXl0cW1tSEVaVVN2SU9waUhweW56WC15VHZBQ2JZaXhGcEttcExzM01ycFJCV3p3Tmd2ODhRTnAtamE1c1dBTjRBeG03X01RbldGWERwQ0xHLU5lT2l3Smt5UWtkTldMNS1GRm9xbDItdXUyQTdzU0RTQjBodm93bGhSSk91RHVDb0wyUGl2cEE",
@@ -57,7 +64,7 @@
   {
    "judul": "PLN permudah jamaah 5 Rajab di Sekumpul melalui 15 SPLU Mobile",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMGRna2RnWkpLLXRGa1BqXzZvcXBVeG9FZkFPN1Q5WHQ1NXVaTFVOR3FENjZtcEtYVWlYQ291dk01UWRtWDh0aGRTSDdiaUthLVF2TVdVVzR0VDBGMjQxQXV1ajNiWTB5ZmFXZk1kOGFMVmFhSlJCTXZ3ZDlLYVVJN0R3U2JoRzF5dGtfcFRqNDBxdVkyN2lfYmVJODBsb3dvUFU0dGlrQTFJZ9IBrwFBVV95cUxOU2FuSHlkMnV1YTFwTlp0OE1CaTE3Ql9mcVl0QkxGYUJ0ZWp4OG9QUzBOUDBQQ1AzeXdjcWFzaWY5Z213THVpOHhjNkVITVgzbUhsbWFDeE5palZnMklNcktIb0JJNmYxV2JJYXJOd3JFVjFTT25fNjU4WDM1OVBEV0szX0U2RU9oTFBNVDRfNkEwZjc0TTM2Q2djMzd6OFRWSkhoQnJYa2w0WXdWVDlJ",
-   "sumber": "ANTARA News",
+   "sumber": "ANTARA News Kalsel",
    "terbit": "2026-12-14T05:27:30+00:00",
    "ringkas": ""
   },
@@ -1047,13 +1054,6 @@
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-11-27T13:28:50+00:00",
    "ringkas": "PT PLN (Persero) memperkuat pengamanan infrastruktur kelistrikan di Kalimantan Selatan dan Kalimantan Tengah melalui kerja sama dengan Badan Intelijen Negara (BIN) untuk meningkatkan deteksi dini potensi gangguan demi menjaga ..."
-  },
-  {
-   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTldlTEFWYVhObnZQb05mVkh1cmpDYm5VLUM5SUxLVDRQR2NLVzRvWEVXTmhGY3hXcy1KWVdGcS1XM3FCYVFGbFBISVplRlotVEZ0Y2lqZzl3TGs3SjlzR24yVWt0TldLZnVZUXRTWnp2dWZoZFY3ZVljNWlSQXJxZHlSRzVwUGJBZzd0RFltWnYxX2I0UkV4X3A4ZGc5REZDU2I2NVZnOWRhM2Q1MGN3N3VVdTFRaGN2",
-   "sumber": "ANTARA News Kalteng",
-   "terbit": "2026-11-27T08:00:00+00:00",
-   "ringkas": ""
   }
  ]
 }

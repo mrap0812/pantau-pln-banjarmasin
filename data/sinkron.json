@@ -2,14 +2,14 @@
  "akses": {
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
-   "gagal": 1
+   "gagal": 2
   },
   "prudensi.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 4,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -42,6 +42,7 @@
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxNakcwamxGYkZxdE1zYmM0VktMQ080b0xPeXp6OHpmM2Y5UDlycnRKN2dEcV96NEg3YnFoV3Nqb2dxZ0YxLUZBaElrWWl6WmtZZC1vVFhFQWVybVRsZ05JWERMNmpMcXY2Q3pKcXhKSnoxR2JrYVROOUdqTW9TRWxIQkpPWG80VFp0am8wYnlheXNZU2J2cnVkMk9NejY5NzBJQ1dtbW9fZ0VNWDN3aFRERFdEa19VbzIzUXc": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbmY3RU1BNjBCdGcwZ0JqZVZ0MldwNlpsdUZ3QVNkS1ZlTl9Lanp3TUhkZWtQZjhabGxfSjU1X2g5Qmh4c2dyaEFPT0VXM0FEbEZFUC04WFBydUVyV25wSU55eWNRT0hRa0xpa3NXYXNPMU0yMzZ1NkJ1Z0NqekdHdTFUTkpCdnQ2X2FwazhpR2Y5Y3VuTzdVWEtuc19jOXJma2k2Y1ljWm5KdkItVWg5SGlZTENDWXUtWXpJ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV": "Belum tertaut",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMivwFBVV95cUxQajlhSTN5SGtjektoMnNKcWY0ZXlzR085RUxKNzRtZ3hHRHhLSTR0R2FPbEtwTkhuNUU1QmNaSHNTTEJXcnVvUUxCdDhuRTlteEI3UzB3NjVlU0VGbVQ0ZjFSeDZfcFFhRTlCWWN2anlZQkMxbmxsT0RrNTZETjdXVEJqTGxRNEVjMm11cjlaT21KSGpGZkV4TTF3VVhoeTFQSTRqS3V3SVRjcWRrMXdSWkhlM3AxcUI0aE4wWXowbw": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGdVcllYZDc4Tl9Pb0JQVVdJV25Na2tjTU96QzRHY0F3amU4eUNnTWpncmJjVUg3QmtDM3ZUZTBzNS1YYmRYZzQzdm02VmZ3Z3dwdVVIeVl4WURoVmpQM3dJdldOT19IU2N1RXdHWWQyc1IxR25ONlRlOEJ4bVY2WW1QUEpZcmIwTzZKdldmS3FZeVYzTVpKNnZfbkJkS1pwdzhtT1FqWHNVYlRHWjN4cWZhRGFheTJRSGNIOFdYcXl1QQ": "Belum tertaut",
   "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2F0OUEwQzBYbVd2NGhiNlg1ZDVnazNkVE5hV3NDU2FYZmg1RmZMUWdzellLdDE3ZF9uU0FacHVEVjRvZWJZNWpmZUxneUtmcjAtMC1oMGFqYUdHV0N5bVREYnlkNzhHSHU3UDhIYXdNSm1oOG5MNVJLdmtnV09UOWRtM0hjb3NSZklkdzRxVHROWmhTTHpjUXRMbGlVNmpNUlBMXzJkTENERlpmd05BNlhiMmNiMmwzTTluSVkyX1MtNmpP": "Tanggal ada, rincian belum dicocokkan",
@@ -53,7 +54,7 @@
   "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": "Perlu ditinjau",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-16T01:49:40.933106+00:00",
+ "berita": "2026-12-16T02:49:38.522461+00:00",
  "celah": [
   {
    "tanggal": "2026-12-16",
@@ -96,13 +97,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-16T10:19:57+08:00",
+ "diperiksa": "2026-12-16T10:49:57+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "40da133de462bc76c9b762373eeb49101e3e3110eae7719b4901bfba92a49a29",
+  "berita": "62312e1d0e23a876d46550a612c5f4d1d81a441df101a1ae172f7417d1865d18",
   "jadwal": "1f0d010bb039e112fc894f4b13aef6cb44b648c3ad31eee1c815869689cc7962",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
