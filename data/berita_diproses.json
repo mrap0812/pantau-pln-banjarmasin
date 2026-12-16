@@ -1581,10 +1581,7 @@
   "sha": "bb4549a15e184e9eb53af2007a7d68de5d17764b62918b404008cc158c47446a",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"1528f-662c1a5f3d42a\"",
-   "If-Modified-Since": "Wed, 16 Dec 2026 15:08:32 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
@@ -1617,13 +1614,13 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Wed, 16 Dec 2026 14:42:25 GMT"
+   "If-Modified-Since": "Wed, 16 Dec 2026 16:05:08 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "7700491ec2b7a999e12fcd47367852e2737a8738239b51683d9f532e2f7e4136",
+  "sha": "34c1e46a77859a562bc523f1e9e8b4a1df13244b71525de76d1415b19f621fd7",
   "fakta": [],
   "tahan": false,
   "http": {},
