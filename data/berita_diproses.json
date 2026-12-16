@@ -1539,7 +1539,7 @@
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "2480cac8dd66b9015187727a436d6c6c2129f48f64e21c270c0c445fc31413ca",
+  "sha": "1c7a25122cd77790a25b35eb67727ee5ffdaf92d3d9e3bdf130cd1b4c31bcbd5",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -1547,13 +1547,10 @@
  },
  "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
   "awal": "2026-12-15T08:49+08:00",
-  "sha": "fbda198644d004d79387857446802042c066a289119396f9afafb1ccab275884",
+  "sha": "cdfb484c1b42258a9e5265b1546274052ea8efcd3ba217c5924fccca98b00476",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"156b4-662b4ffe97d7a\"",
-   "If-Modified-Since": "Wed, 16 Dec 2026 00:03:07 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
