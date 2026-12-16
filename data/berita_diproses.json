@@ -1553,19 +1553,22 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "7b098e149233eae320f779532edc0aa5826098dde69172f167dfe9b609ff1833",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
   "awal": "2026-12-15T08:49+08:00",
   "sha": "e36ed054c98529766b2db023beb3144b48a954f866dedbc9faf6f9a19f9c7a60",
   "fakta": [],
   "tahan": true,
+  "http": {
+   "If-None-Match": "\"159a4-662b75473021f\"",
+   "If-Modified-Since": "Wed, 16 Dec 2026 02:49:55 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "b949b6ea43d14c9f67e3d4c7cfab53ba08a8850e6b54d315c4a32c0f388e74d4",
+  "fakta": [],
+  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
