@@ -1558,15 +1558,12 @@
   "sha": "9127e033832b1ff83aeec5a0d0a4cd1d4c2e9a94948ed030ef8512f6e9a4a2b1",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15811-662b9d8435519\"",
-   "If-Modified-Since": "Wed, 16 Dec 2026 05:49:57 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "9d1979c2555a8f5339a741018f913781e8c2ea62989602bec9444e4512c887ec",
+  "sha": "41bc1c379ad2d1dfba03f71b545f635f643a7f2248fdc6a5f34f1b62d4acc9e2",
   "fakta": [],
   "tahan": false,
   "http": {},

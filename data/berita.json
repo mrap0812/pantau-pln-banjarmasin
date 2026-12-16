@@ -1,10 +1,18 @@
 {
- "diperbarui": "2026-12-16T06:19:40.561673+00:00",
+ "diperbarui": "2026-12-16T06:49:38.341516+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin 16 Desember 2026, Lingkar Selatan Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTTlpelhSTGpFWThGSUdUbl9keENMeHdqSndaelczV0FBVzB3Yy1id2xudndwNVBoVlk2ZnozNy1TOV9PWXNtb00zdEhQVEJlcVR1RkZqOWZwZVdPZlUyQXBxTjV2V01ORC10SzRIWkl0WXpHNmVGMnRMWWZwdDVHVVNkcXBNM3pXcjJOMjk0MjRCRDlKWDBhQy1JbW5FbTM1T0toVWdGcXZhNjFQRDRxdk1UVjJpQ1JtUG51QmZaQmxibVlPbW9HX1pCUnNmQQ",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-16T06:37:49+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola Hari ini, Termasuk Sungai Andai",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg",
@@ -1046,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNOE80dFNRNk9raGNlVXBUNkxBNjJrUUJqLThsaHFRWTdEQk8zbHUwa2VEbElZdHJKNGNINVE2ZXNiYzJhTWtQQUNtamduWFh6czVUeENDZnBTcVY5ejVyUDlPOUV5eG1jMXZ4Mndhb3BaTFowVjJMeEpXUEI4OGZxRzdQNTgxNUltUzdiN1RsTXhLRE1yclhCWm5HOEtpNm95UG9DQ05lcmZXMk9RRkhhYw",
    "sumber": "kalselpos",
    "terbit": "2026-11-28T04:11:58+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jelang Nataru, YBM PLN Ringankan Biaya Pendidikan 19 Santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSTJ5ZHRYcEswQUJ2Z1Q4QVJPa19iSkozUkdfcHF5bmlER2pGQ3ZSTFZ6OWNqU0tNeFlJZzNUVElaSTI5NFlyVFFTYjJ6UHV0UGF0WWVROVNyYkY4SkYtSnFQdC13SVJSRzVTU0N0N3czQmpFeTl3dzVjYjhQQWRINlpLZXBob2oza1RXVjlhYU5hRzBQcnF3TF82eUxxNGl1M1hXUndyQ1hmX0Zl",
-   "sumber": "ShalokalIndonesia.com",
-   "terbit": "2026-11-27T23:03:39+00:00",
    "ringkas": ""
   }
  ]
