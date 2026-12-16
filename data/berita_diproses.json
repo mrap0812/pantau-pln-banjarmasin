@@ -1581,7 +1581,10 @@
   "sha": "bb4549a15e184e9eb53af2007a7d68de5d17764b62918b404008cc158c47446a",
   "fakta": [],
   "tahan": true,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"1528f-662c1a5f3d42a\"",
+   "If-Modified-Since": "Wed, 16 Dec 2026 15:08:32 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
@@ -1600,22 +1603,30 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
-  "awal": "2026-12-16T15:19+08:00",
-  "sha": "cf564c5bb32446edd766ee969b7f3c67de735a993c0ca9719c3f3af0d59d8bb1",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Wed, 16 Dec 2026 13:01:48 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
   "sha": "1dfad5e567b961e5385ee889158d99cdc343c6d645aa2498203e615571ab4e65",
   "fakta": [],
   "tahan": false,
   "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/2026/12/16/tiga-ormas-kukar-ancam-tutup-kantor-pln-pemadaman-dijanjikan-berakhir-jelang-nataru": {
+  "awal": "2026-12-16T23:19+08:00",
+  "sha": "bb40f38daac366437c5b10860f90115a1040830f69948814a16ba0359380c9d0",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
+  "awal": "2026-12-16T15:19+08:00",
+  "sha": "136e591ed8983122fe35c983952f04c0c4183831ab8dc642114b2de03235f4ed",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Wed, 16 Dec 2026 14:42:25 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
