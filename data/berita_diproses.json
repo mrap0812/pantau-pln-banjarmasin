@@ -1553,17 +1553,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "9127e033832b1ff83aeec5a0d0a4cd1d4c2e9a94948ed030ef8512f6e9a4a2b1",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"15811-662baae8d633e\"",
-   "If-Modified-Since": "Wed, 16 Dec 2026 06:49:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
   "awal": "2026-12-16T15:19+08:00",
   "sha": "e195c5a63a64019971033221ae3d183dd02f87c9669a3c5426aed08b2b2d4f7b",
@@ -1602,6 +1591,14 @@
   "sha": "c5bddcbd7d0a69827f3d6a1bd199b879094323ef44ef738ae2dc2b4fa95fb3b6",
   "fakta": [],
   "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "bb4549a15e184e9eb53af2007a7d68de5d17764b62918b404008cc158c47446a",
+  "fakta": [],
+  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
