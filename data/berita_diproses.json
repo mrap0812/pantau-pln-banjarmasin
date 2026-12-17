@@ -1637,14 +1637,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "b358cf2304c283c566fa10566a1ca58915ee7f805dd5f2893c0f61ae6a64a1c5",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
   "awal": "2026-12-16T15:19+08:00",
   "sha": "afbadeae2a818889bf9ce326c14d6ec1e09ccf9aaeb5c75b4ea20b4874a447b4",
@@ -1658,6 +1650,14 @@
   "sha": "ac10aa6b460fc9ce0ad8a4c4e1e615475265e3b3dd86497d72812cbab2a32af4",
   "fakta": [],
   "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "b1ff4ea273fc5e73439e5c3e2d8f7e092c927850adfad0271ace8a5eaea68635",
+  "fakta": [],
+  "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
