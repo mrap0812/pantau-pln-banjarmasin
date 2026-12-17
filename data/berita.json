@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-16T23:49:38.730331+00:00",
+ "diperbarui": "2026-12-17T02:19:37.780709+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin, Banjarbaru, dan Batola, Termasuk Kantor OJK",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR2FjZGNzY21mSUZMeU9UbVF1V3RhUTdoU1lON3hyUm9xVlBqNXYzTjNzS3FnVkJmT0VWOHdockYzWmt3QzFka2Zud0JsaXRrVDJKQS1CblJyRlNxX0FHb05VSW91eUQ3cEJpR21WQWVFODhvMWhfRDNfekxxcHBNMFhIdnl1RWkybkpUTWdWMkxRZ3llc0VhX2hrREtaWFgxVE5HVmdpb0FsWktVU1JLRnl6blQ0d2VlTmR5Qw",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-17T02:13:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN Janji Hentikan Pemadaman Bergilir di Kalsel Mulai 18 Desember 2026",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXBQMHlPZHpWU3M3WWFTa1lMWjJqSGdjaTdKM1pUTVRnejM4V2sxQU5MYlR4Y3Nfam1JV0VRb2RqT2xlR1cxNEV5QWFZWTBNVFRNcW5Uek5YT1UwWTY5eE5oU2FpUmJmVWlQbjk2MTg3dzEyYkcwS0N0YmNvczdUdUFkdHI5MkszSHFTcVBCWG4tcmZTV3dId2plRmFDZmcz",
@@ -1045,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik PT PLN Hari ini di Banjarmasin Banjarbaru dan Batola, Termasuk Kampus ULM",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOExlZjN6eXpUd2JOdGlpQm8xaHVpTGJEUTRVUE5OZUJIX2loRTlOcDVGa1lISFpJYXI5RmowbWdVNWswVUlGeTNUa1FmOTFyNlFUOVJfamp5SVFMSWZIT1J6V3BvWTM1SVdiSzdpM1Vlc2loSjhXTGpWVUxJaFAxQlFQSkgtclJmUDJObnY1STI0WDRRSDNUbmh5MUNKa2JHeUtjcHdwQTRXTDRsT3BFQnB2LThKVEdqRVo1dE9DQWpwcFF4Mm9ob0NCY1k",
    "sumber": "Warta Banjar",
-   "terbit": "2026-11-28T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "YBM PLN ringankan biaya pendidikan 19 santri Ponpes Darul Falah",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcHVJTFJBMVYxZ2VyMW1XbDVNV2FFZGM1bzh4a0JIakhGczBxbWhhZngtMG1TbEgwWnpUT2xiSDlqTGRSdUFjQVR6UHd2VU5wR1RMQU9MUmRLREdkVTBuUm4zSXdoSE9ZZFA4OUFqUURRSW5PVnF4ZTJtNlJrbmxZWWo2VkNQS0xIZ1hJRFdNN0R4X1R5bGIwQ18xbzhwbU1mZ1dvOWNqTkdIS3fSAbABQVVfeXFMTmlqdXpGc24tUjA1T2VkQlJjaUo2RThNdHNEQkVPNEltaVRKT0JGVDlxRkJvZHZmZTlMQWJ5cmh6dlNUMUNuc1ZVeFR0X2YxZ1JVOUtQVU1iRThKeF9BZWlWTUF3cWJCdlJqeWFKeGdHb0hoNllhZ0Qza3VGMTJ5OGt1RUpudGNabTNxZXNjS01iWGJDSUFuN2xZWnowM0s0Uk5haXAwTlNTQU01QXpUeEE",
-   "sumber": "ANTARA News",
    "terbit": "2026-11-28T08:00:00+00:00",
    "ringkas": ""
   }
