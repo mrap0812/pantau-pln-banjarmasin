@@ -1590,10 +1590,7 @@
   "sha": "70d171c15fa4cc210b01a9d6021332929e58e5975daa2179ded8ca254ee6b504",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15b41-662d660393674\"",
-   "If-Modified-Since": "Thu, 17 Dec 2026 15:52:17 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
@@ -1653,9 +1650,7 @@
   "sha": "3900a1f290c52e71fb1a16799ad64217e67abb34087d7c3f80f5350642b59c5d",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Thu, 17 Dec 2026 15:20:21 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
@@ -1666,17 +1661,17 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "a91e11d81dcaff03bf61695c48c3e86dde76bcef92b5e535310c4830c4d8c1dd",
+ "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
+  "awal": "2026-12-17T23:50+08:00",
+  "sha": "c364e890da03b420a84c1f380fb61c43438e281449065fee488dd09a0e17ffe3",
   "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
-  "awal": "2026-12-17T23:50+08:00",
-  "sha": "c364e890da03b420a84c1f380fb61c43438e281449065fee488dd09a0e17ffe3",
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "d7ccf594f167e5aab3c01ff63ac88c866840d1289cf1cefef4cf16ca4b802c59",
   "fakta": [],
   "tahan": false,
   "http": {},
