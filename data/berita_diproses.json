@@ -1582,10 +1582,7 @@
   "sha": "70d171c15fa4cc210b01a9d6021332929e58e5975daa2179ded8ca254ee6b504",
   "fakta": [],
   "tahan": true,
-  "http": {
-   "If-None-Match": "\"15a63-662d8626a865b\"",
-   "If-Modified-Since": "Thu, 17 Dec 2026 18:16:03 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
@@ -1646,7 +1643,7 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Thu, 17 Dec 2026 17:19:55 GMT"
+   "If-Modified-Since": "Thu, 17 Dec 2026 19:37:58 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
