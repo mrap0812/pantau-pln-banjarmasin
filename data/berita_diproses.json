@@ -1585,16 +1585,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
-  "awal": "2026-12-17T15:19+08:00",
-  "sha": "a3f85287652ddd5e129253d3ef80eb65e11e2dd8009b5d1f52f1b7ea39ca69ab",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Thu, 17 Dec 2026 07:09:39 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
   "awal": "2026-12-15T14:50+08:00",
   "sha": "52d5d78bf773f744d388e18d174b370e574dc6c0931434ceebdedbecc22fa480",
@@ -1647,9 +1637,17 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "fc4e675b8be6d6f58035992f8c74e10405a65d5f375f7a2712985f087d7f8ece",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "2285198f5988325d644260fd4dea0e1f83a0fa28782da7f69b469e2994dc47a9",
+  "sha": "e6977062fe6f5867e8554cf6d054061581bfabc504efe82d4ab06fccd48465aa",
   "fakta": [],
   "tahan": false,
   "http": {},
@@ -1657,20 +1655,22 @@
  },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
   "awal": "2026-12-16T15:19+08:00",
-  "sha": "a3f85287652ddd5e129253d3ef80eb65e11e2dd8009b5d1f52f1b7ea39ca69ab",
+  "sha": "b66fb79c1dd4d185dd81d77612594f2c45b185dd8508d46bc17ee2e244f33519",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Thu, 17 Dec 2026 07:05:57 GMT"
+   "If-Modified-Since": "Thu, 17 Dec 2026 09:01:21 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "fc4e675b8be6d6f58035992f8c74e10405a65d5f375f7a2712985f087d7f8ece",
+ "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
+  "awal": "2026-12-17T15:19+08:00",
+  "sha": "b66fb79c1dd4d185dd81d77612594f2c45b185dd8508d46bc17ee2e244f33519",
   "fakta": [],
-  "tahan": true,
-  "http": {},
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Thu, 17 Dec 2026 09:01:21 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
