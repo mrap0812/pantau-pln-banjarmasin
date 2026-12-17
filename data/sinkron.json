@@ -1,27 +1,15 @@
 {
  "akses": {
-  "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 1
-  },
-  "jejakrekam.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
   "poroskalimantan.com": {
-   "dibaca": 1,
+   "dibaca": 2,
    "gagal": 0
   },
   "prudensi.com": {
    "dibaca": 1,
    "gagal": 0
   },
-  "radarbanjarmasin.jawapos.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -103,7 +91,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-18T06:31:57+08:00",
+ "diperiksa": "2026-12-18T06:49:58+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
