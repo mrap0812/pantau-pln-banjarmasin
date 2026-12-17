@@ -1,23 +1,19 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 2
+   "dibaca": 2,
+   "gagal": 0
   },
   "jejakrekam.com": {
    "dibaca": 0,
    "gagal": 1
   },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "radarbanjarmasin.jawapos.com": {
-   "dibaca": 1,
+  "poroskalimantan.com": {
+   "dibaca": 2,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -29,7 +25,6 @@
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaHpzQ3BBZ2w2bnE5Mm1WbWQ0YldzY3VldXVqRklXZGtHNEdSaFJIQUVfU1lYZ3paajkxSml0MzlTSUU1Y2JhUjlnQWpHVkN3bGVXc2hyU3M3bkZvT3NKeUpMUEswZlR1Q3ViT01tY0tvRkEwNkUxY0ZwQ29hVzdlb0dJTkhKalZSVHBtLXMyTVBZVkdETkNYNlh4WTlTOEZDYU12dV9uTkIxVkpvemYtZ2pzNUdrQ0xORFVSMXIzRmNQTlhNUTJlb1dBeXJVWmFOQ3FNRG9QUQ": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONzBQeVJCUE5sZTktWDBCS1FUOFVYX094ejdtWld4TmZGVDRlY1gyalBDY1cxTWZ4QzNZMlpTRFNZQ1FVQU5KQ1YwYklkeXlma1Y3SmNGUzZaLUlXNDFEem4wNHZQSk5RZDJJZ016VkM3OGJXS1FiZmRkVnp4M1ZVLU1weWFZY2pGdGtLQkdkUGNjWEM3Tk9vcE9FQ2I0eGRETmoyQlRDWFlQdmtIOXkzbW5TUmVWZkJfcm5YX0JaMGpMNjJjSmxlM0dLQlFxQ1FKcVRPS0xlNnY5Zw": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE": "Tanggal ada, rincian belum dicocokkan",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRS10VEdubTlhMVRhTjlYRy1tOV9LY2tBM1c0dXpRemJmRGZDbTgzdmx4WFg0c0FqaGFkWnB5ejlUNFV1ZjcyUFNfMGZCREc2a3E2Wms5bENxWFNxM3U4MzJZX3VjRXdlZlJuczVGeExacHZCbjUzMmxWS3JsWE5IR25EbHBDdmJNVmN6NXUzbGU2RkEwb0ctamJEX2ZOUzV5TG5xWmNkaGdNZmVscVRtSUFpc21GSkN2aHo4OFFlcUhaYlRMcE01ZzNlQ3V5SlQxbzJYWnJENXl1TkNieW00": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYTZ0YkIycE5IUkkyb3NUdXNsR2E2YWZxeEN6ZzNRMTFvV25fV3hBbHZqNGxrckpTQlFoQmhTNjkyQ3ZkU2RXbkhhTU9YZGs3LTRqR3FmdDk0a1hxQ1o5R3U0WUswdVdEV2VSR0JHWVhCeHFWU2l0bGtXamhVNG44czVYc3VudEpuZmw1LXpELXFqUWZ1aHp5VHAtWVQ2bUJXcmg3NXFLbHlpYXdVOS1iMFVZUG43VzFzRnBROUhXZ09CS0l3eFg4c2tPTi1lYk5sM1Y0eHJOSU9sZ25uUHFpVl93": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB": "Tanggal ada, rincian belum dicocokkan",
@@ -62,7 +57,7 @@
   "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": "Perlu ditinjau",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-17T21:50:03.067798+00:00",
+ "berita": "2026-12-17T22:20:36.670560+00:00",
  "celah": [
   {
    "tanggal": "2026-12-18",
@@ -100,7 +95,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-18T05:50:39+08:00",
+ "diperiksa": "2026-12-18T06:21:06+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: TimeoutError",
@@ -108,7 +103,7 @@
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "75a4751a21fbf7deb3c000f5dbce13f74b30c101aa290c7449ffcfdead3154a4",
+  "berita": "9f7f1416f52b76d3434848647752df0da7b77338ad13a4a789c2d55e72cbf147",
   "jadwal": "2632ff1d323db70aba4166df5a306f9aba7754da6eaeca814c9f8b239855aa63",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
