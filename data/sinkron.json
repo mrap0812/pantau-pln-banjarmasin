@@ -9,8 +9,8 @@
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 4,
-   "gagal": 0
+   "dibaca": 2,
+   "gagal": 2
   }
  },
  "antre": 241,
@@ -85,7 +85,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-17T22:20:03+08:00",
+ "diperiksa": "2026-12-17T22:50:08+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
