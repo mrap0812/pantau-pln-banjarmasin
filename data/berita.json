@@ -1,10 +1,17 @@
 {
- "diperbarui": "2026-12-17T14:19:40.773033+00:00",
+ "diperbarui": "2026-12-17T15:19:57.768253+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Warta Banjar: HTTPError"
+  "Warta Banjar: TimeoutError"
  ],
  "berita": [
+  {
+   "judul": "Gugatan ke PLN Kalselteng Imbas Pemadaman Listrik Bergilir Ditolak, Begini Pertimbangan Hakim",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTFaQTYxaGd6NmVOM1Z6YlBUVHhlMUw4LWFVZ0szSFhJTmZsWEdNa1hCMUtlOWlzM0xUZHhPcmVvMm5sWktyZy1sZmtkUDRabzI0Q0NoWnZzM2hDVGRYTkJnVGxlM2VxaHltcE1GTVB3MWw2MzZjS1dXRzhqZTVLbGY4Rk1ySlQ5Vk9NZTFqdkljeXprcVE3VFZYbDJ3MG1hVi1ZeV9iVG1PUmxrMEktb1dubDRjaUJic3l6UWVVODZsUE9sR2hhbndPMVdyS3NhaW1seGl3bk1Edw",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-17T14:58:20+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN UID Kalselteng Siagakan 1.956 Personel untuk Amankan Pasokan Listrik Nataru",
    "url": "https://pojokbanua.com/pln-uid-kalselteng-siagakan-1-956-personel-untuk-amankan-pasokan-listrik-nataru/",
@@ -1047,13 +1054,6 @@
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-29T06:10:29+00:00",
    "ringkas": ""
-  },
-  {
-   "judul": "PLN UP3 Barabai siapkan 100 bibit pohon untuk penghijauan",
-   "url": "https://kalsel.antaranews.com/berita/547531/pln-up3-barabai-siapkan-100-bibit-pohon-untuk-penghijauan",
-   "sumber": "ANTARA Kalsel",
-   "terbit": "2026-11-28T15:20:33+00:00",
-   "ringkas": "PT PLN (Persero) Unit Pelaksana Pelayanan Pelanggan (UP3) Barabai, Kalimantan Selatan, menyiapkan sebanyak 100 bibit pohon untuk mendukung penghijauan lingkungan kerja hingga seluruh unit layanan sebagai bentuk kepedulian ..."
   }
  ]
 }
