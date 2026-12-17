@@ -1647,22 +1647,19 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "ac10aa6b460fc9ce0ad8a4c4e1e615475265e3b3dd86497d72812cbab2a32af4",
-  "fakta": [],
-  "tahan": true,
-  "http": {
-   "If-None-Match": "\"15996-662ccd420f672\"",
-   "If-Modified-Since": "Thu, 17 Dec 2026 04:28:52 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "b1ff4ea273fc5e73439e5c3e2d8f7e092c927850adfad0271ace8a5eaea68635",
+  "sha": "df239fcc8ae52cd5677bf6616ee362647101271e5a9ddac6114d6ff78ef1ea13",
   "fakta": [],
   "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "a28893f16e0deccc993aad7e5009f332e8355bee5b73e561c2e8a0a4356ae782",
+  "fakta": [],
+  "tahan": true,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
