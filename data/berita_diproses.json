@@ -1585,14 +1585,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
-  "awal": "2026-12-15T08:49+08:00",
-  "sha": "82341a4eabeb3718c81d07399d197913e1ba04b92cb62f18cfe2898d11ace122",
-  "fakta": [],
-  "tahan": true,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
   "awal": "2026-12-17T15:19+08:00",
   "sha": "a3f85287652ddd5e129253d3ef80eb65e11e2dd8009b5d1f52f1b7ea39ca69ab",
@@ -1671,6 +1663,14 @@
   "http": {
    "If-Modified-Since": "Thu, 17 Dec 2026 07:05:57 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
+  "awal": "2026-12-15T08:49+08:00",
+  "sha": "fc4e675b8be6d6f58035992f8c74e10405a65d5f375f7a2712985f087d7f8ece",
+  "fakta": [],
+  "tahan": true,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
