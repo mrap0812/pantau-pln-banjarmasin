@@ -1592,16 +1592,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
-  "awal": "2026-12-16T15:19+08:00",
-  "sha": "136e591ed8983122fe35c983952f04c0c4183831ab8dc642114b2de03235f4ed",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Wed, 16 Dec 2026 23:11:16 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
   "awal": "2026-12-16T17:49+08:00",
   "sha": "4f53785d572263e1c50225ebee545559d1f4d5f4ec86cc8fd9c87a23ec0aaba3",
@@ -1612,15 +1602,25 @@
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
   "awal": "2026-12-15T13:49+08:00",
-  "sha": "e5af0a3bc505674dd30c5a9dee170ff79f8b554ffcbf2e04ca8658adc58fe7ff",
+  "sha": "c665fe94ba04b79712b3f62133ebc847b8a4b0117ac8abe1678a26d9e1a6ab7b",
   "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
+  "awal": "2026-12-16T15:19+08:00",
+  "sha": "471080519b86e5e70ea9d94586f32ea18a0d9af6a5bf30b8bfdac43aae8b6078",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Thu, 17 Dec 2026 01:02:14 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": {
   "awal": "2026-12-15T08:49+08:00",
-  "sha": "f3eae86c3c4e8231abe92d2618c358b3f57f8ed66443dde11f35713d1fe8d212",
+  "sha": "b62b423f99d1b939e9baa5e137b3597c0af0016a241bde3e9528322e59baf9e4",
   "fakta": [],
   "tahan": true,
   "http": {},
