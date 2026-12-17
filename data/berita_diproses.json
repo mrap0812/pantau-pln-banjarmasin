@@ -1585,14 +1585,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "1b0e2c63aebd663fb8c64fb29807b2aa73b5ca8333d1761a81dd2dbe50bedc3f",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
   "awal": "2026-12-16T15:19+08:00",
   "sha": "b870772dfe5570c4343b3ca63ae6281f0434fa2499dfc4562584a1457f7ccb79",
@@ -1668,6 +1660,14 @@
  "https://banjarmasin.tribunnews.com/kalsel/1387623/informasi-pemadaman-listrik-di-rantau-barabai-dan-tanjung-14-desember-2026-mulai-1700-wita": {
   "awal": "2026-12-14T22:49+08:00",
   "sha": "48c7d3cc73cffc67a1873d476931175eda0e57a1b90749f5889b1f3ec0e796a5",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "e8eeea138f80995625acac7a5cdab03cc48c95aa1128d25461a243c9a5d0ef3a",
   "fakta": [],
   "tahan": false,
   "http": {},
