@@ -1591,8 +1591,8 @@
   "fakta": [],
   "tahan": true,
   "http": {
-   "If-None-Match": "\"15b42-662d595cb4864\"",
-   "If-Modified-Since": "Thu, 17 Dec 2026 14:55:40 GMT"
+   "If-None-Match": "\"15b41-662d660393674\"",
+   "If-Modified-Since": "Thu, 17 Dec 2026 15:52:17 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1653,7 +1653,9 @@
   "sha": "3900a1f290c52e71fb1a16799ad64217e67abb34087d7c3f80f5350642b59c5d",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Thu, 17 Dec 2026 15:20:21 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
@@ -1661,9 +1663,7 @@
   "sha": "3900a1f290c52e71fb1a16799ad64217e67abb34087d7c3f80f5350642b59c5d",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Thu, 17 Dec 2026 14:42:57 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://wartabanjar.com/topic/pemadaman-bergilir": {
