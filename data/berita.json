@@ -1,7 +1,8 @@
 {
- "diperbarui": "2026-12-17T18:49:42.102418+00:00",
+ "diperbarui": "2026-12-17T19:20:00.535225+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -895,17 +896,17 @@
    "ringkas": ""
   },
   {
+   "judul": "‎FDM Banjarmasin Serahkan Rapor Merah PLN UID Kalselteng ke Kantor Pusat, Desak Audit Menyeluruh",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2p1MEh0V2xDcnBZM2dWWFUtZXdBM1JjLW1abnFaN2R2QXZyeVBXMExjLTNVcTA3MVlyY1F3UmhISm5ETHZlVTJVeDZpVGUyZElFX0pzNVBleVBxd2xWTjNrbnVJLWc5alhqRjdVM2E4ZlF1NGx5ZkFsQ0k4ODNRNFR6RWRLWlRxbEhQb3ZpY0M1REs4a3hiLW00Y0p0T2dDbXBqZUc1OWxCcDhkX2tKelpzTkNocDY2X3JsR09HUTNndl9xNThnZzFR",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-02T12:42:16+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Kebut Perbaikan Pembangkit Menjelang Momen Lima Rajab di Martapura",
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM1ZuYThjbFVNYnZWOWxsODFXclAwb21ITTF3Tm94OEhmRlB5ZnlObzZadGN0ZnZDUFJEd1U2ZHNGRjlxUDJ6S3VtMlFheDBKamtkNnctY1NjelpHXzctQjJKRHkwVWZRNHhiSjhmZVZHcVBuQndGVG1RVUVGNzdqYTdMNTlUaXJSTWI5RTZ6QW0taUdRNW1jX0ZIUGV5aEMyak1wVkluUTQyM0JOaDA3LXB1MG83REotNGZQQVpVdEw1YXfSAcgBQVVfeXFMTUhYYTNGS2lacmpvTzlraVQ4UkpGeWtZVnkzMmFxRU5yaC12SDVHNjJSMnFuUVA4aUduaWxBbHg3NEtfZzJOdG9GX1h4VmNKc0E2dXU1alhCWE9jNGVDOVVUMjB4V2VscjRZR2ZSVHdyT09Qci1tY3hGZWJ0cHRqMXhaQkloSm1KdnBidWFFb051Vl9zU0tjNmdPSFVNVmpWY3NuTzAwU2pSVTZqS0hLTWhWZ2VJd3EtTmhPdC01Tl9kUFk5VDJoaTI",
    "sumber": "Radar Banjarmasin",
    "terbit": "2026-12-02T08:06:33+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "‎FDM Banjarmasin Serahkan Rapor Merah PLN UID Kalselteng ke Kantor Pusat, Desak Audit Menyeluruh",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQN2p1MEh0V2xDcnBZM2dWWFUtZXdBM1JjLW1abnFaN2R2QXZyeVBXMExjLTNVcTA3MVlyY1F3UmhISm5ETHZlVTJVeDZpVGUyZElFX0pzNVBleVBxd2xWTjNrbnVJLWc5alhqRjdVM2E4ZlF1NGx5ZkFsQ0k4ODNRNFR6RWRLWlRxbEhQb3ZpY0M1REs4a3hiLW00Y0p0T2dDbXBqZUc1OWxCcDhkX2tKelpzTkNocDY2X3JsR09HUTNndl9xNThnZzFR",
-   "sumber": "Kalimantan Post",
-   "terbit": "2026-12-02T08:00:00+00:00",
    "ringkas": ""
   },
   {
