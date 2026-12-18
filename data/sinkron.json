@@ -4,20 +4,12 @@
    "dibaca": 0,
    "gagal": 1
   },
-  "jejakrekam.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "poroskalimantan.com": {
-   "dibaca": 2,
-   "gagal": 0
-  },
-  "prudensi.com": {
+  "radarbanjarmasin.jawapos.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 4,
    "gagal": 0
   }
  },
@@ -92,7 +84,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-18T21:20:06+08:00",
+ "diperiksa": "2026-12-18T21:50:04+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
