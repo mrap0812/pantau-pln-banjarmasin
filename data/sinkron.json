@@ -4,8 +4,12 @@
    "dibaca": 0,
    "gagal": 1
   },
+  "poroskalimantan.com": {
+   "dibaca": 2,
+   "gagal": 0
+  },
   "wartabanjar.com": {
-   "dibaca": 5,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -87,7 +91,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-18T09:43:42+08:00",
+ "diperiksa": "2026-12-18T09:50:11+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
