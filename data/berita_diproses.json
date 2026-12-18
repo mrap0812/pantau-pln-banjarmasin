@@ -1705,8 +1705,8 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-None-Match": "\"15bf7-662e39bf76976\"",
-   "If-Modified-Since": "Fri, 18 Dec 2026 07:39:34 GMT"
+   "If-None-Match": "\"15bf7-662e42694e280\"",
+   "If-Modified-Since": "Fri, 18 Dec 2026 08:18:19 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1720,17 +1720,19 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
-  "awal": "2026-12-18T06:31+08:00",
-  "sha": "170a684ed2f23eaa207cc6fbff50154ce67d7de776b4e58cdf5b4ff7c2cb7fa5",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
   "awal": "2026-12-17T15:19+08:00",
   "sha": "ef21dc8e78d9fb876c7358e6ca069689252f472f311baa71aa12017f5e812617",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Fri, 18 Dec 2026 07:50:08 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
+  "awal": "2026-12-18T06:31+08:00",
+  "sha": "c48c5b3d058b161f09bbeec14d55429414b68cbf699a3e56162e1578be3e3f92",
   "fakta": [],
   "tahan": false,
   "http": {},
