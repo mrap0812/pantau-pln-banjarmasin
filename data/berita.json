@@ -1,8 +1,7 @@
 {
- "diperbarui": "2026-12-18T17:50:00.309896+00:00",
+ "diperbarui": "2026-12-18T18:19:42.237266+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
-  "Jejak Rekam: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -777,13 +776,6 @@
    "ringkas": ""
   },
   {
-   "judul": "PLN Proses Verifikasi Kompensasi Pemadaman Listrik di Kalsel, Pelanggan Bisa Dapat Potongan Tagihan dan Token",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1EzV2NLZlh3eW1ydnJNWmtzNjV2ZGV2UWFGZmxsaFVVZE9HMEluUkwtTjFfVXRhckY2NjJDNHE5Q0taaHlkWXRtanF0RFRfNWVTNFpLeGtlSjgtZDdlZGdtNVVQdExPS2t1cEtiYVBROE1GSTgweUo2VGlRR0tUSTFOTWkyX3NFNkoydS1QRUVLYzdoa0pmQzcxSTJtU1pORE9qbkJBUVNqdlkwcU9iY2tXQmxRbUF6RzdPeUYtUldwWGtUTjBfWVlR",
-   "sumber": "Redaksi 8",
-   "terbit": "2026-12-04T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru Batola, Padam 8 Jam",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ",
    "sumber": "Warta Banjar",
@@ -817,6 +809,13 @@
    "sumber": "Warta Niaga",
    "terbit": "2026-12-04T05:15:56+00:00",
    "ringkas": "Wartaniaga.com, Banjarbaru-PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan […] The post PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan first appeared on WARTAN"
+  },
+  {
+   "judul": "PLN Proses Verifikasi Kompensasi Pemadaman Listrik di Kalsel, Pelanggan Bisa Dapat Potongan Tagihan dan Token",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1EzV2NLZlh3eW1ydnJNWmtzNjV2ZGV2UWFGZmxsaFVVZE9HMEluUkwtTjFfVXRhckY2NjJDNHE5Q0taaHlkWXRtanF0RFRfNWVTNFpLeGtlSjgtZDdlZGdtNVVQdExPS2t1cEtiYVBROE1GSTgweUo2VGlRR0tUSTFOTWkyX3NFNkoydS1QRUVLYzdoa0pmQzcxSTJtU1pORE9qbkJBUVNqdlkwcU9iY2tXQmxRbUF6RzdPeUYtUldwWGtUTjBfWVlR",
+   "sumber": "Redaksi 8",
+   "terbit": "2026-12-04T04:01:23+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Defisit Daya Picu Pemadaman Bergilir di Kalsel, PLN UID Kalselteng Targetkan Listrik Normal Jelang Nataru",
