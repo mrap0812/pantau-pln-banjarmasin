@@ -1593,14 +1593,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
-  "awal": "2026-12-16T17:49+08:00",
-  "sha": "7d4f4804233518de7112bc7183c1292299fefb160553032ffcb9515c9184af27",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/18/gugatan-ke-pln-kalselteng-ditolak-ptun-borneo-nusantara-ajukan-banding-perkara-pemadaman-listrik": {
   "awal": "2026-12-18T06:20+08:00",
   "sha": "d380df8f7a832484c24797ad8c6309e21100342619b267b85b1492cb4ec2db61",
@@ -1775,6 +1767,14 @@
  "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
   "awal": "2026-12-18T06:31+08:00",
   "sha": "ba0342fea48177a383c44a43f753f2db9d1869be54bdca4619cb72c1a2a02599",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
+  "awal": "2026-12-16T17:49+08:00",
+  "sha": "1d8b0d4f567716a04956b72e5fbd9ed677b63464d0b04c2339e1212e12f2f0f6",
   "fakta": [],
   "tahan": false,
   "http": {},
