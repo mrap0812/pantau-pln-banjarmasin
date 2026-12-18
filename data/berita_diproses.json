@@ -1625,14 +1625,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
-  "awal": "2026-12-18T06:31+08:00",
-  "sha": "dff1158f4c6573e2d904e1adbd108901ee89a84e71b76d4155824e17cf992dd9",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://wartabanjar.com/2026/12/18/jadwal-pemadaman-listrik-pln-di-banjarmasin-dan-batola-termasuk-amd": {
   "awal": "2026-12-18T10:20+08:00",
   "sha": "28bf7dd7a90dd3ee61f94e14b524883def6679a9339a11fdcdb41dcbce89f9c6",
@@ -1707,25 +1699,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
-  "awal": "2026-12-18T11:20+08:00",
-  "sha": "f9f20f61e22166840dfefb2b714d1d8267764b8d800804d8620465ff9777bf78",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"15165-662e0407fcd75\"",
-   "If-Modified-Since": "Fri, 18 Dec 2026 03:39:14 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "d6bac9cc2b7f9ee5a3d6560e2a6606c62add0ef9d8682a7a148ab2f9104dcb21",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
   "awal": "2026-12-16T15:19+08:00",
   "sha": "0f5e980351559adc9b4299806807be8ad54730a6039542899e4200a1b40ef36d",
@@ -1733,6 +1706,33 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Fri, 18 Dec 2026 03:24:25 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "072163ae6e7de9442ebb2a551bc5bf6ecef3cec347e0d40b38571f4d5e167ff1",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
+  "awal": "2026-12-18T06:31+08:00",
+  "sha": "349bd1c0855bcfe39f49c9941f050b07258ec4010a2f981528f40edce22c0d4c",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
+  "awal": "2026-12-18T11:20+08:00",
+  "sha": "0bea4d389572d401ca4fa51f852ed99c3fbd264fb83853114d2ddb526bdf35ef",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"1556d-662e15ca76a20\"",
+   "If-Modified-Since": "Fri, 18 Dec 2026 04:58:41 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
