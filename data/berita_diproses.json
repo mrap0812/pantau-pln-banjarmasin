@@ -1675,14 +1675,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "b19822e9d578fa238c8dde0aa7569ba699f44d7aa75822eff66e4026d6560dac",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1387705/jadwal-mati-lampu-di-kalsel-hari-ini-15-desember-2026-listrik-padam-di-banjarmasin-mulai-1300-wita": {
   "awal": "2026-12-15T14:50+08:00",
   "sha": "52d5d78bf773f744d388e18d174b370e574dc6c0931434ceebdedbecc22fa480",
@@ -1723,6 +1715,25 @@
     "F"
    ]
   ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
+  "awal": "2026-12-18T11:20+08:00",
+  "sha": "f9f20f61e22166840dfefb2b714d1d8267764b8d800804d8620465ff9777bf78",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"15164-662df9f11c773\"",
+   "If-Modified-Since": "Fri, 18 Dec 2026 02:54:06 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "59cc29a91ff4d7b25416f6415b60020ac55bfac568163291f9f482322b40e680",
+  "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
