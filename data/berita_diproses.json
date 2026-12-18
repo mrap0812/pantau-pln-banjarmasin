@@ -1705,8 +1705,8 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-None-Match": "\"15bf7-662e42694e280\"",
-   "If-Modified-Since": "Fri, 18 Dec 2026 08:18:19 GMT"
+   "If-None-Match": "\"15bf7-662e5543648ed\"",
+   "If-Modified-Since": "Fri, 18 Dec 2026 09:42:40 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
@@ -1726,13 +1726,13 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Fri, 18 Dec 2026 07:50:08 GMT"
+   "If-Modified-Since": "Fri, 18 Dec 2026 09:07:35 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
   "awal": "2026-12-18T06:31+08:00",
-  "sha": "c48c5b3d058b161f09bbeec14d55429414b68cbf699a3e56162e1578be3e3f92",
+  "sha": "643dda4f9e8c9aeb969a0c6c29581ac99377eb9493a00e2b5345144121a03841",
   "fakta": [],
   "tahan": false,
   "http": {},
