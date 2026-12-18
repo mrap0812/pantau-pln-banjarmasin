@@ -4,24 +4,12 @@
    "dibaca": 0,
    "gagal": 1
   },
-  "jejakrekam.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
   "poroskalimantan.com": {
    "dibaca": 1,
    "gagal": 0
   },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "radarbanjarmasin.jawapos.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 4,
    "gagal": 0
   }
  },
@@ -65,7 +53,7 @@
   "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": "Perlu ditinjau",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-18T08:49:44.225686+00:00",
+ "berita": "2026-12-18T10:19:43.485359+00:00",
  "celah": [
   {
    "tanggal": "2026-12-18",
@@ -102,13 +90,13 @@
    ]
   }
  ],
- "diperiksa": "2026-12-18T17:50:04+08:00",
+ "diperiksa": "2026-12-18T18:20:01+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "8b10a884ce0e923a200b16a1f517ff910832d17e238dd6ad3ba93e958a3a8fd6",
+  "berita": "110bbc9abafa3a1bb84bf64270a2f153f87fae402202994d6efa2ed50d2c6d29",
   "jadwal": "3b1d8842cb941bd1e98819a899abe9dffaae3a2e54777884e992d8e59978db79",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
