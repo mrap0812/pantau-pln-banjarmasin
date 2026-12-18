@@ -1743,14 +1743,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
-  "awal": "2026-12-18T06:31+08:00",
-  "sha": "3f9ffc42d3ca75fed178aa7b522fba39062b7588c60841611f16ffce6713ef03",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
   "awal": "2026-12-17T23:50+08:00",
   "sha": "dc854d1911ad179f935c132a995200c0cf544e845c7151f2393e13c728e9e53f",
@@ -1778,6 +1770,14 @@
     "C"
    ]
   ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
+  "awal": "2026-12-18T06:31+08:00",
+  "sha": "741cb2dab9187b9bdf39f92ac0984fff4ccff6e50dba643ce7cdb8f634a98d2a",
+  "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
