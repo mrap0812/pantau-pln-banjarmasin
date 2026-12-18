@@ -4,16 +4,12 @@
    "dibaca": 0,
    "gagal": 1
   },
-  "poroskalimantan.com": {
-   "dibaca": 2,
-   "gagal": 0
-  },
-  "prudensi.com": {
+  "radarbanjarmasin.jawapos.com": {
    "dibaca": 1,
    "gagal": 0
   },
   "wartabanjar.com": {
-   "dibaca": 2,
+   "dibaca": 4,
    "gagal": 0
   }
  },
@@ -60,6 +56,13 @@
  "berita": "2026-12-18T15:19:42.847196+00:00",
  "celah": [
   {
+   "tanggal": "2026-12-19",
+   "ulp": [
+    "Ahmad Yani",
+    "Lambung Mangkurat"
+   ]
+  },
+  {
    "tanggal": "2026-12-14",
    "ulp": [
     "Ahmad Yani",
@@ -88,7 +91,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-18T23:49:59+08:00",
+ "diperiksa": "2026-12-19T00:19:54+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Warta Banjar: HTTPError"
