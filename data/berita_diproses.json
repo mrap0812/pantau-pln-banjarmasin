@@ -1637,16 +1637,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
-  "awal": "2026-12-16T15:19+08:00",
-  "sha": "3900a1f290c52e71fb1a16799ad64217e67abb34087d7c3f80f5350642b59c5d",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Thu, 17 Dec 2026 23:15:32 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
   "awal": "2026-12-17T15:19+08:00",
   "sha": "3900a1f290c52e71fb1a16799ad64217e67abb34087d7c3f80f5350642b59c5d",
@@ -1681,17 +1671,25 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
-  "awal": "2026-12-18T06:31+08:00",
-  "sha": "359aeb7d75a53c472522fcd1372fe5a4a81f684bd3f47ab3c0fcbf7282743127",
+ "https://wartabanjar.com/topic/pemadaman-bergilir": {
+  "awal": "2026-12-15T13:49+08:00",
+  "sha": "e3914932bbd9599d55f2a765ab9f66debe6755ff04b8f0b11f45a5fd99fbc78f",
   "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://wartabanjar.com/topic/pemadaman-bergilir": {
-  "awal": "2026-12-15T13:49+08:00",
-  "sha": "e3914932bbd9599d55f2a765ab9f66debe6755ff04b8f0b11f45a5fd99fbc78f",
+ "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
+  "awal": "2026-12-18T06:31+08:00",
+  "sha": "dff1158f4c6573e2d904e1adbd108901ee89a84e71b76d4155824e17cf992dd9",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
+  "awal": "2026-12-16T15:19+08:00",
+  "sha": "c9cbfe1d2e8f2c3de87c92bc94d4601b97c8ab5a81cbc102eaf675b8c1f84185",
   "fakta": [],
   "tahan": false,
   "http": {},
