@@ -1704,10 +1704,7 @@
   "sha": "87459bebaffd3d3321bc209bf799b3abd8524a578270bd2328daec56643ba938",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"15bf7-662e5543648ed\"",
-   "If-Modified-Since": "Fri, 18 Dec 2026 09:42:40 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
@@ -1732,7 +1729,7 @@
  },
  "https://jejakrekam.com/gugatan-pemadaman-listrik-ditolak-ptun-lbh-borneo-nusantara-siap-banding-fakta-padam-6-jam-dipertanyakan/": {
   "awal": "2026-12-18T06:31+08:00",
-  "sha": "643dda4f9e8c9aeb969a0c6c29581ac99377eb9493a00e2b5345144121a03841",
+  "sha": "f44e0f97c2ecfc5f7cd0392fae8384fa6c35fcbf4fb8ba50b425e57467a1e818",
   "fakta": [],
   "tahan": false,
   "http": {},
