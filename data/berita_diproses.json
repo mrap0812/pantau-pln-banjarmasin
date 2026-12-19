@@ -1665,7 +1665,9 @@
   "sha": "ef21dc8e78d9fb876c7358e6ca069689252f472f311baa71aa12017f5e812617",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-Modified-Since": "Sat, 19 Dec 2026 02:19:59 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1388113/jadwal-pemadaman-listrik-di-banjarmasin-18-desember-2026-antasan-raden-terdampak": {
@@ -1759,17 +1761,19 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
-  "awal": "2026-12-18T11:20+08:00",
-  "sha": "649d5c97ee5f63eaa4a0c82df60098b480bc08282e408edc7de7c59f5657748a",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pln-janji-hentikan-pemadaman-bergilir-di-kalsel-mulai-18-desember-2026/": {
   "awal": "2026-12-16T15:19+08:00",
   "sha": "60bbfe31a2bda2f09cf46496342cbf4f2a922cc469905e9bc93a851798edd328",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-Modified-Since": "Sat, 19 Dec 2026 02:20:00 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
+  "awal": "2026-12-18T11:20+08:00",
+  "sha": "71c7b7c8cf5c349580f30c148cd02b79318ea32e0a5804f3d64b05e5367fb918",
   "fakta": [],
   "tahan": false,
   "http": {},
