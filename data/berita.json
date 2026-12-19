@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-19T03:49:52.222921+00:00",
+ "diperbarui": "2026-12-19T05:19:39.812988+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Berita Populer Kalteng, Gugatan ke PLN Ditolak PTUN Banjarmasin, Pertamina Siagakan SPBU 24 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYjRDZkVmaHlTTm4tbVBWakhCU19VNmxkaW44NGNXanBEVlQyeXh1ZXZlS1FDcmI0clhxVWxPeWNkbTA5aE1jajA4TDNTU0JIdk96ak02X2lxRkxmOW1uUTBMSTFPNVpfdUNmRlJycGVXb3UybDRMMjQ2Y2tZZ3FSLUZRMGRuVmJCaWVRY0RxTk0yOEFqUXAwUlBYcTZ5cEdZTlZMU2lMbkRoNmRDeERYU3JHQTdlR3Z0Q1RZc25ScmVGWU0tdE1zMzJXRDNvblYxNDRibjNn",
+   "sumber": "Tribunkalteng.com",
+   "terbit": "2026-12-19T04:49:08+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 18 Desember 2026, Antasan Raden Terdampak",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYlhhRnhlbWR5UzhSN0ZSNDFjVjI5UjdkdUFnemRMc2dUdmNSMDhBUlVTUkgyY2dBaVJJamh5OHV3NmNZWEs3d0U1d3dveTUwd3h1c3hqRDFPWDBWZjJMNDVBR3o1d1BKTEtVaDI1NkQ3X2RlMHZiSDh0bkdPMV92TEdKclRyVTBQZjIwdVNPUmxCMWRPXzlWTG1jSExla1plT1dtTzVJZzBDMTU0QmQ0QmFiaW1sbHhyNUhqZTEyQzgzWm81Q3oxWFln",
@@ -777,13 +784,6 @@
    "ringkas": ""
   },
   {
-   "judul": "PLN Proses Verifikasi Kompensasi Pemadaman Listrik di Kalsel, Pelanggan Bisa Dapat Potongan Tagihan dan Token",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1EzV2NLZlh3eW1ydnJNWmtzNjV2ZGV2UWFGZmxsaFVVZE9HMEluUkwtTjFfVXRhckY2NjJDNHE5Q0taaHlkWXRtanF0RFRfNWVTNFpLeGtlSjgtZDdlZGdtNVVQdExPS2t1cEtiYVBROE1GSTgweUo2VGlRR0tUSTFOTWkyX3NFNkoydS1QRUVLYzdoa0pmQzcxSTJtU1pORE9qbkJBUVNqdlkwcU9iY2tXQmxRbUF6RzdPeUYtUldwWGtUTjBfWVlR",
-   "sumber": "Redaksi 8",
-   "terbit": "2026-12-04T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru Batola, Padam 8 Jam",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ",
    "sumber": "Warta Banjar",
@@ -817,6 +817,13 @@
    "sumber": "Warta Niaga",
    "terbit": "2026-12-04T05:15:56+00:00",
    "ringkas": "Wartaniaga.com, Banjarbaru-PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan […] The post PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan first appeared on WARTAN"
+  },
+  {
+   "judul": "PLN Proses Verifikasi Kompensasi Pemadaman Listrik di Kalsel, Pelanggan Bisa Dapat Potongan Tagihan dan Token",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV1EzV2NLZlh3eW1ydnJNWmtzNjV2ZGV2UWFGZmxsaFVVZE9HMEluUkwtTjFfVXRhckY2NjJDNHE5Q0taaHlkWXRtanF0RFRfNWVTNFpLeGtlSjgtZDdlZGdtNVVQdExPS2t1cEtiYVBROE1GSTgweUo2VGlRR0tUSTFOTWkyX3NFNkoydS1QRUVLYzdoa0pmQzcxSTJtU1pORE9qbkJBUVNqdlkwcU9iY2tXQmxRbUF6RzdPeUYtUldwWGtUTjBfWVlR",
+   "sumber": "Redaksi 8",
+   "terbit": "2026-12-04T04:01:23+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Defisit Daya Picu Pemadaman Bergilir di Kalsel, PLN UID Kalselteng Targetkan Listrik Normal Jelang Nataru",
@@ -1047,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVG42UFJhV3BDVFdQMFdYZFdHYVAwUG0yaG90aHRNaS04X1g0c1REUWdnUzhkYWRFWDRwVUFDYUNncUJrV1UtMWJrN3RoYXNOczlyVmFHaHRXRUZUOGdxdG56SVBURWlMOWpuZHpoWlMxY1dZa0xlQkxUcHR2c1RCT0dqc2g0N3NaLTJxQ0NaVExVVHFGUldLX2pR",
    "sumber": "Dutatv.com",
    "terbit": "2026-11-30T09:35:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Warga Bontang Terus Mati Lampu, PLN Ungkap Jadwal Normalisasi Pembangkit",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlFFeE9PeXQwRndBU0xVVzhEaWdxYUh5T0Q5RkJDeFdrdk5sS09XVmk4Slh2NS1NUVh6SDc0Y19Dd0VCX0hEdUoyY0pwZTNMWDh1WmhmMTBjUE9rSVZhbTBNRktPVEtQSkpUZXAwel9taFdaY0NSRlhNbHlxWkFxakhpUGE4a2cwMG5ROGloYktyMDV3VFN3TGRpYjZRX182SFdmUWdGVWR0SS15M2ZHUURIbGI",
-   "sumber": "EKSPOSKALTIM",
-   "terbit": "2026-11-30T08:00:00+00:00",
    "ringkas": ""
   }
  ]
