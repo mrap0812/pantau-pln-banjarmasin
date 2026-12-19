@@ -8,16 +8,8 @@
    "dibaca": 0,
    "gagal": 1
   },
-  "poroskalimantan.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
-  },
   "wartabanjar.com": {
-   "dibaca": 1,
+   "dibaca": 3,
    "gagal": 0
   }
  },
@@ -99,7 +91,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-20T05:49:55+08:00",
+ "diperiksa": "2026-12-20T06:19:53+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
