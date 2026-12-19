@@ -1,11 +1,19 @@
 {
- "diperbarui": "2026-12-19T13:06:48.764139+00:00",
+ "diperbarui": "2026-12-19T13:49:41.811982+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN perkuat keandalan pasokan listrik di Kalselteng jelang Natal dan Tahun Baru",
+   "url": "https://kalsel.antaranews.com/berita/551042/pln-perkuat-keandalan-pasokan-listrik-di-kalselteng-jelang-natal-dan-tahun-baru",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-19T13:07:24+00:00",
+   "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah memperkuat kesiapan pasokan listrik guna memastikan kebutuhan masyarakat terpenuhi selama perayaan Natal 2026 dan Tahun Baru 2027 ..."
+  },
   {
    "judul": "Berita Populer Kalteng, Gugatan ke PLN Ditolak PTUN Banjarmasin, Pertamina Siagakan SPBU 24 Jam",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYjRDZkVmaHlTTm4tbVBWakhCU19VNmxkaW44NGNXanBEVlQyeXh1ZXZlS1FDcmI0clhxVWxPeWNkbTA5aE1jajA4TDNTU0JIdk96ak02X2lxRkxmOW1uUTBMSTFPNVpfdUNmRlJycGVXb3UybDRMMjQ2Y2tZZ3FSLUZRMGRuVmJCaWVRY0RxTk0yOEFqUXAwUlBYcTZ5cEdZTlZMU2lMbkRoNmRDeERYU3JHQTdlR3Z0Q1RZc25ScmVGWU0tdE1zMzJXRDNvblYxNDRibjNn",
@@ -1047,13 +1055,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPekNhcXczbXJ0S3BtT1A3V2JqV2ZSUHI3ZXFCU2ZyaUktRzVCTDdmc2lOTFVhakZqWWs2azlnWFFvTmVUWC1HTElmTjNRalFsNnU2MExzRkhYYk4xOS03RlBNOU1vYTl2eEFDM09yMjd4ajQ5NTJxbnROYzhSVFRMeHA5OTJSSWVEQlM0ZWVsWWQ0Qm5uYUJ4a0FOWFlCRjk5MFZNU05qYUJhS0JQcEVfZGZtR01IQ2J4OTV2VEh5anpxYk1qNkNKLV9QY2JKLWhI",
    "sumber": "Tribunnews.com",
    "terbit": "2026-11-30T11:25:28+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Kebakaran di Lokasi 1 Banjarmasin, Remaja 14 Tahun Diduga Tersengat Listrik",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVG42UFJhV3BDVFdQMFdYZFdHYVAwUG0yaG90aHRNaS04X1g0c1REUWdnUzhkYWRFWDRwVUFDYUNncUJrV1UtMWJrN3RoYXNOczlyVmFHaHRXRUZUOGdxdG56SVBURWlMOWpuZHpoWlMxY1dZa0xlQkxUcHR2c1RCT0dqc2g0N3NaLTJxQ0NaVExVVHFGUldLX2pR",
-   "sumber": "Dutatv.com",
-   "terbit": "2026-11-30T09:35:00+00:00",
    "ringkas": ""
   }
  ]
