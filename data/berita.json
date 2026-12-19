@@ -1,8 +1,9 @@
 {
- "diperbarui": "2026-12-19T10:19:44.039194+00:00",
+ "diperbarui": "2026-12-19T12:49:40.555881+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -906,7 +907,7 @@
    "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarmasin Kamis 3 Desember 2026, Durasi Sampai Malam",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-12-03T06:17:30+00:00",
+   "terbit": "2026-12-03T08:00:00+00:00",
    "ringkas": ""
   },
   {

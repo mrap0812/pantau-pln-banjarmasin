@@ -1665,9 +1665,7 @@
   "sha": "ef21dc8e78d9fb876c7358e6ca069689252f472f311baa71aa12017f5e812617",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sat, 19 Dec 2026 10:19:53 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1388113/jadwal-pemadaman-listrik-di-banjarmasin-18-desember-2026-antasan-raden-terdampak": {
@@ -1775,8 +1773,8 @@
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-None-Match": "\"154df-662fb2efce4a7\"",
-   "If-Modified-Since": "Sat, 19 Dec 2026 11:47:04 GMT"
+   "If-None-Match": "\"154de-662fbb7fcf7c7\"",
+   "If-Modified-Since": "Sat, 19 Dec 2026 12:25:23 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
