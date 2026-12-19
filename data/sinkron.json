@@ -1,11 +1,19 @@
 {
  "akses": {
-  "poroskalimantan.com": {
+  "banjarmasin.tribunnews.com": {
+   "dibaca": 0,
+   "gagal": 3
+  },
+  "jejakrekam.com": {
+   "dibaca": 0,
+   "gagal": 1
+  },
+  "prudensi.com": {
    "dibaca": 1,
    "gagal": 0
   },
-  "wartabanjar.com": {
-   "dibaca": 5,
+  "radarbanjarmasin.jawapos.com": {
+   "dibaca": 1,
    "gagal": 0
   }
  },
@@ -87,7 +95,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-19T13:49:55+08:00",
+ "diperiksa": "2026-12-19T14:19:55+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
