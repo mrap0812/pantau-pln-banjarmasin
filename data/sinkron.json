@@ -1,8 +1,8 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 0,
-   "gagal": 1
+   "dibaca": 1,
+   "gagal": 0
   },
   "jejakrekam.com": {
    "dibaca": 0,
@@ -99,7 +99,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-19T23:19:53+08:00",
+ "diperiksa": "2026-12-19T23:50:17+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
