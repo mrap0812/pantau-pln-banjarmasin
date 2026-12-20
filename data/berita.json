@@ -1,6 +1,7 @@
 {
- "diperbarui": "2026-12-20T15:49:43.652515+00:00",
+ "diperbarui": "2026-12-20T16:19:41.172758+00:00",
  "gagal": [
+  "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
@@ -315,17 +316,17 @@
   },
   {
    "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkRaS0FKdVFCUFRJamh3VVYtX2tHVEJZS2xJd3BSX1dGN1lrVGRXRW9IVGdITlpjazFELWg5Z1duMU5SaXFNcUx1QzJBVXNCeVBQWnlkRFUtZnBJc0JKN3hXaUV2NXlRRzB0aUxWaXZvN3RoYTZPd1UwSXE4UU1kSEJrLUpkSUFRUXlUMEpvV19vekg2YjNiX2ZIQ1E2UnZEOGgtR2tZaThWcU5SRTAyTW1EeE12UmxrdWdGOHhaVl80TlhLLXVZUE8wOXRabXZNZVc5RnNR",
-   "sumber": "Kalimantan Post",
-   "terbit": "2026-12-11T08:26:27+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
    "url": "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/",
    "sumber": "Kalimantan Post",
    "terbit": "2026-12-11T08:26:27+00:00",
    "ringkas": "BANJARMASIN, Kalimantanpost.com – Dewan Perwakilan Rakyat Daerah (DPRD) Kota Banjarmasin memfasilitasi Rapat Dengar Pendapat (RDP) antara Forum Kota (Forkot) Banjarmasin..."
+  },
+  {
+   "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkRaS0FKdVFCUFRJamh3VVYtX2tHVEJZS2xJd3BSX1dGN1lrVGRXRW9IVGdITlpjazFELWg5Z1duMU5SaXFNcUx1QzJBVXNCeVBQWnlkRFUtZnBJc0JKN3hXaUV2NXlRRzB0aUxWaXZvN3RoYTZPd1UwSXE4UU1kSEJrLUpkSUFRUXlUMEpvV19vekg2YjNiX2ZIQ1E2UnZEOGgtR2tZaThWcU5SRTAyTW1EeE12UmxrdWdGOHhaVl80TlhLLXVZUE8wOXRabXZNZVc5RnNR",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-11T08:00:00+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 11 Desember 2026, KS Tubun Mati Lampu",
@@ -1009,7 +1010,7 @@
   {
    "judul": "Polres Tabalong Lakukan Pelayanan Aksi Penyampaian Aspirasi Terkait Pemadaman Listrik Bergilir",
    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU2lyaloxX0E1dnFabFdXeDVybjF2VEgwVmktRGx5YVpMWkZod2xBeFV3N01Ra2RfaFJ1bXh2eDUzY25fNEVsYy1KRW1yTVd4SmdpRkxORlJpZVU2MlU5b3lLaFM5aENpRFBxLV8ycHpUWHd1NEN5NXppek12dkYxTUsxM2hHdGZYQndLZDJOazlQUTJwV2ZhNzN6ZUlLY0RkNXBFdU1IandES2RVY0lxMU1LR2ZoeW9pSWtWcGtSNVduSzRFVWlZWnF0d0dKQWs",
-   "sumber": "Polri",
+   "sumber": "Website Resmi Polri",
    "terbit": "2026-12-01T10:17:52+00:00",
    "ringkas": ""
   },
