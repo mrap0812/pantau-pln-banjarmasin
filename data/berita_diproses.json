@@ -1756,9 +1756,7 @@
   "sha": "272d0beb03af7e5c85cbd4faceda446d4bf15d6e117c88bed5f5baa8812612f8",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 20 Dec 2026 02:19:54 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
  "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
@@ -1774,7 +1772,10 @@
   "sha": "9ab763904a32422bd685af1304cb89b79399f73cec51f45f28c3ebffc0a821e1",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"1542a-66308a32a9821\"",
+   "If-Modified-Since": "Sun, 20 Dec 2026 03:50:08 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
