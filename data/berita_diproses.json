@@ -1751,16 +1751,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
-  "awal": "2026-12-17T15:19+08:00",
-  "sha": "272d0beb03af7e5c85cbd4faceda446d4bf15d6e117c88bed5f5baa8812612f8",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-Modified-Since": "Sun, 20 Dec 2026 04:20:07 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
   "awal": "2026-12-17T23:50+08:00",
   "sha": "c364e890da03b420a84c1f380fb61c43438e281449065fee488dd09a0e17ffe3",
@@ -1772,6 +1762,25 @@
  "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
   "awal": "2026-12-18T11:20+08:00",
   "sha": "1c482a6ba4e89af6a369b7dd629e11e8814836b07aa6b94daaeb7d25d0b7b614",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"15387-6630a4f2281d5\"",
+   "If-Modified-Since": "Sun, 20 Dec 2026 05:49:48 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1388288/ribuan-relawan-bpk-padati-taman-kamboja-banjarmasin-ikuti-adu-ketangkasan-pemadaman-kebakaran": {
+  "awal": "2026-12-20T14:19+08:00",
+  "sha": "1bb9eafab4b70239aef52be4822fcfd28443460086b4f67ac3fab562de7acc38",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
+  "awal": "2026-12-17T15:19+08:00",
+  "sha": "7d7d675ac011c74b93f44df868246a5b0fba7a9bbef1348a192329da9cc9ebe7",
   "fakta": [],
   "tahan": false,
   "http": {},
