@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T17:49:40.303688+00:00",
+ "diperbarui": "2026-12-20T18:19:42.943332+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
@@ -316,17 +316,17 @@
   },
   {
    "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkRaS0FKdVFCUFRJamh3VVYtX2tHVEJZS2xJd3BSX1dGN1lrVGRXRW9IVGdITlpjazFELWg5Z1duMU5SaXFNcUx1QzJBVXNCeVBQWnlkRFUtZnBJc0JKN3hXaUV2NXlRRzB0aUxWaXZvN3RoYTZPd1UwSXE4UU1kSEJrLUpkSUFRUXlUMEpvV19vekg2YjNiX2ZIQ1E2UnZEOGgtR2tZaThWcU5SRTAyTW1EeE12UmxrdWdGOHhaVl80TlhLLXVZUE8wOXRabXZNZVc5RnNR",
-   "sumber": "Kalimantan Post",
-   "terbit": "2026-12-11T08:26:27+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
    "url": "https://kalimantanpost.com/2026/12/soroti-pemadaman-listrik-enam-bulan-terakhir-dprd-banjarmasin-pertemukan-forkot-dan-pln-indonesia-power/",
    "sumber": "Kalimantan Post",
    "terbit": "2026-12-11T08:26:27+00:00",
    "ringkas": "BANJARMASIN, Kalimantanpost.com – Dewan Perwakilan Rakyat Daerah (DPRD) Kota Banjarmasin memfasilitasi Rapat Dengar Pendapat (RDP) antara Forum Kota (Forkot) Banjarmasin..."
+  },
+  {
+   "judul": "Soroti Pemadaman Listrik Enam Bulan Terakhir, DPRD Banjarmasin Pertemukan Forkot dan PLN Indonesia Power",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORkRaS0FKdVFCUFRJamh3VVYtX2tHVEJZS2xJd3BSX1dGN1lrVGRXRW9IVGdITlpjazFELWg5Z1duMU5SaXFNcUx1QzJBVXNCeVBQWnlkRFUtZnBJc0JKN3hXaUV2NXlRRzB0aUxWaXZvN3RoYTZPd1UwSXE4UU1kSEJrLUpkSUFRUXlUMEpvV19vekg2YjNiX2ZIQ1E2UnZEOGgtR2tZaThWcU5SRTAyTW1EeE12UmxrdWdGOHhaVl80TlhLLXVZUE8wOXRabXZNZVc5RnNR",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-11T08:00:00+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 11 Desember 2026, KS Tubun Mati Lampu",
@@ -525,6 +525,13 @@
    "ringkas": ""
   },
   {
+   "judul": "PLN Buka Suara soal Trafo Meledak Picu Kebakaran di Pekapuran Laut Banjarmasin, Begini Penjelasannya",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHc4NWYwMmFQTTJpNGZHdXo3OTBJX3dSTThpNVlDai1UNjBWUmlRenR0YjNoTlJOb21jU21ab0VLaTdCamc0WXduemVUSHpyeWVjUDBJZDM4OUVYeGF6LUdDcV8yQ0pHdDlwT0wxYmpIemxfYWZCeFphR0VCWDNtQlk0bXB0dE5OODVMb3k1MnBNdElzaS1RRVB5MXBURGxWNm5kNzlZRldqVEoxeGxuc1RTQmN0Q3Boa2dWdXh1alVTWFhWWmJuazVDVmRBZGc",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-09T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Ledakan Trafo Bikin Geger Banjarmasin, Syahmardian : Pertanyakan K3 PLN: Kenapa Api Menyembur Besar?",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUFp6OEZlUnlJdFkwcWNVemN1ekR5LVRDdGdKS2VFSFk4c0VIeUJjZ2w2bE1hYmFJMGxyWFV4RlJlX2x2RjJlSTgtLWQzMkNoQkVoYmRqalFpMjZJVFZCZndmeUl5RG1tWXozYmlTZU1BWXlkRkJyaUp2bjR1ZC1qRXYwTlMxd1FUbEF1UmZndUlKby1EcnlRaU9xTjkwSC1SdGpXQjJlajFnNGtlTXF6QVdrWGVEelhRQ1pJ",
    "sumber": "jejakrekam.com",
@@ -543,13 +550,6 @@
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTklFOU1yZ3pRTzFOOTVyX1RnUDJfaHZFcXZLb3RBbzR6WDFlZUxqZGZQSFJiY0ZBY1lXUXJwWEw2aU5sT3RJaG9NNjU5TnlnZTVtSGViM2YzbFVWbUpqZkJ5UTdMeEF4a2hMaUIyUTFqVmt0dlFDd25LSGtXQ3ZQSlpWRU96WmFKWV92UHNPcXFrR2lCOEIwYnFHdUd4Y1NYN01VdXZ1SXdWSFhzUzVmSkVQbzFqN2FuN29HRVYtYjBWN29vZU4tbGs4c0Z3dXMxT2dB",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-09T06:29:15+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN Buka Suara soal Trafo Meledak Picu Kebakaran di Pekapuran Laut Banjarmasin, Begini Penjelasannya",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNaHc4NWYwMmFQTTJpNGZHdXo3OTBJX3dSTThpNVlDai1UNjBWUmlRenR0YjNoTlJOb21jU21ab0VLaTdCamc0WXduemVUSHpyeWVjUDBJZDM4OUVYeGF6LUdDcV8yQ0pHdDlwT0wxYmpIemxfYWZCeFphR0VCWDNtQlk0bXB0dE5OODVMb3k1MnBNdElzaS1RRVB5MXBURGxWNm5kNzlZRldqVEoxeGxuc1RTQmN0Q3Boa2dWdXh1alVTWFhWWmJuazVDVmRBZGc",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-12-09T03:05:29+00:00",
    "ringkas": ""
   },
   {
