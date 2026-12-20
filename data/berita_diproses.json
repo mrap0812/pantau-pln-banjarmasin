@@ -1759,17 +1759,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
-  "awal": "2026-12-18T11:20+08:00",
-  "sha": "1c482a6ba4e89af6a369b7dd629e11e8814836b07aa6b94daaeb7d25d0b7b614",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"15387-6630a4f2281d5\"",
-   "If-Modified-Since": "Sun, 20 Dec 2026 05:49:48 GMT"
-  },
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://banjarmasin.tribunnews.com/kalsel/1388288/ribuan-relawan-bpk-padati-taman-kamboja-banjarmasin-ikuti-adu-ketangkasan-pemadaman-kebakaran": {
   "awal": "2026-12-20T14:19+08:00",
   "sha": "1bb9eafab4b70239aef52be4822fcfd28443460086b4f67ac3fab562de7acc38",
@@ -1785,6 +1774,17 @@
   "tahan": false,
   "http": {
    "If-Modified-Since": "Sun, 20 Dec 2026 06:20:05 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
+  "awal": "2026-12-18T11:20+08:00",
+  "sha": "d7c8bc0e7f4d221fecd679378c32e38e66b9947d2988ca828768ffb797c9485c",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"153c4-6630b81757ce4\"",
+   "If-Modified-Since": "Sun, 20 Dec 2026 07:15:28 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
