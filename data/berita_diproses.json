@@ -1782,7 +1782,10 @@
   "sha": "d7c8bc0e7f4d221fecd679378c32e38e66b9947d2988ca828768ffb797c9485c",
   "fakta": [],
   "tahan": false,
-  "http": {},
+  "http": {
+   "If-None-Match": "\"153c5-6630d40158f33\"",
+   "If-Modified-Since": "Sun, 20 Dec 2026 09:20:21 GMT"
+  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
