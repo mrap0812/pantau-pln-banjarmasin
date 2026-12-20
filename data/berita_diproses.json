@@ -1774,10 +1774,7 @@
   "sha": "9ab763904a32422bd685af1304cb89b79399f73cec51f45f28c3ebffc0a821e1",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"1542a-6630752cd53e1\"",
-   "If-Modified-Since": "Sun, 20 Dec 2026 02:16:05 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
