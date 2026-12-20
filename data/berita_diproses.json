@@ -1761,23 +1761,20 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
-  "awal": "2026-12-17T23:50+08:00",
-  "sha": "bdbc76eaf5d53d79363f970127e4af5a8df4e7821af20317486edecb097a0f29",
+ "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
+  "awal": "2026-12-18T11:20+08:00",
+  "sha": "280d7e95ace57d9cf11fb277ea3a19ce214755890e49720629c6bbbe72af348c",
   "fakta": [],
   "tahan": false,
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
-  "awal": "2026-12-18T11:20+08:00",
-  "sha": "897e10cf124a08e00be6fb6958d3e5ceabf60669ba212f349b7f2a9f961f1235",
+ "https://banjarmasin.tribunnews.com/kalsel/1388038/gugatan-ke-pln-kalselteng-imbas-pemadaman-listrik-bergilir-ditolak-begini-pertimbangan-hakim": {
+  "awal": "2026-12-17T23:50+08:00",
+  "sha": "c364e890da03b420a84c1f380fb61c43438e281449065fee488dd09a0e17ffe3",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"150aa-66305cd33b977\"",
-   "If-Modified-Since": "Sun, 20 Dec 2026 00:27:08 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
