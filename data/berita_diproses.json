@@ -1660,50 +1660,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1388113/jadwal-pemadaman-listrik-di-banjarmasin-18-desember-2026-antasan-raden-terdampak": {
-  "awal": "2026-12-18T19:20+08:00",
-  "sha": "d818a81f6916bea0b8e568dd8bc24be32efa1d4ade729debd3b9331af531a53a",
-  "fakta": [
-   [
-    "Ahmad Yani",
-    "2026-12-18",
-    "13:00",
-    "16:30",
-    "Y3"
-   ],
-   [
-    "Ahmad Yani",
-    "2026-12-18",
-    "19:00",
-    "22:30",
-    "Y4"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-18",
-    "16:00",
-    "19:30",
-    "H"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-18",
-    "19:00",
-    "22:30",
-    "D"
-   ],
-   [
-    "Lambung Mangkurat",
-    "2026-12-18",
-    "19:00",
-    "22:30",
-    "J"
-   ]
-  ],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://radarbanjarmasin.jawapos.com/banua/2612160044/target-agustus-meleset-pln-janji-akhiri-pemadaman-bergilir-di-banjarbaru-18-desember": {
   "awal": "2026-12-16T17:49+08:00",
   "sha": "1d8b0d4f567716a04956b72e5fbd9ed677b63464d0b04c2339e1212e12f2f0f6",
@@ -1759,14 +1715,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1388288/ribuan-relawan-bpk-padati-taman-kamboja-banjarmasin-ikuti-adu-ketangkasan-pemadaman-kebakaran": {
-  "awal": "2026-12-20T14:19+08:00",
-  "sha": "1bb9eafab4b70239aef52be4822fcfd28443460086b4f67ac3fab562de7acc38",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://poroskalimantan.com/pemadaman-listrik-berbulan-bulan-dprd-banjarbaru-minta-pln-segera-tuntaskan-perbaikan/": {
   "awal": "2026-12-17T15:19+08:00",
   "sha": "7d7d675ac011c74b93f44df868246a5b0fba7a9bbef1348a192329da9cc9ebe7",
@@ -1782,10 +1730,59 @@
   "sha": "f6ac923fcd166d80592840f828c4027aa9f60ad0c9c55aed4ec9287784de1463",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"154ba-663116f476ba5\"",
-   "If-Modified-Since": "Sun, 20 Dec 2026 14:19:52 GMT"
-  },
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1388113/jadwal-pemadaman-listrik-di-banjarmasin-18-desember-2026-antasan-raden-terdampak": {
+  "awal": "2026-12-18T19:20+08:00",
+  "sha": "984e7fb57291c47ebfa3a152e656a36c362f66e2e507750cd069aee7bc058621",
+  "fakta": [
+   [
+    "Ahmad Yani",
+    "2026-12-18",
+    "13:00",
+    "16:30",
+    "Y3"
+   ],
+   [
+    "Ahmad Yani",
+    "2026-12-18",
+    "19:00",
+    "22:30",
+    "Y4"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-18",
+    "16:00",
+    "19:30",
+    "H"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-18",
+    "19:00",
+    "22:30",
+    "D"
+   ],
+   [
+    "Lambung Mangkurat",
+    "2026-12-18",
+    "19:00",
+    "22:30",
+    "J"
+   ]
+  ],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1388288/ribuan-relawan-bpk-padati-taman-kamboja-banjarmasin-ikuti-adu-ketangkasan-pemadaman-kebakaran": {
+  "awal": "2026-12-20T14:19+08:00",
+  "sha": "814253ac2f0ae2292f79495343c944d7af16c1773c92de691ea654aa544efbb5",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
