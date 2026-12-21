@@ -1,9 +1,8 @@
 {
- "diperbarui": "2026-12-21T05:50:00.839577+00:00",
+ "diperbarui": "2026-12-21T06:19:41.914003+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
