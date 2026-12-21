@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-21T20:50:04.472939+00:00",
+ "diperbarui": "2026-12-21T23:19:41.890733+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN ULP Ahmad Yani Umumkan Mati Lampu Hari Ini 22 Desember 2026: Cek Area Banjarmasin yang Padam",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbDFCU1hfMHN2ZDlWX2E3WWNET1Bvb21JZWtXTnhUR1Y1TFJXbEVHVTdDWWNHQmN4TncyLUVVVjVad0NxRWJPMlFSTnJPNVhPY2dpQkplSEpNb01lSk80eFdFdGZKaUEtb1VMOVJWY0xoMzVEX1QxWFhuTnRoWTU0ZXdubTdqcXctbGhrQXZoVXRsaFFVZFFvRk5Dc3RvZ1V1aGF2ZnRjdmZPdnRUbmxkNmtEYTEtYmRVXzZqd0FnZndHZ21EMlEyNFl4UWRURkpNRmVN",
+   "sumber": "TribunTrends.com",
+   "terbit": "2026-12-21T22:57:09+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Kebakaran Hanguskan Gudang Bengkel di Palam Banjarbaru, Diduga Korsleting Listrik",
    "url": "https://pojokbanua.com/kebakaran-hanguskan-gudang-bengkel-di-palam-banjarbaru-diduga-korsleting-listrik/",
@@ -1047,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2JpOXFxRnZtdjR4QUFjVU9jWFhESkRvZFZ0TU12eDVIUlhfRzBxMTlBMEVQSTlLOVZ1VUowRWY1V0QxTnRkRmx0MGRPSjZ2R1JQM285cnhteUpmUUNEdkxadkNzUU9PSi1FOS1JUk80Z3J0OVdWZThEMGtkV0Y5OFA3NzRfdw",
    "sumber": "Suar Indonesia",
    "terbit": "2026-12-01T04:31:30+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Listrik Padam 6 Kali Saat Shalat Jenazah, Rosehan NB Sentil Janji PLN – Kalimantan Kita",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVXdFcElWME9IV1BkQ1hEVndnXzJVV0VFaW9TRU13cnB4cGxFSkJKcjU0TkplMFdvZ3pqb3hXSWpxN3VRb214UlEwY3VYUkR3NjMyS2Q1UzVzWjNMZEhiT0VMLWhGeGQxSTVYNGxra1lwSHc5WlJ5cUtnNzktRXpfVHNRM2V1NGQtMnRpcWhwQlNXRDA",
-   "sumber": "Kaki News",
-   "terbit": "2026-12-01T04:07:10+00:00",
    "ringkas": ""
   }
  ]
