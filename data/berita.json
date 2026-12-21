@@ -1,8 +1,9 @@
 {
- "diperbarui": "2026-12-21T12:49:49.276061+00:00",
+ "diperbarui": "2026-12-21T13:19:57.264454+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -252,18 +253,18 @@
    "ringkas": "GUBERNUR Kalimantan Selatan H. Muhidin berbaur dengan masyarakat, jemaah serta rekawan saat meninjau sejumlah posko pelayanan dalam rangka memastikan kesiapan pelaksanaan Pengajian Rutin Malam Senin di kawasan Ring 1 Sekumpul, Martapura, Ka"
   },
   {
-   "judul": "Wali Kota Banjarmasin Desak PLN Atasi Pemadaman, Tambahan Daya 40 MW Disiapkan",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVFKa3VJOVc3VkpTTW1NQnVYSjk5UzdaZ3NMQWVYRXZIeHJtY3UtTFpHZ2hfUVpTZmxTcFpvajZTajV3X2dNR25fZXlXMXdzd3A4V0RabEQ0QWNPX0V4c3JSNkJBVXh3TGRYUHdVRnN2NWMxNm53blAtNU1pVW92VE81N05XMEpBM2M2VXloUDdjeEdKdENoRzVkelZ2WXZzc2RsRHpNZGc4cUUtYXU5VGh5cDZHenZjakkwZm9tU0Nhdw",
-   "sumber": "RRI.co.id",
-   "terbit": "2026-12-12T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Wali Kota Banjarmasin Desak PLN Atasi Pemadaman, Tambahan Daya 40 MW Disiapkan | LPP RRI",
    "url": "https://www.rri.co.id/banjarmasin/regional/2974352/wali-kota-banjarmasin-desak-pln-atasi-pemadaman-tambahan-daya-40-mw-disiapkan",
    "sumber": "RRI Banjarmasin",
    "terbit": "2026-12-12T06:36:00+00:00",
    "ringkas": "RRI.CO.ID, Banjarmasin – PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah (Kalselteng) mengupayakan penambahan daya sebesar 40 megawatt (MW) melalui Pembangkit Listrik Tenaga Diesel (PLTD) Trisakti untuk menga"
+  },
+  {
+   "judul": "Wali Kota Banjarmasin Desak PLN Atasi Pemadaman, Tambahan Daya 40 MW Disiapkan",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVFKa3VJOVc3VkpTTW1NQnVYSjk5UzdaZ3NMQWVYRXZIeHJtY3UtTFpHZ2hfUVpTZmxTcFpvajZTajV3X2dNR25fZXlXMXdzd3A4V0RabEQ0QWNPX0V4c3JSNkJBVXh3TGRYUHdVRnN2NWMxNm53blAtNU1pVW92VE81N05XMEpBM2M2VXloUDdjeEdKdENoRzVkelZ2WXZzc2RsRHpNZGc4cUUtYXU5VGh5cDZHenZjakkwZm9tU0Nhdw",
+   "sumber": "RRI.co.id",
+   "terbit": "2026-12-12T06:36:00+00:00",
+   "ringkas": ""
   },
   {
    "judul": "Wali Kota Sampaikan Keluhan Warga soal Pemadaman, PLN Upayakan Tambahan Daya 40 MW",
@@ -491,6 +492,13 @@
   },
   {
    "judul": "DPRD Banjarmasin RDP dengan PLN terkait permasalahan kelistrikan",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVh5TmFqZl90NmRNeV9lWERGbDlWb3VoTXBLZFZiVUxfTllxdkFheTVsY2dPUFVoZzBFZlAzREg0UHJYOGpERnhFbVF1bVIwYks0S2lmWHBDblo5X2MzcGMtQ2UxZjRiWUpsOVRqaElNOUZEMUhXVFpwSy1DdTZBT2VsNHI1Y3NIUlhJSUk3a1NEbU5haWZ0MW1sVHhXNmdlSzdmMW0tRjVtZnNy0gGyAUFVX3lxTE5keGQ2X2Z5LVoyaVZxZkdYOVlsVmtBUUZvcTg0ZnFjbTVub1R0ZEpTMl9CellYUlRTdnBWem9XZ3V2Q2YzYmM5b0dyWFg3VlBOYm1UQno5RlVnLU15bE1NdFhiUTRaOVlVWnFCYVlMX1N6WlhlalEzbWtoTUhFWERNLU1sTjlzdHhiTG5ORUhOMmxudlIwLXpUM0xaWUpKZ050OEpsV1dlT01Vc19YbE9hdEE",
+   "sumber": "ANTARA News Kalsel",
+   "terbit": "2026-12-09T15:35:41+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "DPRD Banjarmasin RDP dengan PLN terkait permasalahan kelistrikan",
    "url": "https://kalsel.antaranews.com/berita/549543/dprd-banjarmasin-rdp-dengan-pln-terkait-permasalahan-kelistrikan",
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-12-09T15:35:41+00:00",
@@ -528,13 +536,6 @@
    "judul": "Ledakan Trafo Bikin Geger Banjarmasin, Syahmardian : Pertanyakan K3 PLN: Kenapa Api Menyembur Besar?",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUFp6OEZlUnlJdFkwcWNVemN1ekR5LVRDdGdKS2VFSFk4c0VIeUJjZ2w2bE1hYmFJMGxyWFV4RlJlX2x2RjJlSTgtLWQzMkNoQkVoYmRqalFpMjZJVFZCZndmeUl5RG1tWXozYmlTZU1BWXlkRkJyaUp2bjR1ZC1qRXYwTlMxd1FUbEF1UmZndUlKby1EcnlRaU9xTjkwSC1SdGpXQjJlajFnNGtlTXF6QVdrWGVEelhRQ1pJ",
    "sumber": "jejakrekam.com",
-   "terbit": "2026-12-09T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "DPRD Banjarmasin RDP dengan PLN terkait permasalahan kelistrikan",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVh5TmFqZl90NmRNeV9lWERGbDlWb3VoTXBLZFZiVUxfTllxdkFheTVsY2dPUFVoZzBFZlAzREg0UHJYOGpERnhFbVF1bVIwYks0S2lmWHBDblo5X2MzcGMtQ2UxZjRiWUpsOVRqaElNOUZEMUhXVFpwSy1DdTZBT2VsNHI1Y3NIUlhJSUk3a1NEbU5haWZ0MW1sVHhXNmdlSzdmMW0tRjVtZnNy0gGyAUFVX3lxTE5keGQ2X2Z5LVoyaVZxZkdYOVlsVmtBUUZvcTg0ZnFjbTVub1R0ZEpTMl9CellYUlRTdnBWem9XZ3V2Q2YzYmM5b0dyWFg3VlBOYm1UQno5RlVnLU15bE1NdFhiUTRaOVlVWnFCYVlMX1N6WlhlalEzbWtoTUhFWERNLU1sTjlzdHhiTG5ORUhOMmxudlIwLXpUM0xaWUpKZ050OEpsV1dlT01Vc19YbE9hdEE",
-   "sumber": "ANTARA News Kalsel",
    "terbit": "2026-12-09T08:00:00+00:00",
    "ringkas": ""
   },
