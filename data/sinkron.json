@@ -3,10 +3,6 @@
   "banjarmasin.tribunnews.com": {
    "dibaca": 0,
    "gagal": 2
-  },
-  "prudensi.com": {
-   "dibaca": 1,
-   "gagal": 0
   }
  },
  "antre": 254,
@@ -94,7 +90,7 @@
    ]
   }
  ],
- "diperiksa": "2026-12-21T11:19:54+08:00",
+ "diperiksa": "2026-12-21T11:49:59+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
