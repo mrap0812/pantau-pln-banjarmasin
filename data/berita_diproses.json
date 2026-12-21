@@ -1725,9 +1725,28 @@
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
+ "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
+  "awal": "2026-12-18T11:20+08:00",
+  "sha": "24745c29faf763a3e2eb92a11c5ab2324ffa28aa55d62761aba1b5f2e2681a89",
+  "fakta": [],
+  "tahan": false,
+  "http": {
+   "If-None-Match": "\"15583-6631be9704562\"",
+   "If-Modified-Since": "Mon, 21 Dec 2026 02:49:51 GMT"
+  },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1388288/ribuan-relawan-bpk-padati-taman-kamboja-banjarmasin-ikuti-adu-ketangkasan-pemadaman-kebakaran": {
+  "awal": "2026-12-20T14:19+08:00",
+  "sha": "1bb9eafab4b70239aef52be4822fcfd28443460086b4f67ac3fab562de7acc38",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
  "https://banjarmasin.tribunnews.com/kalsel/1388113/jadwal-pemadaman-listrik-di-banjarmasin-18-desember-2026-antasan-raden-terdampak": {
   "awal": "2026-12-18T19:20+08:00",
-  "sha": "984e7fb57291c47ebfa3a152e656a36c362f66e2e507750cd069aee7bc058621",
+  "sha": "d818a81f6916bea0b8e568dd8bc24be32efa1d4ade729debd3b9331af531a53a",
   "fakta": [
    [
     "Ahmad Yani",
@@ -1767,25 +1786,6 @@
   ],
   "tahan": false,
   "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://banjarmasin.tribunnews.com/kalsel/1388288/ribuan-relawan-bpk-padati-taman-kamboja-banjarmasin-ikuti-adu-ketangkasan-pemadaman-kebakaran": {
-  "awal": "2026-12-20T14:19+08:00",
-  "sha": "814253ac2f0ae2292f79495343c944d7af16c1773c92de691ea654aa544efbb5",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
- "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
-  "awal": "2026-12-18T11:20+08:00",
-  "sha": "24745c29faf763a3e2eb92a11c5ab2324ffa28aa55d62761aba1b5f2e2681a89",
-  "fakta": [],
-  "tahan": false,
-  "http": {
-   "If-None-Match": "\"15583-6631be9704562\"",
-   "If-Modified-Since": "Mon, 21 Dec 2026 02:49:51 GMT"
-  },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
