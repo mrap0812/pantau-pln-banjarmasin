@@ -1779,13 +1779,10 @@
  },
  "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/": {
   "awal": "2026-12-18T11:20+08:00",
-  "sha": "cd66e9f0987ec3576d59e34bed3b6569f05cce812078dbd9296aa52b9cc4bd1d",
+  "sha": "577e10bffac446ff4faeb50f5d0c0b69ae79526e4694ce9e7c5b7f89898ab93c",
   "fakta": [],
   "tahan": false,
-  "http": {
-   "If-None-Match": "\"15837-66319563f6651\"",
-   "If-Modified-Since": "Sun, 20 Dec 2026 23:45:32 GMT"
-  },
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
