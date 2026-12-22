@@ -1,11 +1,19 @@
 {
- "diperbarui": "2026-12-21T23:19:41.890733+00:00",
+ "diperbarui": "2026-12-22T00:20:04.225966+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik Hari Ini, Selasa 22 Desember 2026: Banjarmasin, Nunukan dan Daerah Lain",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGJIYXJkQjBUVTlCWmVCb1pSb3lzUXp5NmVXTHB3VkxJd3ltYW5FVTNNdGhkclhFVjR5YXJkQkMwUEtIZ2V1a0gyQzk3QjEtY05GcGtyV2dvT2xQaEhEbm5lVDdHZGF6RTJyczZ0TUNUOVFiLWgtOVV3NjVHeWhVdmdoeFI0b2tONEE4T21R",
+   "sumber": "JournalArta",
+   "terbit": "2026-12-21T23:44:01+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN ULP Ahmad Yani Umumkan Mati Lampu Hari Ini 22 Desember 2026: Cek Area Banjarmasin yang Padam",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbDFCU1hfMHN2ZDlWX2E3WWNET1Bvb21JZWtXTnhUR1Y1TFJXbEVHVTdDWWNHQmN4TncyLUVVVjVad0NxRWJPMlFSTnJPNVhPY2dpQkplSEpNb01lSk80eFdFdGZKaUEtb1VMOVJWY0xoMzVEX1QxWFhuTnRoWTU0ZXdubTdqcXctbGhrQXZoVXRsaFFVZFFvRk5Dc3RvZ1V1aGF2ZnRjdmZPdnRUbmxkNmtEYTEtYmRVXzZqd0FnZndHZ21EMlEyNFl4UWRURkpNRmVN",
@@ -1047,13 +1055,6 @@
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVkVFWkVObWR4VFNnZW1GdVJ0YjhubkxPalFYVUdvbm05eWpVNS01c2s0WFltY2oyZTI5MURtZEFLNmhVUXBSMjVYLTdHalhSSDdSQVdTNjh2RHBuMWs0ZGYtbHhKTlJXQW9Lblg4RGV1X2w2SjAyNkh5VzctWjc1RGxDOWtYN1M1eUZXTldqY1RJekNWeTEzTGNOZUh3RHFfcTdYZ0hfb0ZzSmpuSXR6MDV2aXpDMzJ3SC1EbHJkZk9zSXFhVDNsWQ",
    "sumber": "jejakrekam.com",
    "terbit": "2026-12-01T06:56:09+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "ROSEHAN Minta PLN Buka-bukaan soal Pemadaman Listrik",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX2JpOXFxRnZtdjR4QUFjVU9jWFhESkRvZFZ0TU12eDVIUlhfRzBxMTlBMEVQSTlLOVZ1VUowRWY1V0QxTnRkRmx0MGRPSjZ2R1JQM285cnhteUpmUUNEdkxadkNzUU9PSi1FOS1JUk80Z3J0OVdWZThEMGtkV0Y5OFA3NzRfdw",
-   "sumber": "Suar Indonesia",
-   "terbit": "2026-12-01T04:31:30+00:00",
    "ringkas": ""
   }
  ]
