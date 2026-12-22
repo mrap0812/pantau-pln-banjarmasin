@@ -1,9 +1,8 @@
 {
- "diperbarui": "2026-12-22T07:49:51.742322+00:00",
+ "diperbarui": "2026-12-22T08:19:43.713222+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -317,13 +316,6 @@
   },
   {
    "judul": "PLN upayakan tambahan daya 40 MW tangani kelistrikan Kota Banjarmasin",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHQ4Z0g5c1cwSFNPSi1JdWZ1Y3ROZFFBT3NDQlV0b2JDQnhOR2x4M1Vad2FXUEpmUFNaTUNHVGg5OHhFRXROUDl0UHhiVG0xb05BRE01VnlZOGFlOS0zN3dMN1h5Y29CVWhhMy1rQVdJNjhyNUM2dUFvVU9VQmRFSXAzTThTMkV5MTFhOEdELXNqdDZSLUFYUWdXTGJBMFJDRzNKYnpLYUhCNm1PRmxDTGJPUdIBuAFBVV95cUxPRVBKZDc2ejdNMy1NR1VPYXM3TERvN2hxeGZaSlViQzRLRzM3VnhQbEQ3NUU5MkUweHItNUVsRGptUVNqSGFyOHhlckxaeHdtN0ZIcGtyUDZfRlhuSGJ5Z1dzRUJzSnNFQllKQ2tObWF3WGFwdmtFb2lxWGtyZm9LNTJiaWplSnRydV8zS3YyMEJKbXNxZ2U2VVExM2ZrR0pzOFlyMzM2eHVxeGoyaFVDeWQzZGFJMTBJ",
-   "sumber": "ANTARA News Kalsel",
-   "terbit": "2026-12-11T15:03:03+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN upayakan tambahan daya 40 MW tangani kelistrikan Kota Banjarmasin",
    "url": "https://kalsel.antaranews.com/berita/550019/pln-upayakan-tambahan-daya-40-mw-tangani-kelistrikan-kota-banjarmasin",
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-12-11T15:03:03+00:00",
@@ -347,6 +339,13 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin 11 Desember 2026, KS Tubun Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN2F0OUEwQzBYbVd2NGhiNlg1ZDVnazNkVE5hV3NDU2FYZmg1RmZMUWdzellLdDE3ZF9uU0FacHVEVjRvZWJZNWpmZUxneUtmcjAtMC1oMGFqYUdHV0N5bVREYnlkNzhHSHU3UDhIYXdNSm1oOG5MNVJLdmtnV09UOWRtM0hjb3NSZklkdzRxVHROWmhTTHpjUXRMbGlVNmpNUlBMXzJkTENERlpmd05BNlhiMmNiMmwzTTluSVkyX1MtNmpP",
    "sumber": "Tribunnews.com",
+   "terbit": "2026-12-11T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN upayakan tambahan daya 40 MW tangani kelistrikan Kota Banjarmasin",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaHQ4Z0g5c1cwSFNPSi1JdWZ1Y3ROZFFBT3NDQlV0b2JDQnhOR2x4M1Vad2FXUEpmUFNaTUNHVGg5OHhFRXROUDl0UHhiVG0xb05BRE01VnlZOGFlOS0zN3dMN1h5Y29CVWhhMy1rQVdJNjhyNUM2dUFvVU9VQmRFSXAzTThTMkV5MTFhOEdELXNqdDZSLUFYUWdXTGJBMFJDRzNKYnpLYUhCNm1PRmxDTGJPUdIBuAFBVV95cUxPRVBKZDc2ejdNMy1NR1VPYXM3TERvN2hxeGZaSlViQzRLRzM3VnhQbEQ3NUU5MkUweHItNUVsRGptUVNqSGFyOHhlckxaeHdtN0ZIcGtyUDZfRlhuSGJ5Z1dzRUJzSnNFQllKQ2tObWF3WGFwdmtFb2lxWGtyZm9LNTJiaWplSnRydV8zS3YyMEJKbXNxZ2U2VVExM2ZrR0pzOFlyMzM2eHVxeGoyaFVDeWQzZGFJMTBJ",
+   "sumber": "ANTARA News Kalsel",
    "terbit": "2026-12-11T08:00:00+00:00",
    "ringkas": ""
   },
