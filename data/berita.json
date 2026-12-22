@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-22T00:49:44.855146+00:00",
+ "diperbarui": "2026-12-22T01:49:41.328502+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Informasi Pemeliharaan Listrik di Kawasan Semanda 6 Banjarmasin Hari Ini, Padam 3,5 Jam",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORnJoRWlDRi0yN2RGM3lnSE5naUhxMzNiNG02cXNVQWdkMVg0QlBOeU5Tak1wT2RISkpvcjVjVHNtN21lNjVQbU1RNnZOU1NtVmFVcGJZSmtMMkl3Y2czYjlxN081b2sxblEzY0dveU9CWTFtMlFjVmE4QVMxRlhDczNaQjBVRHFvcDY5d2tpNnFKSzh4WTFad1lrVFg1VU1JN2RDUDMtVWFEQUJzNTFuWl9PXzNfcXd5Xy1wRU5FYWVOMVVld2FrSXNPUFpENWNh",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-22T01:41:07+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik Hari Ini, Selasa 22 Desember 2026: Banjarmasin, Nunukan dan Daerah Lain",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGJIYXJkQjBUVTlCWmVCb1pSb3lzUXp5NmVXTHB3VkxJd3ltYW5FVTNNdGhkclhFVjR5YXJkQkMwUEtIZ2V1a0gyQzk3QjEtY05GcGtyV2dvT2xQaEhEbm5lVDdHZGF6RTJyczZ0TUNUOVFiLWgtOVV3NjVHeWhVdmdoeFI0b2tONEE4T21R",
@@ -1047,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
    "sumber": "Jurnal Banua",
    "terbit": "2026-12-01T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "4 Kali Mati Lampu Seminggu! Warga Komplek BIRB Banjarmasin Layangkan Surat Teguran ke PLN, Minta Ganti Rugi",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVkVFWkVObWR4VFNnZW1GdVJ0YjhubkxPalFYVUdvbm05eWpVNS01c2s0WFltY2oyZTI5MURtZEFLNmhVUXBSMjVYLTdHalhSSDdSQVdTNjh2RHBuMWs0ZGYtbHhKTlJXQW9Lblg4RGV1X2w2SjAyNkh5VzctWjc1RGxDOWtYN1M1eUZXTldqY1RJekNWeTEzTGNOZUh3RHFfcTdYZ0hfb0ZzSmpuSXR6MDV2aXpDMzJ3SC1EbHJkZk9zSXFhVDNsWQ",
-   "sumber": "jejakrekam.com",
-   "terbit": "2026-12-01T06:56:09+00:00",
    "ringkas": ""
   }
  ]
