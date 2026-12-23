@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-20T10:15+08:00",
+ "diperbarui": "2026-12-23T10:19+08:00",
  "blok": [
   {
    "ulp": "Lambung Mangkurat",
@@ -2032,6 +2032,14 @@
    "selesai": "",
    "sumber_url": "https://prudensi.com/pln-bali-jadwalkan-pemeliharaan-jaringan-sejumlah-wilayah-berpotensi-padam-18-desember/",
    "teks_tak_dikenal": "Format atau wilayah belum dikenali"
+  },
+  {
+   "ulp": "",
+   "tanggal": "2026-12-23",
+   "mulai": "10:30",
+   "selesai": "14:00",
+   "sumber_url": "https://wartabanjar.com/2026/12/23/jadwal-pemadaman-listrik-di-banjarmasin-sebagian-kelayan-b",
+   "teks_tak_dikenal": "Kelompok belum cocok atau di luar cakupan. WITA di wilayah :\n\r\n - FCO Lembu Jantan\n- Jalan Lembu Jantan\n- Prona 3\n- Gg.Melati, \n- sebagian Kelayan B dan sekitarnya."
   }
  ]
 }

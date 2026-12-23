@@ -1,13 +1,19 @@
 {
- "diperbarui": "2026-12-23T01:50:00.517765+00:00",
+ "diperbarui": "2026-12-23T02:19:58.186803+00:00",
  "gagal": [
-  "ANTARA Kalsel: URLError",
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Jadwal Pemadaman Listrik di Banjarmasin, Sebagian Kelayan B",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdXB5bFNCOGZWTEE4WF9JbjlXMzl6S09Ob21lYTczcDRQMENwT0pkU3BNVXBRUU9ORXFqREN3eTlzZ1JWcmJuYTNhU1lCYzd4cjFNS0FsSk5LU0tFS2dsMmNOc2FhWnYzd21wZUtNeE5xZ2NIWXBIT3VQVUNwcW5wNXFxaTJBSThvaVFoanZ1a2ROVm1TRmtoMg",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-23T01:51:00+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Jadwal Pemadaman Listrik Hari Ini, Selasa 22 Desember 2026: Banjarmasin, Nunukan dan Daerah Lain",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGJIYXJkQjBUVTlCWmVCb1pSb3lzUXp5NmVXTHB3VkxJd3ltYW5FVTNNdGhkclhFVjR5YXJkQkMwUEtIZ2V1a0gyQzk3QjEtY05GcGtyV2dvT2xQaEhEbm5lVDdHZGF6RTJyczZ0TUNUOVFiLWgtOVV3NjVHeWhVdmdoeFI0b2tONEE4T21R",
@@ -1048,13 +1054,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarbaru Batola dan Banjarmasin Hari ini Awal Desember",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcEppSmdfYjItaUc1NG9tRTAxeWtfaGVOcXQ4c3p1MVVzX2ZFN0NZWGgzUWRJczJIVkZaUGxwTjdDUlhOb1kxSnpiOEJybFYtT3NyV1QxYlVxci1qeks2OTJaTy1vS2VwNElYN3ByZXlOem9XX3dYSUV0dXRMOGxlaUo4NGpQaFJYcy1Wd2I1V0MwSEpOSmZpUFJvc0l3SWlnZmZNUXQyNjk3bHRzOGwyeGdIZ1g4akpuWUpV",
    "sumber": "Warta Banjar",
-   "terbit": "2026-12-01T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Listrik Sering Padam, Warga Komplek BIRB Banjarmasin Layangkan Teguran ke PLN",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGNBWFpybExMa3ZTbWxDWnIwYktlYWJxSFVlYXZGRTdQNmtIQldKTmJTV0lza0NPYjNNTDZZalBuYlktQmNkU0xGUnlWVjN0RGd2S0dMZVpHWHNjdHJKbUtWVm1taGt1RThyZUtnTHdyWGlDa0ZsckNBWHdBTXhnbHhZV0k3Zw",
-   "sumber": "Jurnal Banua",
    "terbit": "2026-12-01T08:00:00+00:00",
    "ringkas": ""
   }
