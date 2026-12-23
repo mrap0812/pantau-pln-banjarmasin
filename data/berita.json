@@ -1,11 +1,25 @@
 {
- "diperbarui": "2026-12-23T14:49:42.217189+00:00",
+ "diperbarui": "2026-12-23T15:49:44.609254+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Ombudsman Kalsel Apresiasi Kesiapan Listrik PLN Kalselteng Hadapi Nataru",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMVB1QVBYY3R6ODNZU3lHLVlOU0Q2Sk9sLWNiMWliZXlvd2xSVWx4eHQyRXBtN2stbHY0OENoVEI1RHZzamJDNTA0VWRBdlZyTHVtTlVUM2s4VFlUT1ZlTEp1anBJT1hEaTg4RkhNSGFCd2U2SUVuVFYzeVpNVjlQVXhuQ2Uyd1FXNGZWOXFicG9USjVpU0lkeEx6bHl5SU41RnNkcmMtWDNFS3Ax",
+   "sumber": "Kalteng Ekspres",
+   "terbit": "2026-12-23T12:39:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Ombudsman Kalsel Apresiasi Kesiapan PLN UID Kalselteng Jaga Pasokan Listrik Jelang Nataru – Kalimantan Kita",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUUkyLUhrZW0zSklJSlRiTVVEcHdsQnAtNzdiN3g5X3ltVkM2TmZWclo1bkxjOHBtOUprZVphVmlTazJGd0h6SDNXTXQ3TXhLUjZKXzJHZjFXZnA3SlVVYXQ0QVoySlNQcU9Ca1hmaWdldW5sdjNsT1JIV3hVM1NxaTdRUFlKNmtLR1NVN0xkdTZrVmpEd2FhclNBNGVpX3FmUnZXSjdUZ3JFQXRqRGhZ",
+   "sumber": "Kaki News",
+   "terbit": "2026-12-23T12:24:20+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Ombudsman Kalsel Pantau Komitmen PLN, Minta Pemadaman Listrik Berkurang pada 2027",
    "url": "https://kalimantanpost.com/2026/12/ombudsman-kalsel-pantau-komitmen-pln-minta-pemadaman-listrik-berkurang-pada-2027/",
@@ -1040,20 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTHhTdGo5RUV4R0t6RjNLZlA4Q3NkSTRKTkJlMi1nVEM1V3hnOHBNSThlV0N5clY4eGlZU3VHWmY5cHNPYzdjRXZjME5hU0tzM2RpemNkdmUxSEp1X3IteHdDOEJDTXdVZ2swTFBwZnlDU3pwY1JYb3ItdjNMQ1hqNDdkaFBWS1ZKU2EzREFCX2hoU1dSTWhzeE5oVk8yUjZudk82SHNkZnBMUm1GYTZ2OWItbFRNVGM",
    "sumber": "Warta Banjar",
    "terbit": "2026-12-02T02:20:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarbaru 1 Desember 2026, Sekumpul Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazFjUWJyNURmMnJ2M2dwRXhlMGVTdWp5SS1RV2VuN1dXa3RYVFI5ejZkdEhBdnNyMEV4MnFZdExBbl9ESy0xOTYtWUhtSGhZNjNNQ1p6cjY0dDduU1VLSEFENXhsLTdxdkt1M0I3dHpKaU9WN3NLU2VWWDRHdzdNS0Z3dHcyU1d5N2pGd29wQ0ZLRnFYaVBkQkhQa0xzTmxCeWlUcVBiS0xTOHotVW5Ka1RUNVlTTE44ZmhyV3g4eEVLWUY4TWROUi1OSmJnNUZnajNR",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-01T13:41:23+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Masih Sering Padam, Warga Kompleks BIRB Banjarmasin Layangkan Surat Protes dan Teguran ke PT PLN (Persero) ULP 3 A Yani",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEsyd2VWc3ZWQXR6N1R0UHI0THVabFQxRzBETVlfb1BJbERjU1poYm1na1g4N3lHRXVveXlMbTd5VjU3eFoxQ2RXS3NRaXg0Smo4bW5vd1Iwc2NhVnJjcHc1aHJkendZM0Zhc1ctaUlHSjBVWGE2bWRLY2NUeDkxM2FnVlRISlBHX2lJalMzNWpsSmN5Z081bjlHdWQzQzJfMUVpWWF3OXBxNjc4VTdIaTljOXdwaWc0ZFN3VF9VQ3dic3pZekROYkM2UU9MUHJLdWhjcUljRmczbHAzUmJna0o1WnJGRVlKRC1J0gHwAUFVX3lxTE81YlJncVlVY2xHNHlPTjRhUkFCQTFUZ2Utb1ZVNE5xZU1XcEsxX1RhQkR5VTV1bG9IRng3UENUNS1mVFI3QVZfMGNpOU1TQTVvMEl2OGQ2YWMyazBBT2IzVDY1R0xISDhqYk85T2JfWlFpRW5QTm9LOUw0Tjl4VzIzRWVGUzBRbDRpVUhLMG40RURJWFpkQ0U4N2VkWEdzdzhpX3JpVVBQOGdTZlBIcXN4cEUtcFRmVzFyaHk5Njc5LWpCcmRCcUVrTWZYYU1fRXVYM1lQSnY1X1RlM183SjdkTDY2cHN1N1p5MDZNeUE2MQ",
-   "sumber": "Kalimantan Live",
-   "terbit": "2026-12-01T08:26:02+00:00",
    "ringkas": ""
   }
  ]
