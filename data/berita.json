@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-23T10:46:47.344768+00:00",
+ "diperbarui": "2026-12-23T11:19:41.738404+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Ombudsman Kalsel Pantau Komitmen PLN, Minta Pemadaman Listrik Berkurang pada 2027",
+   "url": "https://kalimantanpost.com/2026/12/ombudsman-kalsel-pantau-komitmen-pln-minta-pemadaman-listrik-berkurang-pada-2027/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-23T11:03:03+00:00",
+   "ringkas": "BANJARMASIN, Kalimantanpost.com – Ombudsman RI Perwakilan Kalimantan Selatan terus mengawal komitmen PT PLN (Persero) dalam memperbaiki keandalan pasokan listrik di..."
+  },
   {
    "judul": "Jadwal Mati Lampu Hari Ini 23 Desember 2026, Cek Lokasi Listrik Padam di Banjarmasin dan Martapura",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS2phbGVlZlN6X3h6ZzU4dHNQLVlweEdXUUN0T05Oc2NFN3hVbk5XeWVDZ1JyWXRhWnFxTVhPelhvMGh4Q19nakY0ZEdyOUVyU1ozSkJaV3JUOHZaOHV3Y20tU1dPY1h2UThfTFFBTW5ycnNqamVkWXBuUHlTMGhUMi1peE90RlRKSFBjT3RoakhiZHpjM3lFTE01aXFfQWQ2bWZmT2N6QnFaYVcyeTdmUlhSYXdnQjRfRVJVQjNaODNJdjFMbjVXUElieGFVaEl1dHl2ZE5abFA5M1JVR3lHbQ",
@@ -1047,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTEsyd2VWc3ZWQXR6N1R0UHI0THVabFQxRzBETVlfb1BJbERjU1poYm1na1g4N3lHRXVveXlMbTd5VjU3eFoxQ2RXS3NRaXg0Smo4bW5vd1Iwc2NhVnJjcHc1aHJkendZM0Zhc1ctaUlHSjBVWGE2bWRLY2NUeDkxM2FnVlRISlBHX2lJalMzNWpsSmN5Z081bjlHdWQzQzJfMUVpWWF3OXBxNjc4VTdIaTljOXdwaWc0ZFN3VF9VQ3dic3pZekROYkM2UU9MUHJLdWhjcUljRmczbHAzUmJna0o1WnJGRVlKRC1J0gHwAUFVX3lxTE81YlJncVlVY2xHNHlPTjRhUkFCQTFUZ2Utb1ZVNE5xZU1XcEsxX1RhQkR5VTV1bG9IRng3UENUNS1mVFI3QVZfMGNpOU1TQTVvMEl2OGQ2YWMyazBBT2IzVDY1R0xISDhqYk85T2JfWlFpRW5QTm9LOUw0Tjl4VzIzRWVGUzBRbDRpVUhLMG40RURJWFpkQ0U4N2VkWEdzdzhpX3JpVVBQOGdTZlBIcXN4cEUtcFRmVzFyaHk5Njc5LWpCcmRCcUVrTWZYYU1fRXVYM1lQSnY1X1RlM183SjdkTDY2cHN1N1p5MDZNeUE2MQ",
    "sumber": "Kalimantan Live",
    "terbit": "2026-12-01T08:26:02+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Polres Tabalong Lakukan Pelayanan Aksi Penyampaian Aspirasi Terkait Pemadaman Listrik Bergilir",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPU2lyaloxX0E1dnFabFdXeDVybjF2VEgwVmktRGx5YVpMWkZod2xBeFV3N01Ra2RfaFJ1bXh2eDUzY25fNEVsYy1KRW1yTVd4SmdpRkxORlJpZVU2MlU5b3lLaFM5aENpRFBxLV8ycHpUWHd1NEN5NXppek12dkYxTUsxM2hHdGZYQndLZDJOazlQUTJwV2ZhNzN6ZUlLY0RkNXBFdU1IandES2RVY0lxMU1LR2ZoeW9pSWtWcGtSNVduSzRFVWlZWnF0d0dKQWs",
-   "sumber": "Website Resmi Polri",
-   "terbit": "2026-12-01T08:00:00+00:00",
    "ringkas": ""
   }
  ]
