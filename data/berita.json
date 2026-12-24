@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-24T11:49:41.878825+00:00",
+ "diperbarui": "2026-12-24T15:19:43.654294+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN pastikan pasokan listrik Sistem Interkoneksi Kalimantan aman selama Nataru",
+   "url": "https://kalsel.antaranews.com/berita/551534/pln-pastikan-pasokan-listrik-sistem-interkoneksi-kalimantan-aman-selama-nataru",
+   "sumber": "ANTARA Kalsel",
+   "terbit": "2026-12-24T14:33:53+00:00",
+   "ringkas": "PT PLN (Persero) memastikan pasokan listrik Sistem Interkoneksi Kalimantan dalam kondisi aman dan andal selama perayaan Natal 2026 dan Tahun Baru 2027 karena kembali didukung tiga pembangkit besar yang sebelumnya menjalani ..."
+  },
   {
    "judul": "Listrik Kalsel Kerap Padam ! Ombudsman Turun Cek PLN, Target 2027 Jadi Sorotan",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkpBSVJBanRGc3NiZ1VSeGo1TGl6NEtxVDl6amc0ZjFyQnlLWEl6QUxhVHd1Tm13ekxIVlZqTF9BT3hNQ2pMTWZQSndCSC1qZVZjVXh6RFpsZ0JUTi1TN0oxQTR6RUozUTJVRzRMdGdjNFpBQm9FWXdRcmQxMU5xa2VmejFQSWZEaUhHbVVWdURDYzFVcTN3S0JwOXpxclV3ODA2eXBIdVpTclNoVHNOSjI3Y1hKa3lTZXhVbklzZHdxVElSTkRlM9IBzgFBVV95cUxOcnhNc2lld2RhVHJtcFVha19Na2I3SnRhM3AwUUxQRk9OLVcxb3BXOGV0QTA0SF9JcV9DNG9GaER3THlRZS1nYXBRYUZYbFl2TXFRMnJKVEw5Z1pkUC1lVkpQc05CVXlzbkd0T01XVHF3TGRMRjJtaWRhakhNOUdGRFRFQjIzZDcxMnlYek91QXdsQVlncUN5WXBRc3pmOW1FV3FndVFvelFJNkRabDJaS1pFY1JmUFZucWFfUFY1cUpCdzZtRERiaHo2SkxhZw",
@@ -1048,13 +1055,6 @@
    "sumber": "TribunTrends.com",
    "terbit": "2026-12-03T00:10:14+00:00",
    "ringkas": ""
-  },
-  {
-   "judul": "PLN percepat perbaikan pembangkit jelang momen 5 Rajab di Sekumpul",
-   "url": "https://kalsel.antaranews.com/berita/548139/pln-percepat-perbaikan-pembangkit-jelang-momen-5-rajab-di-sekumpul",
-   "sumber": "ANTARA Kalsel",
-   "terbit": "2026-12-02T13:32:22+00:00",
-   "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah mempercepat perbaikan sejumlah pembangkit listrik untuk memperkuat pasokan pada Sistem Kelistrikan Interkoneksi Kalimantan menjelang peringatan 5 ..."
   }
  ]
 }
