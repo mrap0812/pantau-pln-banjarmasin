@@ -1,8 +1,8 @@
 {
  "akses": {
   "banjarmasin.tribunnews.com": {
-   "dibaca": 1,
-   "gagal": 0
+   "dibaca": 0,
+   "gagal": 1
   },
   "kalimantanpost.com": {
    "dibaca": 1,
@@ -19,7 +19,6 @@
   "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTklFOU1yZ3pRTzFOOTVyX1RnUDJfaHZFcXZLb3RBbzR6WDFlZUxqZGZQSFJiY0ZBY1lXUXJwWEw2aU5sT3RJaG9NNjU5TnlnZTVtSGViM2YzbFVWbUpqZkJ5UTdMeEF4a2hMaUIyUTFqVmt0dlFDd25LSGtXQ3ZQSlpWRU96WmFKWV92UHNPcXFrR2lCOEIwYnFHdUd4Y1NYN01VdXZ1SXdWSFhzUzVmSkVQbzFqN2FuN29HRVYtYjBWN29vZU4tbGs4c0Z3dXMxT2dB": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaHpzQ3BBZ2w2bnE5Mm1WbWQ0YldzY3VldXVqRklXZGtHNEdSaFJIQUVfU1lYZ3paajkxSml0MzlTSUU1Y2JhUjlnQWpHVkN3bGVXc2hyU3M3bkZvT3NKeUpMUEswZlR1Q3ViT01tY0tvRkEwNkUxY0ZwQ29hVzdlb0dJTkhKalZSVHBtLXMyTVBZVkdETkNYNlh4WTlTOEZDYU12dV9uTkIxVkpvemYtZ2pzNUdrQ0xORFVSMXIzRmNQTlhNUTJlb1dBeXJVWmFOQ3FNRG9QUQ": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE": "Tanggal ada, rincian belum dicocokkan",
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR": "Tanggal ada, rincian belum dicocokkan",
   "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS2phbGVlZlN6X3h6ZzU4dHNQLVlweEdXUUN0T05Oc2NFN3hVbk5XeWVDZ1JyWXRhWnFxTVhPelhvMGh4Q19nakY0ZEdyOUVyU1ozSkJaV3JUOHZaOHV3Y20tU1dPY1h2UThfTFFBTW5ycnNqamVkWXBuUHlTMGhUMi1peE90RlRKSFBjT3RoakhiZHpjM3lFTE01aXFfQWQ2bWZmT2N6QnFaYVcyeTdmUlhSYXdnQjRfRVJVQjNaODNJdjFMbjVXUElieGFVaEl1dHl2ZE5abFA5M1JVR3lHbQ": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYTZ0YkIycE5IUkkyb3NUdXNsR2E2YWZxeEN6ZzNRMTFvV25fV3hBbHZqNGxrckpTQlFoQmhTNjkyQ3ZkU2RXbkhhTU9YZGs3LTRqR3FmdDk0a1hxQ1o5R3U0WUswdVdEV2VSR0JHWVhCeHFWU2l0bGtXamhVNG44czVYc3VudEpuZmw1LXpELXFqUWZ1aHp5VHAtWVQ2bUJXcmg3NXFLbHlpYXdVOS1iMFVZUG43VzFzRnBROUhXZ09CS0l3eFg4c2tPTi1lYk5sM1Y0eHJOSU9sZ25uUHFpVl93": "Tanggal belum ada di jadwal",
   "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB": "Tanggal ada, rincian belum dicocokkan",
@@ -51,7 +50,7 @@
   "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": "Perlu ditinjau",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-24T07:20:00.314278+00:00",
+ "berita": "2026-12-24T07:49:43.837635+00:00",
  "celah": [
   {
    "tanggal": "2026-12-24",
@@ -96,15 +95,14 @@
    ]
   }
  ],
- "diperiksa": "2026-12-24T15:20:11+08:00",
+ "diperiksa": "2026-12-24T15:50:02+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "d529cca01aebabc58ed2e9874641779c5e186aec20703796839d7ecfa9c296fa",
+  "berita": "5334aa4a16a24b83dc4a6b2a88a5d0712b07911c3a2c14884f53c53946aa4d7c",
   "jadwal": "200212ad7edebcccfd8b00f76732bd2df5b2f855b163269b2a84722a39dd63a4",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
