@@ -1,8 +1,9 @@
 {
- "diperbarui": "2026-12-24T06:19:44.939583+00:00",
+ "diperbarui": "2026-12-24T07:20:00.314278+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -12,6 +13,20 @@
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-12-23T21:59:37+00:00",
    "ringkas": "Perwakilan Ombudsman RI Provinsi Kalimantan Selatan terus memantau langkah perbaikan yang dilakukan PT PLN (Persero) dalam menjaga keandalan pasokan listrik di Kalimantan Selatan.Pemantauan tersebut dilakukan melalui ..."
+  },
+  {
+   "judul": "Ombudsman Kalsel Apresiasi Kesiapan PLN UID Kalselteng Jaga Pasokan Listrik Jelang Nataru",
+   "url": "https://pojokbanua.com/ombudsman-kalsel-apresiasi-kesiapan-pln-uid-kalselteng-jaga-pasokan-listrik-jelang-nataru/",
+   "sumber": "Pojok Banua",
+   "terbit": "2026-12-23T13:05:24+00:00",
+   "ringkas": "POJOKBANUA, BANJARMASIN – Ombudsman RI Perwakilan Provinsi Kalimantan Selatan memastikan kesiapan pasokan listrik dan memberikan apresiasi atas langkah antisipatif PT PLN (Persero) UID Kalimantan Selatan dan Kalimantan Tengah (Kalselteng) m"
+  },
+  {
+   "judul": "Ombudsman Kalsel Apresiasi Kesiapan PLN UID Kalselteng Jaga Pasokan Listrik Jelang Nataru",
+   "url": "https://poroskalimantan.com/ombudsman-kalsel-apresiasi-kesiapan-pln-uid-kalselteng-jaga-pasokan-listrik-jelang-nataru/",
+   "sumber": "Poros Kalimantan",
+   "terbit": "2026-12-23T13:01:50+00:00",
+   "ringkas": "BANJARMASIN, Poros Kalimantan – Ombudsman RI Perwakilan Provinsi Kalimantan Selatan memastikan kesiapan pasokan listrik dan memberikan apresiasi atas langkah antisipatif PT PLN (Persero) UID Kalimantan Selatan dan Kalimantan Tengah (Kalselt"
   },
   {
    "judul": "Ombudsman Kalsel Apresiasi Kesiapan Listrik PLN Kalselteng Hadapi Nataru",
@@ -1040,20 +1055,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUkt5Y2VQNG5uVEFybFBjN3daWkFVY251NTZlN2d1Y1V1amU2c2lJbUJBaEVQbTBnYzVzNGNaS0tCMEZKemNSTC1OVUNNY1JJR1ZWRVBuU2dqS2hrMzhEbDVpTVBreUJzbS0yLW9XSzNBdzRJZkMxR1R1VEFfTDF1UzdMbTlNV0xTTHduR1NtODNkcVBibEdqdW1HeVY5OWFELUtqaXhyU1JhTTJsQzNOZUZZd0RHMzZodGoteGJpMWdXRFluZHlPQXQ5Q1pKTWhyUGlCRzY1T3pWOFY2cGRR",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-02T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "\"Jadwal Padam yang Tak Pasti: Saat Listrik Jadi Soal Hukum\" Halaman all",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMHhHNTdpNWNGQzlxc1RxNUoyOGpLWXF2azBxREhEdkNtaUJ6c1lqVlhCU2ljWFBZNE1mQkxMYVh0M1N1WXFCWHozYnh6YnZKcW5PMUdVT3g5S3VXdW9XcjlRVHZZdjQ1bnpXQm5fY25Nc3ZBYnNQWFUwTktzcUFyZlVXN1N1RTUwMlFjNDFUWUdEcFFCVzBtOVB4VmxIaWtZUnhoeXdJWmRVUUY2ZFlpTlNKUEFRLUExM3J6bGFHRHFxTGxSSk9pOTNkT0pDQQ",
-   "sumber": "Kompasiana.com",
-   "terbit": "2026-12-02T04:27:43+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "\"Jadwal Padam yang Tak Pasti: Saat Listrik Jadi Soal Hukum\" Halaman 1",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMGdVcllYZDc4Tl9Pb0JQVVdJV25Na2tjTU96QzRHY0F3amU4eUNnTWpncmJjVUg3QmtDM3ZUZTBzNS1YYmRYZzQzdm02VmZ3Z3dwdVVIeVl4WURoVmpQM3dJdldOT19IU2N1RXdHWWQyc1IxR25ONlRlOEJ4bVY2WW1QUEpZcmIwTzZKdldmS3FZeVYzTVpKNnZfbkJkS1pwdzhtT1FqWHNVYlRHWjN4cWZhRGFheTJRSGNIOFdYcXl1QQ",
-   "sumber": "Kompasiana.com",
-   "terbit": "2026-12-02T04:27:43+00:00",
    "ringkas": ""
   }
  ]
