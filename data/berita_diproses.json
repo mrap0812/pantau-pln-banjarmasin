@@ -1796,14 +1796,6 @@
   "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  },
- "https://banjarmasin.tribunnews.com/kalsel/1388637/jadwal-mati-lampu-hari-ini-23-desember-2026-cek-lokasi-listrik-padam-di-banjarmasin-dan-martapura": {
-  "awal": "2026-12-23T11:28+08:00",
-  "sha": "8eb43b4d70afd1fe52ca65efca0b2ebd590b8c4a9af288ea3440950134ca3a59",
-  "fakta": [],
-  "tahan": false,
-  "http": {},
-  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
- },
  "https://kalimantanpost.com/2026/12/ombudsman-kalsel-pantau-komitmen-pln-minta-pemadaman-listrik-berkurang-pada-2027/": {
   "awal": "2026-12-23T19:19+08:00",
   "sha": "412f8c30f072ad0c6474028cc3035f05022c487e21e41d8d7644072cb30a6644",
@@ -1812,6 +1804,14 @@
   "http": {
    "If-Modified-Since": "Thu, 24 Dec 2026 05:19:51 GMT"
   },
+  "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
+ },
+ "https://banjarmasin.tribunnews.com/kalsel/1388637/jadwal-mati-lampu-hari-ini-23-desember-2026-cek-lokasi-listrik-padam-di-banjarmasin-dan-martapura": {
+  "awal": "2026-12-23T11:28+08:00",
+  "sha": "7d4d21470ed38107bd60cc9dc029b7b0e16af22ee271d2ce23cdfa620876615a",
+  "fakta": [],
+  "tahan": false,
+  "http": {},
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
 }
