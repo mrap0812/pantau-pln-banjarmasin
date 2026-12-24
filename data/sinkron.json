@@ -50,7 +50,7 @@
   "https://prudensi.com/pln-jadwalkan-pemadaman-di-balikpapan-utara-ini-daftar-lokasinya/": "Perlu ditinjau",
   "https://prudensi.com/pln-umumkan-jadwal-pemadaman-listrik-ppu-petung-hingga-nipah-nipah-terdampak/": "Perlu ditinjau"
  },
- "berita": "2026-12-24T07:49:43.837635+00:00",
+ "berita": "2026-12-24T08:19:48.956143+00:00",
  "celah": [
   {
    "tanggal": "2026-12-24",
@@ -95,14 +95,14 @@
    ]
   }
  ],
- "diperiksa": "2026-12-24T15:50:02+08:00",
+ "diperiksa": "2026-12-24T16:20:13+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "hash": {
-  "berita": "5334aa4a16a24b83dc4a6b2a88a5d0712b07911c3a2c14884f53c53946aa4d7c",
+  "berita": "6d7539aa786a155aefd64b3b33f8369c71b96aa04bd6e35a276b61af1f48d598",
   "jadwal": "200212ad7edebcccfd8b00f76732bd2df5b2f855b163269b2a84722a39dd63a4",
   "kelompok": "474edbebfc0efb926121954190d9578773b3e1ede6a18cfc8bd04fc0353fdcf2"
  },
