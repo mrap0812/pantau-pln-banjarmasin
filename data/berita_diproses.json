@@ -1814,11 +1814,11 @@
  },
  "https://kalimantanpost.com/2026/12/ombudsman-kalsel-pantau-komitmen-pln-minta-pemadaman-listrik-berkurang-pada-2027/": {
   "awal": "2026-12-23T19:19+08:00",
-  "sha": "9da53d0cc35fb188f109bbb2e18de3f2c188bf535c9d980284a493d44f038cd1",
+  "sha": "c54612ce05db0580c800c81f1d0de7ff78bed0c07745fb63cfba27e3199274c7",
   "fakta": [],
   "tahan": false,
   "http": {
-   "If-Modified-Since": "Fri, 25 Dec 2026 03:19:57 GMT"
+   "If-Modified-Since": "Fri, 25 Dec 2026 03:50:01 GMT"
   },
   "versi": "291cce079ddf47c593755866d19dc7dd3d5cde2e167b2398870cb1cd7a40e82a"
  }
