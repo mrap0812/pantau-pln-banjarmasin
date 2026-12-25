@@ -1,12 +1,18 @@
 {
- "diperbarui": "2026-12-25T09:19:59.866203+00:00",
+ "diperbarui": "2026-12-25T09:49:43.278228+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Pojok Banua: TimeoutError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Mau Perjalanan Jauh dengan Mobil Listrik Selama Libur Nataru? Ini Panduannya",
+   "url": "https://kalimantanpost.com/2026/12/mau-perjalanan-jauh-dengan-mobil-listrik-selama-libur-nataru-ini-panduannya/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-25T09:45:30+00:00",
+   "ringkas": "JAKARTA, Kalimantanpost.com –Komunitas Mobil Elektrik Indonesia (KOLEKSI) membagikan panduan perjalanan jarak jauh bagi pengguna kendaraan listrik selama libur Natal 2026..."
+  },
   {
    "judul": "PLN pastikan pasokan listrik Sistem Interkoneksi Kalimantan aman selama Nataru",
    "url": "https://kalsel.antaranews.com/berita/551534/pln-pastikan-pasokan-listrik-sistem-interkoneksi-kalimantan-aman-selama-nataru",
@@ -1047,13 +1053,6 @@
    "judul": "Rosehan Desak PLN Buka-bukaan Soal Pemadaman Listrik",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZmZKNVZsenhiVVVYY2FPTjM0UnJ0S2QxTEtpOE8za2ZCeGNRRTlCVnZDYXRCRkRqWTMyaUVYMXV1VU8ySTBVMXBjYlVBd2VTQkJVd0x5dmRjWTk0QzI2Y3hfckdOVzU0cl9yNENKckR0c0oxcnJ6bmYxUXdnck02RWJSb2xaNVlvSGZQejNqQktjN1FOS0Zkd21saHZ0dGotekJUaTNwSQ",
    "sumber": "RRI.co.id",
-   "terbit": "2026-12-03T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Martapura dan Banjarmasin Kamis 3 Desember 2026, Durasi Sampai Malam",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFg5Qm1BWFh0aUt3bU9Pb3BnVmpCazZHSmMzQ19FRlZ2ZG5qQm1oUWtCUllSZ1hvOW5JRG5CU2FzVks0NzhmejlwQmg0ZGgzaXFkNWQyNG96alhhM0k4azRxZzdYU1N4WmFQcmx3bEJqY1hLX3NKZzgyRFdQWmNjU2VwaXRIMmktUnJBTGp5WXBsc3NydUllWEJSZjRzTHVJWTJlZGJMWXJKS2FrclkzSFFreld4eHFONjY0eXBMd1pkTzhYQTBQQ050Y3oyR1BHTU03S09lNTM2Ynd3dlE",
-   "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T08:00:00+00:00",
    "ringkas": ""
   }
