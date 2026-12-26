@@ -1,8 +1,9 @@
 {
- "diperbarui": "2026-12-26T10:19:41.967440+00:00",
+ "diperbarui": "2026-12-26T10:50:19.388585+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -952,13 +953,6 @@
    "ringkas": ""
   },
   {
-   "judul": "PLN Kalselteng Sudah Digugat, tapi Listrik Masih Padam",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QktUWlNvVzVob1EtcGYyeDM0RWRlR045TEc0eWpnZmlmcTk1MUtZT1pYMU5pdEZySk56ZmtsTURzenFXMEtielpaYy1HNHFpZERMcXE5Q1VoRjhzMktWdklCVk13TFhYZmZmZWZ4ZEZnRnRHU05KdktGakM",
-   "sumber": "Banjarhits",
-   "terbit": "2026-12-04T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
    "sumber": "Tribunnews.com",
@@ -991,6 +985,13 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSW81T25GRVBZQUN2NXpYQ2FOOXJJN0dmU0ZlRWNUcFlIQUVaRm5VbHhDRUlDY3kxUjJNU3hnYjdOVEZNMGViV2xUSUpVSk5xT2oxbHNSQnQ4N1NYV3RWVXVvVU12U2dMQUdqajM1M2VXMENCcERpMzlIM1AwcjJPMUhRS3FqMXZKaW54T3c0Z0RTSnVZZ1BzdlVfd0lVYTF3SGpFcmQ3S1lTX0F3RHJRSHI1TFJUNjRmZTVGTzJ4Mmh6eG5r",
    "sumber": "Redaksi 8",
    "terbit": "2026-12-04T03:52:49+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "PLN Kalselteng Sudah Digugat, tapi Listrik Masih Padam",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QktUWlNvVzVob1EtcGYyeDM0RWRlR045TEc0eWpnZmlmcTk1MUtZT1pYMU5pdEZySk56ZmtsTURzenFXMEtielpaYy1HNHFpZERMcXE5Q1VoRjhzMktWdklCVk13TFhYZmZmZWZ4ZEZnRnRHU05KdktGakM",
+   "sumber": "Banjarhits",
+   "terbit": "2026-12-04T02:39:00+00:00",
    "ringkas": ""
   },
   {
