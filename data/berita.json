@@ -1,8 +1,9 @@
 {
- "diperbarui": "2026-12-28T11:49:42.568896+00:00",
+ "diperbarui": "2026-12-28T12:18:07.453613+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -245,6 +246,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola Hari ini, Termasuk Sungai Andai",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-16T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Janji Hentikan Pemadaman Bergilir di Kalsel Mulai 18 Desember 2026",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXBQMHlPZHpWU3M3WWFTa1lMWjJqSGdjaTdKM1pUTVRnejM4V2sxQU5MYlR4Y3Nfam1JV0VRb2RqT2xlR1cxNEV5QWFZWTBNVFRNcW5Uek5YT1UwWTY5eE5oU2FpUmJmVWlQbjk2MTg3dzEyYkcwS0N0YmNvczdUdUFkdHI5MkszSHFTcVBCWG4tcmZTV3dId2plRmFDZmcz",
    "sumber": "Poros Kalimantan",
@@ -266,13 +274,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola Hari ini, Termasuk Sungai Andai",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-12-16T01:32:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola,",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUl0aXl0cW1tSEVaVVN2SU9waUhweW56WC15VHZBQ2JZaXhGcEttcExzM01ycFJCV3p3Tmd2ODhRTnAtamE1c1dBTjRBeG03X01RbldGWERwQ0xHLU5lT2l3Smt5UWtkTldMNS1GRm9xbDItdXUyQTdzU0RTQjBodm93bGhSSk91RHVDb0wyUGl2cEE",
    "sumber": "Warta Banjar",
@@ -290,7 +291,7 @@
    "judul": "Masih Terus Terjadi, Pemadaman Listrik Bergilir di Banjarmasin Hari Ini, Jembatan Basirih Sekitarnya",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUk1ybXB6dVFlU0FkV25PU3BvSURDV3J6X2I1UW94UGswZ2ZoWVYxNk1XdnhjX2tMWHh1bVRjTWswbVdhR1M0NVl3WXhralBmNTBOUUltN3V5d1YyWTZWOHZ4LVBmVC1heHBtTVRQUFlFT0JnOHphNS1QNWhMZzVIWWFxMUFXV1M5M3JfUEJVSnRIdDdOYXh6X3hNM05MR1piLWE0RWVFMEFpNzhJdXVXZ1Fpa21ydkVXOXV5UmhsSkZOU3hkWlIyTDg1SUI0Zw",
    "sumber": "Warta Banjar",
-   "terbit": "2026-12-15T05:28:06+00:00",
+   "terbit": "2026-12-15T08:00:00+00:00",
    "ringkas": ""
   },
   {
@@ -798,6 +799,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel 7 Desember 2026: Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-07T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Jadwalkan Pemadaman Listrik 7 Desember di Kalsel dan Kukar",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1haVFKaFNHblhnMXoyM2JvN190U2NtYmRFYm5Ba3VjdFhKV083VzVJanNvSHdTYmhhRktjVHZTWWxxaXNPZmVzMDRTZVZoTHEzQTBHdExISlZqQXRkMzlMeFJIaTU4SkljYURZSjRqODVxcFFYM3c",
    "sumber": "Peradaban.id",
@@ -844,13 +852,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55S1R3cjNfb2VRVlNTX0hJb1d3Y1M2Nk5HNDBnYTdCdGZVWXZ2U2FqRUVsSTIzbjhiQnh6cVlXMlhUaG5wTDVwY0MyZml3VlZZWk8xZl9mV3BKWWpBQXVIRTRrc1AwWFdobXBMRTJnQQ",
    "sumber": "infotoday.id",
    "terbit": "2026-12-07T05:25:03+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel 7 Desember 2026: Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-07T04:18:47+00:00",
    "ringkas": ""
   },
   {
@@ -973,6 +974,13 @@
    "ringkas": ""
   },
   {
+   "judul": "PLN Kalselteng Sudah Digugat, tapi Listrik Masih Padam",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QktUWlNvVzVob1EtcGYyeDM0RWRlR045TEc0eWpnZmlmcTk1MUtZT1pYMU5pdEZySk56ZmtsTURzenFXMEtielpaYy1HNHFpZERMcXE5Q1VoRjhzMktWdklCVk13TFhYZmZmZWZ4ZEZnRnRHU05KdktGakM",
+   "sumber": "Banjarhits",
+   "terbit": "2026-12-04T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Martapura 4 Desember 2026, Durasi 3,5 Jam",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOb3FQbGlxeVJab1NvT3dMQUtGYnVqaWwzMjZJUG00bUdxWnZPbkhpRkloelBJMmFqeVNXNi1OS1hiQWwzeDd0VWd5emFGMDRfU1ppV3o1M2VicThKV3liNE1YVFppMWt6bjVZeS00S29hYjFiSGx1ZWp2WndMVFhTb3otNzM2QndNVmlURFZiMXlidUo0YVM1c1BiNE9pellna3drOFQwOTlDRjRyeDN4dlFBWHYtZk9IcXJKTUJ0UGNhWDhNcmI5dFhnNHB6TmdUc3c",
    "sumber": "Tribunnews.com",
@@ -1005,13 +1013,6 @@
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSW81T25GRVBZQUN2NXpYQ2FOOXJJN0dmU0ZlRWNUcFlIQUVaRm5VbHhDRUlDY3kxUjJNU3hnYjdOVEZNMGViV2xUSUpVSk5xT2oxbHNSQnQ4N1NYV3RWVXVvVU12U2dMQUdqajM1M2VXMENCcERpMzlIM1AwcjJPMUhRS3FqMXZKaW54T3c0Z0RTSnVZZ1BzdlVfd0lVYTF3SGpFcmQ3S1lTX0F3RHJRSHI1TFJUNjRmZTVGTzJ4Mmh6eG5r",
    "sumber": "Redaksi 8",
    "terbit": "2026-12-04T03:52:49+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN Kalselteng Sudah Digugat, tapi Listrik Masih Padam",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QktUWlNvVzVob1EtcGYyeDM0RWRlR045TEc0eWpnZmlmcTk1MUtZT1pYMU5pdEZySk56ZmtsTURzenFXMEtielpaYy1HNHFpZERMcXE5Q1VoRjhzMktWdklCVk13TFhYZmZmZWZ4ZEZnRnRHU05KdktGakM",
-   "sumber": "Banjarhits",
-   "terbit": "2026-12-04T02:39:00+00:00",
    "ringkas": ""
   },
   {
