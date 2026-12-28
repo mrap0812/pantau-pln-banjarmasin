@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-28T07:49:42.016296+00:00",
+ "diperbarui": "2026-12-28T09:19:42.342088+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "PLN bersama komunitas peduli kolaborasi menggelar prohram bedah rumah bagi warga kurang mampu di Kabupaten langkat. Dana terkumpul sekitar Rp34 juta digunakan renovasi rumah milik warga di Gang Paret, Dusun III, Desa Tanjung pasir, Kecamata",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NeWZmYjBucGNJZ2NoZ0RRd3VYN1ExTTNnZkJzcFdvN0JSOF9IczVaaFVLajRVTVJsNHoyTUU1bE5RdzMyQ3ROaHhtN0xjbWVUbUE",
+   "sumber": "Instagram",
+   "terbit": "2026-12-28T08:56:57+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Mau Perjalanan Jauh dengan Mobil Listrik Selama Libur Nataru? Ini Panduannya",
    "url": "https://kalimantanpost.com/2026/12/mau-perjalanan-jauh-dengan-mobil-listrik-selama-libur-nataru-ini-panduannya/",
@@ -1047,13 +1054,6 @@
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOGRVR3RtYmlPSV9TdGFCeFZsQUY5OG9UMWVQR25HeGhNWG9ENWE3LWluaU5CZk9NUnE2MUhxdUFETFlTdVd1TlJ6REFpb09yT2ZjdnAtY0RuSU1ENmFWbWh0cDhLbXF3dVhSaEgtb1RxeDdTNVRSa0lMNzJYM3ljenRXYjhFbHA5ZnpjdVFsTVpUZXFES1d2NnloWlBaMk1oQUZ1TUUwQ19veWhObFg0by1NdWdsMVkzZnZyNkRqQkFhd2NFOGhBNU1wcw",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T08:34:21+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Pemadaman Bergilir Tak Kunjung Usai, FDM Banjarmasin Desak Audit PLN Kalselteng",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQS29TY2VNTW96alliX2MyeFNETlZFWkVabzBJVVdpMHhYdEFiNkcxVXNmYUdOaUlnQ0loYjVyZlRvWkU3WTRuMFBONGFWakNuVkhrV3NrM1lyZ0hJN01ocVJLRnJ0VkJ4dnZ5QXJkVFVGa3QzQlBXVm1IM09qeW9ZZGRxTFN2Ni0zZUlMMU42NEVpNjl4bkI0M1JtZk5DXzBVc0Q4WC1Qb2FRaFNWTjhsMERzbkh1WEd2LWRHdndscmI4UnFNNU1Z",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-03T08:30:12+00:00",
    "ringkas": ""
   }
  ]
