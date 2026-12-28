@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-28T00:49:45.117371+00:00",
+ "diperbarui": "2026-12-28T02:49:44.622694+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
@@ -238,6 +238,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola Hari ini, Termasuk Sungai Andai",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg",
+   "sumber": "Warta Banjar",
+   "terbit": "2026-12-16T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Janji Hentikan Pemadaman Bergilir di Kalsel Mulai 18 Desember 2026",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXBQMHlPZHpWU3M3WWFTa1lMWjJqSGdjaTdKM1pUTVRnejM4V2sxQU5MYlR4Y3Nfam1JV0VRb2RqT2xlR1cxNEV5QWFZWTBNVFRNcW5Uek5YT1UwWTY5eE5oU2FpUmJmVWlQbjk2MTg3dzEyYkcwS0N0YmNvczdUdUFkdHI5MkszSHFTcVBCWG4tcmZTV3dId2plRmFDZmcz",
    "sumber": "Poros Kalimantan",
@@ -259,13 +266,6 @@
    "ringkas": ""
   },
   {
-   "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola Hari ini, Termasuk Sungai Andai",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUVc0SUtWb2UyZ29Pa1pUWE9yQWJJZ19XdVJEVThTd3p5WHdGQkRXc1hGMnNleVotelp5REFYeXdWb0JmNGdHcWVGOG1xUy1rQVFmWWlzQ0lKNU5xQlpTQTktVUxZS2ppVi1YXzlvOER6dkYwVlhiYjRZZXhXbVdKcUJUMEdqQUptRUs4MTc0UEtURngyMUVaZUFLRlg3VDRoSFJwOWdlV1dsQzJNRlcwajJ2azdHeDlQa05EUg",
-   "sumber": "Warta Banjar",
-   "terbit": "2026-12-16T01:32:00+00:00",
-   "ringkas": ""
-  },
-  {
    "judul": "Jadwal Pemadaman Listrik PLN di Banjarmasin dan Batola,",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbUl0aXl0cW1tSEVaVVN2SU9waUhweW56WC15VHZBQ2JZaXhGcEttcExzM01ycFJCV3p3Tmd2ODhRTnAtamE1c1dBTjRBeG03X01RbldGWERwQ0xHLU5lT2l3Smt5UWtkTldMNS1GRm9xbDItdXUyQTdzU0RTQjBodm93bGhSSk91RHVDb0wyUGl2cEE",
    "sumber": "Warta Banjar",
@@ -283,7 +283,7 @@
    "judul": "Masih Terus Terjadi, Pemadaman Listrik Bergilir di Banjarmasin Hari Ini, Jembatan Basirih Sekitarnya",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUk1ybXB6dVFlU0FkV25PU3BvSURDV3J6X2I1UW94UGswZ2ZoWVYxNk1XdnhjX2tMWHh1bVRjTWswbVdhR1M0NVl3WXhralBmNTBOUUltN3V5d1YyWTZWOHZ4LVBmVC1heHBtTVRQUFlFT0JnOHphNS1QNWhMZzVIWWFxMUFXV1M5M3JfUEJVSnRIdDdOYXh6X3hNM05MR1piLWE0RWVFMEFpNzhJdXVXZ1Fpa21ydkVXOXV5UmhsSkZOU3hkWlIyTDg1SUI0Zw",
    "sumber": "Warta Banjar",
-   "terbit": "2026-12-15T05:28:06+00:00",
+   "terbit": "2026-12-15T08:00:00+00:00",
    "ringkas": ""
   },
   {
@@ -784,6 +784,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik di Kalsel 7 Desember 2026: Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-07T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Jadwalkan Pemadaman Listrik 7 Desember di Kalsel dan Kukar",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1haVFKaFNHblhnMXoyM2JvN190U2NtYmRFYm5Ba3VjdFhKV083VzVJanNvSHdTYmhhRktjVHZTWWxxaXNPZmVzMDRTZVZoTHEzQTBHdExISlZqQXRkMzlMeFJIaTU4SkljYURZSjRqODVxcFFYM3c",
    "sumber": "Peradaban.id",
@@ -830,13 +837,6 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55S1R3cjNfb2VRVlNTX0hJb1d3Y1M2Nk5HNDBnYTdCdGZVWXZ2U2FqRUVsSTIzbjhiQnh6cVlXMlhUaG5wTDVwY0MyZml3VlZZWk8xZl9mV3BKWWpBQXVIRTRrc1AwWFdobXBMRTJnQQ",
    "sumber": "infotoday.id",
    "terbit": "2026-12-07T05:25:03+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik di Kalsel 7 Desember 2026: Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRkVPQkRJaDRSVzdRZnNIWFR0bXZKbTN0dGRxbGI4MWFsNlIyRkNWVWtUaW9qVWNMRmxxRXdsMjZXN1ktTkRoNkhGeV9DZllCNXdFMFhlMEFzWkFzTm1GSG1vbnBDZUVPeEhlaUlKZWRYS01wZEwzaHNRSWFMRnkyZ1J2N3UzeWNRV3pTcUhvMUxpQ0lwb0NwMFJzR3BtcTE4YzMwdE1fVS04QWJMU3RqTl91YkFsZ3Fjd2h1ZXluNXhBRDBHUXE2akpOVFlmaWdHa2JKdDhOWGpRbnA5YUtRcFlB",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-07T04:18:47+00:00",
    "ringkas": ""
   },
   {
