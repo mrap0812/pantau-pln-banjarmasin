@@ -1,11 +1,19 @@
 {
- "diperbarui": "2026-12-29T13:19:50.576780+00:00",
+ "diperbarui": "2026-12-29T13:49:57.209554+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Pemadaman Listrik Ganggu Pelayanan Publik Samsat Batulicin, Komisi II DPRD Kalsel Desak PLN Lakukan Perbaikan dan Evaluasi",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUkFQWkdPcFIxUC0zOTNHR3dlTUxJNERMV0dEYzZpRVgwRnpoN3Q1a2lkMWlyTWF1QlJtM3g5RVlwWjlrUlpFUW95RG1uRzBxbHVXOWxnMVpKb3ZsXzhSZWN3TThad1B0QmNaeE5HVEctN01IaWx4dVBjeGxheVNzVU5zWFZxWWF0WXlOMlhyOUIxYXhVU09BVG56SlgxelRZeW4xWW8zN2xaZnhFLThGYnlOZHVvOWM2YnBpMUFXcHJZYmwwYVZoYWxBbi13UWJKbEQ4Vjl3NmRTSU1YVDlIRlluS0NIdw",
+   "sumber": "Barito Post",
+   "terbit": "2026-12-29T13:47:58+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Pemadaman Listrik di Martapura Banjar Selama 5 Jam Hari Ini, Akibat Penggantian Tiang SUTM",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzYtUTYtTzVKT1psOEdkVlFDeGI4Mlo5ZGstMTNKNGpIbjBYaDlZUERBLXFZRkE4NzBqZ1VQTDRBS29UOThzQ3hGbnp4WVVEVnZQd2w0YmZsQVAwOWtwR2VRNjNrU2ZqV3N1a0pxd1pBX1NFaDlVWjhabENFUy00b080MEV5aWVqTF9RTzVQQ1dCbGZuby1PSWRVLUh0OXRMYWtGOGxYNnlhS1N1ZF90N2VfS2xiSTg0YkRnNmRubUQ3a1hWaGFLazZ4Wk5STGZJVmNwSC13",
@@ -1048,13 +1056,6 @@
    "sumber": "ANTARA Kalsel",
    "terbit": "2026-12-03T15:19:35+00:00",
    "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah mengapresiasi dukungan Komisi XII DPR RI dalam mendorong percepatan pemulihan pasokan listrik melalui penambahan kapasitas pembangkit untuk memenuhi ..."
-  },
-  {
-   "judul": "GMPD Gelar Aksi di Banjarbaru Soal Pemadaman Listrik, Ini Penjelasan Manajemen PLN UID Kalselteng",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQS1OaVE4ZDJwZExwYW8tdFNiMjY4ZURkZjE5T0YwbEpwZnJBdjQ1SW5SU2dqT0VYRF9iRG94Q0E5TDM1SEZaWFFoSnF4M2o3TkVfanhsbkx6M0s0SFJyVTF6YXN2dHdMSHZLZlA1RFJEaTk0aVhMUmxMNkZxdUE1blNjSExiNHNOVThPLUxDNFVjWkhUc2x1OC1GWllKdGc5aWVBeEh5VnYtUkVnZHRQZ3I3dHRVekdjYUhDWnVGb0lsTHRiYzdFOUM5N3N1cHJmR211NWNnN2wxVEZMN0ln",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-03T14:46:08+00:00",
-   "ringkas": ""
   }
  ]
 }
