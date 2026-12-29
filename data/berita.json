@@ -1,12 +1,18 @@
 {
- "diperbarui": "2026-12-29T13:49:57.209554+00:00",
+ "diperbarui": "2026-12-29T14:19:42.831446+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Dukung Ketahanan Energi Batam, CIMB Niaga Syariah Pimpin Sindikasi Pembiayaan Rp4,2 Triliun",
+   "url": "https://kalimantanpost.com/2026/12/dukung-ketahanan-energi-batam-cimb-niaga-syariah-pimpin-sindikasi-pembiayaan-rp42-triliun/",
+   "sumber": "Kalimantan Post",
+   "terbit": "2026-12-29T14:02:12+00:00",
+   "ringkas": "BATAM, Kalimantanpost.com – PT Bank CIMB Niaga Tbk (CIMB Niaga) terus memperkuat sinergi dengan PT PLN Batam (PLN Batam) dalam..."
+  },
   {
    "judul": "Pemadaman Listrik Ganggu Pelayanan Publik Samsat Batulicin, Komisi II DPRD Kalsel Desak PLN Lakukan Perbaikan dan Evaluasi",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUkFQWkdPcFIxUC0zOTNHR3dlTUxJNERMV0dEYzZpRVgwRnpoN3Q1a2lkMWlyTWF1QlJtM3g5RVlwWjlrUlpFUW95RG1uRzBxbHVXOWxnMVpKb3ZsXzhSZWN3TThad1B0QmNaeE5HVEctN01IaWx4dVBjeGxheVNzVU5zWFZxWWF0WXlOMlhyOUIxYXhVU09BVG56SlgxelRZeW4xWW8zN2xaZnhFLThGYnlOZHVvOWM2YnBpMUFXcHJZYmwwYVZoYWxBbi13UWJKbEQ4Vjl3NmRTSU1YVDlIRlluS0NIdw",
@@ -1049,13 +1055,6 @@
    "sumber": "Wartaniaga.com",
    "terbit": "2026-12-04T01:42:33+00:00",
    "ringkas": ""
-  },
-  {
-   "judul": "PLN apresiasi dukungan Komisi XII DPR RI percepat pemulihan pasokan listrik Kalselteng",
-   "url": "https://kalsel.antaranews.com/berita/548335/pln-apresiasi-dukungan-komisi-xii-dpr-ri-percepat-pemulihan-pasokan-listrik-kalselteng",
-   "sumber": "ANTARA Kalsel",
-   "terbit": "2026-12-03T15:19:35+00:00",
-   "ringkas": "PT PLN (Persero) Unit Induk Distribusi Kalimantan Selatan dan Kalimantan Tengah mengapresiasi dukungan Komisi XII DPR RI dalam mendorong percepatan pemulihan pasokan listrik melalui penambahan kapasitas pembangkit untuk memenuhi ..."
   }
  ]
 }
