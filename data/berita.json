@@ -1,12 +1,20 @@
 {
- "diperbarui": "2026-12-29T02:49:47.812685+00:00",
+ "diperbarui": "2026-12-29T03:20:00.110101+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Pojok Banua: HTTPError",
-  "Warta Banjar: HTTPError"
+  "Pojok Banua: TimeoutError",
+  "Warta Banjar: HTTPError",
+  "Poros Kalimantan: TimeoutError"
  ],
  "berita": [
+  {
+   "judul": "Pemadaman Listrik di Martapura Banjar Selama 5 Jam Hari Ini, Akibat Penggantian Tiang SUTM",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzYtUTYtTzVKT1psOEdkVlFDeGI4Mlo5ZGstMTNKNGpIbjBYaDlZUERBLXFZRkE4NzBqZ1VQTDRBS29UOThzQ3hGbnp4WVVEVnZQd2w0YmZsQVAwOWtwR2VRNjNrU2ZqV3N1a0pxd1pBX1NFaDlVWjhabENFUy00b080MEV5aWVqTF9RTzVQQ1dCbGZuby1PSWRVLUh0OXRMYWtGOGxYNnlhS1N1ZF90N2VfS2xiSTg0YkRnNmRubUQ3a1hWaGFLazZ4Wk5STGZJVmNwSC13",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-29T03:03:54+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "PLN bersama komunitas peduli kolaborasi menggelar prohram bedah rumah bagi warga kurang mampu di Kabupaten langkat. Dana terkumpul sekitar Rp34 juta digunakan renovasi rumah milik warga di Gang Paret, Dusun III, Desa Tanjung pasir, Kecamata",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NeWZmYjBucGNJZ2NoZ0RRd3VYN1ExTTNnZkJzcFdvN0JSOF9IczVaaFVLajRVTVJsNHoyTUU1bE5RdzMyQ3ROaHhtN0xjbWVUbUE",
@@ -1048,13 +1056,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQS1OaVE4ZDJwZExwYW8tdFNiMjY4ZURkZjE5T0YwbEpwZnJBdjQ1SW5SU2dqT0VYRF9iRG94Q0E5TDM1SEZaWFFoSnF4M2o3TkVfanhsbkx6M0s0SFJyVTF6YXN2dHdMSHZLZlA1RFJEaTk0aVhMUmxMNkZxdUE1blNjSExiNHNOVThPLUxDNFVjWkhUc2x1OC1GWllKdGc5aWVBeEh5VnYtUkVnZHRQZ3I3dHRVekdjYUhDWnVGb0lsTHRiYzdFOUM5N3N1cHJmR211NWNnN2wxVEZMN0ln",
    "sumber": "Tribunnews.com",
    "terbit": "2026-12-03T14:46:08+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Pemadaman Listrik Bergilir Masih Terjadi, Aliansi Masyarakat Demo PLN Kalselteng",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQV9XMUxkSzBaRzJXaUR0Y2w4UGVpTmpBcnltS213aFRtYTZLM2w0UnNKOTlZOE1JQjhrYW9xemlFYVcyNzNCSExkc2NONWlJVVo3emZWeGtCaC1ObTMwam84OHdoZm5zQjdVa05GR3kzUEk0dmJyNkJ5dEhPRzVnaGJBR1oyZGlJZnhOWUNoa2d4TVd1R0tHWHpKaC0yM1NSTTZlQVdn",
-   "sumber": "PojokBanua.com",
-   "terbit": "2026-12-03T11:15:53+00:00",
    "ringkas": ""
   }
  ]
