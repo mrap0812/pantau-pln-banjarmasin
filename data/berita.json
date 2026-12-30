@@ -1,12 +1,25 @@
 {
- "diperbarui": "2026-12-30T02:19:47.468018+00:00",
+ "diperbarui": "2026-12-30T02:49:41.194753+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Komisi II DPRD Kalsel Soroti Gangguan Listrik Samsat Batulicin",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0dkeFUzRzVTRVo0UTF1REZxSlcwODE4bUF1TW0taHE5eDNVcVJmUHFwc0s5MUVheTlkWEhoc2Q0NVE4bmNYSjRqaG16dmZNdWx6VGdZaFpyS0lrS0ZGMHFYcEk0STlqbk5QZkdpeXU0RFM3SmlOa0pxRDIzd24wb2xCTmZFeVUzMjRETE9nc0ZJVFVtaEZrU1RubmdScW43WGV1M3ROSjVldWtsMTRRb00zR0M",
+   "sumber": "RRI.co.id",
+   "terbit": "2026-12-30T02:41:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Pelayanan UPPD SAMSAT dan Bank Kalsel Cabang Batulicin Terganggu Akibat Tegangan Rendah, Komisi III DPRD Kalsel Desak PLN Lakukan Evaluasi",
+   "url": "https://wartaniaga.com/pelayanan-uppd-samsat-dan-bank-kalsel-cabang-batulicin-terganggu-akibat-tegangan-rendah-komisi-iii-dprd-kalsel-desak-pln-lakukan-evaluasi/",
+   "sumber": "Warta Niaga",
+   "terbit": "2026-12-30T02:40:03+00:00",
+   "ringkas": "Wartaniaga.com, Tanah Bumbu – Gangguan pasokan listrik dan ketidakstabilan tegangan yang terjadi di kawasan Batulicin […] The post Pelayanan UPPD SAMSAT dan Bank Kalsel Cabang Batulicin Terganggu Akibat Tegangan Rendah, Komisi III DPRD Kals"
+  },
   {
    "judul": "Dukung Ketahanan Energi Batam, CIMB Niaga Syariah Pimpin Sindikasi Pembiayaan Rp4,2 Triliun",
    "url": "https://kalimantanpost.com/2026/12/dukung-ketahanan-energi-batam-cimb-niaga-syariah-pimpin-sindikasi-pembiayaan-rp42-triliun/",
@@ -1042,20 +1055,6 @@
    "sumber": "Warta Niaga",
    "terbit": "2026-12-04T05:15:56+00:00",
    "ringkas": "Wartaniaga.com, Banjarbaru-PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan […] The post PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan first appeared on WARTAN"
-  },
-  {
-   "judul": "Defisit Daya Picu Pemadaman Bergilir di Kalsel, PLN UID Kalselteng Targetkan Listrik Normal Jelang Nataru",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSW81T25GRVBZQUN2NXpYQ2FOOXJJN0dmU0ZlRWNUcFlIQUVaRm5VbHhDRUlDY3kxUjJNU3hnYjdOVEZNMGViV2xUSUpVSk5xT2oxbHNSQnQ4N1NYV3RWVXVvVU12U2dMQUdqajM1M2VXMENCcERpMzlIM1AwcjJPMUhRS3FqMXZKaW54T3c0Z0RTSnVZZ1BzdlVfd0lVYTF3SGpFcmQ3S1lTX0F3RHJRSHI1TFJUNjRmZTVGTzJ4Mmh6eG5r",
-   "sumber": "Redaksi 8",
-   "terbit": "2026-12-04T03:52:49+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN Kalselteng diharapkan beri kenyamanan warga Banua",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaUpvQy1sXzdMRTd2Y0M1UmJkS3B3X3UzdFdqMm5WNFZuOFh2RVZMOUdmemwyTVYzUk5DQUh5dURTc1drNjZHUF9KcnQ5dHI1OGsyZTg0NTY3RERoa1d1eGZ3Wm1CSWZCU2NwekItMW1xSm5ZNWR6T3EwX2NfMld4TGNiWW02M21keURjaksxNHgzckJaV3ZQeGNzWVNiUdIBowFBVV95cUxQQm0yenViM1h4TFNTVE16OVJuRHRJLUd2NHRwVUE5enNNX2dWb1RPMF8tUUoyRUh6LWVWRElsUWs2NnMzRDRRSTR5Q1R5cERRbFR4d0NQOTF2WWVYNk9YZGNkVFN0STBoRmY0bWF2aFBicTlBRlBVWnEtY08xRm1vUjRndzh5bU1yTk9IeVdwSDR6cE9EU1VScEp4ZXVKZS15OGJB",
-   "sumber": "ANTARA News",
-   "terbit": "2026-12-04T02:23:55+00:00",
-   "ringkas": ""
   }
  ]
 }
