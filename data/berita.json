@@ -1,8 +1,9 @@
 {
- "diperbarui": "2026-12-30T13:19:46.614492+00:00",
+ "diperbarui": "2026-12-30T14:49:53.200272+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
+  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -665,18 +666,18 @@
    "ringkas": ""
   },
   {
+   "judul": "Jadwal Pemadaman Listrik Banjarmasin hingga Banjarbaru Kamis 10 Desember 2026, Abumbun Terdampak",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjFSNU5JMTF4RHhJdDczb0c2SDBSUjlaOHBkN1B4NEdHbWtHZE13T3BLaEFjc2VpaHdKNXc3QXNCME9pM1V4RU9fbEl1a1hrNi1GVzlkU0dJY1J5RFFWYWRxNTFuYnc0YkpXaDJ3dTFSYW9OWXd3dzVrcFZqNEZxcHd2MUFkZFlZSzlRRzBPSXdsWE1LTlYxRTczcHB4T2tPVEZN",
+   "sumber": "Tribunnews.com",
+   "terbit": "2026-12-10T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "Ketua DPRD Kalsel Minta PLN Jaga Pasokan Listrik jelang Momen 5 Rajab | LPP RRI",
    "url": "https://www.rri.co.id/banjarmasin/info-parlemen/2969432/ketua-dprd-kalsel-minta-pln-jaga-pasokan-listrik-jelang-momen-5-rajab",
    "sumber": "RRI Banjarmasin",
    "terbit": "2026-12-10T07:36:00+00:00",
    "ringkas": "RRI.CO.ID, Banjarmasin - Ketua DPRD Provinsi Kalimantan Selatan, Supian HK, meminta PT PLN memastikan pasokan listrik tetap stabil menjelang pelaksanaan kegiatan rutin 5 Rajab yang diperkirakan dihadiri jutaan jemaah. Ia berharap tidak terj"
-  },
-  {
-   "judul": "Jadwal Pemadaman Listrik Banjarmasin hingga Banjarbaru Kamis 10 Desember 2026, Abumbun Terdampak",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNjFSNU5JMTF4RHhJdDczb0c2SDBSUjlaOHBkN1B4NEdHbWtHZE13T3BLaEFjc2VpaHdKNXc3QXNCME9pM1V4RU9fbEl1a1hrNi1GVzlkU0dJY1J5RFFWYWRxNTFuYnc0YkpXaDJ3dTFSYW9OWXd3dzVrcFZqNEZxcHd2MUFkZFlZSzlRRzBPSXdsWE1LTlYxRTczcHB4T2tPVEZN",
-   "sumber": "Tribunnews.com",
-   "terbit": "2026-12-10T05:52:18+00:00",
-   "ringkas": ""
   },
   {
    "judul": "Habiskan Rp1,95 Miliar, Pemko Banjarmasin Luncurkan Lima Ambulans Listrik | LPP RRI",
@@ -962,7 +963,7 @@
    "judul": "Jadwal Pemadaman Listrik di Kalsel 5 Desember 2026, Banjarmasin, Banjarbaru dan Martapura Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeGZGZHcwR3h3M3dJb09zZDh3Y1MtbjhxandnTkVmd3VmbFNVOGVaeVEtd19RNUp6OFN3VlBfZVpNWlVSZVY5d2wzWGhPMG91Unp4WVRwTlZtcFdGbTFJM1JrWGFFUmlwMy0zb0hWcjAtMk9hckFCN2hjX1BnUGFiNnVOb083dGQ3dHZDWjl3ZTFzOVNybmhOb0hzalhJdHg2Y01mcjh3ejFvdnFXTENZQ0g4NXUtVDB5eEZzd01KSU43SlVlaTZ1M3ZjcXludnE2d2xsQzJKVU5BUlQ5UlBLa01B",
    "sumber": "Tribunnews.com",
-   "terbit": "2026-12-05T03:56:16+00:00",
+   "terbit": "2026-12-05T08:00:00+00:00",
    "ringkas": ""
   },
   {
