@@ -1,11 +1,18 @@
 {
- "diperbarui": "2026-12-30T02:49:41.194753+00:00",
+ "diperbarui": "2026-12-30T03:19:44.165208+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Komisi II DPRD Kalsel Monev Samsat Batulicin Menyusul Pemadaman Listrik yang Ganggu Pelayanan",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1FLVEZQY3BGYmpGTzVfZWJuSldWVWxnNUZQUjFRSTVHemQ4eVc3eFZXOFlUaTZoeVAwS3drOS1xMHFiRUd3bUZ2TEc4Y2VVUmNHNFZqYlppbkhkUHBraE84SjFXcTRfSDVTRk5veVg4NGN3SEdDeUtUT2NuZU5remFyWnFzcHJ1MmZxdmZldDJwZXk3dVp2X3ZyYlBuNzB5ZFhxdjBsWEJzSkVCbFlYSlN4LTktUHBVUTB2OWNMWnRvZw",
+   "sumber": "DPRD Prov. Kalsel",
+   "terbit": "2026-12-30T03:08:03+00:00",
+   "ringkas": ""
+  },
   {
    "judul": "Komisi II DPRD Kalsel Soroti Gangguan Listrik Samsat Batulicin",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0dkeFUzRzVTRVo0UTF1REZxSlcwODE4bUF1TW0taHE5eDNVcVJmUHFwc0s5MUVheTlkWEhoc2Q0NVE4bmNYSjRqaG16dmZNdWx6VGdZaFpyS0lrS0ZGMHFYcEk0STlqbk5QZkdpeXU0RFM3SmlOa0pxRDIzd24wb2xCTmZFeVUzMjRETE9nc0ZJVFVtaEZrU1RubmdScW43WGV1M3ROSjVldWtsMTRRb00zR0M",
@@ -1048,13 +1055,6 @@
    "sumber": "Kalimantan Post",
    "terbit": "2026-12-04T07:06:06+00:00",
    "ringkas": "BANJARBARU, Kalimantanpost.com – PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan guna memperkuat pasokan..."
-  },
-  {
-   "judul": "PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan",
-   "url": "https://wartaniaga.com/pln-kebut-tambahan-kapasitas-pembangkit-di-kalimantan/",
-   "sumber": "Warta Niaga",
-   "terbit": "2026-12-04T05:15:56+00:00",
-   "ringkas": "Wartaniaga.com, Banjarbaru-PT PLN (Persero) terus mempercepat pemulihan pembangkit yang mengalami gangguan serta penyelesaian pekerjaan pemeliharaan […] The post PLN Kebut Tambahan Kapasitas Pembangkit di Kalimantan first appeared on WARTAN"
   }
  ]
 }
