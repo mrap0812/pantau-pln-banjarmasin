@@ -1,6 +1,7 @@
 {
- "diperbarui": "2027-01-01T14:19:40.516684+00:00",
+ "diperbarui": "2027-01-01T14:49:36.693939+00:00",
  "gagal": [
+  "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
