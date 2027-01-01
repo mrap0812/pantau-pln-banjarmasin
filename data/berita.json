@@ -1,11 +1,17 @@
 {
- "diperbarui": "2027-01-01T13:49:35.565519+00:00",
+ "diperbarui": "2027-01-01T14:19:40.516684+00:00",
  "gagal": [
-  "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
+  {
+   "judul": "Baru Beroperasi Beberapa Pekan, Miliaran Sewa BTS Feeder Banjarmasin Sia-sia? | LPP RRI",
+   "url": "https://www.rri.co.id/banjarmasin/regional/3026632/baru-beroperasi-beberapa-pekan-miliaran-sewa-bts-feeder-banjarmasin-sia-sia",
+   "sumber": "RRI Banjarmasin",
+   "terbit": "2027-01-01T07:43:00+00:00",
+   "ringkas": "RRI.CO.ID, Banjarmasin – Pengelolaan angkutan massal listrik melalui layanan Buy The Service (BTS) Trans Banjarmasin mendadak dihentikan. Setelah menggelontorkan anggaran Rp1,7 miliar melalui APBD Perubahan 2026 untuk menyewa armada, kontra"
+  },
   {
    "judul": "Gapoktan Upau terima bantuan peralatan pertanian berbasis listrik",
    "url": "https://kalsel.antaranews.com/berita/552035/gapoktan-upau-terima-bantuan-peralatan-pertanian-berbasis-listrik",
@@ -325,7 +331,7 @@
    "judul": "PLN Janji Hentikan Pemadaman Bergilir di Kalsel Mulai 18 Desember 2026",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZXBQMHlPZHpWU3M3WWFTa1lMWjJqSGdjaTdKM1pUTVRnejM4V2sxQU5MYlR4Y3Nfam1JV0VRb2RqT2xlR1cxNEV5QWFZWTBNVFRNcW5Uek5YT1UwWTY5eE5oU2FpUmJmVWlQbjk2MTg3dzEyYkcwS0N0YmNvczdUdUFkdHI5MkszSHFTcVBCWG4tcmZTV3dId2plRmFDZmcz",
    "sumber": "Poros Kalimantan",
-   "terbit": "2026-12-16T06:54:25+00:00",
+   "terbit": "2026-12-16T08:00:00+00:00",
    "ringkas": ""
   },
   {
@@ -1046,13 +1052,6 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin Banjarbaru Batola, Padam 8 Jam",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU1ZSMFdPaUJVVHA5ZW9ZT0lyWi00Y0lkN3puUHJyQjhDeDZsNUZ3QnFZMjh0TTdSWG5zZmxybzRaNzB4VG5GdWI3NmZCbFMwSHoxbEQteFBUT2ExQ1I5UEZyTHltWTZOMGJicmc4RjZDaHo2VlJ5UDhTa01heE52Z1BtNlJLSW5JSHd6T1EybW1YQXFDM0RROERYaXhtajYwTjdFMWQ2WQ",
    "sumber": "Warta Banjar",
-   "terbit": "2026-12-04T08:00:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "PLN Kalselteng Sudah Digugat, tapi Listrik Masih Padam",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE82QktUWlNvVzVob1EtcGYyeDM0RWRlR045TEc0eWpnZmlmcTk1MUtZT1pYMU5pdEZySk56ZmtsTURzenFXMEtielpaYy1HNHFpZERMcXE5Q1VoRjhzMktWdklCVk13TFhYZmZmZWZ4ZEZnRnRHU05KdktGakM",
-   "sumber": "Banjarhits",
    "terbit": "2026-12-04T08:00:00+00:00",
    "ringkas": ""
   }
