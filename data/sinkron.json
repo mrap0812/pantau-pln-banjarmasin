@@ -43,6 +43,13 @@
  "berita": "2027-01-01T15:49:38.328617+00:00",
  "celah": [
   {
+   "tanggal": "2027-01-02",
+   "ulp": [
+    "Ahmad Yani",
+    "Lambung Mangkurat"
+   ]
+  },
+  {
    "tanggal": "2027-01-01",
    "ulp": [
     "Ahmad Yani",
@@ -104,16 +111,9 @@
     "Ahmad Yani",
     "Lambung Mangkurat"
    ]
-  },
-  {
-   "tanggal": "2026-12-23",
-   "ulp": [
-    "Ahmad Yani",
-    "Lambung Mangkurat"
-   ]
   }
  ],
- "diperiksa": "2027-01-01T23:49:50+08:00",
+ "diperiksa": "2027-01-02T00:19:46+08:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
