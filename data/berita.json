@@ -1,9 +1,9 @@
 {
- "diperbarui": "2027-01-02T06:19:57.251889+00:00",
+ "diperbarui": "2027-01-02T06:49:53.406432+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Banjar: HTTPError"
+  "Warta Banjar: TimeoutError"
  ],
  "berita": [
   {
@@ -772,7 +772,7 @@
   {
    "judul": "DPRD Banjarmasin RDP dengan PLN terkait permasalahan kelistrikan",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdVh5TmFqZl90NmRNeV9lWERGbDlWb3VoTXBLZFZiVUxfTllxdkFheTVsY2dPUFVoZzBFZlAzREg0UHJYOGpERnhFbVF1bVIwYks0S2lmWHBDblo5X2MzcGMtQ2UxZjRiWUpsOVRqaElNOUZEMUhXVFpwSy1DdTZBT2VsNHI1Y3NIUlhJSUk3a1NEbU5haWZ0MW1sVHhXNmdlSzdmMW0tRjVtZnNy0gGyAUFVX3lxTE5keGQ2X2Z5LVoyaVZxZkdYOVlsVmtBUUZvcTg0ZnFjbTVub1R0ZEpTMl9CellYUlRTdnBWem9XZ3V2Q2YzYmM5b0dyWFg3VlBOYm1UQno5RlVnLU15bE1NdFhiUTRaOVlVWnFCYVlMX1N6WlhlalEzbWtoTUhFWERNLU1sTjlzdHhiTG5ORUhOMmxudlIwLXpUM0xaWUpKZ050OEpsV1dlT01Vc19YbE9hdEE",
-   "sumber": "ANTARA News Kalsel",
+   "sumber": "ANTARA News",
    "terbit": "2026-12-09T08:00:00+00:00",
    "ringkas": ""
   },
@@ -780,6 +780,13 @@
    "judul": "Jadwal Pemadaman Listrik di Banjarmasin hingga Banjar 9 Desember 2026, Aranio Mati Lampu",
    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTklFOU1yZ3pRTzFOOTVyX1RnUDJfaHZFcXZLb3RBbzR6WDFlZUxqZGZQSFJiY0ZBY1lXUXJwWEw2aU5sT3RJaG9NNjU5TnlnZTVtSGViM2YzbFVWbUpqZkJ5UTdMeEF4a2hMaUIyUTFqVmt0dlFDd25LSGtXQ3ZQSlpWRU96WmFKWV92UHNPcXFrR2lCOEIwYnFHdUd4Y1NYN01VdXZ1SXdWSFhzUzVmSkVQbzFqN2FuN29HRVYtYjBWN29vZU4tbGs4c0Z3dXMxT2dB",
    "sumber": "Tribunnews.com",
+   "terbit": "2026-12-09T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
+   "judul": "Kalsel Harus Menyala! Forkot Tagih Kepastian Listrik ke PLTU Asam Asam, Rakyat Jangan Dibiarkan Gelap Tanpa Kabar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzVGQUJFMEtnZHdaU0FTZUQ5MTNET21oempNaWc2S3Y3bS1rYmk4RHNjV3FwX3FPYUo0QWlibWUwY2JwRUVBRWVKemYwdUoxa1ZTOXN0cWJqUWN5SVhTRzY4NHliUU1TeFFxVENJaDZMU2xpb19pOUtKUWlkblI5UTdGS1dpQ3NNMy1MWGVxNWwwQW12WFRyUEZQX0N1SzlVcjRuWnhFYnJfYWZ4VVRDcFdMdERvRzY4WW41b0pWNnVTSHNiRzVhcl9HSERNNWt1",
+   "sumber": "jejakrekam.com",
    "terbit": "2026-12-09T08:00:00+00:00",
    "ringkas": ""
   },
@@ -795,13 +802,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamo2eEFsUm9yc3IxbmROTTVuSjB1NkhQVzJtZzVQOVpPSnBBT3FIUk5wWUt4MmxfY1FuRjM2REV4UG9SZmZXSEpaS3dhcDFrNzZFa25kenVhRENRZGtQTzNld2U0dmpuZElGVjljVzZDa2VCaWxTdm81d1RZSmVSaFRpYVA",
    "sumber": "Habar Digital",
    "terbit": "2026-12-09T00:52:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Kalsel Harus Menyala! Forkot Tagih Kepastian Listrik ke PLTU Asam Asam, Rakyat Jangan Dibiarkan Gelap Tanpa Kabar",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzVGQUJFMEtnZHdaU0FTZUQ5MTNET21oempNaWc2S3Y3bS1rYmk4RHNjV3FwX3FPYUo0QWlibWUwY2JwRUVBRWVKemYwdUoxa1ZTOXN0cWJqUWN5SVhTRzY4NHliUU1TeFFxVENJaDZMU2xpb19pOUtKUWlkblI5UTdGS1dpQ3NNMy1MWGVxNWwwQW12WFRyUEZQX0N1SzlVcjRuWnhFYnJfYWZ4VVRDcFdMdERvRzY4WW41b0pWNnVTSHNiRzVhcl9HSERNNWt1",
-   "sumber": "jejakrekam.com",
-   "terbit": "2026-12-08T19:57:49+00:00",
    "ringkas": ""
   },
   {
