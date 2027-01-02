@@ -1,9 +1,8 @@
 {
- "diperbarui": "2027-01-02T12:49:48.965937+00:00",
+ "diperbarui": "2027-01-02T13:19:37.965690+00:00",
  "gagal": [
   "RRI Banjarmasin: HTTPError",
   "Jejak Rekam: HTTPError",
-  "Warta Niaga: ParseError",
   "Warta Banjar: HTTPError"
  ],
  "berita": [
@@ -785,6 +784,13 @@
    "ringkas": ""
   },
   {
+   "judul": "Kalsel Harus Menyala! Forkot Tagih Kepastian Listrik ke PLTU Asam Asam, Rakyat Jangan Dibiarkan Gelap Tanpa Kabar",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzVGQUJFMEtnZHdaU0FTZUQ5MTNET21oempNaWc2S3Y3bS1rYmk4RHNjV3FwX3FPYUo0QWlibWUwY2JwRUVBRWVKemYwdUoxa1ZTOXN0cWJqUWN5SVhTRzY4NHliUU1TeFFxVENJaDZMU2xpb19pOUtKUWlkblI5UTdGS1dpQ3NNMy1MWGVxNWwwQW12WFRyUEZQX0N1SzlVcjRuWnhFYnJfYWZ4VVRDcFdMdERvRzY4WW41b0pWNnVTSHNiRzVhcl9HSERNNWt1",
+   "sumber": "jejakrekam.com",
+   "terbit": "2026-12-09T08:00:00+00:00",
+   "ringkas": ""
+  },
+  {
    "judul": "PLN Tanggapi Dugaan Trafo Picu Kebakaran di Kolonel Sugiono Banjarmasin",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkh6V1plODBCTkZ6RUFfYVVmdFdyckhFZ1NKUFR0NDVONXVNdkMwNnpaeG00N1ZRbEptVGsyU0xlQmxYXzBBeDBhQXh1LTdaUkVPZGdRR3FRdTJ6QnVoRl9oZ0RqXzhiUlJZUHdwWGxhcnVrT0w0QTJNTnAtU1JFYURhdUVmX3JBM1MtcHB5YnFzeGNkbnVGR0cyTUtrVFJ6VC0xY2FmbUtwSndOaFlsOW05SHNuNzdOYzFkVlBrSmdGWUdmYzdEZm90cnQxOTdH0gHWAUFVX3lxTE5fNldhaFBTSUlSY0wyWi0wSWJyalRkNzZVTG5vVjl5ZWpIeWIxOFoxaHhjdzJMQlVCejdILUNGX0d6Q2F2TVREZEh2UzZFWHdPRUJ4akVZQWpiMGU3N01QRVZoRWh3bklqRDlHNkNwb3gwS3BQcEl4SFRYazVNRTk5S3dQUmRSVE5hVE5aYmJiSi1DWjBWSTloRU1GQTdQMjFKanhLWkJ5bHdvaURFNzJwRkpja1RuVm02YW1ybHNhbWMwWXZEcFE1dERNSFAtMzJXel94Nmc",
    "sumber": "Radar Banjarmasin",
@@ -796,13 +802,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamo2eEFsUm9yc3IxbmROTTVuSjB1NkhQVzJtZzVQOVpPSnBBT3FIUk5wWUt4MmxfY1FuRjM2REV4UG9SZmZXSEpaS3dhcDFrNzZFa25kenVhRENRZGtQTzNld2U0dmpuZElGVjljVzZDa2VCaWxTdm81d1RZSmVSaFRpYVA",
    "sumber": "Habar Digital",
    "terbit": "2026-12-09T00:52:00+00:00",
-   "ringkas": ""
-  },
-  {
-   "judul": "Kalsel Harus Menyala! Forkot Tagih Kepastian Listrik ke PLTU Asam Asam, Rakyat Jangan Dibiarkan Gelap Tanpa Kabar",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUzVGQUJFMEtnZHdaU0FTZUQ5MTNET21oempNaWc2S3Y3bS1rYmk4RHNjV3FwX3FPYUo0QWlibWUwY2JwRUVBRWVKemYwdUoxa1ZTOXN0cWJqUWN5SVhTRzY4NHliUU1TeFFxVENJaDZMU2xpb19pOUtKUWlkblI5UTdGS1dpQ3NNMy1MWGVxNWwwQW12WFRyUEZQX0N1SzlVcjRuWnhFYnJfYWZ4VVRDcFdMdERvRzY4WW41b0pWNnVTSHNiRzVhcl9HSERNNWt1",
-   "sumber": "jejakrekam.com",
-   "terbit": "2026-12-08T19:57:49+00:00",
    "ringkas": ""
   },
   {
